@@ -4,7 +4,7 @@
 
 ### Creado en 2001-2003
 
-<center><img src="midibox/midibox64_foto.jpg" width="575"></center>
+<div><img src="midibox/midibox64_foto.jpg" width="575"></div>
 
 # **Importante:** esta p&aacute;gina describe el secuenciador basado en el viejo PIC16F, que era mucho m&aacute;s limitado comparado con el redise&ntilde;ado "SEQ MIDIbox". Si planeas constru&iacute;r un nuevo secuenciador, [sigue este enlace](midibox_seq.html)
 
@@ -513,16 +513,16 @@ cambiar el PIC y el cristal..</li>
   <dt></dt><h2>  Descarga </h2>
   <dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
     <tbody><tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Esquema y&nbsp;PCBs</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Esquema y&nbsp;PCBs</strong></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Archivo</strong></font></td><td class="TABCOLOR1"><font size="2"><strong>Tama&ntilde;o</strong></font></td><td class="TABCOLOR1" nowrap="nowrap"><font size="2"><strong><span style="text-decoration: underline;">Descripci&oacute;n</span></strong></font></td></tr><tr><td class="TABCOLOR2"><a href="mbhp.html">MBHP</a></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Archivo</strong></span></td><td class="TABCOLOR1"><span class="fs-small"><strong>Tama&ntilde;o</strong></span></td><td class="TABCOLOR1" nowrap="nowrap"><span class="fs-small"><strong><span style="text-decoration: underline;">Descripci&oacute;n</span></strong></span></td></tr><tr><td class="TABCOLOR2"><a href="mbhp.html">MBHP</a></td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">ver Plataforma de Hardware MIDIbox</td></tr><tr><td class="TABCOLOR2"><a href="mbhp/mbhp_dinx4_mb64seq.pdf">mbhp_dinx4_mb64seq.pdf</a></td>
       <td class="TABCOLOR2">4k</td>
       <td class="TABCOLOR2">asignaciones de pines para botones</td></tr><tr><td class="TABCOLOR2"><a href="mbhp/mbhp_doutx4_mb64seq.pdf">mbhp_doutx4_mb64seq.pdf</a></td>
       <td class="TABCOLOR2">4k</td>
-      <td class="TABCOLOR2">asignaciones de pin para LED </td></tr><tr><td colspan="3" class="TABCOLOR1"><font size="3"><strong>Firmware</strong></font></td>
+      <td class="TABCOLOR2">asignaciones de pin para LED </td></tr><tr><td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Firmware</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="pic16f_firmwares.html">PIC16F Firmwares</a></td>
@@ -530,7 +530,7 @@ cambiar el PIC y el cristal..</li>
       <td class="TABCOLOR2">Firmware para el PIC16F877 (caducado, no lo uses para MIDIboxes nuevas!)</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Paseos y Tutoriales</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Paseos y Tutoriales</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="http://monopole.ph.qmw.ac.uk/%7Ethomas/synthdiy/TBbox1.htm" target="_blank">Reportaje</a></td>
@@ -543,14 +543,14 @@ extravagante!</td>
     <tr>
       <td class="TABCOLOR2"><a href="midibox64_tutorial.html" target="_blank">Tutorial</a></td>
       <td class="TABCOLOR2">LINK</td>
-      <td class="TABCOLOR2">tutorial MIDIbox64 </td></tr><tr><td colspan="3" class="TABCOLOR1"><font size="3"><strong>Misc.</strong></font></td>
+      <td class="TABCOLOR2">tutorial MIDIbox64 </td></tr><tr><td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Misc.</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="http://forum.ucapps.de">Foro MIDIbox</a></td><td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">Soporte en el Foro MIDIbox</td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://wiki.midibox.org" target="_blank">MIDIbox Wiki</a></td>
+      <td class="TABCOLOR2"><a href="https://wiki.midibox.org" target="_blank">MIDIbox Wiki</a></td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">Un mont&oacute;n de informaci&oacute;n adicional sobre MIDIbox&nbsp;</td>
     </tr>
@@ -630,7 +630,7 @@ env&iacute;a los controladores cutoff <i>(Seq Mode Arpeggiator, Loop Mode ---1, 
     Recuerdas la C=64? :-)<br>
     <i>(Seq Mode Arpeggiator, Loop Mode ----, Play Mode ----, Loop Length 4)</i></span></td>
   </tr> <tr>
-    <td> <a href="http://mp3.de/frequencies" target="_blank">LINK</a></td>
+    <td> <a href="https://mp3.de/frequencies" target="_blank">LINK</a></td>
     <td> <span class="NORM">Puedes
 encontrar aqu&iacute; las "secuencias flotantes" ('Floating Sequences')
 y "Secu&eacute;nciate"('Get Sequenced'). Muestra especialmente los
@@ -640,7 +640,7 @@ diferentes modos de reproducci&oacute;n del secuenciador.</span>
   </tbody></table></dl>
 </dl>
 
-<center><img src="images/workbench.jpg" width="575"></center>
+<div><img src="images/workbench.jpg" width="575"></div>
 
 <span class="MEDIUM">TK en el rinc&oacute;n DIY.</span>
 

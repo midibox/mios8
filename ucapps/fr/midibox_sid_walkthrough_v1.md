@@ -12,7 +12,7 @@ construction sans &ecirc;tre familiers des projets MIDIbox.
 Si quelques pr&eacute;cisions ou conseils pouvaient
 &ecirc;tre ajout&eacute;s, n'h&eacute;sitez pas &agrave; m'en faire
 part, le but &eacute;tant de r&eacute;unir sur une m&ecirc;me page les
-information disp&eacute;rs&eacute;es entre le <a href="http://www.ucapps.de" target="_blank">Site</a>, le <a href="http://wiki.midibox.org" target="_blank">MIDIbox Wiki</a> et le <a href="http://forum.midibox.org" target="_blank">Forum</a>.
+information disp&eacute;rs&eacute;es entre le <a href="http://www.ucapps.de" target="_blank">Site</a>, le <a href="https://wiki.midibox.org" target="_blank">MIDIbox Wiki</a> et le <a href="https://forum.midibox.org" target="_blank">Forum</a>.
 <dl>
   <dt></dt><h2>  Pr&eacute;parer la construction </h2>
   <dd>
@@ -42,8 +42,8 @@ recense les diff&eacute;rentes options mat&eacute;rielles. Vous y
 trouverez &eacute;galement des liens vers les layouts des PCBs et les
 listes de composants, ainsi qu'une estimation des co&ucirc;ts. Le plus
 simple reste de commander les PCBs et les composants sous forme de
-"kits" sur les sites <a href="http://mbhp.coinoptech.com/" target="_blank">http://mbhp.coinoptech.com</a> ou <a href="http://www.mikes-elektronikseite.de/midiseite.htm" target="_blank">www.mikes-elektronikseite.de</a></li>
-      <li>Si vous pr&eacute;voyez de commander s&eacute;par&eacute;ment les pi&egrave;ces, consultez la page <a href="http://www.midibox.org/dokuwiki/where_to_order_components" target="_blank">WhereToOrder</a>&nbsp;, vous y trouverez des liens vers des fournisseurs permettant des commandes en ligne.</li>
+"kits" sur les sites <a href="http://mbhp.coinoptech.com/" target="_blank">http://mbhp.coinoptech.com</a> ou <a href="https://www.mikes-elektronikseite.de/midiseite.htm" target="_blank">www.mikes-elektronikseite.de</a></li>
+      <li>Si vous pr&eacute;voyez de commander s&eacute;par&eacute;ment les pi&egrave;ces, consultez la page <a href="https://www.midibox.org/dokuwiki/where_to_order_components" target="_blank">WhereToOrder</a>&nbsp;, vous y trouverez des liens vers des fournisseurs permettant des commandes en ligne.</li>
       <li>Il
 est parfois int&eacute;ressant sur le long terme de commander les
 pi&egrave;ces en plus grosse quantit&eacute; que celle requise pour les
@@ -112,7 +112,7 @@ vous avez achet&eacute; un PIC pr&eacute;-programm&eacute; avec
 le&nbsp;MIOS Bootstrap loader, vous pouvez passer &agrave; la suite,
 dans le cas contraire vous devez d'abord charger le Loader dans le PIC
 - r&eacute;f&eacute;rez-vous &agrave; <a href="mios_bootstrap.html">cette page</a>.
-      </li><li>Connectez les prises MIDI In et Out &agrave; votre ordinateur, ouvrez un moniteur MIDI tel que <a href="http://www.midiox.com" target="_blank">MIDI-Ox</a> et v&eacute;rifiez que le CORE envoie bien la "requ&egrave;te d'upload"</li><li>
+      </li><li>Connectez les prises MIDI In et Out &agrave; votre ordinateur, ouvrez un moniteur MIDI tel que <a href="https://www.midiox.com" target="_blank">MIDI-Ox</a> et v&eacute;rifiez que le CORE envoie bien la "requ&egrave;te d'upload"</li><li>
       Vous devez maintenant uploader le MIOS (le syst&egrave;me d'exploitation). je vous recommande pour ce faire <a href="mios_studio.html" target="_blank">MIOS Studio</a>, car son utilisation est plus simple que pour d'autre &eacute;diteurs SysEx.</li>
       <li>Le MIOS ainsi que toutes les applications MIOS sont disponible sur la page <a href="mios_download.html">MIOS Download</a>.
       </li><li>Si vous ne parvenez pas &agrave; uploader le MIOS, suivez les instructions donn&eacute;es sur la page <a href="howto_debug_midi.html">MIDI troubleshooting guide</a>
@@ -128,7 +128,7 @@ afficher des barres noires sur la ligne sup&eacute;rieure tant qu'il
 n'a pas &eacute;t&eacute; initialis&eacute;. Si vous ne voyez rien,
 v&eacute;rifiez plus particuli&egrave;rement le potentiom&egrave;tre de
 contraste ainsi qu'une fois de plus vos connections. Plus
-d'informations sur la page <a href="http://www.midibox.org/dokuwiki/howto_connect_a_lcd" target="_blank">MIDIbox Wiki - HowToConnectLCD</a>.
+d'informations sur la page <a href="https://www.midibox.org/dokuwiki/howto_connect_a_lcd" target="_blank">MIDIbox Wiki - HowToConnectLCD</a>.
       </li><li>V&eacute;rifiez
 si le MIOS a &eacute;t&eacute; corectement upload&eacute;: le LCD
 affichera un message de copyright apr&eacute;s la mise sous tension,
@@ -292,7 +292,7 @@ et le Filtre.</li>
 comporenez pas la raison de leur pr&eacute;sence, contentez-vous de les
 laisser en l'&eacute;tat!</li>
         </ul>
-      </li><li>Patches Preset: ils sont disponibles dans une archive .zip sur la page <a href="midibox_sid_v1.html">MIDIbox SID V1</a>&nbsp; et requiert ,pour &ecirc;tres charg&eacute;s au moins un <a href="bankstick.html">BankStick</a>. Vous pouvez utiliser l'&eacute;diteur JSynthLib ou le <a href="http://www.automatic-brain.de/midibox/" target="_blank">TL's Patch Manager</a>.
+      </li><li>Patches Preset: ils sont disponibles dans une archive .zip sur la page <a href="midibox_sid_v1.html">MIDIbox SID V1</a>&nbsp; et requiert ,pour &ecirc;tres charg&eacute;s au moins un <a href="mbhp_bankstick.html">BankStick</a>. Vous pouvez utiliser l'&eacute;diteur JSynthLib ou le <a href="https://www.automatic-brain.de/midibox/" target="_blank">TL's Patch Manager</a>.
       </li><li>Edition des Patches sonores: plusieurs possibilit&eacute;s:
         <ul class="CL">
           <li>En
@@ -347,7 +347,7 @@ vous n'aurez pas besoin de "scroller", mais sur la page principale
 (o&ugrave; le patch est affich&eacute;) seule la partie gauche est
 utilis&eacute;e, mais ce n'est pas inesth&eacute;tique.&nbsp;</li>
         </ul></li>
-      <li>Wisefire a lanc&eacute; un bon <a href="http://www.midibox.org/forum/index.php?topic=5277.0" target="_blank">Blog</a> sur le sujet. J'ajouterais des commentaires sur cette partie si n&eacute;cessaire.</li>
+      <li>Wisefire a lanc&eacute; un bon <a href="https://www.midibox.org/forum/index.php?topic=5277.0" target="_blank">Blog</a> sur le sujet. J'ajouterais des commentaires sur cette partie si n&eacute;cessaire.</li>
     </ul>
   </dd>
 </dl>
@@ -423,7 +423,7 @@ modulation normale dans un menu sp&eacute;cial.</li>
 
 <dl>
   <dt></dt><h2>  Plus de Conseils... </h2>
-  <dd><p class="DESC">...sont disponibles dans la <a href="http://www.midibox.org/dokuwiki/midibox_sid_faq" target="_blank">FAQ </a><a href="http://www.midibox.org/dokuwiki/midibox_sid_faq" target="_blank">MIDIbox SID</a> et sur le <a href="http://www.midibox.org/forum/index.php?board=26.0" target="_blank">Forum</a> (utilisez la fonction "search"!)</p>
+  <dd><p class="DESC">...sont disponibles dans la <a href="https://www.midibox.org/dokuwiki/midibox_sid_faq" target="_blank">FAQ </a><a href="https://www.midibox.org/dokuwiki/midibox_sid_faq" target="_blank">MIDIbox SID</a> et sur le <a href="https://www.midibox.org/forum/index.php?board=26.0" target="_blank">Forum</a> (utilisez la fonction "search"!)</p>
   </dd>
 </dl>
 

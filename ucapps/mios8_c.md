@@ -22,15 +22,15 @@ If this sounds new to you, then please don't feel confused - you don't have to t
 
 Instead just use the so called "Wrapper" which contains all the code which is required to link C functions to MIOS8. This wrapper is part of the [MIOS8 base package](mios_download.html).
 
-The wrapper code heavily depends on the compiler which is used. Currently only <a href="http://sdcc.sourceforge.net" target="_blank">SDCC</a> is supported, since this is the only compiler for the PIC18F architecture which is freely available. Also the compiler version is important, since the parameter passing method is not stable yet. Therefore please only use official releases (no snapshots) which have been tested with the wrapper. The current **working** release is 2.8.0\
+The wrapper code heavily depends on the compiler which is used. Currently only <a href="https://sdcc.sourceforge.net" target="_blank">SDCC</a> is supported, since this is the only compiler for the PIC18F architecture which is freely available. Also the compiler version is important, since the parameter passing method is not stable yet. Therefore please only use official releases (no snapshots) which have been tested with the wrapper. The current **working** release is 2.8.0\
 Btw.: the appr. module is called "PIC16", which doesn't mean that it is intended for PIC16Fxxx processors, but for the PIC18F family with 16-bit code word size. The module is under development and therefore not well documented - but it already works fine and will be improved from time to time.
 
 The MIOS8 base package also contains a skeleton for C applications, it's located under $MIOS_PATH/apps/templates/sdcc_skeleton/\
 Once you are able to compile this application, you are ready to start programming your own.
 
 Related Wiki links:
-- <a href="http://www.midibox.org/dokuwiki/application_development" target="_blank">Introduction of the toolchain</a>
-- <a href="http://www.midibox.org/dokuwiki/windows_toolchain_quickstart" target="_blank">Quickstart Guide for Windows users</a>
+- <a href="https://www.midibox.org/dokuwiki/application_development" target="_blank">Introduction of the toolchain</a>
+- <a href="https://www.midibox.org/dokuwiki/windows_toolchain_quickstart" target="_blank">Quickstart Guide for Windows users</a>
 
 *Note for advanced users: there is a separate user and IRQ stack defined in the Makefile which can be increased (or decreased) if required for large programs. Please also have a look into the larger SDCC based applications like MIDIbox MM and Stribe which demonstrate how to handle with more complex MIOS8 interactions.*
 

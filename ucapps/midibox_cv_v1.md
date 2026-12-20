@@ -1,4 +1,4 @@
-<!-- HEADER 3 MIDIbox CV -->
+<!-- HEADER 3 MIDIbox CV V1 -->
 
 # MIDIbox CV V1
 
@@ -8,7 +8,7 @@
 <dl>
   <dt><h2>  Feature list:</h2></dt>
   <ul class="CL" type="DISC">
-    <li> requires <a href="mbhp_core.html">CORE</a> and <a href="mbhp_aout.html">AOUT</a> or <a href="mbhp_aout_lc.html">AOUT_LC</a> or <a href="http://www.midibox.org/dokuwiki/aout_ng">AOUT_NG</a> module</li>
+    <li> requires <a href="mbhp_core.html">CORE</a> and <a href="mbhp_aout.html">AOUT</a> or <a href="mbhp_aout_lc.html">AOUT_LC</a> or <a href="https://www.midibox.org/dokuwiki/aout_ng">AOUT_NG</a> module</li>
     <li> up to 8 CV outputs with 12 bit resolution</li>
     <li> 8 gate outputs</li>
     <li> Outputs can be assigned to 16 MIDI Channels and Note/Velocity/Aftertouch/CC/NRPN/Pitchbender events</li>
@@ -33,18 +33,18 @@
   <dd>
     <p class="DESC">Following options have to be considered when you are planning your MIDIbox CV:
     </p><ul class="CL">
-      <li><a href="mbhp_aout.html">MBHP_AOUT</a>, <a href="mbhp_aout_lc.html">MBHP_AOUT_LC</a> or <a href="http://www.midibox.org/dokuwiki/aout_ng">MBHP_AOUT_NG</a> module: either one MBHP_AOUT or up to 4xMBHP_AOUT_LC or one MBHP_AOUT_NG module can be handled by a single MIDIbox CV.
+      <li><a href="mbhp_aout.html">MBHP_AOUT</a>, <a href="mbhp_aout_lc.html">MBHP_AOUT_LC</a> or <a href="https://www.midibox.org/dokuwiki/aout_ng">MBHP_AOUT_NG</a> module: either one MBHP_AOUT or up to 4xMBHP_AOUT_LC or one MBHP_AOUT_NG module can be handled by a single MIDIbox CV.
         <ul class="CL">
           <li><a href="mbhp_aout.html">MBHP_AOUT</a>: high quality interface with eight 12-bit CV outputs. Two MAX525 are required, these DACs are <b>very expensive</b> (each chip ca. 30 EUR!).<br>
             <a href="midibox_cv/mbcv_aout_interconnections.pdf">Interconnections to MBHP_AOUT module</a></li>
           <li><a href="mbhp_aout_lc.html">MBHP_AOUT_LC</a>: low-cost interface with two CV outputs, either 12-bit/8-bit or 8-bit/8-bit configuration. Four MBHP_AOUT_LC modules can be chained in order to get eight outputs. This interface is really cheap, but it takes some time to build the module due to the high number of resistors.<br>
             <a href="midibox_cv/mbcv_aout_lc_interconnections.pdf">Interconnections to MBHP_AOUT_LC module</a></li>
-          <li><a href="http://www.midibox.org/dokuwiki/aout_ng">MBHP_AOUT_NG</a>: high quality interface with eight 12-bit CV outputs. One TLV5630 is required - best value! (US $15)<br>
-            <a href="midibox_cv/mbcv_aout_ng_interconnections.pdf">Interconnections to MBHP_AOUT_NG module</a></li>
+          <li><a href="https://www.midibox.org/dokuwiki/aout_ng">MBHP_AOUT_NG</a>: high quality interface with eight 12-bit CV outputs. One TLV5630 is required - best value! (US $15)<br>
+            Interconnections to MBHP_AOUT_NG module</li>
           <li>Alternative DACs could also be handled by MIDIbox CV, but this requires a driver adaption. The drivers can be found in cv_aout.inc and cv_aout_lc.inc</li>
         </ul>
       </li>
-      <li><a href="mbhp_lcd.html">2x16 LCD</a>: the most comfortable solution to configure the MIDIbox CV is by using the menu interface. At least for debugging it makes sense to spent the core a LCD (a 2x16 backlit LCD is available for 7.50 EUR at <a href="http://www.reichelt.de" target="_blank">Reichelt</a>), therefore the usage without a LCD/menu hasn't been focused during the development. The configuration can be changed from a PC via SysEx, but an editor is not available (yet). Therefore please consider to build the menu interface!</li>
+      <li><a href="mbhp_lcd.html">2x16 LCD</a>: the most comfortable solution to configure the MIDIbox CV is by using the menu interface. At least for debugging it makes sense to spent the core a LCD (a 2x16 backlit LCD is available for 7.50 EUR at <a href="https://www.reichelt.de" target="_blank">Reichelt</a>), therefore the usage without a LCD/menu hasn't been focused during the development. The configuration can be changed from a PC via SysEx, but an editor is not available (yet). Therefore please consider to build the menu interface!</li>
       <li><a href="mbhp_din.html">DINX1</a>: a shift register is required for the 4 menu buttons (resp. the two menu buttons + the datawheel, see below). It doesn't make sense to build a complete DINX4 module just for 4 digital inputs, therefore I suggest to build a single 74HC165 shift registers + 9*10k resistors on the same veroboard where your buttons are mounted.<br>
       </li><li>4 buttons or 2 buttons/datawheel: the menu navigation requires at least one Exit and one Select button. For data entry either Inc/Dec Buttons, or a datawheel (rotary encoder) can be used.<br>
          <a href="midibox_cv/mbcv_4buttons.pdf">Interconnection diagram for 4 button configuration</a><br>
@@ -312,7 +312,7 @@ ENC_ENTRY  1,  4,  MIOS_ENC_MODE_DETENTED       ; Data Wheel
 ## MIDIbox CV Remote Configuration
 
 [MIOS Studio 2](mios_studio.html) contains a tool to configure a MIDIbox CV setup from a PC/Mac:
-<center><img src="mios_studio/mios_studio_mbcv.png" width="862" height="293"></center>
+<div><img src="mios_studio/mios_studio_mbcv.png" width="862" height="293" alt="MIOS Studio 2 contains a tool to configure a MIDIbox CV setup from a PC/Mac"></div>
 
 <dl>
   <dt><h2>  Future Updates </h2></dt>

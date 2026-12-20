@@ -4,7 +4,7 @@
 
 ### Date de cr&eacute;ation: Janvier 2002
 
-<center><img src="midimerger/midimerger.jpg" width="575"></center>
+<div><img src="midimerger/midimerger.jpg" width="575"></div>
 
 <a name="features"></a>
 <dl>
@@ -27,12 +27,12 @@ chaque port &agrave; chaque fin d'&eacute;v&egrave;nement </li>
   <dt></dt><h2>  T&eacute;l&eacute;chargements </h2>
   <dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
     <tbody><tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Sch&eacute;mas</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Sch&eacute;mas</strong></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Fichier</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Taille</strong></font></td>
-      <td class="TABCOLOR1" nowrap="nowrap"><font size="2"><strong>Description</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Fichier</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Taille</strong></span></td>
+      <td class="TABCOLOR1" nowrap="nowrap"><span class="fs-small"><strong>Description</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="midimerger/midimerger.pdf">midimerger.pdf</a></td>
@@ -50,7 +50,7 @@ chaque port &agrave; chaque fin d'&eacute;v&egrave;nement </li>
       <td class="TABCOLOR2">voir aussi la MIDIbox Hardware Platform</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Firmware</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Firmware</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="midimerger/merger_v1_4b_16f.zip">merger_v1_4b_16f.zip</a></td>

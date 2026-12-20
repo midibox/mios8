@@ -17,7 +17,7 @@ Three different AOUT (Digital-Analog converter) modules are part of the [MIDIbox
   [AOUT interconnections](midibox_sid/mbsid_aout_interconnections.pdf)
 - [MBHP_AOUT_LC](mbhp_aout_lc.html): 74HC595 based module - cheap but a lot of soldering effort.\
   [AOUT_LC interconnections](midibox_sid/mbsid_aout_lc_interconnections.pdf)
-- [MBHP_AOUT_NG](http://www.midibox.org/dokuwiki/aout_ng) module: TLV5630 based - 8 channels, best price!\
+- [MBHP_AOUT_NG](https://www.midibox.org/dokuwiki/aout_ng) module: TLV5630 based - 8 channels, best price!\
   Interconnection Diagram not available yet, but similar to [AOUT interconnections](midibox_sid/mbsid_aout_interconnections.pdf)
 
 In order to select the right AOUT driver, the setup\_\*.asm file of the release package has to be edited (search for ENABLE_AOUT); thereafter a new .hex file has to be build as described [here](howto_tools_gpasm.html).
@@ -39,21 +39,21 @@ Optionally, internal gate/slide and accent signals can be forwarded to the digit
 
 You are able to add external filters or other analog effects to the SID channel. The output levels are stored with the patch, and it is even possible to control them via MIDI, and to modulate the outputs from the modulation matrix. This opens a lot of new possibilities for sound experiments with the good old SID chip.
 
-In following demo sample, cutoff and resonance of two CEM3378 filters are controlled from MIDIbox SID V2 (see also <a href="http://www.midibox.org/forum/index.php?topic=6542.0" target="_blank">this posting</a> for additional infos):\
+In following demo sample, cutoff and resonance of two CEM3378 filters are controlled from MIDIbox SID V2 (see also <a href="https://www.midibox.org/forum/index.php?topic=6542.0" target="_blank">this posting</a> for additional infos):\
 **MP3**"http://www.ucapps.de/mp3/midibox_sid/mbsidv2_cv_out.mp3"#ffffff**
 
-During this session, two <a href="http://www.midibox.org/dokuwiki/ssm2044_pcb" target="_blank">SSM2044</a> via <a href="http://www.midibox.org/dokuwiki/aout_ng" target="_blank">AOUT_NG module</a> were used to filter the outputs of two SIDs.
+During this session, two <a href="https://www.midibox.org/dokuwiki/ssm2044_pcb" target="_blank">SSM2044</a> via <a href="https://www.midibox.org/dokuwiki/aout_ng" target="_blank">AOUT_NG module</a> were used to filter the outputs of two SIDs.
 **MP3**"http://www.ucapps.de/mp3/midibox_sid/mbsidv2_bassline_demo4.mp3"#ffffff**\
-<a href="http://www.midibox.org/forum/index.php/topic,11460.0.html" target="_blank">Forum Article</a>
+<a href="https://www.midibox.org/forum/index.php/topic,11460.0.html" target="_blank">Forum Article</a>
 
 An envelope modulated multi patch played with two CEM3378 filters:\
 **MP3**"http://www.ucapps.de/mp3/midibox_sid/mbsidv2_cv_out2.mp3"#ffffff**
 
 ## Controlling Analog Synths
 
-<center><img src="midibox_sid/mbsidv2_kobol_experiment1.jpg" width="640" height="480</IMG"></center>
+<div><img src="midibox_sid/mbsidv2_kobol_experiment1.jpg" width="640" height="480</IMG"></div>
 
-More informations in <a href="http://www.midibox.org/forum/index.php/topic,10453.0.html" target="_blank">this</a> and <a href="http://www.midibox.org/forum/index.php/topic,10362.0.html" target="_blank">this</a> posting.
+More informations in <a href="https://www.midibox.org/forum/index.php/topic,10453.0.html" target="_blank">this</a> and <a href="https://www.midibox.org/forum/index.php/topic,10362.0.html" target="_blank">this</a> posting.
 
 Sound samples, which have been created during a sunday-afternoon session with rsf Kobol Expanders:\
 **MP3**"http://www.ucapps.de/mp3/midibox_sid/mbsidv2_kobol_modulation.mp3"#ffffff**

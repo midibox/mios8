@@ -155,7 +155,7 @@
     nouvelle "special function" (SFB) "Select Parameter" vous permet de
     s&eacute;lectionner des param&egrave;tres diff&eacute;rents "&agrave;
     la vol&eacute;e" sans changer de banque. Vous trouverez plus de
-    d&eacute;tails dans le [tutoriel MIDIbox16E](midibox16e_tutorial.html).
+    d&eacute;tails dans le [tutoriel MIDIbox16E](midibox64e_tutorial.html).
 - *V1.02*
   - Une nouvelle commande SysEx "Switch Bank" permet de changer de banque via MIDI (voir aussi [midibox16e_sysex_implementation.txt](midibox16e/midibox16e_sysex_implementation.txt)). Elle sera utilis&eacute;e dans une prochaine version du <a href="http://serge.ucapps.de" target="_blank">Serge's editor</a>
     pour acc&eacute;der &agrave; n'importe quelle banque "&agrave;

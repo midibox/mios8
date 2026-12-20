@@ -4,7 +4,7 @@
 
 ### Created 2004/2005
 
-<center><img src="midibox_fm/midibox_fm.jpg" width="578" height="105"></center>
+<div><img src="midibox_fm/midibox_fm.jpg" width="578" height="105" style="display:block;width:100%;height:auto"></div>
 
 MIDIbox FM utilizies the Yamaha YMF262 sound chip ([also known as OPL3](mbhp_opl3.html)) for generating the famous FM sounds known from Soundblaster (compatible) soundcards of the early 90s. In addition to the OPL3 specific features (6 four-operator voices, 5 percussion instruments) some software implemented modulation sources have been added to allow more expressive and very experimental sound creations.
 <dl><dt><h2> Sound Architecture </h2></dt>
@@ -138,10 +138,10 @@ MIDIbox FM utilizies the Yamaha YMF262 sound chip ([also known as OPL3](mbhp_opl
   </td></tr>                                                             
   <tr><td colspan="2">
     **MP3**"http://www.ucapps.de/mp3/midibox_fm/PimpMyBehringer.mp3"#dddddd**<br>
-    <span class="NORM">A demo which uses MIDIbox FM + 4 MBHP_AOUT_LC modules + 4 CEM3378 filters - my current setup. See also <a href="http://www.midibox.org/forum/index.php?topic=6542.0" target="_blank">this forum article</a>.</span>
+    <span class="NORM">A demo which uses MIDIbox FM + 4 MBHP_AOUT_LC modules + 4 CEM3378 filters - my current setup. See also <a href="https://www.midibox.org/forum/index.php?topic=6542.0" target="_blank">this forum article</a>.</span>
   </td></tr>                                                             
   <tr><td colspan="2">
-    <span class="NORM">Burypio created some tunes with OPL3 typical sounds, see <a href="http://www.midibox.org/forum/index.php?topic=9094" target="_blank">this forum article</a>.</span>
+    <span class="NORM">Burypio created some tunes with OPL3 typical sounds, see <a href="https://www.midibox.org/forum/index.php?topic=9094" target="_blank">this forum article</a>.</span>
   </td></tr>                                                             
   </table></dl>
 </dl>
@@ -151,11 +151,11 @@ MIDIbox FM utilizies the Yamaha YMF262 sound chip ([also known as OPL3](mbhp_opl
    <dd>
 <p class="INFO">A <a href="http://www.ctrlr.org" target="_blank">Ctrlr based</a> SysEx Editor has been created which gives you access over all engines remotely from your computer.</p>
 <p class="INFO">Here some teasing snapshots:</p>
-<p></p><center><img src="midibox_fm/mbfm_ctrlr_panel_proto2.png" width="575"></center>
-<p></p><center><img src="midibox_fm/mbfm_ctrlr_panel_proto3.png" width="575"></center>
+<p></p><div><img src="midibox_fm/mbfm_ctrlr_panel_proto2.png" width="575"></div>
+<p></p><div><img src="midibox_fm/mbfm_ctrlr_panel_proto3.png" width="575"></div>
 <p class="INFO">Ctrlr works standalone, but also as AU and VST plug-in under MacOS, Windows and Linux!</p>
 <p class="INFO">The panel is part of the the <a href="http://www.ctrlr.org/page.php?p=ddb" target="_blank">Device Data Base</a>, so that it can be downloaded directly from Ctrlr (or from this webpage)</p>
-<p class="INFO">Please follow <a href="http://midibox.org/forums/topic/16688-ctrlr-based-editor-for-mbfm/" target="_blank">this forum article</a> for the latest informations.</p>
+<p class="INFO">Please follow <a href="https://forum.midibox.org/t/ctrlr-based-editor-for-mbfm/16376" target="_blank">this forum article</a> for the latest informations.</p>
    </dd>
 </dl>
 
@@ -167,17 +167,17 @@ MIDIbox FM utilizies the Yamaha YMF262 sound chip ([also known as OPL3](mbhp_opl
    <p class="INFO">The next extension step is the use of one 2x40 LCD + eight softbuttons + one ESC button + one CFG button + four Instr/OP select buttons + 10 LEDs + one data dial (rotary encoder) - this enables you to edit all sound parameters directly on the device. One <a href="mbhp_din.html">MBHP_DINX4</a> module and one <a href="mbhp_dout.html">MBHP_DOUTX4</a> module is required to interface these parts to the core.</p>
    <p class="INFO">The last extension step is the use of four V-Pots + the 6+4 buttons and 6*4 LEDs of the selection matrix. No additional DINX4 or DOUTX4 module is required for this extension.</p>
    <p class="INFO">Please read also the <a href="midibox_fm_manual.html">MIDIbox FM Manual</a> which discusses the details of the user interface!</p>
-   <p class="INFO">Below a list of the complete "MIDIbox FM" - costs can be reduced by choosing cheaper buttons, a cheaper case/panel and by organizing collective orders in the <a href="http://forum.midibox.org" target="_blank">MIDIbox Forum</a>!</p>
-   <p class="INFO">Note that premade PCBs can be purchased at <a href="http://www.mikes-elektronikseite.de" target="_blank">www.mikes-elektronikseite.de</a> or <a href="http://mbhp.coinoptech.com/" target="_blank">http://mbhp.coinoptech.com</a>. SmashTV also purchases complete kits of the CORE/DINX4 and DOUTX4 modules!!!</p>
-   <p class="INFO">Prices and ordering numbers are from <a href="http://www.reichelt.de" target="_blank">Reichelt</a> if not specified. A list of alternative electronic shops outside germany can be found at the <a href="http://www.midibox.org/dokuwiki/where_to_order_components">WhereToOrder</a> page.</p>
+   <p class="INFO">Below a list of the complete "MIDIbox FM" - costs can be reduced by choosing cheaper buttons, a cheaper case/panel and by organizing collective orders in the <a href="https://forum.midibox.org" target="_blank">MIDIbox Forum</a>!</p>
+   <p class="INFO">Note that premade PCBs can be purchased at <a href="https://www.mikes-elektronikseite.de" target="_blank">www.mikes-elektronikseite.de</a> or <a href="http://mbhp.coinoptech.com/" target="_blank">http://mbhp.coinoptech.com</a>. SmashTV also purchases complete kits of the CORE/DINX4 and DOUTX4 modules!!!</p>
+   <p class="INFO">Prices and ordering numbers are from <a href="https://www.reichelt.de" target="_blank">Reichelt</a> if not specified. A list of alternative electronic shops outside germany can be found at the <a href="https://www.midibox.org/dokuwiki/where_to_order_components">WhereToOrder</a> page.</p>
    <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Minimal requirements</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Minimal requirements</strong></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Part</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Price</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Part</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Price</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mbhp_core.html">1 MBHP_CORE</a><br>module</td>
@@ -208,11 +208,11 @@ MIDIbox FM utilizies the Yamaha YMF262 sound chip ([also known as OPL3](mbhp_opl
     </tr>
     <tr>
       <td class="TABCOLOR2">BankStick</td>
-      <td class="TABCOLOR2">1 x 24C256, Part #ST 24C256 BN6 from <a href="http://www.reichelt.de" target="_blank">Reichelt</a>. Note: the Atmel EEPROM has only two chip select lines, this means that only 4 BankSticks can operate in parallel (see also <a href="mbhp_bankstick.html">BankStick</a> page)</td>
+      <td class="TABCOLOR2">1 x 24C256, Part #ST 24C256 BN6 from <a href="https://www.reichelt.de" target="_blank">Reichelt</a>. Note: the Atmel EEPROM has only two chip select lines, this means that only 4 BankSticks can operate in parallel (see also <a href="mbhp_bankstick.html">BankStick</a> page)</td>
       <td class="TABCOLOR2">ca. 2 EUR</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Casing + optional control surface</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Casing + optional control surface</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mbhp_din.html">1 DINX4</a><br>module</td>
@@ -248,12 +248,12 @@ MIDIbox FM utilizies the Yamaha YMF262 sound chip ([also known as OPL3](mbhp_opl
     </tr>
     <tr>
       <td class="TABCOLOR2">5 encoders</td>
-      <td class="TABCOLOR2">for example M-SW-ROT from <a href="http://www.voti.nl/winkel/producten.html#M-SW-ROT" target="_blank">Voti</a> or the Bourns encoders from <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV's Shop</a> </td>
+      <td class="TABCOLOR2">for example M-SW-ROT from <a href="https://www.voti.nl/winkel/producten.html#M-SW-ROT" target="_blank">Voti</a> or the Bourns encoders from <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV's Shop</a> </td>
       <td class="TABCOLOR2">ca. 6 EUR</td>
     </tr>
     <tr>
       <td class="TABCOLOR2">5 Knobs</td>
-      <td class="TABCOLOR2">5 x "DK13-164 black-soft" from <a href="http://www.albs.de" target="_blank">Albs</a></td>
+      <td class="TABCOLOR2">5 x "DK13-164 black-soft" from <a href="https://www.albs.de" target="_blank">Albs</a></td>
       <td class="TABCOLOR2">ca. 5 EUR</td>
     </tr>
     <tr>
@@ -263,7 +263,7 @@ MIDIbox FM utilizies the Yamaha YMF262 sound chip ([also known as OPL3](mbhp_opl
     </tr>
     <tr>
       <td class="TABCOLOR2">Case</td>
-      <td class="TABCOLOR2">19" 2U rack #460 018 from <a href="http://www.pollin.de" target="_blank">Pollin</a></td>
+      <td class="TABCOLOR2">19" 2U rack #460 018 from <a href="https://www.pollin.de" target="_blank">Pollin</a></td>
       <td class="TABCOLOR2">ca. 30 EUR</td>
     </tr>
     <tr>
@@ -279,12 +279,12 @@ MIDIbox FM utilizies the Yamaha YMF262 sound chip ([also known as OPL3](mbhp_opl
   <dt><h2>  Download </h2></dt>
   <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Schematics &amp; PCBs</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Schematics &amp; PCBs</strong></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>File</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Size</strong></font></td>
-      <td nowrap class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>File</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Size</strong></span></td>
+      <td nowrap class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mbhp.html">MBHP</a></td>
@@ -302,7 +302,7 @@ MIDIbox FM utilizies the Yamaha YMF262 sound chip ([also known as OPL3](mbhp_opl
       <td class="TABCOLOR2">LED Wiring</td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://www.midibox.org/midibox_fm_photos/">Pictures</a></td>
+      <td class="TABCOLOR2"><a href="https://www.midibox.org/midibox_fm_photos/">Pictures</a></td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">Some pictures of the inner life of MIDIbox FM</td>
     </tr>
@@ -317,7 +317,7 @@ MIDIbox FM utilizies the Yamaha YMF262 sound chip ([also known as OPL3](mbhp_opl
       <td class="TABCOLOR2">The backpanel</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Firmware</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Firmware</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mios_download.html">MIOS Download</a></td>
@@ -330,7 +330,7 @@ MIDIbox FM utilizies the Yamaha YMF262 sound chip ([also known as OPL3](mbhp_opl
       <td class="TABCOLOR2">MIDIbox FM ChangeLog</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Documentation</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Documentation</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="midibox_fm_manual.html">Manual</a></td>
@@ -338,7 +338,7 @@ MIDIbox FM utilizies the Yamaha YMF262 sound chip ([also known as OPL3](mbhp_opl
       <td class="TABCOLOR2">User Manual</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>CC/SysEx</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>CC/SysEx</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="midibox_fm/midibox_fm_cc_voice.txt">midibox_fm_cc_voice.txt</a></td>
@@ -361,7 +361,7 @@ MIDIbox FM utilizies the Yamaha YMF262 sound chip ([also known as OPL3](mbhp_opl
       <td class="TABCOLOR2">the SysEx format</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Preset Patches</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Preset Patches</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="http://www.ucapps.de/midibox_fm/preset_patches_20050212.zip">preset_patches_20050212.zip</a></td>
@@ -374,20 +374,20 @@ MIDIbox FM utilizies the Yamaha YMF262 sound chip ([also known as OPL3](mbhp_opl
       <td class="TABCOLOR2">The Device Database of Ctrlr contains a SysEx editor for MIDIbox FM</td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://www.automatic-brain.de/midibox/" target="_blank">www.automatic-brain.de/midibox</a></td>
+      <td class="TABCOLOR2"><a href="https://www.automatic-brain.de/midibox/" target="_blank">www.automatic-brain.de/midibox</a></td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">TL's MIDIbox FM Patch Manager for Windows</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Misc.</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Misc.</strong></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://wiki.midibox.org" target="_blank">MIDIbox Wiki</a></td>
+      <td class="TABCOLOR2"><a href="https://wiki.midibox.org" target="_blank">MIDIbox Wiki</a></td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">A lot of additional informations on MIDIbox, MIOS and MIDIbox FM</td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://forum.midibox.org">MIDIbox Forum</a></td>
+      <td class="TABCOLOR2"><a href="https://forum.midibox.org">MIDIbox Forum</a></td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">Support at the MIDIbox Forum</td>
     </tr>
@@ -396,7 +396,7 @@ MIDIbox FM utilizies the Yamaha YMF262 sound chip ([also known as OPL3](mbhp_opl
 
 <dl>
   <dt><h2>  Construction examples </h2></dt>
-  <dd><p class="INFO"><img src="http://www.midibox.org/midibox_fm_photos/13.jpg" width="575" height="433"><br>Inside the original MIDIbox FM - <a href="http://www.midibox.org/midibox_fm_photos/">more pictures can be found here</a>.</p></dd>
+  <dd style="margin-left:0"><p class="INFO"><img src="https://www.midibox.org/midibox_fm_photos/13.jpg" width="575" height="433" style="display:block;width:100%;height:auto"><br>Inside the original MIDIbox FM - <a href="https://www.midibox.org/midibox_fm_photos/">more pictures can be found here</a>.</p></dd>
 </dl>
 
 ## License

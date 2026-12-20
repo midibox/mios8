@@ -4,7 +4,7 @@
 
 # User Manual
 
-<center><a href="midibox_seq/mbseq_panel_v3.gif"><img src="midibox_seq/mbseq_panel_v3_small.gif" width="575" height="161"></a></center>
+<div><a href="midibox_seq/mbseq_panel_v3.gif"><img src="midibox_seq/mbseq_panel_v3_small.gif" width="575" height="161"></a></div>
 
 <!-- TOC -->
 
@@ -74,7 +74,7 @@ This button has a second function - while it is pressed, one or more tracks can 
     </tr>
     <tr>
       <td> <span class="BIG">MENU</span></td>
-      <td> <span class="NORM">press this button together with a GP button in order to jump to a menu page directly. The page assignments are documented <a href="midibox_seq/mbseq_din_v3.pdf">here</a>.</span></td>
+      <td> <span class="NORM">press this button together with a GP button in order to jump to a menu page directly. The page assignments are documented <a href="midibox_seq/mbseq_v3_din.pdf">here</a>.</span></td>
     </tr>
     <tr>
       <td> <span class="BIG">SELECT</span></td>
@@ -153,7 +153,7 @@ This button has a second function - while it is pressed, one or more tracks can 
 ## Edit Screen
 
 This is the main screen which is visible after startup. From any other menu page you can always go back to this screen by pushing the EDIT button.
-<center><img class="lcd" src="midibox_seq/cs3/main.gif" width="962" height="38" alt="Edit Screen"></center>
+<div><img class="lcd" src="midibox_seq/cs3/main.gif" width="962" height="38" alt="Edit Screen"></div>
 
 The **upper line** shows following informations:
 - **G1T1:** the group/track number (1,2,3,4) which is displayed in most menu pages at upper left corner. If multiple groups and/or tracks are selected, a M is displayed instead of the number.\
@@ -172,27 +172,27 @@ The **upper line** shows following informations:
   In this example, the gate of the first step is activated, accent and roll are deactivated, all other functions are not assigned to a trigger layer. The GP LEDs reflect the same for all displayed steps of the active trigger layer
 
 The **lower line** shows the values of 16 steps within the selected track view and parameter layer. They can be directly modified with the 16 GP rotary encoders below these items. The displayed parameter of the step changes with the active layer. E.g. in layer C the gatelength is controlled, which is visualised with vertical bars:
-<center><img class="lcd" src="midibox_seq/cs3/menu01_02.gif" width="962" height="38" alt="Edit Length"></center>
+<div><img class="lcd" src="midibox_seq/cs3/menu01_02.gif" width="962" height="38" alt="Edit Length"></div>
 
 ## Gatelength
 
 The gatelength parameter needs some additional explanations, as it not only allows to set the length of a note, but also to trigger a glide (overlapping note) and to play an event multiple times.
 
 The Length can be adjusted from 0% to 100% in 23 steps.
-<center><img class="lcd" src="midibox_seq/cs3/menu01_03.gif" width="962" height="38" alt=""></center>
+<div><img class="lcd" src="midibox_seq/cs3/menu01_03.gif" width="962" height="38" alt=""></div>
 
-<center><img class="lcd" src="midibox_seq/cs3/menu01_04.gif" width="962" height="38" alt=""></center>
+<div><img class="lcd" src="midibox_seq/cs3/menu01_04.gif" width="962" height="38" alt=""></div>
 
 In following audio example, the gatelength of all steps is varied with a single rotary encoder - this can be achieved by pushing the ALL button: **MP3**"http://www.ucapps.de/mp3/midibox_seq/mbseqv3_gl_normal.mp3"#ffffff**
 
 The next example demonstrates the usage of the glide function. The track length is reduced to 4 steps. Following notes are played with a fixed gatelength of 92%:
-<center><img class="lcd" src="midibox_seq/cs3/menu01_05.gif" width="962" height="38" alt=""></center>
+<div><img class="lcd" src="midibox_seq/cs3/menu01_05.gif" width="962" height="38" alt=""></div>
 
 Later, the length will be set to "glide" at step 2 - this note will overlap the next note at step 3 in order to trigger a Glide on synths which support "fingered portamento" or "SusKey"
-<center><img class="lcd" src="midibox_seq/cs3/menu01_06.gif" width="962" height="38" alt=""></center>
+<div><img class="lcd" src="midibox_seq/cs3/menu01_06.gif" width="962" height="38" alt=""></div>
 
 Finally glide will also be activated on the third step:
-<center><img class="lcd" src="midibox_seq/cs3/menu01_07.gif" width="962" height="38" alt=""></center>
+<div><img class="lcd" src="midibox_seq/cs3/menu01_07.gif" width="962" height="38" alt=""></div>
 
 It sounds like demonstated in this MP3 sample:**MP3**"http://www.ucapps.de/mp3/midibox_seq/mbseqv3_gl_glide.mp3"#ffffff**
 
@@ -208,9 +208,9 @@ The number of combined notes is selectable from 2-4, and the delay is free adjus
 Sidenote: ">>>>" means also that you are able to change the Note/Velocity value of this step - keep this in mind when doing some more advanced experiments.
 
 In following example, various multi triggers are used for the snare drum. Here a screenshot of the 32 step sequence (which is played 2 times):
-<center><img class="lcd" src="midibox_seq/cs3/menu01_08a.gif" width="962" height="38" alt=""></center>
+<div><img class="lcd" src="midibox_seq/cs3/menu01_08a.gif" width="962" height="38" alt=""></div>
 
-<center><img class="lcd" src="midibox_seq/cs3/menu01_08b.gif" width="962" height="38" alt=""></center>
+<div><img class="lcd" src="midibox_seq/cs3/menu01_08b.gif" width="962" height="38" alt=""></div>
 
 And here the MP3 sample:
 **MP3**"http://www.ucapps.de/mp3/midibox_seq/mbseqv3_gl_multi.mp3"#ffffff**
@@ -218,21 +218,21 @@ And here the MP3 sample:
 ## Track Event Page (Shortcut: MENU+GP Button #2)
 
 Allows you to change the basic track setup: the type of MIDI events which should be sent by the track to a specific MIDI Channel and MIDI Port.
-<center><img class="lcd" src="midibox_seq/cs3/menu05_01.gif" width="962" height="38" alt="Track Event"></center>
+<div><img class="lcd" src="midibox_seq/cs3/menu05_01.gif" width="962" height="38" alt="Track Event"></div>
 
 - **Layer Assignments:**  also known as "Event Mode". A track consists of 3 layers from which variable parts of the MIDI event are controlled, e.g. Key number, Velocity and Gatelength.\
   If a track sends multiple events per step, parts of the MIDI event are constant values which are equal for all steps.\
   A list of all implemented event modes:
   <table width="550" border="0" cellspacing="1" cellpadding="1">
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Mode</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Function</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Layer A</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Layer B</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Layer C</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Const.#1</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Const.#2</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Const.#3</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Mode</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Function</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Layer A</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Layer B</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Layer C</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Const.#1</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Const.#2</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Const.#3</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2">1</td>
@@ -359,7 +359,7 @@ Allows you to change the basic track setup: the type of MIDI events which should
   </span></div>
 - The **MIDI Channel** can be selected from 1-16.
 - Following **MIDI Ports** are available:
-  - **Default:** the default port as defined in the MIOS ID header. For a PIC18F4620 B4 (and higher) based MIDIbox it's normaly the "internal" MIDI Out port of the PIC. If you are using an older PIC18F4620 A3 or A4 (affected by the [EUSART bug](http://www.midibox.org/dokuwiki/eusart_bug)), it's IIC1.
+  - **Default:** the default port as defined in the MIOS ID header. For a PIC18F4620 B4 (and higher) based MIDIbox it's normaly the "internal" MIDI Out port of the PIC. If you are using an older PIC18F4620 A3 or A4 (affected by the [EUSART bug](https://www.midibox.org/dokuwiki/eusart_bug)), it's IIC1.
   - **Internal:** the "internal" MIDI Out port of the PIC
   - **IIC1..IIC4:** the 4 MBHP_IIC_MIDI ports
   - **Loopback:** the Loopback port. See description below
@@ -392,14 +392,14 @@ From 0:24 I selected an alternative pattern which sends various notes to the loo
 
 ## AOUT Port
 
-The AOUT Port allows you to control the analog outputs of a [MBHP_AOUT](mbhp_aout.html), [MBHP_AOUT_LC](mbhp_aout_lc.html) or [MBHP_AOUT_NG](http://www.midibox.org/dokuwiki/aout_ng) module. 8 gate triggers are available at port J5 of the core module (has to be explicitely enabled in the setup_mbseq_v3.asm file: DEFAULT_ENABLE_J5_GATES 1!)
+The AOUT Port allows you to control the analog outputs of a [MBHP_AOUT](mbhp_aout.html), [MBHP_AOUT_LC](mbhp_aout_lc.html) or [MBHP_AOUT_NG](https://www.midibox.org/dokuwiki/aout_ng) module. 8 gate triggers are available at port J5 of the core module (has to be explicitely enabled in the setup_mbseq_v3.asm file: DEFAULT_ENABLE_J5_GATES 1!)
 
 MIDI Channel encoding:
 <table width="575" border="0" cellspacing="1" cellpadding="1">
   <tr>
-    <td class="TABCOLOR1"><font size="2"><strong>Event</strong></font></td>
-    <td class="TABCOLOR1"><font size="2"><strong>Chn.</strong></font></td>
-    <td class="TABCOLOR1"><font size="2"><strong>Behaviour</strong></font></td>
+    <td class="TABCOLOR1"><span class="fs-small"><strong>Event</strong></span></td>
+    <td class="TABCOLOR1"><span class="fs-small"><strong>Chn.</strong></span></td>
+    <td class="TABCOLOR1"><span class="fs-small"><strong>Behaviour</strong></span></td>
   </tr>
   <tr>
     <td class="TABCOLOR2">CC</td>
@@ -541,7 +541,7 @@ Notes to AOUT Channel #16 will be redirected to up to 48 digital outputs of the 
 ## Track Mode Page (Shortcut: MENU+GP Button #3)
 
 Allows you to select following options:
-<center><img class="lcd" src="midibox_seq/cs3/menu06_01.gif" width="962" height="38" alt="Track Mode"></center>
+<div><img class="lcd" src="midibox_seq/cs3/menu06_01.gif" width="962" height="38" alt="Track Mode"></div>
 
 - **Track Mode:**
   - **Normal:** no transpose and no arpeggiator function
@@ -551,7 +551,7 @@ Allows you to select following options:
     A step which plays "1+0" will output Note C-3, "1-1" will output Note C-2, "1+1" will output Note C-4\
     2+0 plays the second Key (E-3), 3+0 the third key (G-3), 4+0 the fourth key (B-3).\
     Audio Example: **MP3**"http://www.ucapps.de/mp3/midibox_seq/mbseqv3_arp.mp3"#ffffff**\
-    You cannot imagine how easy it is to setup complex arpeggiator textures when you never tried this by yourself :) - the <a href="http://www.youtube.com/watch?v=UtnUMpykQLc" target="_blank">Session #4 video</a> gives a nice example of some arpeggios which where created within a few number of minutes\
+    You cannot imagine how easy it is to setup complex arpeggiator textures when you never tried this by yourself :) - the <a href="https://www.youtube.com/watch?v=UtnUMpykQLc" target="_blank">Session #4 video</a> gives a nice example of some arpeggios which where created within a few number of minutes\
     When you turn the rotary encoder within the Edit Screen to select the "Arp Event" for a step, you may notice events with the format "x\*y".\
     These are Multi-Arp events. They play the appr. step so many times as notes are held on the external keyboard. Each key will be
     transposed by the specified octave value (-3..+3). Once all keys have been played, the sequencer continues with the next step of the track.\
@@ -566,7 +566,7 @@ Allows you to select following options:
 ## Track Direction Page (Shortcut: MENU+GP Button #4)
 
 Allows you to select following options:
-<center><img class="lcd" src="midibox_seq/cs3/menu07_01.gif" width="962" height="38" alt="Direction"></center>
+<div><img class="lcd" src="midibox_seq/cs3/menu07_01.gif" width="962" height="38" alt="Direction"></div>
 
 - **Forward, Backward, Pendulum, PingPong, Random Direction, Random Step, Random Direction + Step:** should be selfexplaining
 - **Progression Parameters:** they allow to play the steps in an incontinous order.\
@@ -576,14 +576,14 @@ Allows you to select following options:
   *Hot tip: My favourite setting is: "Steps Fwd: 5, Jump Back: 3, Replay: 1x"*
 
 In following MP3 sample a static sequence has been varied with different Step Fwd/Jump Back/Replay values while it was playing:
-<center><img class="lcd" src="midibox_seq/cs3/menu01_09.gif" width="962" height="38" alt=""></center>
+<div><img class="lcd" src="midibox_seq/cs3/menu01_09.gif" width="962" height="38" alt=""></div>
 
 And this is how it sounds: **MP3**"http://www.ucapps.de/mp3/midibox_seq/mbseqv3_progression.mp3"#ffffff**
 
 ## Track Clock Divider Page (Shortcut: MENU+GP Button #5)
 
 Allows you to select following options:
-<center><img class="lcd" src="midibox_seq/cs3/menu08_01.gif" width="962" height="38" alt="Clock Divider"></center>
+<div><img class="lcd" src="midibox_seq/cs3/menu08_01.gif" width="962" height="38" alt="Clock Divider"></div>
 
 - **Clock Divider:** MBSEQ V3 works at a resolution of up to 96 ppqn, which is 4 times faster the MIDI clock standard of 24 ppqn. The divider allows you to clock the track with a fraction of the MIDI clock.\
   A divider value of 4 clocks the track with normal resolution, accordingly each step plays a 16th note\
@@ -604,7 +604,7 @@ Drum sequence w/ different clock dividers: **MP3**"http://www.ucapps.de/mp3/midi
 ## Track Length Page (Shortcut: MENU+GP Button #6)
 
 Allows you to select following options:
-<center><img class="lcd" src="midibox_seq/cs3/menu09_01.gif" width="962" height="38" alt="Track Length"></center>
+<div><img class="lcd" src="midibox_seq/cs3/menu09_01.gif" width="962" height="38" alt="Track Length"></div>
 
 - **Length:** each individual track can play 1 to 32 steps
 - **Loop:** allows you to set a loop point to which the track will jump back once it has reached the end
@@ -621,7 +621,7 @@ First a track with lenght=16 is played, then a second track with length=9, than 
 ## Track Transpose Page (Shortcut: MENU+GP Button #7)
 
 Allows you to select following options:
-<center><img class="lcd" src="midibox_seq/cs3/menu10_01.gif" width="962" height="38" alt="Transpose"></center>
+<div><img class="lcd" src="midibox_seq/cs3/menu10_01.gif" width="962" height="38" alt="Transpose"></div>
 
 - **Octave Transpose:** transposes the notes of a track by -7..+7 octaves. If the transposed key value is lower than 0, or higher than 127, the resulting value will be transposed back octavewise until it is within the range of 0..127 again
 - **Semitone Transpose:** push the SELECT button to toggle between Octave/Semitone transpose selection. The semitone transpose increases/decreases the key value by +/- 7 semitones.
@@ -629,7 +629,7 @@ Allows you to select following options:
 ## Track Groove Page (Shortcut: MENU+GP Button #8)
 
 Allows you to select following options:
-<center><img class="lcd" src="midibox_seq/cs3/menu11_01.gif" width="962" height="38" alt="Groove"></center>
+<div><img class="lcd" src="midibox_seq/cs3/menu11_01.gif" width="962" height="38" alt="Groove"></div>
 
 - **Groove Style:** affects the micro timing of a track - following styles are implemented:
   - **Shuffle:** each second step will be delayed by 0..15 micro ticks - this can be controlled with the intensity value.
@@ -649,7 +649,7 @@ Allows you to select following options:
 ## Trigger Assignments Page (Shortcut: MENU+GP Button #9)
 
 There are three trigger layers A/B/C which control additional trigger functions. They can be set for each step individually with the 16 GP buttons within the Edit screen. Following triggers can be assigned to the trigger layers:
-<center><img class="lcd" src="midibox_seq/cs3/menu12_01.gif" width="962" height="38" alt="Trigger Assignments"></center>
+<div><img class="lcd" src="midibox_seq/cs3/menu12_01.gif" width="962" height="38" alt="Trigger Assignments"></div>
 
 - **Gate:** controls if a step should be played or not. If the Gate trigger is not assigned to any layer, all steps will be played, otherwise only the selected steps will be played.
 - **Skip:** the selected steps will be skipped, the sequencer jumps continues with the next step where the skip trigger is not set.
@@ -661,14 +661,14 @@ There are three trigger layers A/B/C which control additional trigger functions.
 
 ## Manual Step Trigger Page (Shortcut: MENU+GP Button #11)
 
-<center><img class="lcd" src="midibox_seq/cs3/menu14_01.gif" width="962" height="38" alt="Manual Step Trigger"></center>
+<div><img class="lcd" src="midibox_seq/cs3/menu14_01.gif" width="962" height="38" alt="Manual Step Trigger"></div>
 
 Push a GP button to trigger a step manually. Only the steps of selected tracks will be played. If the sequencer is running, it will continue from the position you've triggered. Accordingly, this page can also be used for live adjustments of the sequencer position.
 
 ## Morph Page (Shortcut: MENU+GP Button #12)
 
 This feature allows you to smoothly morph between one and another pattern. The morph value (0-127) can either be controlled from this menu page, or with an external MIDI controller (e.g. with a ModWheel):
-<center><img class="lcd" src="midibox_seq/cs3/menu15_01.gif" width="962" height="38" alt="Morphing"></center>
+<div><img class="lcd" src="midibox_seq/cs3/menu15_01.gif" width="962" height="38" alt="Morphing"></div>
 
 - **Grp. Target** the target pattern to which the current pattern should be morphed
 - **Val.** the morph position - can also be controlled with an external MIDI controller
@@ -683,7 +683,7 @@ Fast morphing between two CC patterns: **MP3**"http://www.ucapps.de/mp3/midibox_
 ## BPM Page (Shortcut: MENU+GP Button #13)
 
 MIDIbox SEQ can work as MIDI clock master or slave. The MIDI clock (24ppqn) is quadrupled internally to 96ppqn, which means, that the length of a 16th note is 24 microticks. Microticks are relevant for the gatelength and especially the groove function.
-<center><img class="lcd" src="midibox_seq/cs3/menu16_01.gif" width="962" height="38" alt="BPM"></center>
+<div><img class="lcd" src="midibox_seq/cs3/menu16_01.gif" width="962" height="38" alt="BPM"></div>
 
 - **BPM Clock Mode** switches between master/slave clock and auto mode.
   - In **master** mode, the tempo will be generated internally with a selectable BPM rate. The sequencer will transmit MIDI Clock/Start/Stop/Continue events to the MIDI Out ports for synchronising with external gear (this has to be enabled for each port separately in the MIDI config page)
@@ -700,7 +700,7 @@ MIDIbox SEQ can work as MIDI clock master or slave. The MIDI clock (24ppqn) is q
 ## Metronome Page (only available from the main menu)
 
 Allows you to select following options:
-<center><img class="lcd" src="midibox_seq/cs3/menu18_01.gif" width="962" height="38" alt="Metronome"></center>
+<div><img class="lcd" src="midibox_seq/cs3/menu18_01.gif" width="962" height="38" alt="Metronome"></div>
 
 - **on/off:** same function as the dedicated METRONOME button
 - **Channel:** the channel to which the metronome will send (Default MIDI Out port)
@@ -710,14 +710,14 @@ Allows you to select following options:
 ## Save Page (Shortcut: MENU+GP Button #14)
 
 Allows you to save the pattern of the currently active pattern group:
-<center><img class="lcd" src="midibox_seq/cs3/menu17_01.gif" width="962" height="38" alt="Save"></center>
+<div><img class="lcd" src="midibox_seq/cs3/menu17_01.gif" width="962" height="38" alt="Save"></div>
 
 As mentioned one the right LCD, to store the pattern into the seleced target location you have to hold the SELECT button for 2 seconds.
 
 ## MIDI Page (Shortcut: MENU+GP Button #15)
 
 Allows you to select following options:
-<center><img class="lcd" src="midibox_seq/cs3/menu19_01.gif" width="962" height="38" alt="MIDI Cfg"></center>
+<div><img class="lcd" src="midibox_seq/cs3/menu19_01.gif" width="962" height="38" alt="MIDI Cfg"></div>
 
 - **Keyboard Channel:** the MIDI channel over which the arpeggiator/transpose can be controlled, and CCs will be received (e.g. for the morph function)
 - **T/A Split:** optionally, the transpose and arpeggiator function can be controlled from two different keyboard zones
@@ -735,19 +735,19 @@ Allows you to select following options:
 ## SysEx Page (Shortcut: MENU+GP Button #16)
 
 Allows you to send a SysEx dump of the current pattern:
-<center><img class="lcd" src="midibox_seq/cs3/menu20_01.gif" width="962" height="38" alt="SysEx"></center>
+<div><img class="lcd" src="midibox_seq/cs3/menu20_01.gif" width="962" height="38" alt="SysEx"></div>
 
 You can use a SysEx tool like MIDI-Ox to receive the dump, and to store it on your harddisc.
 
 The device ID and Pattern number allows you --- in theory --- to send the pattern to another MIDIbox SEQ which is connected to the default MIDI Out port. I never tried this!
 
-*Hot tip: if you want to backup a whole BankStick, just use the MIOS function which is described [here](mios/mios_backup.txt).*
+*Hot tip: if you want to backup a whole BankStick, just use the MIOS function which is described [here](https://github.com/midibox/mios8/blob/master/doc/mios/mios_backup.txt).*
 
 ## Record Page (Shortcut: UTILITY (F1)->Rec)
 
 MIDIbox SEQ V3 provides a realtime (live) and step recording mode. Recording is always active as long as you are in this menu page. In distance to certain other sequencers, it is not required to stop an ongoing sequence in order to start recording.\
 Incoming events will be immediately inserted into the selected track. If the current step already holds a note/CC, it will be replaced by the new one. The gatelength of a note will be recorded as well, it can allocate multiple steps. If a new note is played over such a "stretched" step, the previous note will be automatically split.
-<center><img class="lcd" src="midibox_seq/cs3/menu21_01.gif" width="962" height="38" alt="Record"></center>
+<div><img class="lcd" src="midibox_seq/cs3/menu21_01.gif" width="962" height="38" alt="Record"></div>
 
 The **realtime recording mode** supports monophonic note, polyphonic chords (chord 1/2 and note/note/note layer mode), and CC events, which are stored into the currently selected track while the sequencer is playing.
 
@@ -758,12 +758,12 @@ Any incoming CC number will be converted to the target CC as specified by the EV
 The right LCD shows the parameter layer assignments as defined in the EVENT mode page, and a 'R' before each layer. The 'R' can be turned on/off with the appr. GP buttons to prevent that a certain layer will be overwritten. This is especially useful when a track contains multiple CC values, and only a specific CC line should be recorded.
 
 **AStart:**  synchronized auto start of track recording. To use this feature, the sequencer has to be stopped. With the first played note, the sequencer will start and store the note into the first step.
-<center><object width="400" height="225">	<param name="allowfullscreen" value="true">	<param name="allowscriptaccess" value="always">	<param name="movie" value="http://vimeo.com/moogaloop.swf?clip_id=1628550&server=vimeo.com&show_title=1&show_byline=1&show_portrait=0&color=&fullscreen=1">	<embed src="http://vimeo.com/moogaloop.swf?clip_id=1628550&server=vimeo.com&show_title=1&show_byline=1&show_portrait=0&color=&fullscreen=1" type="application/x-shockwave-flash" allowfullscreen="true" allowscriptaccess="always" width="400" height="225"></embed></object><br><a href="http://vimeo.com/1628550?pg=embed&sec=1628550" target="_blank">Midibox Sequencer V3 for Live Recording</a> from <a href="http://vimeo.com/user710438?pg=embed&sec=1628550" target="_blank">Stuart Mitchell</a></center>
+<div><iframe width="400" height="225" src="https://player.vimeo.com/video/1628550" frameborder="0" allowfullscreen></iframe><br><a href="https://vimeo.com/1628550?pg=embed&sec=1628550" target="_blank">Midibox Sequencer V3 for Live Recording</a> from <a href="https://vimeo.com/user710438?pg=embed&sec=1628550" target="_blank">Stuart Mitchell</a></div>
 
 ## Utility Page (Shortcut: MENU+GP Button #10 or F1)
 
 This page provides some useful functions for track modifications:
-<center><img class="lcd" src="midibox_seq/cs3/menu23_01.gif" width="962" height="38" alt="Utility"></center>
+<div><img class="lcd" src="midibox_seq/cs3/menu23_01.gif" width="962" height="38" alt="Utility"></div>
 
 - **Copy:** transfers the currently selected track into the copy buffer.\
   If you press and hold the button below the COPY item, you can select the range which should be copied into the buffer with the GP encoders.\
@@ -791,7 +791,7 @@ This page provides some useful functions for track modifications:
 ## Random Generator Page (Shortcut: UTILITY (F1)->Rand)
 
 This menu page allows to randomize the layers based on individual "intensity" parameters. In difference to the "Humanize" function, random values are statically stored in the layers, so that they can be modified (within the EDIT screen, or with Utility functions like Scroll, Move, ...) until a "best matching" line has been found.
-<center><img class="lcd" src="midibox_seq/cs3/menu27_01.gif" width="962" height="38" alt="Random"></center>
+<div><img class="lcd" src="midibox_seq/cs3/menu27_01.gif" width="962" height="38" alt="Random"></div>
 
 - **Generate:** generates a new pattern based on the constraints given at the right LCD
 - **Clr:** clears the parameter/trigger layers, or the whole track. The behaviour of this function can be configured in the UTIL->OPT page
@@ -805,7 +805,7 @@ This menu page allows to randomize the layers based on individual "intensity" pa
 ## Options Page (Shortcut: UTIL (F1)->Opt.)
 
 This page contains a selection of special options, for which no other page has been found:
-<center><img class="lcd" src="midibox_seq/cs3/menu25_01.gif" width="962" height="38" alt="Record"></center>
+<div><img class="lcd" src="midibox_seq/cs3/menu25_01.gif" width="962" height="38" alt="Record"></div>
 
 - **Sync. Pattern Change:** if active, a pattern change made in the PATTERN or SONG page (Phrase mode) won't take place immediately, but will be synchronized to the measure
 - **Step Value below this item:** defines the number of steps per measure.\
@@ -845,7 +845,7 @@ MIDIbox SEQ V3 provides a MIDI mixer which can handle up to 127 different maps. 
 - 32 free assignable CCs (2 for each port)
 
 There are 7 pages, which can be selected with the datawheel, or alternatively with the Rew/Fwd buttons when no song is playing: MIDI Port, MIDI Channel, Prog.Change, Volume, Panorama, CC1-2
-<center><img class="lcd" src="midibox_seq/cs3/menu24_01.gif" width="962" height="38" alt="Mixer Map"></center>
+<div><img class="lcd" src="midibox_seq/cs3/menu24_01.gif" width="962" height="38" alt="Mixer Map"></div>
 
 Values can be changed and sent with the GP encoders. The leftmost value ("----") deactivates the mixer item - no value will be sent.
 
@@ -854,7 +854,7 @@ The ALL and FAST button are working as well. The ALL button provides the two kno
 Values are sent directly over the selected MIDI port - all ports are selectable, even Loopback and AOUT!
 
 When the SELECT button is pressed, a utility page will be displayed:
-<center><img class="lcd" src="midibox_seq/cs3/menu24_02.gif" width="962" height="38" alt="Mixer Utilities"></center>
+<div><img class="lcd" src="midibox_seq/cs3/menu24_02.gif" width="962" height="38" alt="Mixer Utilities"></div>
 
 This page allows:
 - to change and load a mixer map (one of 127)
@@ -872,7 +872,7 @@ In song mode it is possible to dump one or more mixer maps before switching to a
 ## Mute Screen
 
 Within the mute screen you can quickly mute/unmute tracks with the 16 GP buttons:
-<center><img class="lcd" src="midibox_seq/cs3/menu02_01.gif" width="962" height="38" alt="Mute Screen"></center>
+<div><img class="lcd" src="midibox_seq/cs3/menu02_01.gif" width="962" height="38" alt="Mute Screen"></div>
 
 Each track has an animated meter to display the MIDI activity.\
 In addition, this page has a second purpose: by pressing&holding the MUTE button, one or more tracks can be selected with the GP buttons. This is an alternative method to access a track quickly, and it allows to select multiple tracks which are located in different groups.\
@@ -881,12 +881,12 @@ Just try the following:
 - Press&Hold MUTE, press GP button #5, press EDIT - now you are in track G2T1
 - Press&Hold MUTE, press GP button #9, #10 and #11, press EDIT - now you are in track G3TM, Track #1, #2 and #4 are selected and can be modified the same time.
 
-*Hot tip: nice breaks can be realized by activating SOLO and selecting multiple tracks - one after another - while the sequencer is playing. This technique is demonstrated at 2:44 of the <a href="http://www.youtube.com/watch?v=bgjET6dNA14" target="_blank">Session #3 Video</a>.*
+*Hot tip: nice breaks can be realized by activating SOLO and selecting multiple tracks - one after another - while the sequencer is playing. This technique is demonstrated at 2:44 of the <a href="https://www.youtube.com/watch?v=bgjET6dNA14" target="_blank">Session #3 Video</a>.*
 
 ## Pattern Screen
 
 Within the pattern screen you can quickly change the patterns of the four available track groups:
-<center><img class="lcd" src="midibox_seq/cs3/menu03_01.gif" width="962" height="38" alt="Pattern"></center>
+<div><img class="lcd" src="midibox_seq/cs3/menu03_01.gif" width="962" height="38" alt="Pattern"></div>
 
 The GP buttons and the track buttons have a special function within this menu page to improve the handling:
 - **Track buttons:** select between one of four track groups:
@@ -905,7 +905,7 @@ Each track has a small vertical bar which displays the MIDI activity while the s
 This page has two purposes - one purpose is to store pattern sets for all four groups which can be quickly recalled by pressing a GP button. This is the so called "Phrase Mode" (see below)
 
 The second (main) purpose is to chain and loop pattern sets without user interaction. You can toggle between Song and Phrase Mode by pushing the SONG button a second time.
-<center><img class="lcd" src="midibox_seq/cs3/menu04_01.gif" width="962" height="38" alt="Song"></center>
+<div><img class="lcd" src="midibox_seq/cs3/menu04_01.gif" width="962" height="38" alt="Song"></div>
 
 - **Song:** currently 16 songs can be stored into a dedicated BankStick. Support for 32 songs is planned (will require a 64k BankStick!)
 - **Pos:** the song position - 128 positions are available, they are enumerated from A1..P8
@@ -918,7 +918,7 @@ The second (main) purpose is to chain and loop pattern sets without user interac
 
 For a fast usage the Track and Layer buttons have a special function in this screen: the Track buttons select the pattern group G1..G4, Layer button A sets the cursor to the "Song" item, Layer button B selects the "Position" item, Layer button C selects the "Action" item.
 
-Song mode is demonstrated in the <a href="http://www.youtube.com/watch?v=gyffClGnFN4" target="_blank">Session #2 video</a>
+Song mode is demonstrated in the <a href="https://www.youtube.com/watch?v=gyffClGnFN4" target="_blank">Session #2 video</a>
 
 Back to Phrase Mode: select the "Position" item by pushing Layer button B. By pushing a GP button, the sequencer will execute the action defined at song position A1, B1, C1..P1 (16 possible actions). If a pattern set or mixer map is defined at this song position, the sequencer will change to it and continue as normal - since we are not in song mode, the next song positions won't be processed.
 
@@ -927,7 +927,7 @@ Phrases can also be combined with one or more mixer maps. In this case the first
 ## BankStick Format Page
 
 Well hidden; only available from the main menu (press EXIT button and rotate the datawheel to the Format entry):
-<center><img class="lcd" src="midibox_seq/cs3/menu26_01.gif" width="962" height="38" alt="Format"></center>
+<div><img class="lcd" src="midibox_seq/cs3/menu26_01.gif" width="962" height="38" alt="Format"></div>
 
 This page provides an oversight over all installed BankSticks and the assignments which are defined in the setup_mbseq_v3.asm file (BankStick size and purpose: Pattern/Mixer/Song storage). By pressing&holding the SELECT button for two seconds, the selected BankStick will be initialized with empty patterns/mixer maps/songs.
 

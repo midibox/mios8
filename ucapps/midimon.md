@@ -4,7 +4,7 @@
 
 ### Created in February 2000
 
-<center><img src="midimon/midimon.jpg" width="575"></center>
+<div><img src="midimon/midimon.jpg" width="575"></div>
 
 The MIDI Monitor reports events, which are transmitted over the MIDI cable, in a
 readable form.
@@ -15,7 +15,7 @@ Program Change, Pitch Bend in text form and SysEx Data in hexadecimal format. Wi
 two pushbuttons you can scroll through the history. If MIDI Time Code (MTC) is received, it will be displayed in the upper line. Alternatively also the current song position (bar/beat) as well as the BPM can be displayed if MIDI clock events are received.
 
 Optionally an 8 digit LED display can be connected to the monitor which displays the MIDI-Time-Code (or songposition). If you want to use this circuit only as a MTC Monitor, just leave out the LC Display.
-<center><img src="midimon/midimon_mtc.jpg" width="575"></center>
+<div><img src="midimon/midimon_mtc.jpg" width="575"></div>
 
 <table align="CENTER" cellspacing="2" cellpadding="3">
   <tr>   
@@ -36,12 +36,12 @@ Optionally an 8 digit LED display can be connected to the monitor which displays
   <dt><h2>  Download </h2></dt>
   <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Schematics</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Schematics</strong></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>File</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Size</strong></font></td>
-      <td nowrap class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>File</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Size</strong></span></td>
+      <td nowrap class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="midimon/midimon.pdf">midimon.pdf</a></td>
@@ -59,7 +59,7 @@ Optionally an 8 digit LED display can be connected to the monitor which displays
       <td class="TABCOLOR2">Connection Diagramm to the <a href="mbhp_dout.html">DOUTX4</a> modul</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>PCBs</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>PCBs</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mbhp.html">MBHP</a></td>
@@ -67,7 +67,7 @@ Optionally an 8 digit LED display can be connected to the monitor which displays
       <td class="TABCOLOR2">see MIDIbox Hardware Platform</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Firmwares</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Firmwares</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mios_download.html">MIOS Download</a></td>
@@ -80,15 +80,15 @@ Optionally an 8 digit LED display can be connected to the monitor which displays
       <td class="TABCOLOR2">Firmware for PIC16F877 (expired, don't use it for new MIDIboxes!)</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Misc.</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Misc.</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="midimon/midimon_resarray.jpg">midimon_resarray.jpg</a></td>
       <td class="TABCOLOR2">11k</td>
-      <td class="TABCOLOR2">How to connect a resistor array (<a href="http://www.reichelt.de" target="_blank">Reichelt</a> part #SIL9-8 10k, EUR 0.12) to the <a href="mbhp_core.html">MBHP_CORE</a> module</td>
+      <td class="TABCOLOR2">How to connect a resistor array (<a href="https://www.reichelt.de" target="_blank">Reichelt</a> part #SIL9-8 10k, EUR 0.12) to the <a href="mbhp_core.html">MBHP_CORE</a> module</td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://wiki.midibox.org" target="_blank">MIDIbox Wiki</a></td>
+      <td class="TABCOLOR2"><a href="https://wiki.midibox.org" target="_blank">MIDIbox Wiki</a></td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">A lot of additional informations on MIDIbox and MIOS</td>
     </tr>

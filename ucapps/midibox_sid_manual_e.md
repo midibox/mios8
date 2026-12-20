@@ -25,7 +25,7 @@ Please keep also in mind, that due to special implementation reasons, only the s
 ## Root Menu
 
 Within the main screen, press the **LEFTMOST SELECT BUTTON** to enter the ensemble root menu.
-<center><img src="midibox_sid/cs2/root_ens1.gif" width="290" height="38" alt="Ens Root"></center>
+<div><img src="midibox_sid/cs2/root_ens1.gif" width="290" height="38" alt="Ens Root"></div>
 
 It gives you quick access the submenus, which are described below.
 
@@ -34,7 +34,7 @@ Note that the ensemble can also be changed from the main screen by pressing the 
 
 ## SID menu
 
-<center><img src="midibox_sid/cs2/ens_sid1.gif" width="290" height="38" alt="SID"></center>
+<div><img src="midibox_sid/cs2/ens_sid1.gif" width="290" height="38" alt="SID"></div>
 
 - **SID:** selects the SID (1/2/3/4) which should be configured. Multi-Selections can be done with the four SID buttons (press and hold one SID button, while pressing additional SID buttons) - parameter changes take place on all selected SIDs.
 - **Bnk (Bank):** selects the BankStick from which the patch is read. 8 BankSticks are provided: A..H, whereas H is normaly used for ensembles - reading patches from this BankStick is not possible.
@@ -69,7 +69,7 @@ A global clock generator is available which sends clock events to the
 - Wavetables (if MOD flag not enabled)
 - Trigger Matrix (1:1, 1:4 and 1:16)
 
-<center><img src="midibox_sid/cs2/ens_clk1.gif" width="242" height="38" alt="Clock"></center>
+<div><img src="midibox_sid/cs2/ens_clk1.gif" width="242" height="38" alt="Clock"></div>
 
 - **SID:** selects the SID (1/2/3/4) which should be configured. Multi-Selections can be done with the four SID buttons.
 - **BPM:** selects the tempo (beats-per-minute). This value is only used in master mode. In slave mode, the BPM is controlled from an external MIDI clock master.
@@ -83,7 +83,7 @@ A global clock generator is available which sends clock events to the
 
 ## FILter menu
 
-<center><img src="midibox_sid/cs2/ens_fil1.gif" width="242" height="38" alt="FIL"></center>
+<div><img src="midibox_sid/cs2/ens_fil1.gif" width="242" height="38" alt="FIL"></div>
 
 - **SID:** selects the SID (1/2/3/4) which should be configured. Multi-Selections can be done with the four SID buttons.
 - **ACh:** selects the audio channel: L (Left), R (Right) or LR (both)
@@ -92,7 +92,7 @@ A global clock generator is available which sends clock events to the
 
 ## INStrument menu
 
-<center><img src="midibox_sid/cs2/ens_ins1.gif" width="290" height="38" alt="INS"></center>
+<div><img src="midibox_sid/cs2/ens_ins1.gif" width="290" height="38" alt="INS"></div>
 
 - **SID:** selects the SID (1/2/3/4) which should be configured. Multi-Selections can be done with the four SID buttons.
 - **Ins:** selects the instrument (1-6). Depending on the patch type, a different number of instruments is really used:
@@ -107,7 +107,7 @@ A global clock generator is available which sends clock events to the
 
 ## EXTernal menu
 
-<center><img class="lcd" src="midibox_sid/cs2/ens_ext1.gif" width="674" height="38" alt="SID"></center>
+<div><img class="lcd" src="midibox_sid/cs2/ens_ext1.gif" width="674" height="38" alt="SID"></div>
 
 - **SID:** selects the SID (1/2/3/4) which should be configured. Multi-Selections can be done with the four SID buttons.
 - **F2A (Filter to Analog):** Cutoff and Resonance are forwarded to external CV outputs as well (assignments have to be done in the setup\_\*.asm file). Note that the effective Cutoff frequency **behind** the modulation path is taken. This allows you to easily replace the internal filter by an external.\
@@ -121,7 +121,7 @@ A global clock generator is available which sends clock events to the
 
 ## SAVe menu
 
-<center><img src="midibox_sid/cs2/ens_sav1.gif" width="242" height="38" alt="SAV"></center>
+<div><img src="midibox_sid/cs2/ens_sav1.gif" width="242" height="38" alt="SAV"></div>
 
 - **E#:** selects the ensemble which should be overwritten
 - **do!** stores the ensemble.\

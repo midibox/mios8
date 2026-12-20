@@ -5,7 +5,7 @@
 The MIOS32 Bootloader allows you to upload a MIOS32 application into the internal flash memory of STM32F1, STM32F4 and LPC17 via USB or UART based MIDI interface.
 
 The big advantage of the so called bootstrap method is, that you don't need a programming device like JTAG or a COM port to install or update the software on your MIDIbox. Instead you can
-- **STM32F1:** buy a preprogrammed STM32F103RE from <a href="http://mbhp.avishowtech.com/buy.html" target="_blank">SmashTV</a> (already presoldered on a [MBHP_CORE_STM32 PCB](mbhp_core_stm32.html)) for a reasonable price, or you can ask a friend or a member of the <a href="http://forum.midibox.org" target="_blank">MIDIbox Forum</a> who already owns the equipment for flashing the firmware into the STM32.
+- **STM32F1:** buy a preprogrammed STM32F103RE from <a href="http://mbhp.avishowtech.com/buy.html" target="_blank">SmashTV</a> (already presoldered on a [MBHP_CORE_STM32 PCB](mbhp_core_stm32.html)) for a reasonable price, or you can ask a friend or a member of the <a href="https://forum.midibox.org" target="_blank">MIDIbox Forum</a> who already owns the equipment for flashing the firmware into the STM32.
 - **STM32F4:** use the ST-Link which is part of STM32F4DISCOVERY evaluation board to flash the bootloader via USB based JTAG
 - **LPC17:** use the LPC-Link which is part of LPCXPRESSO evaluation board to flash the bootloader via USB based JTAG
 
@@ -35,7 +35,7 @@ Upload via USB (the fastest method) requires some special measures, as the USB M
 <table align="CENTER" cellspacing="20" cellpadding="0">
   <tr>
     <td><a href="mios_download.html" target="_blank"><img src="mios_studio/mios_studio_icon.png" width="128" height="128" alt="Link to MIOS Studio"></a></td>
-    <td><img src="images/1x1dot.gif" width="10" alt=""></td>
+    <td class="gap"></td>
     <td><span class="NORM"> <a href="mios_studio.html" target="_blank">Download MIOS Studio</a> - this is a Juce based environment with MIOS specific tools which runs on PCs and Macs.</span></td>
   </tr>
 </table>
@@ -220,6 +220,6 @@ So far we only noticed a minor issue when an app changes the number of USB MIDI 
 - connect the core module to USB again
 
 Thereafter you should see an interface with the new names and the right number of USB MIDI Ports:
-<a href="mios32/macos_midi_setup.png"><img src="mios32/macos_midi_setup.png" width="550"></a>
+<a href="mios32/macos_midi_setup.png"><img src="mios32/macos_midi_setup.png" width="550" alt="Thereafter you should see an interface with the new names and the right number of USB MIDI Ports"></a>
 
 <!-- FOOTER -->

@@ -2,7 +2,7 @@
 
 # The MIDIbox Operating System
 
-<center><img src="mios/mios_intro.jpg" alt="" width="550" height="400"></center>
+<div><img src="mios/mios_intro.jpg" alt="" width="550" height="400"></div>
 
 The **MI**DIbox **O**perating **S**ystem (**MIOS**) has been developed for the requirements of flexible MIDI applications like MIDI controllers, processors, synthesizers, sequencers. In difference to commercial ready made and closed source solutions, MIOS follows the concept of an open computing system as fundament for idea exchange and personal adaptations.
 
@@ -21,13 +21,13 @@ Since 2013, MIOS32 also supports [STM32F4](mbhp_core_stm32f4.html) microcontroll
 <table width="100%" border="0" cellspacing="5" cellpadding="0">
   <tr>
     <td class="TABCOLOR1" width="20%">&nbsp;</td>
-    <td class="TABCOLOR1" width="40%"><font size="2"><strong>MIOS8</strong></font></td>
-    <td class="TABCOLOR1" width="40%"><font size="2"><strong>MIOS32 STM32F1</strong></font></td>
-    <td class="TABCOLOR1" width="40%"><font size="2"><strong>MIOS32 LPC17F4</strong></font></td>
-    <td class="TABCOLOR1" width="40%"><font size="2"><strong>MIOS32 LPC17</strong></font></td>
+    <td class="TABCOLOR1" width="40%"><span class="fs-small"><strong>MIOS8</strong></span></td>
+    <td class="TABCOLOR1" width="40%"><span class="fs-small"><strong>MIOS32 STM32F1</strong></span></td>
+    <td class="TABCOLOR1" width="40%"><span class="fs-small"><strong>MIOS32 LPC17F4</strong></span></td>
+    <td class="TABCOLOR1" width="40%"><span class="fs-small"><strong>MIOS32 LPC17</strong></span></td>
   </tr>
   <tr>
-    <td colspan="5" class="TABCOLOR1"><font size="3"><strong>Hardware</strong></font></td>
+    <td colspan="5" class="TABCOLOR1"><span class="fs-medium"><strong>Hardware</strong></span></td>
   </tr>
   <tr>
     <td class="TABCOLOR1" width="20%"><b>Core Module:</b></td>
@@ -81,18 +81,18 @@ Since 2013, MIOS32 also supports [STM32F4](mbhp_core_stm32f4.html) microcontroll
   <tr>
     <td class="TABCOLOR1" width="20%"><b>Core module kit with all parts:</b></td>
     <td class="TABCOLOR2">US $27 (Double Sided PCB, <a href="http://mbhp.avishowtech.com" target="_blank">SmashTV</a>)<br>
-                        EUR 23 (Single Sided PCB, <a href="http://www.mikes-elektronikseite.de">Mike</a>)</td>
+                        EUR 23 (Single Sided PCB, <a href="https://www.mikes-elektronikseite.de">Mike</a>)</td>
     <td class="TABCOLOR2">US $57 (<a href="http://mbhp.avishowtech.com" target="_blank">SmashTV</a>)<br>STM32 chip already soldered on PCB</td>
     <td class="TABCOLOR2">ca. 20..30 EUR with all components (TODO: check once final PCB is available)</td>
     <td class="TABCOLOR2">ca. 50 EUR with all components, but low-cost solutions will be available as well (more DIY friendly)</td>
   </tr>
   <tr>
-    <td colspan="5" class="TABCOLOR1"><font size="3"><strong>Software Architecture</strong></font></td>
+    <td colspan="5" class="TABCOLOR1"><span class="fs-medium"><strong>Software Architecture</strong></span></td>
   </tr>
   <tr>
     <td class="TABCOLOR1" width="20%"><b>Kernel:</b></td>
     <td class="TABCOLOR2">Monolithic kernel programmed in assembly language. Two priorities (interrupt and main task), hooks to hard- and software events which optionally execute C routines.</td>
-    <td class="TABCOLOR2" colspan="3">Modular kernel programmed in C language, combined with (but not strictly tied to) <a href="http://www.freertos.org" target="_blank">FreeRTOS</a> as realtime operating system.<br>While FreeRTOS provides preemptive multitasking, multiple tasks priorities and synchronisation mechanisms, MIOS32 acts as an abstraction layer between hardware and software components.</td>
+    <td class="TABCOLOR2" colspan="3">Modular kernel programmed in C language, combined with (but not strictly tied to) <a href="https://www.freertos.org" target="_blank">FreeRTOS</a> as realtime operating system.<br>While FreeRTOS provides preemptive multitasking, multiple tasks priorities and synchronisation mechanisms, MIOS32 acts as an abstraction layer between hardware and software components.</td>
   </tr>
   <tr>
     <td class="TABCOLOR1" width="20%"><b>Bootloader:</b></td>
@@ -115,7 +115,7 @@ Since 2013, MIOS32 also supports [STM32F4](mbhp_core_stm32f4.html) microcontroll
   </tr><tr>
     <td class="TABCOLOR1" width="20%"><b>Documentation:</b></td>
     <td class="TABCOLOR2"><a href="http://www.ucapps.de/cmios_fun.html">LINK</a> and <a href="http://www.ucapps.de/mios8_c.html">LINK</a></td>
-    <td class="TABCOLOR2" colspan="3"><a href="http://www.midibox.org/mios32/manual">LINK</a> and <a href="http://www.ucapps.de/mios32_c.html">LINK</a></td>
+    <td class="TABCOLOR2" colspan="3"><a href="https://www.midibox.org/mios32/manual">LINK</a> and <a href="http://www.ucapps.de/mios32_c.html">LINK</a></td>
   </tr>
   <tr>
     <td class="TABCOLOR1" width="20%"><b>Download Area:</b></td>
@@ -133,7 +133,7 @@ Since 2013, MIOS32 also supports [STM32F4](mbhp_core_stm32f4.html) microcontroll
     <td class="TABCOLOR2" colspan="3">Personal non-commercial use only</td>
   </tr>
   <tr>
-    <td colspan="5" class="TABCOLOR1"><font size="3"><strong>Natively supported Peripherals</strong></font></td>
+    <td colspan="5" class="TABCOLOR1"><span class="fs-medium"><strong>Natively supported Peripherals</strong></span></td>
   </tr>
   <tr>
     <td class="TABCOLOR1" width="20%"><b>MIDI Interface:</b></td>
@@ -223,7 +223,7 @@ Since 2013, MIOS32 also supports [STM32F4](mbhp_core_stm32f4.html) microcontroll
     <td class="TABCOLOR2">yes, dedicated port!</td>
   </tr>
   <tr>
-    <td colspan="5" class="TABCOLOR1"><font size="3"><strong>Software Layers</strong></font></td>
+    <td colspan="5" class="TABCOLOR1"><span class="fs-medium"><strong>Software Layers</strong></span></td>
   </tr>
   <tr>
     <td class="TABCOLOR1" width="20%"><b>MIDI:</b></td>
@@ -347,10 +347,10 @@ Enhanced list for **MIOS32** based designs:
 
 ## Questions & Answers Addendum
 
-This Addendum is now part of the <a href="http://www.midibox.org/dokuwiki/doku.php?id=mios_faq" target="_blank">MIDIbox Wiki</a> (it doesn't consider MIOS32 yet)
+This Addendum is now part of the <a href="https://www.midibox.org/dokuwiki/doku.php?id=mios_faq" target="_blank">MIDIbox Wiki</a> (it doesn't consider MIOS32 yet)
 
 ## Wikipedia Entry
 
-<a href="http://en.wikipedia.org/wiki/Midibox" target="_blank">MIDIbox</a>
+<a href="https://en.wikipedia.org/wiki/Midibox" target="_blank">MIDIbox</a>
 
 <!-- FOOTER -->

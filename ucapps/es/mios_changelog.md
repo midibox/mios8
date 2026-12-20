@@ -48,7 +48,7 @@
     MIDIbox FM, MIDIbox64 y MIDIbox64E asignar&aacute;n el bloque de 1k muy pronto, y ya no ser&aacute;n compatibles con
     MIOS V1.8 y versiones anteriores. Por eso la actualizaci&oacute;n a&nbsp;MIOS V1.9 &nbsp;es muy recomendable!
   - ha sido liberado un nuevo Bootloader (V1.2)
-  - hay disponible un paquete de actualizaci&oacute;n para MIOS V1.9 and Bootloader V1.2 aqu&iacute;: [http://www.ucapps.de/mios/mios_update_v1_9.zip](http://www.ucapps.de/mios/mios_update_v1_9.zip).\
+  - hay disponible un paquete de actualizaci&oacute;n para MIOS V1.9 and Bootloader V1.2 aqu&iacute;: [MIOS Download](mios_download.html).\
     hace la actualizaci&oacute;n tan f&aacute;cil y segura como es posible.
   - MIOS y Bootloader ahora soportan el m&oacute;dulo MBHP_IIC_MIDI como
     puerto de salida MIDI alternativo. La direcci&oacute;n del
@@ -162,7 +162,7 @@
     aplicaci&oacute;n (bajo USER_Init) si es necesario.
   - Se ha a&ntilde;adido un nuevo tipo de pantalla #6 que redirige
     caracteres simples y secuencias hacia la interfaz MIDI. El protocolo
-    utilizado est&aacute; documentado en [http://www.ucapps.de/mios/mios_sysex_implementation.txt](http://www.ucapps.de/mios/mios_sysex_implementation.txt)
+    utilizado est&aacute; documentado en [https://github.com/midibox/mios8/blob/master/doc/mios/mios_sysex_implementation.txt](https://github.com/midibox/mios8/blob/master/doc/mios/mios_sysex_implementation.txt)
   - Se ha a&ntilde;adido al procesador MIDI un receptor de mensajes de LCD.
     Los caracteres entrantes se imprimir&aacute;n 2 segundos en la
     pantalla&nbsp;.Nota:el mismo protocolo ser&aacute; soportado por

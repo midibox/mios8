@@ -8,28 +8,28 @@
 
 ---
 
-MPASM is part of MPLAB IDE, a free available toolchain provided by <a href="http://www.microchip.com" target="_blank">Microchip</a>, the manufacturer of the PIC microcontroller. Every time when you change the source code of a MIOS application, it has to be reassembled and converted to a .hex file - here a step by step guide:
+MPASM is part of MPLAB IDE, a free available toolchain provided by <a href="https://www.microchip.com" target="_blank">Microchip</a>, the manufacturer of the PIC microcontroller. Every time when you change the source code of a MIOS application, it has to be reassembled and converted to a .hex file - here a step by step guide:
 <table align="CENTER" cellspacing="20" cellpadding="0">
   <tr>
-    <td><a href="http://www.microchip.com/stellent/idcplg?IdcService=SS_GET_PAGE&nodeId=1406&dDocName=en019469&part=SW007002" target="_blank"><img src="images/microchip.gif" width="160" height="60" alt="Link to the microchip.com"></a></td>
-    <td><img src="images/1x1dot.gif" width="10" alt=""></td>
+    <td><a href="https://www.microchip.com/stellent/idcplg?IdcService=SS_GET_PAGE&nodeId=1406&dDocName=en019469&part=SW007002" target="_blank"><img src="images/microchip.gif" width="160" height="60" alt="Link to the microchip.com"></a></td>
+    <td class="gap"></td>
     <td><span class="NORM"> Download the MPLAB IDE development environment if it isn't installed on your computer.<br>
-        <a href="http://ww1.microchip.com/downloads/en/DeviceDoc/mp760a.zip">Here a direct link to version 7.60a</a></span></td>
+        <a href="https://ww1.microchip.com/downloads/en/DeviceDoc/mp760a.zip">Here a direct link to version 7.60a</a></span></td>
   </tr>
   <tr>
-    <td><a href="howto_tools/mpasm2.gif"><img src="howto_tools/mpasm2.gif" width="160"></a></td>
-    <td><img src="images/1x1dot.gif" width="10" alt=""></td>
-    <td><span class="NORM">Open your favourite text editor in order to edit the source files. This is a snapshot of Emacs, my preferred editor under Windows and Unix. However, not everybody finds it userfriendly - it's one of the most powerful editors (with integrated programming language and endless extensions like HTML browser, mail, newsreader, games ;-), but requires a lot of practice before it can be used efficiently. The windows version can be downloaded from here: <a href="http://www.gnu.org/software/emacs/windows/ntemacs.html" target="_blank">emacs@Win</a>.<br>A good alternative editor for Windows (only) is <a href="http://www.ultraedit.com/" target="_blank">Ultraedit</a> or the integrated editor of <a href="howto_tools_mplab.html">MPLAB</a>.</span></td>
+    <td><a href="howto_tools/mpasm2.gif"><img src="howto_tools/mpasm2.gif" width="160" alt="Open your favourite text editor in order to edit the source files."></a></td>
+    <td class="gap"></td>
+    <td><span class="NORM">Open your favourite text editor in order to edit the source files. This is a snapshot of Emacs, my preferred editor under Windows and Unix. However, not everybody finds it userfriendly - it's one of the most powerful editors (with integrated programming language and endless extensions like HTML browser, mail, newsreader, games ;-), but requires a lot of practice before it can be used efficiently. The windows version can be downloaded from here: <a href="https://www.gnu.org/software/emacs/windows/ntemacs.html" target="_blank">emacs@Win</a>.<br>A good alternative editor for Windows (only) is <a href="https://www.ultraedit.com/" target="_blank">Ultraedit</a> or the integrated editor of <a href="howto_tools_mplab.html">MPLAB</a>.</span></td>
   </tr>
   <tr>
-    <td><a href="howto_tools/mpasm4.gif"><img src="howto_tools/mpasm4.gif" width="160"></a></td>
-    <td><img src="images/1x1dot.gif" width="10" alt=""></td>
+    <td><a href="howto_tools/mpasm4.gif"><img src="howto_tools/mpasm4.gif" width="160" alt="After changes have been made in the source code, you have to open the MPASM assembler."></a></td>
+    <td class="gap"></td>
     <td><span class="NORM"> After changes have been made in the source code, you have to open the MPASM assembler. It's located in the MCHIP_Tools directory of MPLAB<br>
         Select the .asm file which should be built and click on the "Assemble" button. The output file will get the same name with .hex extension.</span></td>
   </tr>
   <tr>
-    <td><a href="mios/mios_studio8.gif"><img src="mios/mios_studio8_small.gif" width="160" height="128" alt=""></a></td>
-    <td><img src="images/1x1dot.gif" width="10" alt=""></td>
+    <td><a href="mios/mios_studio8.gif"><img src="mios/mios_studio8_small.gif" width="160" height="128" alt="If the assembler notified no errors (), the new .hex file can now be uploaded by using MIOS Studio (see also this page)."></a></td>
+    <td class="gap"></td>
     <td><span class="NORM"> If the assembler notified no errors (*), the new .hex file can now be uploaded by using MIOS Studio (see also <a href="mios_bootstrap_newbies.html">this page</a>).</span></td>
   </tr>
 </table>

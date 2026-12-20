@@ -2,7 +2,7 @@
 
 # MIDIbox Hardware Platform, SID Module
 
-<center><img src="mbhp/mbhp_sid_v3.jpg" width="550" height="388"></center>
+<div><img src="mbhp/mbhp_sid_v3.jpg" width="550" height="388"></div>
 
 More informations regarding the SID module can be read on the [MIDIbox SID](midibox_sid.html) page, here just only the technical informations are listed.
 
@@ -10,7 +10,7 @@ Unlike the common SID synthesizer implementations I decided to connect the SID w
 
 The module requires a second power supply which delivers clean and stable 12V for the audio section of the 6581 chip. The current drain is below 100 mA, so the smaller "lite"-version of the 7812, the 78L12 can be optionally used as voltage regulator. If you plan to utilise a 8580 instead of the 6581, 9V are required instead - so replace the 78L12 by a 78L09 (or 7809...) in that case. Note that the original C=64 power supply unit can be used for the SID module, although it only delivers 9V AC - the 5V DC which is are also delivered this PSU shifts the voltage to 14V (see schematics below). If you don't want to use the C64 PSU, you can power both modules with the same transformer or wallwart for both modules. 14-15V AC (!!!before!!! the regulation unit) are required for a good and noiseless sound.
 
-The SID has to be clocked at 1 MHz. As clock source **the PWM output of the PIC has to be used (Core::J7:SO/PIC Pin #17)**. The usage of the oscillator found in older pictures is not recommended anymore, since it can lead to problems (details are described in <a href="http://www.midibox.org/forum/index.php?topic=5748.0" target="_blank">this forum article</a>).\
+The SID has to be clocked at 1 MHz. As clock source **the PWM output of the PIC has to be used (Core::J7:SO/PIC Pin #17)**. The usage of the oscillator found in older pictures is not recommended anymore, since it can lead to problems (details are described in <a href="https://www.midibox.org/forum/index.php?topic=5748.0" target="_blank">this forum article</a>).\
 Note that only the redesigned layout of the MBHP_SID module provides a terminal for this connection. If you've built a module based on the \_v2 layout, you need to solder an additional cable between the CLK input of the SID and Core::J7:SO/PIC Pin #17.
 
 An Audio Out and In can be found on the module. The function of the small transistor behind the SID Output isn't to amplify the signal, but to save the SID chip from any damage - so, never bypass this protection! If you are not able to find a BC547, just take any other "general purpose NPN" transistor - take care for the pinning! The SID also provides an Audio IN which allows external audio signals to be mixed with the SID output and to be processed through the 12db multimode filter.
@@ -32,13 +32,13 @@ If you are interested: here an <a href="http://interview.sonikmatter.com/data/bo
   <dd>
   <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
     <tr>
-      <td colspan="4" class="TABCOLOR1">PCB data, can be viewed, modified and converted with <a href="http://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a>. The .pdf based schematic has been created with <a href="http://opencircuitdesign.com/xcircuit" target="_blank">xcircuit</a>. There are no special eagle schematics available, since components have been netlisted in the .brd file directly!</td>
+      <td colspan="4" class="TABCOLOR1">PCB data, can be viewed, modified and converted with <a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a>. The .pdf based schematic has been created with <a href="https://opencircuitdesign.com/xcircuit" target="_blank">xcircuit</a>. There are no special eagle schematics available, since components have been netlisted in the .brd file directly!</td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Module</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Schematic</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Layout Data</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Quick-view</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Module</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Schematic</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Layout Data</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Quick-view</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><i>MBHP_SID_V3</i></td>
@@ -49,17 +49,17 @@ If you are interested: here an <a href="http://interview.sonikmatter.com/data/bo
   </table></dd>
   <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
     <tr>
-      <td colspan="4" class="TABCOLOR1"><font size="3">Additional informations</font></td>
+      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">Additional informations</span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>File</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Size</strong></font></td>
-      <td nowrap class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>File</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Size</strong></span></td>
+      <td nowrap class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mbhp/mbhp_sid_orderlist.txt">mbhp_sid_orderlist.txt</a></td>
       <td class="TABCOLOR2">1k</td>
-      <td class="TABCOLOR2"><a href="http://www.reichelt.de/" target="_blank">Reichelt</a> orderlist</td>
+      <td class="TABCOLOR2"><a href="https://www.reichelt.de/" target="_blank">Reichelt</a> orderlist</td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mbhp/mbhp_sid_c64_psu.pdf">mbhp_sid_c64_psu.pdf</a></td>
@@ -77,7 +77,7 @@ If you are interested: here an <a href="http://interview.sonikmatter.com/data/bo
       <td class="TABCOLOR2">Same for MIDIbox SID V2 (stereo SIDs, optimized version for best signal/noise ratio)</td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://www.waitingforfriday.com/index.php/Commodore_SID_6581_Datasheet" target="_blank">Commodore_SID_6581_Datasheet</a></td>
+      <td class="TABCOLOR2"><a href="https://www.waitingforfriday.com/index.php/Commodore_SID_6581_Datasheet" target="_blank">Commodore_SID_6581_Datasheet</a></td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">Link to 6581 datasheet. It has been reproduced by Simon Inns based on an original copy and is much better readable than PDF files that you can find in the net.</td>
     </tr>
@@ -91,9 +91,9 @@ If you are interested: here an <a href="http://interview.sonikmatter.com/data/bo
 <p class="DESC">Following interfaces are provided by the SID module:</p>
   <dd><table class="BOX" width="100%" border="1" cellspacing="5" cellpadding="0">
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Name</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>No. of pins</strong></font></td>
-      <td nowrap class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Name</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>No. of pins</strong></span></td>
+      <td nowrap class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2">J1</td>
@@ -123,17 +123,17 @@ If you are interested: here an <a href="http://interview.sonikmatter.com/data/bo
 <dl>
    <dt><h2>  Used Components </h2></dt>
    <dd>
-<p class="DESC">Here a list of the used components. A complete orderlist for <a href="http://www.reichelt.de" target="_blank">Reichelt</a> can be found <a href="mbhp/mbhp_sid_orderlist.txt">here</a>, Mouser partlist for the US: see <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV's Website</a>, if you have a orderlist for a distributor on your country, feel free publish it on this page!</p>
+<p class="DESC">Here a list of the used components. A complete orderlist for <a href="https://www.reichelt.de" target="_blank">Reichelt</a> can be found <a href="mbhp/mbhp_sid_orderlist.txt">here</a>, Mouser partlist for the US: see <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV's Website</a>, if you have a orderlist for a distributor on your country, feel free publish it on this page!</p>
   <dd><table class="BOX" width="100%" border="1" cellspacing="5" cellpadding="0">
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Part Name</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Value</strong></font></td>
-      <td nowrap class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Part Name</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Value</strong></span></td>
+      <td nowrap class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2">IC1</td>
       <td class="TABCOLOR2">6581 or 8580</td>
-      <td class="TABCOLOR2">The famous SID, which unfortunately has been discontinued, but can be cannibalized from any C64. If you don't already own a C64 homecomputer, you will possibly find one on the fleamarket or at <a href="http://www.ebay.com" target="_blank">EBay</a> for some bucks :-)<br>Personally I prefer the 8580 because of the better filter capabilities!</td>
+      <td class="TABCOLOR2">The famous SID, which unfortunately has been discontinued, but can be cannibalized from any C64. If you don't already own a C64 homecomputer, you will possibly find one on the fleamarket or at <a href="https://www.ebay.com" target="_blank">EBay</a> for some bucks :-)<br>Personally I prefer the 8580 because of the better filter capabilities!</td>
     </tr>
     <tr>
       <td class="TABCOLOR2">IC2/IC3</td>
@@ -164,15 +164,15 @@ If you are interested: here an <a href="http://interview.sonikmatter.com/data/bo
   <dd>
   <dd><table cellspacing="0" cellpadding="0">
     <tr>
-      <td><img src="mbhp/mbhp_sid_v3_1.jpg" width="280" height="368" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_sid_v3_1.jpg" width="280" height="368" border="0" alt="Start with soldering the 3 bridges which save you from creating a 2-layer board."></td>
       <td class="TABCOLOR2">Start with soldering the 3 bridges which save you from creating a 2-layer board. You can use the cutted legs of caps and resistors, before you throw them away after you finished all the modules! :-)</td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_sid_v3_2.jpg" width="280" height="270" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_sid_v3_2.jpg" width="280" height="270" border="0" alt="Mount all the parts with the exception of the three ICs."></td>
       <td class="TABCOLOR2">Mount all the parts with the exception of the three ICs. Apply power to the module and check the voltage level between pin IC1:Vdd(28) and IC1:Vss(14) - it must be 12V for the 6581 SID, 9V for the 8580 SID.</td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_sid_v3_3.jpg" width="280" height="313" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_sid_v3_3.jpg" width="280" height="313" border="0" alt="Now connect port J2 of the SID module with port J10 of the core module like described in mbhp_sid_c64_psu.pdf and..."></td>
       <td class="TABCOLOR2">Now connect port J2 of the SID module with port J10 of the core module like described in <a href="mbhp/mbhp_sid_c64_psu.pdf">mbhp_sid_c64_psu.pdf</a> and <a href="mbhp/mbhp_4xsid_c64_psu_optimized.pdf">mbhp_4xsid_c64_psu_optimized.pdf</a><br>Ensure the following voltage levels:<br>
 IC1:Vcc(25) - IC1:Vss(14) = 5V<br>
 IC2:Vdd(16) - IC2:Vss(8) = 5V<br>

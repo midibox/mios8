@@ -2,7 +2,7 @@
 
 # MIDIbox Hardware Platform, Motorfader Module
 
-<center><img src="mbhp/mbhp_mf.jpg" alt="MBHP MF Module" width="600" height="370"></center>
+<div><img src="mbhp/mbhp_mf.jpg" alt="MBHP MF Module" width="600" height="370"></div>
 
 The MF module allows the [CORE](mbhp_core.html) to control 8 motorfaders (or motorpots) with up to 10-bit resolution. Note that not each type of motorfader is qualified for this module, the details are described below.
 
@@ -13,13 +13,13 @@ The MF module allows the [CORE](mbhp_core.html) to control 8 motorfaders (or mot
   <dd>
   <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
     <tr>
-      <td colspan="4" class="TABCOLOR1"><font size="3">PCB data, can be viewed, modified and converted with <a href="http://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a></font></td>
+      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">PCB data, can be viewed, modified and converted with <a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Module</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Schematic</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Layout Data</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Quick-view</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Module</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Schematic</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Layout Data</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Quick-view</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><i>MBHP_MF_V1</i></td>
@@ -30,17 +30,17 @@ The MF module allows the [CORE](mbhp_core.html) to control 8 motorfaders (or mot
   </table></dd>
   <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
     <tr>
-      <td colspan="4" class="TABCOLOR1"><font size="3">Additional informations</font></td>
+      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">Additional informations</span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>File</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Size</strong></font></td>
-      <td nowrap class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>File</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Size</strong></span></td>
+      <td nowrap class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mbhp/mbhp_mf_orderlist.txt">mbhp_mf_orderlist.txt</a></td>
       <td class="TABCOLOR2">1k</td>
-      <td class="TABCOLOR2"><a href="http://www.reichelt.de/" target="_blank">Reichelt</a> orderlist</td>
+      <td class="TABCOLOR2"><a href="https://www.reichelt.de/" target="_blank">Reichelt</a> orderlist</td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mbhp/mbhp_mf_interconnections.pdf">mbhp_mf_interconnections.pdf</a></td>
@@ -61,17 +61,17 @@ The MF module allows the [CORE](mbhp_core.html) to control 8 motorfaders (or mot
   <dd>
   <p class="INFO">The development of the MF driver has a long history. Here an overview which should document the progress from a very experimental state to the current solution:</p>
   <ul class="CL">
-    <li>first experiments were started in October 2001 by Rasmus and Arne. They used some analog circuirity to realise a feedback control loop.<br>The schematics of this first approach can be downloaded from <a href="mbhp/mf/mf_comp_release2.gif">this location</a>. Note that this unit is not supported by any officially released MIDIbox firmware - it has only be published for learning purposes!<br>Basically it exists of a DAC which receives the target value from the PIC software. The DAC converts this digital value to an analog voltage, which is forwarded to a comparator unit. The comparator compares the reference voltage with the current voltage delivered by the fader wiper, and outputs two signals: one for "fader position too low", and another for "fader position too high". These signals are connected to the TC4427 H-Bridge, which supplies the power and controls the spin direction until the motor reaches the target position, so that both status signals are 0 (see also <a href="http://www.robotroom.com/HBridge.html" target="_blank">David Cook's page</a>, where more informations about H-Bridges can be found).</li>
+    <li>first experiments were started in October 2001 by Rasmus and Arne. They used some analog circuirity to realise a feedback control loop.<br>The schematics of this first approach can be downloaded from <a href="mbhp/mf/mf_comp_release2.gif">this location</a>. Note that this unit is not supported by any officially released MIDIbox firmware - it has only be published for learning purposes!<br>Basically it exists of a DAC which receives the target value from the PIC software. The DAC converts this digital value to an analog voltage, which is forwarded to a comparator unit. The comparator compares the reference voltage with the current voltage delivered by the fader wiper, and outputs two signals: one for "fader position too low", and another for "fader position too high". These signals are connected to the TC4427 H-Bridge, which supplies the power and controls the spin direction until the motor reaches the target position, so that both status signals are 0 (see also <a href="https://www.robotroom.com/HBridge.html" target="_blank">David Cook's page</a>, where more informations about H-Bridges can be found).</li>
     <li>disadvantage of this circuit was the complexity. A separate unit was required for each fader, the part costs and area consumption was dramatically high. Early enough, before the first release, we fortunately found out, that the DAC and comparator circuit can be completely replaced by software. The firmware had been changed, so that the comparison was made after the AD conversion. The output signals "fader position too high" and "..too low" were now directly provided by the PIC, so that only the H-Bridges were required anymore. The two signals were shifted out to a 74HC595 register, in theory it was possible to control any number of faders with a single PIC in this way, however, in practice it was limited by the maximum number of analog inputs (64)</li>
     <li>later a hysteresis loop had been added to the firmware in order to prevent the unstable state, where the fader is very close to the target position, but never reaches it exactly, and therefore oscillates around this position. This hysteresis feature has been replaced by the so called "deadband" in the meantime - this is a threshold value which defines the area of a value range where mismatches are ignored. The mathematical term:<br>"target_position_reached = ABS(target_position-current_position) < deadband"</li>
     <li>the next step was the implementation of concurrent motor control, which not only allows to recall snapshots, but to move the faders in realtime when new target positions are sent by the automation engine of the host application (MIDI sequencer). Concurrent movements are very timing critical, since the analog fader values have to be measured and compared consecutively by an interrupt driven timer --- very fast! Therefore it wasn't possible anymore to control more than 8 faders with a single PIC. However, this drawback is acceptable when the price of a PIC is compared to the price of 8 motorfaders.</li>
     <li>the motor control was still not perfect. Sometimes the faders were moved so fast, that they exceeded the deadband, even on multiple "retries" (note that the deadband defines the effective resolution). The solution was to slow down the motors once they reached the deadband. This motor speed control can be achieved with pulse width modulation (PWM): than shorter the distance between current and target position, than lower the duty cycle of the signals which control the H-Bridge.</li>
     <li>the big problem with PWM is, that it produces an additional buzzing noise (it's exactly the same noise which makes commercial (low-quality) motorfader controllers so loud). There are two ways to overcome this problem: either the PWM period frequency has to be increased to a non-audible range, or it has to be decreased, so that the noise doesn't sound so annoying. Faster PWM with higher resolution is not possible with the PIC solution that I've implemented, since it requires a dedicated internal capture &amp; compare peripheral for each motorfader.<br>
 Therefore in MIOS V1.8 I choosed the alternative solution - I slowed down the PWM and made the PWM period as well as the duty cycle configurable for the user, so that it can be justified for different fader types and MF voltages:<br>
-<center><img src="mbhp/mf/mbmf_pwm_settings.gif" width="320" height="379"></center><br>
+<div><img src="mbhp/mf/mbmf_pwm_settings.gif" width="320" height="379"></div><br>
 The MF driver switches automatically to PWM mode, once the distance between current and target position is less than 10% of the value range (value found during experiments with different fader types). In earlier implementations, the PWM duty cycle was varied depending on the distance, but it turned out that this leads to uncontrollable effects due to an increased number of parameters which influence the motor driver (parameters which are not always transparent to the user).<br>Sidenote: two different Duty Cycles have to be specified, one for upward moves, another for downward moves. The reason is, that I noticed different speeds depending on the fader direction, which can be compensated with these different duty cycles.</li>
    <li>during the development of the overworked MIOS V1.8 driver I had the idea for another interesting improvement of the motor control algorithm: when the width of the deadband is varied depending on the time where the fader is within the deadband, it is possible to slow down the fader very early, so that it (mostly) doesn't "overshoot" the target position. <br>This is a very dynamic process, therefore I've created a diagram based on measuring results which are optionally logged in SRAM when the MF driver is active:<br>
-<center><img src="mbhp/mf/mf_dynamic_deadband_dsc.gif" width="320" height="199"></center></li>
+<div><img src="mbhp/mf/mf_dynamic_deadband_dsc.gif" width="320" height="199" alt="This is a very dynamic process, therefore I've created a diagram based on measuring results which are optionally logged in..."></div></li>
    </ul>
    </dd>
 </dl>
@@ -94,8 +94,8 @@ The MF driver switches automatically to PWM mode, once the distance between curr
   <p class="INFO">Another important point which should be highlighted here is that not every motorfader is qualified for the MIOS driver. In fact only three types have been found yet which are working ok, all other tested motorfaders cannot be controlled properly.<br>If you are planning to use a motorfader which is not listed here, please test a sample first (don't buy them all at once!) and inform me, respecively the MIDIbox community, about the results.</p>
   <table width="100%" border="0" cellspacing="5" cellpadding="0">
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Type Number</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Type Number</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2" rowspan="2"><span class="NORM"><b>ALPS<br>RSAON11M9</b><br><i>OK</i></span></td>
@@ -143,9 +143,9 @@ The MF driver switches automatically to PWM mode, once the distance between curr
   <dd>
    <ul>
       <li><a href="http://www.allelectronics.com/cgi-bin/category.cgi?category=search&item=MSP-10K&type=store" target="_blank">PANASONIC #EVANMKP08B14</a> at <a href="http://www.allelectronics.com" target="_blank">All Electronics Corp./USA</a> for around US $7</li>
-      <li><a href="http://www.alps.de" target="_blank">ALPS Fader #RSAON11M9</a> at <a href="http://www.albs.de" target="_blank">albs ALLTRONIC/Germany</a> for around EUR 20</li>
-      <li><a href="http://www.deltron-emcon.com/jkcm/default.aspx?pg=14" target="_blank">ALPS Fader #RSAON11M9</a> at <a href="http://www.deltron-emcon.com/jkcm/default.aspx?pg=14" target="_blank">Deltron Roxburgh/UK</a> for around £10</li>
-      <li><a href="http://www.conrad.com/" target="_blank">ALPS Fader RSAON11M9, ordering number #442081-07</a> at <a href="http://www.conrad.cm/" target="_blank">Conrad</a> for around 23 EUR</li>
+      <li><a href="http://www.alps.de" target="_blank">ALPS Fader #RSAON11M9</a> at <a href="https://www.albs.de" target="_blank">albs ALLTRONIC/Germany</a> for around EUR 20</li>
+      <li><a href="https://www.deltron-emcon.com/jkcm/default.aspx?pg=14" target="_blank">ALPS Fader #RSAON11M9</a> at <a href="https://www.deltron-emcon.com/jkcm/default.aspx?pg=14" target="_blank">Deltron Roxburgh/UK</a> for around £10</li>
+      <li><a href="https://www.conrad.com/" target="_blank">ALPS Fader RSAON11M9, ordering number #442081-07</a> at <a href="http://www.conrad.cm/" target="_blank">Conrad</a> for around 23 EUR</li>
    </ul>
    </dd>
 </dl>
@@ -155,23 +155,23 @@ The MF driver switches automatically to PWM mode, once the distance between curr
   <dd>
   <dd><table cellspacing="0" cellpadding="0">
     <tr>
-      <td><img src="mbhp/mbhp_mf_1.jpg" width="280" height="230" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_mf_1.jpg" width="280" height="230" border="0" alt="Start with soldering the 13 bridges which save you from creating a 2-layer board."></td>
       <td class="TABCOLOR2">Start with soldering the 13 bridges which save you from creating a 2-layer board. You can use the cutted legs of caps and resistors, before you throw them away after you finished all the modules!</td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_mf_2.jpg" width="280" height="232" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_mf_2.jpg" width="280" height="232" border="0" alt="Mount all components except for the ICs."></td>
       <td class="TABCOLOR2">Mount all components except for the ICs.</td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_mf_3.jpg" width="280" height="210" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_mf_3.jpg" width="280" height="210" border="0" alt="Note that diodes have a direction which has to be taken into account!"></td>
       <td class="TABCOLOR2">Note that diodes have a direction which has to be taken into account!</td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_mf_4.jpg" width="280" height="207" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_mf_4.jpg" width="280" height="207" border="0" alt="Connect the MF module with the CORE module like described here."></td>
       <td class="TABCOLOR2">Connect the MF module with the CORE module like described <a href="mbhp/mbhp_mf_interconnections.pdf">here</a>.<br>Not shown here: apply power to the modules and check the Vss/Vdd voltage levels before you plug any IC into a socket!</td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_mf_5.jpg" width="280" height="210" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_mf_5.jpg" width="280" height="210" border="0" alt="MF module connected with CORE and motorfaders."></td>
       <td class="TABCOLOR2">MF module connected with CORE and motorfaders.</td>
     </tr>
   </table></dd>
@@ -203,7 +203,7 @@ The MF driver switches automatically to PWM mode, once the distance between curr
   <p class="INFO">Mode 1 is mostly the default setting to avoid circular troubleshooting requests in the MIDIbox forum from people who don't read this information before starting the application - the faders wouldn't send MIDI events if no touch sensors are connected, or if they are not working properly.</p>
   <p class="INFO">Mode 2 should be the prefered setting once the touch sensors are working properly. The big advantage is, that the faders won't send events due to case vibrations or any other jitter source.</p>
   <p class="INFO">Also the touch sensitivity can be specified. Than higher the value, than more sensitive the sensor inputs. 3 is normaly a save setting.</p>
-  <p class="INFO">The schematic for touch sensors is located <a href="mbhp/mbhp_din_touchsensors.pdf">here<a></a>. Note that the sensors are connected to a common DINX4 module. The 10k pull-up resistors at the appr. input pins have to be removed (!), and there are 8 additional 47k resistors which are going to J14 of the core module. The J14 pin periodically sends short pulses to probe the capacitance at the sensor. Once the sensor is touched, the capacitance will increase, this stretches the pulses at the DIN pins, and this effect will be determined by the MIOS SRIO driver. More details can be found in <a href="http://www.midibox.org/forum/index.php?topic=1544.0" target="_blank">this forum article</a>.</a></p>
+  <p class="INFO">The schematic for touch sensors is located <a href="mbhp/mbhp_din_touchsensors.pdf">here<a></a>. Note that the sensors are connected to a common DINX4 module. The 10k pull-up resistors at the appr. input pins have to be removed (!), and there are 8 additional 47k resistors which are going to J14 of the core module. The J14 pin periodically sends short pulses to probe the capacitance at the sensor. Once the sensor is touched, the capacitance will increase, this stretches the pulses at the DIN pins, and this effect will be determined by the MIOS SRIO driver. More details can be found in <a href="https://www.midibox.org/forum/index.php?topic=1544.0" target="_blank">this forum article</a>.</a></p>
   </dd>
 </dl>
 
@@ -211,9 +211,9 @@ The MF driver switches automatically to PWM mode, once the distance between curr
   <dt><h2>  Credits </h2></dt>
   <dd>
     <p class="DESC">Thanks to Rasmus (<a href="mailto:rasmail@mail.dk">rasmail@mail.dk</a>) and his friend Arne who made most of the preworking stuff. They found the basic concepts and experimented with the analog parts. Especially Rasmus' tests and suggestions were very helpfull during the brainstorming and rapid prototyping phase. :)</p>
-    <p class="DESC">Also thanks to <a href="mailto:david@robotroom.com">david@robotroom.com</a> for his excellent course in H-Bridges at <a href="http://www.robotroom.com/HBridge.html" target="_blank">www.robotroom.com/HBridge.html</a>.</p>
+    <p class="DESC">Also thanks to <a href="mailto:david@robotroom.com">david@robotroom.com</a> for his excellent course in H-Bridges at <a href="https://www.robotroom.com/HBridge.html" target="_blank">www.robotroom.com/HBridge.html</a>.</p>
     <p class="DESC">Thanks to Steven C. who donated a Panasonic motorfader for testing purposes.</p>
-    <p class="DESC">Thanks to <a href="http://www.albs.de" target="_blank">albs.de</a> - they lent me a RSAOK11VP and RSAOK11W sample for testing purposes.</p>
+    <p class="DESC">Thanks to <a href="https://www.albs.de" target="_blank">albs.de</a> - they lent me a RSAOK11VP and RSAOK11W sample for testing purposes.</p>
   </dd>
 </dl>
 

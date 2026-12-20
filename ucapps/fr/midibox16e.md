@@ -4,7 +4,7 @@
 
 ### Cr&eacute;&eacute; en Mai 2002, re-design&eacute; &agrave; partir du projet inachev&eacute; [MIDIbox2](midibox/midibox_2_foto.jpg) de 1999
 
-<center><img src="midibox16e/midibox16e.jpg" width="575"></center>
+<div><img src="midibox16e/midibox16e.jpg" width="575"></div>
 
 # La longue Liste des Fonctionnalit&eacute;s en Bas de Page :-)
 
@@ -12,12 +12,12 @@
   <dt></dt><h2>  T&eacute;l&eacute;chargement </h2>
   <dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
     <tbody><tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Sch&eacute;ma &amp; PCBs</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Sch&eacute;ma &amp; PCBs</strong></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Fichiers</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Taille</strong></font></td>
-      <td class="TABCOLOR1" nowrap="nowrap"><font size="2"><strong>Description</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Fichiers</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Taille</strong></span></td>
+      <td class="TABCOLOR1" nowrap="nowrap"><span class="fs-small"><strong>Description</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mbhp.html">MBHP</a></td>
@@ -25,7 +25,7 @@
       <td class="TABCOLOR2">voir MIDIbox Hardware Platform</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Firmware</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Firmware</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mios_download.html">MIOS Download</a></td>
@@ -50,7 +50,7 @@ aux boutons en plus des &eacute;v&egrave;nement MIDI et Meta&nbsp;</td>
       <td class="TABCOLOR2">ChangeLog de la MIDIbox64E&nbsp;</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Panel Layout</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Panel Layout</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="midibox16e/midibox16e.fpd">midibox16e.fpd</a></td>
@@ -58,10 +58,10 @@ aux boutons en plus des &eacute;v&egrave;nement MIDI et Meta&nbsp;</td>
       <td class="TABCOLOR2">Projet de face avant qui peut &ecirc;tre &eacute;dit&eacute; avec&nbsp; <a href="http://www.schaeffer-apparatebau.de/FPD_index.htm" target="_blank">Frontplattendesigner</a>, un programme tr&eacute;s efficace de <a href="http://www.schaeffer-apparatebau.de" target="_blank">Schaeffer Apparatebau</a>.
 Je leur ai mailer le fichier projet et ils m'ont renvoy&eacute; ma
 fa&ccedil;ade dans les 9 jours! :-) Cette fa&ccedil;ade est
-mont&eacute;e sur un chassis TEKO364, que vous pouvez commander chez <a href="http://www.reichelt.de" target="_blank">Reichelt</a>. Utilisez ce projet comme base pour votre propre design.</td>
+mont&eacute;e sur un chassis TEKO364, que vous pouvez commander chez <a href="https://www.reichelt.de" target="_blank">Reichelt</a>. Utilisez ce projet comme base pour votre propre design.</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>.syx File Generator</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>.syx File Generator</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="midibox/mk_syx.zip">mk_syx.zip</a></td>
@@ -75,18 +75,18 @@ L'archive contient &eacute;galement quelques exemples de configuration!</td>
       <td class="TABCOLOR2">A propos du format SysEx</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Editor &amp; Download Manager</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Editor &amp; Download Manager</strong></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://miostools.midibox.org" target="_blank">miostools.midibox.org</a></td>
+      <td class="TABCOLOR2"><a href="https://miostools.midibox.org" target="_blank">miostools.midibox.org</a></td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">Editeur pour les MIDIbox 64E et gestionnaire d'upload par&nbsp;<a href="mailto:serge@programmeert.com">Serge</a></td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Tutorial</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Tutorial</strong></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://www.midibox.org/midibox16e_photos/index.html" target="_blank">Photos</a></td>
+      <td class="TABCOLOR2"><a href="https://www.midibox.org/midibox16e_photos/index.html" target="_blank">Photos</a></td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">Making of...</td>
     </tr>
@@ -96,10 +96,10 @@ L'archive contient &eacute;galement quelques exemples de configuration!</td>
       <td class="TABCOLOR2">Le tutoriel MIDIbox64E&nbsp;</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Misc.</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Misc.</strong></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://www.suckow.de/ralf/ledmatrix4x20/">LINK</a></td>
+      <td class="TABCOLOR2"><a href="https://www.suckow.de/ralf/ledmatrix4x20/">LINK</a></td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">4x20 LED matrix extension for RGB LEDs by Ralf Suckow</td>
     </tr>
@@ -109,7 +109,7 @@ L'archive contient &eacute;galement quelques exemples de configuration!</td>
       <td class="TABCOLOR2">Le support du Forum MIDIbox&nbsp;</td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://wiki.midibox.org" target="_blank">MIDIbox Wiki</a></td>
+      <td class="TABCOLOR2"><a href="https://wiki.midibox.org" target="_blank">MIDIbox Wiki</a></td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">Des informations suppl&eacute;mentaires sur les MIDIbox et le MIOS</td>
     </tr>
@@ -119,7 +119,7 @@ L'archive contient &eacute;galement quelques exemples de configuration!</td>
       <td class="TABCOLOR2">Port MIDI Thru optionnel</td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://www.midibox.org/users/tor_arne/midibox_cubase_setup.xml.zip" target="_blank">midibox_cubase_setup.xml.zip</a></td>
+      <td class="TABCOLOR2"><a href="https://www.midibox.org/users/tor_arne/midibox_cubase_setup.xml.zip" target="_blank">midibox_cubase_setup.xml.zip</a></td>
       <td class="TABCOLOR2">3k</td>
       <td class="TABCOLOR2">Setup de la Remote Control dans Cubase pour la MIDIbox64 by&nbsp;<a href="mailto:torarne@utepils.com">Tor Arne</a></td>
     </tr>
@@ -191,7 +191,7 @@ LEDs, le "mod&egrave;le" pour la correspondance des valeurs peut
 le script "mk_syx.pl". J'utilise pour ma part 11 LEDs par LEDring,
 elles sont connect&eacute;es sur un module DOUT comme dans <a href="mbhp/mbhp_doutx4_ledrings.pdf">ce diagramme</a>.
 Vous pouvez &eacute;galement n'installer qu'un seul LEDring qui
-affichera la valeur du dernier encodeur &eacute;dit&eacute;, voir <a href="http://www.midibox.org/forum/index.php?topic=4464.0">cet article du Forum MIDIbox</a>.</p>
+affichera la valeur du dernier encodeur &eacute;dit&eacute;, voir <a href="https://www.midibox.org/forum/index.php?topic=4464.0">cet article du Forum MIDIbox</a>.</p>
    <p class="DESC">Des
 LEDs assign&eacute;es aux boutons s'av&eacute;reront tr&eacute;s
 pratiques, mais vous n'&eacute;tes pas oblig&eacute;s d'en installer.
@@ -213,7 +213,7 @@ d&eacute;nomm&eacute;s
 "vertical types" sont pratique &agrave; assembler. Il existe aussi des
 encodeurs avec un switch int&eacute;gr&eacute; (bouton), switch que
 vous pouvez tr&eacute;s bien connecter sur des entr&eacute;es DIN
-libres.<br>Une liste de fournisseur pour les encodeurs est diponible sur le MIDIbox Wiki : <a href="http://wiki.midibox.org" target="_blank">wiki.midibox.org  -&gt;  WhereToOrder</a>.
+libres.<br>Une liste de fournisseur pour les encodeurs est diponible sur le MIDIbox Wiki : <a href="https://wiki.midibox.org" target="_blank">wiki.midibox.org  -&gt;  WhereToOrder</a>.
 Note: Les encodeurs Bourns vendus par Smash TV sont de type "avec
 d&eacute;tente", cependant il est possible d'&ocirc;ter cette
 d&eacute;tente.</p>
@@ -235,11 +235,11 @@ qui convertit un fichier text ".ini" en fichier de dump SysEx ".syx"
 .Il vous suffira ensuite de l'uploader via MIDI. Ce script a
 &eacute;t&eacute; &eacute;crit en perl et fonctionne sous Windows,
 Macintosh, Be-OS, Linux, ...<br>
-<a href="mailto:serge@programmeert.com">Serge</a>&nbsp;a d&eacute;velopp&eacute; une interface graphique (GUI) disponible ici: <a href="http://miostools.midibox.org">miostools.midibox.org</a>.<br>Voici quelques capture d'&eacute;cran:<br>
-</p><center><img src="howto_tools/vmb64e_1.gif" height="455" width="578"></center>
-<center><img src="howto_tools/vmb64e_2.gif" height="455" width="578"></center>
-<center><img src="howto_tools/vmb64e_3.gif" height="455" width="578"></center>
-<center><img src="howto_tools/vmb64e_4.gif" height="455" width="578"></center>
+<a href="mailto:serge@programmeert.com">Serge</a>&nbsp;a d&eacute;velopp&eacute; une interface graphique (GUI) disponible ici: <a href="https://miostools.midibox.org">miostools.midibox.org</a>.<br>Voici quelques capture d'&eacute;cran:<br>
+</p><div><img src="howto_tools/vmb64e_1.gif" height="455" width="578"></div>
+<div><img src="howto_tools/vmb64e_2.gif" height="455" width="578"></div>
+<div><img src="howto_tools/vmb64e_3.gif" height="455" width="578"></div>
+<div><img src="howto_tools/vmb64e_4.gif" height="455" width="578"></div>
    </dd>
 </dl>
 

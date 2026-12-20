@@ -4,7 +4,7 @@
 
 MIDIbox64 is built, the power supply is switched on, the MIDI cable is connected - and now? This lesson shows you, how to operate with the Box.
 
-For a first test you should get a MIDI monitor with MIDI Thru function for the PC to look for the incoming MIDI signals. Most MIDI monitors provide the possibility to forward MIDI data to another MIDI device like your soundcard or software synthesizer. I recommend the <a href="http://www.midiox.com" target="_blank">MIDI-OX</a> tool from Jamie O'Connell and Jerry Jorgenrud which is really great!
+For a first test you should get a MIDI monitor with MIDI Thru function for the PC to look for the incoming MIDI signals. Most MIDI monitors provide the possibility to forward MIDI data to another MIDI device like your soundcard or software synthesizer. I recommend the <a href="https://www.midiox.com" target="_blank">MIDI-OX</a> tool from Jamie O'Connell and Jerry Jorgenrud which is really great!
 
 <img src="midibox/midibox64_intro_pic.jpg" alt="MIDIbox64" width="723" height="521">
 <table class="BOX" width="100%" align="CENTER" border cellspacing="2" cellpadding="3">
@@ -332,6 +332,6 @@ Find some examples below. MIDI In of a MIDIbox has only be connected if you woul
 
 ## FAQ, Tips & Tricks
 
-Please find the collected knowledge in the [MIDIbox Wiki](http://wiki.midibox.org) and at the <a href="http://forum.midibox.org" target="_blank">MIDIbox Forum</a>, and don't forget to take a look into Tor Arne's great <a href="http://midibox64.mystifistisk.net/" target="_blank">Walkthrough</a>
+Please find the collected knowledge in the [MIDIbox Wiki](https://wiki.midibox.org) and at the <a href="https://forum.midibox.org" target="_blank">MIDIbox Forum</a>, and don't forget to take a look into Tor Arne's great <a href="http://midibox64.mystifistisk.net/" target="_blank">Walkthrough</a>
 
 <!-- FOOTER -->

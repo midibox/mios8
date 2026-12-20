@@ -14,7 +14,7 @@ Short comments to the features of this module:
 <dl>
   <dt><h2>  MIDIbox SpeakJet Application</h2></dt>
   <dd>
-    <p class="INFO">Audiocommander has developed an application for this module! Details, firmware and an improved circuit can be found in the <a href="http://www.midibox.org/dokuwiki/doku.php?id=midibox_speakjet">MIDIbox Wiki</a>.</p>
+    <p class="INFO">Audiocommander has developed an application for this module! Details, firmware and an improved circuit can be found in the <a href="https://www.midibox.org/dokuwiki/doku.php?id=midibox_speakjet">MIDIbox Wiki</a>.</p>
   </dd>
   <dt><h2>  For Programmers: MBHP_IIC_SPEAKJET access algorithm </h2></dt>
   <dd>
@@ -137,13 +137,13 @@ void MPROC_NotifyReceivedEvnt(
    <dd>
    <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
     <tr>
-      <td colspan="4" class="TABCOLOR1">PCB data, can be viewed, modified and converted with <a href="http://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a>. The .pdf based schematic has been created with <a href="http://opencircuitdesign.com/xcircuit" target="_blank">xcircuit</a>. There are no special eagle schematics available, since components have been netlisted in the .brd file directly!</td>
+      <td colspan="4" class="TABCOLOR1">PCB data, can be viewed, modified and converted with <a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a>. The .pdf based schematic has been created with <a href="https://opencircuitdesign.com/xcircuit" target="_blank">xcircuit</a>. There are no special eagle schematics available, since components have been netlisted in the .brd file directly!</td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Module</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Schematic</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Layout Data</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Quick-view</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Module</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Schematic</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Layout Data</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Quick-view</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><i>MBHP_IIC_SPEAKJET</i></td>
@@ -154,12 +154,12 @@ void MPROC_NotifyReceivedEvnt(
   </table></dd>
   <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
     <tr>
-      <td colspan="4" class="TABCOLOR1"><font size="3">Firmware</font></td>
+      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">Firmware</span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>File</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Size</strong></font></td>
-      <td nowrap class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>File</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Size</strong></span></td>
+      <td nowrap class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mbhp/mbhp_iic_speakjet_v1_0b.zip">mbhp_iic_speakjet_v1_0b.zip</a></td>

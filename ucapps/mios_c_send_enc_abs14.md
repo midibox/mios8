@@ -1,4 +1,4 @@
-<!-- HEADER 3 MIOS C Example -->
+<!-- HEADER 3 MIOS C Example: Sending 14bit NRPN Events on Rotary Encoder movements -->
 
 ### Sending 14bit NRPN Events on Rotary Encoder movements
 

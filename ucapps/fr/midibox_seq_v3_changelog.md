@@ -188,7 +188,7 @@
     Master. L'&eacute;cran affiche "SLA" en mode Slave (pas de
     d&eacute;tection du BPM pour cet &eacute;cran!)\
     Vous trouverez les sch&eacute;mas ici: [MIDIbox SEQ V3 Hardware
-    Options](midibox_seq_options.html)
+    Options](midibox_seq_v3_options.html)
   - Corrections de bugs.
 - *V3.1*
   - ajout d'une nouvelle page "Random

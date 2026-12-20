@@ -1,4 +1,4 @@
-<!-- HEADER 3 MIOS C Example -->
+<!-- HEADER 3 MIOS C Example: Filter out all MIDI events which are not sent on Channel #1 -->
 
 ### Filter out all MIDI events which are not sent on Channel #1
 
@@ -17,7 +17,7 @@ void MPROC_NotifyReceivedEvnt(
 <!---->
     // before forwarding, we have to differ between 2-byte and 3-byte MIDI events!
     // for understanding the MIDI coding, please refer to the MIDI spec 
-    // (-> http://www.borg.com/~jglatt/tech/midispec.htm)
+    // (-> https://www.borg.com/~jglatt/tech/midispec.htm)
 <!---->
     switch( evnt0 &amp; 0xf0 ) {
       case 0x80: // Note-Off: 3 bytes

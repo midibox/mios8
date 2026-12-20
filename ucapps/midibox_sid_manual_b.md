@@ -30,22 +30,22 @@ The bassline sequencer works like known from Roland TB-303. Up to 16 steps can b
 Here a MP3 sample from my first spontaneous jam session with the completely overworked MBSID V2 bassline engine - note that this recording is the work of 30 minutes and not more (no optimisations, no MIDI automation). Sequences are played internally, they are selected from a MIDI keyboard. Parameters are tweaked from the Control Surface. The MIDIbox is synchronized via external MIDI clock to Logic Audio. Drums are played from a Spectrasonics Stylus RMX VST.\
 **MP3**"http://www.ucapps.de/mp3/midibox_sid/mbsidv2_bassline_demo1.mp3"#ffffff**
 
-The second jam session, where one SID used a feedbacked audio out (see also <a href="http://www.midibox.org/forum/index.php?topic=9599.0" target="_blank">this forum posting</a>).\
+The second jam session, where one SID used a feedbacked audio out (see also <a href="https://www.midibox.org/forum/index.php?topic=9599.0" target="_blank">this forum posting</a>).\
 Warning: >8 MB, very repetive stuff!\
 **MP3**"http://www.ucapps.de/mp3/midibox_sid/mbsidv2_bassline_demo2.mp3"#ffffff**
 
-Another jam session, which is also documented on video &gt; <a href="http://www.youtube.com/watch?v=FrgdErwTJ5o" target="_blank">YouTube</a>, <a href="http://www.vimeo.com/1633684" target="_blank">Vimeo (better audio quality)</a>.\
+Another jam session, which is also documented on video &gt; <a href="https://www.youtube.com/watch?v=FrgdErwTJ5o" target="_blank">YouTube</a>, <a href="https://www.vimeo.com/1633684" target="_blank">Vimeo (better audio quality)</a>.\
 **MP3**"http://www.ucapps.de/mp3/midibox_sid/mbsidv2_bassline_demo3.mp3"#ffffff**\
 [This package](midibox_sid/mbsidv2_bassline_demo3_patches.zip) contains the two patches which have been used in this demo + a "HowTo"
 
-During this session, two <a href="http://www.midibox.org/dokuwiki/ssm2044_pcb" target="_blank">SSM2044</a> via <a href="http://www.midibox.org/dokuwiki/aout_ng" target="_blank">AOUT_NG module</a> were used to filter the outputs of two SIDs.
+During this session, two <a href="https://www.midibox.org/dokuwiki/ssm2044_pcb" target="_blank">SSM2044</a> via <a href="https://www.midibox.org/dokuwiki/aout_ng" target="_blank">AOUT_NG module</a> were used to filter the outputs of two SIDs.
 **MP3**"http://www.ucapps.de/mp3/midibox_sid/mbsidv2_bassline_demo4.mp3"#ffffff**\
-<a href="http://www.midibox.org/forum/index.php/topic,11460.0.html" target="_blank">Forum Article</a>
+<a href="https://www.midibox.org/forum/index.php/topic,11460.0.html" target="_blank">Forum Article</a>
 
-The 5th demo, played on a MBSID V2 in [MB-6582 case](http://www.midibox.org/dokuwiki/wilba_mb_6582) -> <a href="http://www.youtube.com/watch?v=txL9l7fI0P4" target="_blank">YouTube</a>, <a href="http://www.vimeo.com/1634079" target="_blank">Vimeo (better audio quality)</a>.\
+The 5th demo, played on a MBSID V2 in [MB-6582 case](https://www.midibox.org/dokuwiki/wilba_mb_6582) -> <a href="https://www.youtube.com/watch?v=txL9l7fI0P4" target="_blank">YouTube</a>, <a href="https://www.vimeo.com/1634079" target="_blank">Vimeo (better audio quality)</a>.\
 **MP3**"http://www.ucapps.de/mp3/midibox_sid/mbsidv2_bassline_demo5.mp3"#ffffff**
 
-Another bassline demo - the patches can be downloaded from <a href="http://midibox.org/forums/topic/15119-midibox-sid-v2-patches/" target="_blank">from this forum thread</a>.\
+Another bassline demo - the patches can be downloaded from <a href="https://forum.midibox.org/t/midibox-sid-v2-patches/14940" target="_blank">from this forum thread</a>.\
 **MP3**"http://www.ucapps.de/mp3/midibox_sid/mbsid_v2_tk2_soundbank_demo.mp3"#ffffff**
 
 The second part of this demo created some years later - the bank is part of the release package meanwhile ("presets/bank2_tk2_soundbank.syx")\
@@ -54,19 +54,19 @@ The second part of this demo created some years later - the bank is part of the 
 ## Root Menu
 
 This is the root menu of the bassline engine. In difference to the [Lead Engine](midibox_sid_manual_l.html), you will miss the MOD (Modulation Matrix), TRG (Trigger Matrix) and WTC/WTE (Wavetable) entries. Instead, you will notice a new SEQ and SQC (Sequencer/Configuration menu)
-<center><img class="lcd" src="midibox_sid/cs2/b_root1.gif" width="578" height="38" alt="Root"></center>
+<div><img class="lcd" src="midibox_sid/cs2/b_root1.gif" width="578" height="38" alt="Root"></div>
 
 The root menu gives you quick access the submenus, which are described below.
 
 ## "Shift" Menu
 
 To initialise a Bassline Patch, press the SHIFT (formerly LINK) button, and press the second select button below the LCD to change to the Bs (Bassline) engine:
-<center><img src="midibox_sid/cs2/b_shift1.gif" width="242" height="38" alt="Shift"></center>
+<div><img src="midibox_sid/cs2/b_shift1.gif" width="242" height="38" alt="Shift"></div>
 
 ## SEQuencer menu
 
 As the TB303-style sequencer is the most important feature of the bassline engine, the appr. page can be entered with the first item of the root menu.
-<center><img src="midibox_sid/cs2/b_seq1.gif" width="530" height="38" alt="Sequencer"></center>
+<div><img src="midibox_sid/cs2/b_seq1.gif" width="530" height="38" alt="Sequencer"></div>
 
 A sequence pattern consists of 16 steps, and 8 patterns are embedded within a patch. The pattern memory is shared between the two basslines.
 
@@ -88,7 +88,7 @@ Following functions are available in the SEQ page:
 - **SQC:** shortcut to the SQC page
 
 The sequencer configuration page contains following items:
-<center><img src="midibox_sid/cs2/b_sqc1.gif" width="386" height="38" alt="Sequencer Configuration"></center>
+<div><img src="midibox_sid/cs2/b_sqc1.gif" width="386" height="38" alt="Sequencer Configuration"></div>
 
 - **ACh:** audio channel (Left/Right) - selects the bassline. Changes will be done for both basslines (LR), for the left one only (L-) or for the right one only (-R)
 - **On:** enables/disables the sequencer function. *If disabled, the bassline can be directly played via MIDI!*
@@ -101,7 +101,7 @@ The sequencer configuration page contains following items:
 
 ## OSCillator menu
 
-<center><img class="lcd" src="midibox_sid/cs2/b_osc1.gif" width="674" height="38" alt="Oscillator"></center>
+<div><img class="lcd" src="midibox_sid/cs2/b_osc1.gif" width="674" height="38" alt="Oscillator"></div>
 
 All parameters have the same purpose like described for the [Lead engine](midibox_sid_manual_l.html). Instead of the OSC (oscillator), the **A**udio **Ch**annel has to be selected (LR/L-/-R).
 
@@ -109,7 +109,7 @@ Note that this page only controls a single ("master") oscillator. The remaining 
 
 ## O23 menu
 
-<center><img class="lcd" src="midibox_sid/cs2/b_o23.gif" width="674" height="38" alt="Oscillator"></center>
+<div><img class="lcd" src="midibox_sid/cs2/b_o23.gif" width="674" height="38" alt="Oscillator"></div>
 
 Oscillator 2 and 3 of the SID are used as "slave oscillators" in bassline mode. This means, that their pitch and gate follow OSC1. This option is nice for fat unisono effects, but also for sync/ringmodulation, or layered waveforms - the resulting sound is less TB303-like, but much more "SIDish".\
 Yessss, we want this!!! :-)
@@ -122,16 +122,15 @@ Yessss, we want this!!! :-)
 - **Phs (Oscillator Phase Offset):** this function allows you to synchronize the phases of all three oscillators.\
   With Phs=0 they are freerunning - this is the preferred option for "analog" sounds. With Phs=1, they will be started at the same moment, whereas with Phs>1 the phase offset between the oscillators will be controlled in 0.4% steps (!).
 - **Det (Detune):** detunes all oscillators by increasing (OSC2)/decreasing (OSC3) the pitch. This allows you to create fat sounds with a single encoder turn!
-- **DtM (Detune Mode):** switches between normal (legacy) and SuperSaw +/- mode, which has been created by Lis0r based on the research from <a href="
-  http://www.nada.kth.se/utbildning/grukth/exjobb/rapportlistor/2010/rapporter10/szabo_adam_10131.pdf" target="_blank">this paper</a>
+- **DtM (Detune Mode):** switches between normal (legacy) and SuperSaw +/- mode, which has been created by Lis0r based on the research from <a href="https://www.nada.kth.se/utbildning/grukth/exjobb/rapportlistor/2010/rapporter10/szabo_adam_10131.pdf" target="_blank">this paper</a>
 
 ## FILter menu
 
-<center><img src="midibox_sid/cs2/b_fil1.gif" width="386" height="38" alt="Filter"></center>
+<div><img src="midibox_sid/cs2/b_fil1.gif" width="386" height="38" alt="Filter"></div>
 
 ## LFO menu
 
-<center><img class="lcd" src="midibox_sid/cs2/b_lfo1.gif" width="626" height="38" alt="LFO"></center>
+<div><img class="lcd" src="midibox_sid/cs2/b_lfo1.gif" width="626" height="38" alt="LFO"></div>
 
 Each instrument features two LFOs with fixed modulation routing to Pitch, Pulsewidth and Filter. The modulation depth for these targets can be changed individually (**D.P** (Depth Pitch), **DPW** (Depth Pulsewidth), **D.F** (Depth Filter).
 
@@ -139,7 +138,7 @@ The **Acc**ent parameter at the end of the page specifies, how much the depth va
 
 ## ENVelope menu
 
-<center><img src="midibox_sid/cs2/b_env1.gif" width="530" height="38" alt="Envelope"></center>
+<div><img src="midibox_sid/cs2/b_env1.gif" width="530" height="38" alt="Envelope"></div>
 
 Each instrument provides one envelope with fixed modulation routing to Pitch, Pulsewidth and Filter. The modulation depth for these targets can be changed individually (**D.P** (Depth Pitch), **DPW** (Depth Pulsewidth), **D.F** (Depth Filter).
 
@@ -155,7 +154,7 @@ Some basic settings for the MBSID Bassline engine are collected here. They have 
 
 ## ARPeggiator menu
 
-<center><img src="midibox_sid/cs2/b_arp1.gif" width="578" height="38" alt="Arpeggiator"></center>
+<div><img src="midibox_sid/cs2/b_arp1.gif" width="578" height="38" alt="Arpeggiator"></div>
 
 The arpeggiator works exactly like for the [Lead Engine](midibox_sid_manual_l.html)
 
@@ -163,7 +162,7 @@ Note that the sequencer and arpeggiator functions are handled mutually exclusive
 
 ## KNoBs menu
 
-<center><img src="midibox_sid/cs2/b_knb1.gif" width="626" height="38" alt="Knobs"></center>
+<div><img src="midibox_sid/cs2/b_knb1.gif" width="626" height="38" alt="Knobs"></div>
 
 Knob assignments are available as well. The special coding of the parameter table (see [MIDIbox SID V2 parameter chart](https://github.com/midibox/mios8/blob/master/apps/synthesizers/midibox_sid_v2/doc/mbsidv2_parameter_chart.txt)) allows to control sound parameters individually for a specific bassline, for the currently selected, or for both basslines.
 
@@ -171,7 +170,7 @@ The typical TB303 parameters CutOff/Resonance/EnvMod/Decay/Accent are assigned t
 
 ## EXTernal menu
 
-<center><img class="lcd" src="midibox_sid/cs2/b_ext1.gif" width="770" height="38" alt="External"></center>
+<div><img class="lcd" src="midibox_sid/cs2/b_ext1.gif" width="770" height="38" alt="External"></div>
 
 In difference to the [Lead Engine](midibox_sid_manual_l.html), CV outputs are not available as modulation target. The static voltage levels and switch states can be changed here.
 
@@ -180,13 +179,13 @@ The only way to modulate analog outputs within multi patches is the use of the F
 ## SAVe menu
 
 ...is available as well of course! :)
-<center><img src="midibox_sid/cs2/b_sav1.gif" width="242" height="38" alt="Save"></center>
+<div><img src="midibox_sid/cs2/b_sav1.gif" width="242" height="38" alt="Save"></div>
 
-<center><img src="midibox_sid/cs2/b_sav2.gif" width="242" height="38" alt="Save"></center>
+<div><img src="midibox_sid/cs2/b_sav2.gif" width="242" height="38" alt="Save"></div>
 
 ## RaNDom Generator menu
 
-<center><img class="lcd" src="midibox_sid/cs2/b_rnd1.gif" width="626" height="38" alt="Random"></center>
+<div><img class="lcd" src="midibox_sid/cs2/b_rnd1.gif" width="626" height="38" alt="Random"></div>
 
 Note/Gate/Slide/Accent and the sound parameter track can be randomized separately.
 
@@ -208,21 +207,21 @@ If all these buttons are not part of your frontpanel, sequences can only be star
 For easiest usage of the sequence selection feature, it is recommended to create a special [Ensemble](midibox_sid_manual_e.html) configuration, in which the two basslines are assigned to the same MIDI channel. By creating split points at C-3 and C-4, it is possible to control the transposer with the lower keyboard range, the "left" bassline with a middle keyboard range, and the "right" bassline with the upper keyboard range.
 
 Ensemble->Ins Configuration for Bassline L:
-<center><img src="midibox_sid/cs2/b_ens_ins1.gif" width="290" height="38" alt="Ensemble"></center>
+<div><img src="midibox_sid/cs2/b_ens_ins1.gif" width="290" height="38" alt="Ensemble"></div>
 
 Ensemble->Ins Configuration for Bassline R:
-<center><img src="midibox_sid/cs2/b_ens_ins2.gif" width="290" height="38" alt="Ensemble"></center>
+<div><img src="midibox_sid/cs2/b_ens_ins2.gif" width="290" height="38" alt="Ensemble"></div>
 
 Ensemble->Ins Configuration for Transposer of Bassline L. "Trn +12" is required in this setup to compensate the octave range of the transposer (base note C-3 is outside the selected keyboard zone c-2..B-2):
-<center><img src="midibox_sid/cs2/b_ens_ins3.gif" width="290" height="38" alt="Ensemble"></center>
+<div><img src="midibox_sid/cs2/b_ens_ins3.gif" width="290" height="38" alt="Ensemble"></div>
 
 Ensemble->Ins Configuration for Transposer of Bassline R (here: controlled from same keyboard zone as L bassline):
-<center><img src="midibox_sid/cs2/b_ens_ins4.gif" width="290" height="38" alt="Ensemble"></center>
+<div><img src="midibox_sid/cs2/b_ens_ins4.gif" width="290" height="38" alt="Ensemble"></div>
 
 If more than two basslines should be controlled from the same keyboard (played on the slave SIDs), the ranges need to be reduced to dedicated octaves.
 
 If the basslines should be synchronized to an external MIDI clock master, just select Slave mode within the Ensemble->Clk menu:
-<center><img src="midibox_sid/cs2/b_ens_clk1.gif" width="242" height="38" alt="Ensemble"></center>
+<div><img src="midibox_sid/cs2/b_ens_clk1.gif" width="242" height="38" alt="Ensemble"></div>
 
 Only in slave mode, sequences will be started and stopped via MIDI Start/Stop events - in Master mode such events are ignored.
 

@@ -1,10 +1,10 @@
-<!-- HEADER 3 MIDIbox SID -->
+<!-- HEADER 3 MIDIbox SID Control Surface Step B -->
 
 # MIDIbox SID Control Surface Step B
 
 ### Created 2003
 
-<center><img src="midibox_sid_cs/sid4fun.jpg" width="575" height="450"></center>
+<div><img src="midibox_sid_cs/sid4fun.jpg" width="575" height="450"></div>
 
 **WARNING:** This tutorial describes features of MIDIbox SID V1 - they are partly handled on a different way in MIDIbox SID V2. More details can be found in the [MBSID V2 User Manual](midibox_sid_manual.html).
 
@@ -37,7 +37,7 @@ A single power supply can be used for all modules, although the power input of t
 
 The best solution is the use of the original C64 power supply unit since it delivers 5V DC for the core and additional 9V for the SID module - a schematic can be found [here](mbhp/mbhp_4xsid_c64_psu_optimized.pdf).
 
-Of course, it's also possible to create a single PCB for the whole circuit. See also the questions from Nebula in [this forum article](http://www.midibox.org/forum/index.php?topic=994.15).
+Of course, it's also possible to create a single PCB for the whole circuit. See also the questions from Nebula in [this forum article](https://www.midibox.org/forum/index.php?topic=994.15).
 
 The audio outputs of all SIDs can either be cascaded (Audio Out SID1->Audio In SID2->Audio Out SID2->...) or [connected in parallel](midibox_sid_cs/mbhp_sid_joined_audio.gif) via 10k resistors in order to get a 2-channel signal from 4 SID channels. Note that both methods are lossy. An active mixer, realized with operating amplifiers (OPs) would be better, but requires a biased voltage (+/- 9V or more). The best and most flexible solution is the use 4 separate channel strips on a mixer or soundcard for every SID, because this allows you to change the position of the sound source across the stereo panarama and to lead every signal to a dedicated Fx unit.
 
@@ -68,14 +68,14 @@ If PIC16F slaves are connected, you have to change their device ID by hand. The 
 
 ## Handling
 
-<center><img src="midibox_sid_cs/sid_csB_panel.gif" width="575" height="252"></center>
+<div><img src="midibox_sid_cs/sid_csB_panel.gif" width="575" height="252"></div>
 
 See the [Introduction of the control unit](midibox_sid_cs.html) how to navigate through the menus. Following table lists the function of the additional buttons and LEDs.
 <table class="BOX" width="100%" align="CENTER" border cellspacing="2" cellpadding="3">
   <tr>
     <td> <span class="BIG">SID1-4</span></td>
     <td> <span class="NORM">Use these buttons to select the SID(s).<br>They behave like "radio buttons" if only one is pressed so that you can quickly change between the SID setups. It's also possible to select multiple SIDs by holding one of the SID buttons and pushing the additional SID buttons - in this case every parameter change will be sent not only to one, but to all selected SIDs.<br>
-Here a <a href="http://www.midibox.org/videos/mbsid_cs_sidbuttons.avi">video</a></span></td>
+Here a <a href="https://www.midibox.org/videos/mbsid_cs_sidbuttons.avi">video</a></span></td>
   </tr>
   <tr>
     <td> <span class="BIG">Link (*)</span></td>

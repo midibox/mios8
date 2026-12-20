@@ -2,13 +2,13 @@
 
 # MIDIbox Hardware Platform, AINSER64 Module
 
-<center><img src="mbhp/mbhp_ainser64.jpg" width="550" height="448"></center>
+<div><img src="mbhp/mbhp_ainser64.jpg" width="550" height="448"></div>
 
 MBHP_AINSER64 is the successor of the [MBHP_AIN](mbhp_ain.html) module and only supported by [MIOS32](mios.html)!
 
 [MBHP_AINSER8](mbhp_ainser8.html) is a reduced version without 1-to-8 multiplexers and on-board VR.
 
-It is based on the 8-channel ADC MCP3208 from <a href="http://www.microchip.com" target="_blank">Microchip</a> and 8 4051 multiplexers so that up to 64 analog inputs are available. They can be used to scan pots and/or faders with 12bit resolution between 0 and 5V.
+It is based on the 8-channel ADC MCP3208 from <a href="https://www.microchip.com" target="_blank">Microchip</a> and 8 4051 multiplexers so that up to 64 analog inputs are available. They can be used to scan pots and/or faders with 12bit resolution between 0 and 5V.
 
 The accuracy and especially the signal/noise ratio is much better compared to the internal ADCs of STM32 or LPC17 for insignificantly higher costs (+ 3 EUR).
 
@@ -22,19 +22,19 @@ Accuracy: if directly powered from the [MBHP_CORE_LPC17](mbhp_core_lpc17.html) m
 
 The jitter is around +/- 1 LSB if the module is externally powered via J1, on the other hand this option is only interesting for applications where a slightly higher resolution does really matter, or if multiple MBHP_AINSER64 modules are used with low resistance pots (1k) so that the power can't be supplied by an USB (hub) anymore.
 
-Usually powering the module via USB (provided at J19 by the core module) is sufficient. It's recommended to use a "selfpowered" USB Hub like <a href="http://www.reichelt.de/USB-Hubs/MAXXTRO-MX-UAP/index.html?;ACTION=3;LA=444;GROUP=EU3;GROUPID=4831;ARTICLE=99781;START=0;SORT=artnr;OFFSET=16;SID=11TVLbZ38AAAIAAG9MIgIec1e46ae3eb4fc2fe4e011f269170227" target="_blank">this one from Reichelt</a>. It also decouples the power from the (noisy) PC supply, and allows to run the MIDIbox without a PC connection.
+Usually powering the module via USB (provided at J19 by the core module) is sufficient. It's recommended to use a "selfpowered" USB Hub like <a href="https://www.reichelt.de/USB-Hubs/MAXXTRO-MX-UAP/index.html?;ACTION=3;LA=444;GROUP=EU3;GROUPID=4831;ARTICLE=99781;START=0;SORT=artnr;OFFSET=16;SID=11TVLbZ38AAAIAAG9MIgIec1e46ae3eb4fc2fe4e011f269170227" target="_blank">this one from Reichelt</a>. It also decouples the power from the (noisy) PC supply, and allows to run the MIDIbox without a PC connection.
 <dl>
    <dt><h2>  Download </h2></dt>
    <dd>
    <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
     <tr>
-      <td colspan="4" class="TABCOLOR1">PCB data, can be viewed, modified and converted with <a href="http://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a>. The .pdf based schematic has been created with <a href="http://opencircuitdesign.com/xcircuit" target="_blank">xcircuit</a>. There are no special eagle schematics available, since components have been netlisted in the .brd file directly!</td>
+      <td colspan="4" class="TABCOLOR1">PCB data, can be viewed, modified and converted with <a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a>. The .pdf based schematic has been created with <a href="https://opencircuitdesign.com/xcircuit" target="_blank">xcircuit</a>. There are no special eagle schematics available, since components have been netlisted in the .brd file directly!</td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Module</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Schematic</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Layout Data</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Quick-view</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Module</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Schematic</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Layout Data</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Quick-view</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><i>MBHP_AINSER64_V1</i></td>
@@ -45,17 +45,17 @@ Usually powering the module via USB (provided at J19 by the core module) is suff
   </table></dd>
   <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
     <tr>
-      <td colspan="4" class="TABCOLOR1"><font size="3">Additional informations</font></td>
+      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">Additional informations</span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>File</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Size</strong></font></td>
-      <td nowrap class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>File</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Size</strong></span></td>
+      <td nowrap class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mbhp/mbhp_ainser64_orderlist.txt">mbhp_ainser64_orderlist.txt</a></td>
       <td class="TABCOLOR2">1k</td>
-      <td class="TABCOLOR2"><a href="http://www.reichelt.de/" target="_blank">Reichelt</a> orderlist</td>
+      <td class="TABCOLOR2"><a href="https://www.reichelt.de/" target="_blank">Reichelt</a> orderlist</td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mbhp/mbhp_ainser64_interconnections.pdf">mbhp_ainser64_interconnections.pdf</a></td>
@@ -72,9 +72,9 @@ Usually powering the module via USB (provided at J19 by the core module) is suff
 <p class="DESC">Following interfaces are provided by the AINSER64 module:
   <dd></dd></p><table class="BOX" width="100%" border="1" cellspacing="5" cellpadding="0">
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Name</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>No. of pins</strong></font></td>
-      <td nowrap class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Name</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>No. of pins</strong></span></td>
+      <td nowrap class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2">J1</td>
@@ -118,13 +118,13 @@ Usually powering the module via USB (provided at J19 by the core module) is suff
   <dd>
   <dd><table cellspacing="2" cellpadding="2">
     <tr>
-      <td><img src="mbhp/mbhp_ainser64_1.jpg" width="280" height="347" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_ainser64_1.jpg" width="280" height="347" border="0" alt="It's always a good idea to start with the smallest components to simplify mounting, So: start with the sockets!"></td>
       <td class="TABCOLOR2">
 It's always a good idea to start with the smallest components to simplify mounting, So: start with the sockets!
       </td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_ainser64_2.jpg" width="280" height="342" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_ainser64_2.jpg" width="280" height="342" border="0" alt="Thereafter solder following components: R1 = 10 Ohm R2, R3, R4 = 470 Ohm C4, C6, C7 = 100 nF C5 = 10 uF (check the..."></td>
       <td class="TABCOLOR2">
 Thereafter solder following components:
 <ul class="CL">
@@ -139,7 +139,7 @@ Thereafter solder following components:
       </td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_ainser64_3.jpg" width="280" height="336" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_ainser64_3.jpg" width="280" height="336" border="0" alt="Now mount the 2x5 DIL Headers, 3-pin SIL headers for chip select and analog supply, and put the ICs into the sockets."></td>
       <td class="TABCOLOR2">
 Now mount the 2x5 DIL Headers, 3-pin SIL headers for chip select and analog supply, and put the ICs into the sockets.<br>
 Important: the jumpers have to be stuffed to get the module working!<br>
@@ -148,26 +148,26 @@ If the "Ext." supply option is desired (normaly not), solder the additional caps
       </td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_ainser64_4.jpg" width="280" height="210" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_ainser64_4.jpg" width="280" height="210" border="0" alt="Before testing the module, it's very important that all unusued analog inputs are clamped to ground!."></td>
       <td class="TABCOLOR2">
 Before testing the module, it's very important that <b>all unusued analog inputs are clamped to ground!</b>.<br>
 This could be done with "dummy plugs" as shown in this picture. It connects the A0..A7 pins with Vs (Ground). Vd is open (never connected it to Vs, because it will cause a short circuit!)
       </td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_ainser64_5.jpg" width="280" height="210" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_ainser64_5.jpg" width="280" height="210" border="0" alt="Alternatively the 4051 of an unusued ADC channel could be removed, and a cable between Pin #3 and #8 could connect all 8..."></td>
       <td class="TABCOLOR2">
 Alternatively the 4051 of an unusued ADC channel could be removed, and a cable between Pin #3 and #8 could connect all 8 multiplexed channels to ground.
       </td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_ainser64_6.jpg" width="280" height="210" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_ainser64_6.jpg" width="280" height="210" border="0" alt="The cable could also be soldered at the bottom of the board if you don't plan to use the appr. inputs."></td>
       <td class="TABCOLOR2">
 The cable could also be soldered at the bottom of the board if you don't plan to use the appr. inputs.
       </td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_ainser64_7.jpg" width="280" height="235" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_ainser64_7.jpg" width="280" height="235" border="0" alt="Finally connect your finished AINSER64 module to J19 of the core module with a ribbon cable."></td>
       <td class="TABCOLOR2">
 Finally connect your finished AINSER64 module to J19 of the core module with a ribbon cable.<br>
 This can be done during runtime ("hot plug&amp;play"), a reboot isn't required.
@@ -188,7 +188,7 @@ This can be done during runtime ("hot plug&amp;play"), a reboot isn't required.
 <p class="DESC">Sidenote (for the case this isn't obvious to you): the outer pins of a pot have to be connected to +5V (Vd) and Ground (Vs) - this voltage is available at each J6..J13 port. The middle pin of the pot has to be connected to one of the A0/A1/...A7 pins of J6..J13.</p>
 <p class="DESC">Please keep also in mind that all unusued analog inputs have to be clamped to ground, otherwise the application will flood the MIDI monitor with random CC values!</p>
 <p class="DESC">At the <a href="mios32_download.html">MIOS32 Download Page</a> you will also find a diagnosis application which measures the jitter for each analog input. It allows to check the quality of the power supply that you are using. After the upload of "ainser_jitter_mon" the MIOS Terminal will periodically output the minimum and maximum value which has been converted in between 1 second (1000 samples) + the difference (-> the jitter):
-</p><p></p><center><img src="mbhp/mbhp_ainser64_jittermon.png" width="802" height="456"></center>
+</p><p></p><div><img src="mbhp/mbhp_ainser64_jittermon.png" width="802" height="456"></div>
 <p class="DESC">The monitor displays the 8 conversion results of a given 4051 multiplexer.<br>
 Most important terminal commands:
 </p><ul class="CL">

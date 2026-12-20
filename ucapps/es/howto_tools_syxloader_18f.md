@@ -6,11 +6,11 @@ El c&oacute;modo Cargador SysEx de Serge simplifica la carga y descarga del
 contenido del banco. A diferencia de MIDI-Ox, no tienes que ocuparte de
 los tiempos, sino solo cargar el archivo .syx file y pulsar el bot&oacute;n.\
 :-)
-<center><img src="howto_tools/sysexbox_18f.gif" alt="Serge's SysEx Loader" height="451" width="576"></center>
+<div><img src="howto_tools/sysexbox_18f.gif" alt="Serge's SysEx Loader" height="451" width="576"></div>
 
 ## Descarga
 
-<a href="http://miostools.midibox.org" target="_blank">Puedes descargar este programa de miostools.midibox.org</a>.
+<a href="https://miostools.midibox.org" target="_blank">Puedes descargar este programa de miostools.midibox.org</a>.
 
 ## Carga de un archivo SysEx&nbsp;
 

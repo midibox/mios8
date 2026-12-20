@@ -9,10 +9,10 @@ tenir compte des d&eacute;lais et timings , chargez simplement le
 fichier ".syx" et cliquez sur "Send SysEx" (ou "Store SysEx" , pour
 sauvegarder une bank).\
 :-)
-<center><img src="howto_tools/serge1.gif" alt="Serge's SysEx Loader"></center>
+<div><img src="howto_tools/serge1.gif" alt="Serge's SysEx Loader"></div>
 
 La version du loader pour les PIC16F est
-t&eacute;l&eacute;chargeable ici : <a href="http://serge.midibox.org/" target="_blank">serge.midibox.org</a>.
+t&eacute;l&eacute;chargeable ici : <a href="https://serge.midibox.org/" target="_blank">serge.midibox.org</a>.
 
 **NOTE:** ce loader ne permet pas
 l'upload du MIOS ! Il n'est utilisable que pour l'upload des

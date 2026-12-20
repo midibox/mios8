@@ -29,7 +29,7 @@
   - Le
     script mk_syx.pl a &eacute;t&eacute; mis &agrave; jour afin de prendre
     en charge le nouveau format d'upload. Il est
-    t&eacute;l&eacute;chargeable&nbsp;[ici](midio128/mk_midio128_syx.zip)
+    t&eacute;l&eacute;chargeable&nbsp;ici
 - *V2.0 - Version bas&eacute;e sur le MIOS*
   - Le
     firmware MIDIO128 complet a &eacute;t&eacute; port&eacute; sur
@@ -44,7 +44,7 @@
   - Trois modes diff&eacute;rents
     peuvent maintenant &ecirc;tre s&eacute;lectionn&eacute;s
     ind&eacute;pendamment pour les 128 inputs: OnOff, OnOnly, Toggle. La
-    derni&egrave;re mise &agrave; jour du script [mk_midio128_syx](midio128/mk_midio128_syx.zip) est requis pour la configuration de ces param&egrave;tres.
+    derni&egrave;re mise &agrave; jour du script mk_midio128_syx est requis pour la configuration de ces param&egrave;tres.
 - *V1.004*
   - La polarit&eacute; des pins
     d'entr&eacute;e et de&nbsp;sortie est maintenant configurable pour

@@ -11,13 +11,13 @@ minimale jusqu'&agrave; la surface de contr&ocirc;le compl&egrave;te avec jusqu'
 Le co&ucirc;t total d&eacute;pend principalement de la qualit&eacute;
 des composants choisis, et de la disponibilit&eacute; de chipsets SID.
 Quelques &eacute;conomies peuvent &ecirc;tre r&eacute;alis&eacute;es en
-organisant des achats group&eacute;s via le <a href="http://forum.midibox.org" target="_blank">Forum MIDIbox</a>!
+organisant des achats group&eacute;s via le <a href="https://forum.midibox.org" target="_blank">Forum MIDIbox</a>!
 
 <!-- TOC -->
 
 ## Configuration minimale
 
-<center><img src="midibox_sid/midibox_sid_minimal.jpg" height="313" width="280"></center>
+<div><img src="midibox_sid/midibox_sid_minimal.jpg" height="313" width="280"></div>
 
 L'image ci-dessus montre la configuration
 minimale requise pour faire tourner un SID. Dans cette configuration
@@ -49,16 +49,9 @@ Dans les d&eacute;mos suivantes, certains
 patches sont jou&eacute;s avec la version st&eacute;r&eacute;o-
 &agrave; l'exception d'un limiter, aucun effet n'a &eacute;t&eacute;
 ajout&eacute;:
-<div><script language="JavaScript" src="http://www.ucapps.de/audio_player/audio-player.js"></script></div>
 
-<div><object type="application/x-shockwave-flash" data="http://www.ucapps.de/audio_player/player.swf" id="audioplayer1" height="24" width="290">
-            <param name="movie" value="http://www.ucapps.de/audio_player/player.swf">
-            <param name="FlashVars" value="playerID=1&bg=0xffffff&soundFile=http://www.ucapps.de/mp3/midibox_sid/mbsidv2_stereo_demo.mp3">
-            <param name="quality" value="high">
-            <param name="menu" value="false">
-            <param name="bgcolor" value="#ffffff">
-            <param name="wmode" value="transparent">
-            </object></div>
+
+<div>**MP3**"http://www.ucapps.de/mp3/midibox_sid/mbsidv2_stereo_demo.mp3"#ffffff**</div>
 
 La m&ecirc;me s&eacute;quence &agrave;
 &eacute;t&eacute; rejou&eacute;e avec une config Mono -
@@ -68,25 +61,11 @@ un casque): [Stereo](http://www.ucapps.de/mp3/midibox_sid/mbsidv2_stereo_demo.mp
 Un autre avantages de la config
 st&eacute;r&eacute;o: en mode "Multi", 6 voix/instruments polyphoniques
 peuvent &ecirc;tre jou&eacute;s &agrave; partir d'un seul module CORE:
-<div><object type="application/x-shockwave-flash" data="http://www.ucapps.de/audio_player/player.swf" id="audioplayer2" height="24" width="290">
-            <param name="movie" value="http://www.ucapps.de/audio_player/player.swf">
-            <param name="FlashVars" value="playerID=2&bg=0xffffff&soundFile=http://www.ucapps.de/mp3/midibox_sid/mbsidv2_multi.mp3">
-            <param name="quality" value="high">
-            <param name="menu" value="false">
-            <param name="bgcolor" value="#ffffff">
-            <param name="wmode" value="transparent">
-            </object></div>
+<div>**MP3**"http://www.ucapps.de/mp3/midibox_sid/mbsidv2_multi.mp3"#ffffff**</div>
 
-Dans la d&eacute;mo suivante, un module CORE joue deux [basslines](midibox_sid_manual_b.html) - vous trouverez plus d'infos dans cet <a href="http://www.midibox.org/forum/index.php?topic=9599.0" target="_blank">article du forum</a>.\
+Dans la d&eacute;mo suivante, un module CORE joue deux [basslines](midibox_sid_manual_b.html) - vous trouverez plus d'infos dans cet <a href="https://www.midibox.org/forum/index.php?topic=9599.0" target="_blank">article du forum</a>.\
 Attention: &gt;8 MB, peut para&icirc;tre un peu r&eacute;p&eacute;titif!!
-<div><object type="application/x-shockwave-flash" data="http://www.ucapps.de/audio_player/player.swf" id="audioplayer2" height="24" width="290">
-            <param name="movie" value="http://www.ucapps.de/audio_player/player.swf">
-            <param name="FlashVars" value="playerID=3&bg=0xffffff&soundFile=http://www.ucapps.de/mp3/midibox_sid/mbsidv2_bassline_demo2.mp3">
-            <param name="quality" value="high">
-            <param name="menu" value="false">
-            <param name="bgcolor" value="#ffffff">
-            <param name="wmode" value="transparent">
-            </object></div>
+<div>**MP3**"http://www.ucapps.de/mp3/midibox_sid/mbsidv2_bassline_demo2.mp3"#ffffff**</div>
 
 ## Configuration Multi SID
 
@@ -255,14 +234,14 @@ vous aurez du buzz suppl&eacute;mentaire sur la sortie audio!
 
 Alpha, un type inventif, a d&eacute;couvert
 qu'en renvoyant la Sortie Audio dans l'Entr&eacute;e Audio via une
-r&eacute;sistance, il &eacute;tait possible d'obtenirdu SID: <a href="http://www.bigmech.com/misc/c64mods/feedbackloop.html" target="_blank">Lien vers le site</a>.
+r&eacute;sistance, il &eacute;tait possible d'obtenirdu SID: <a href="https://www.bigmech.com/misc/c64mods/feedbackloop.html" target="_blank">Lien vers le site</a>.
 
-Voir aussi: <a href="http://www.midibox.org/forum/index.php?topic=7662.msg64774#msg64774" target="_blank">cet sujet sur le forum</a>&nbsp;.
+Voir aussi: <a href="https://www.midibox.org/forum/index.php?topic=7662.msg64774#msg64774" target="_blank">cet sujet sur le forum</a>&nbsp;.
 
 ## Surface de Contr&ocirc;le
 
 ...est discut&eacute;e plus en d&eacute;tails au [chap&icirc;tre Frontpanel](midibox_sid_manual_fp.html).
-<center><img src="midibox_sid/mbsid_cs3.jpg" height="232" width="575"></center>
+<div><img src="midibox_sid/mbsid_cs3.jpg" height="232" width="575"></div>
 
 ## Encodeurs: Avec Ou Sans D&eacute;tente?
 
@@ -276,7 +255,7 @@ permettront une &eacute;dition plus pr&eacute;cise dans les menus, et
 ceux sans d&eacute;tente seront plus appropri&eacute;s pour
 r&eacute;aliser des modulations rapides et plus&nbsp;fines. Notez que
 la "d&eacute;tente" peut &ecirc;tre selon les mod&egrave;les
-d'encodeurs facilement retir&eacute;e (voir <a href="http://www.midibox.org/dokuwiki/doku.php?id=encoder_specifications" target="_blank">cette page du Wiki</a> et [ce sujet sur le forum](http://www.midibox.org/forum/index.php?topic=3140.0)).
+d'encodeurs facilement retir&eacute;e (voir <a href="https://www.midibox.org/dokuwiki/doku.php?id=encoder_specifications" target="_blank">cette page du Wiki</a> et [ce sujet sur le forum](https://www.midibox.org/forum/index.php?topic=3140.0)).
 
 ## Matrice de Modulation avec transistor de puissance
 
@@ -291,7 +270,7 @@ Sinon vous pouvez rajouter des transistor de puissance derri&egrave;re les 74HC5
 L'option
 DEFAULT_SRM_USE_SINKDRIVERS doit &ecirc;tre activ&eacute;e en
 &eacute;ditant votre fichier setup\_\*.asm, afin d'inverser les sorties.
-Consultez la <a href="http://www.midibox.org/dokuwiki/doku.php?id=wilba_mb_6582" target="_blank">page du Wiki de Wilba</a> pour le sch&eacute;ma.
+Consultez la <a href="https://www.midibox.org/dokuwiki/doku.php?id=wilba_mb_6582" target="_blank">page du Wiki de Wilba</a> pour le sch&eacute;ma.
 
 ## BankSticks
 
@@ -315,28 +294,28 @@ une configuration peu pratique, &agrave; &eacute;viter.
 
 ## Co&ucirc;t Mat&eacute;riel
 
-Des PCBs pr&ecirc;t &agrave; l'emploi sont disponibles sur les sites <a href="http://www.mikes-elektronikseite.de/midiseite.htm" target="_blank">www.mikes-elektronikseite.de</a> ou <a href="http://mbhp.coinoptech.com/" target="_blank">http://mbhp.coinoptech.com</a>.
+Des PCBs pr&ecirc;t &agrave; l'emploi sont disponibles sur les sites <a href="https://www.mikes-elektronikseite.de/midiseite.htm" target="_blank">www.mikes-elektronikseite.de</a> ou <a href="http://mbhp.coinoptech.com/" target="_blank">http://mbhp.coinoptech.com</a>.
 Ils proposent &eacute;galement des kits complets pour les modules et
 des composants p&eacute;riph&eacute;riques (comme des encodeurs
 rotatifs).
 
-Les prix et num&eacute;ro de catalogue sont pour <a href="http://www.reichelt.de" target="_blank">Reichelt</a> si rien est indiqu&eacute;. Une liste de magasins en dehors d'Allemagne est disponible sur le [Wiki](http://www.midibox.org/dokuwiki/doku.php?id=where_to_order_components)
+Les prix et num&eacute;ro de catalogue sont pour <a href="https://www.reichelt.de" target="_blank">Reichelt</a> si rien est indiqu&eacute;. Une liste de magasins en dehors d'Allemagne est disponible sur le [Wiki](https://www.midibox.org/dokuwiki/doku.php?id=where_to_order_components)
 
 **Note:** Le PIC18F4685 est un micro-contr&ocirc;leur assez r&eacute;cent, rarement disponibles dans les boutiques web classiques.\
 <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV</a>
 a fait un achat group&eacute; et propose des PICs avec le Bootloader et
-le MIOS charg&eacute;s &agrave; un prix plus qu'int&eacute;ressant (**$9.95 !!!** Comparez aux prix sur&nbsp; [findchips.com](http://www.findchips.com), vous ne trouverez pas de meilleure offre &agrave; l'unit&eacute;!)\
+le MIOS charg&eacute;s &agrave; un prix plus qu'int&eacute;ressant (**$9.95 !!!** Comparez aux prix sur&nbsp; [findchips.com](https://www.findchips.com), vous ne trouverez pas de meilleure offre &agrave; l'unit&eacute;!)\
 Doc s'occupe de la distribution pour l'Europe pour ceux qui voudraient
-&eacute;conomiser sur les frais de ports - contactez le via le <a href="http://forum.midibox.org" target="_blank">Forum MIDIbox</a>
+&eacute;conomiser sur les frais de ports - contactez le via le <a href="https://forum.midibox.org" target="_blank">Forum MIDIbox</a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
     <tbody>
                 <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Configuration minimale</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Configuration minimale</strong></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Composants</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
-      <td class="TABCOLOR1" width="120"><font size="2"><strong>Prix</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Composants</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
+      <td class="TABCOLOR1" width="120"><span class="fs-small"><strong>Prix</strong></span></td>
     </tr>
     <tr>
     </tr>
@@ -368,7 +347,7 @@ command&eacute; chez des sp&eacute;cialistes (mot cl&eacute;: Hong Kong)</td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mbhp_bankstick.html">BankStick</a></td>
-      <td class="TABCOLOR2">au moins 1 x 24LC512-I/P, Part #4915665 chez <a href="http://www.farnell.com" target="_blank">Farnell</a>, Part #579-24LC512-I/P chez <a href="http://www.mouser.com" target="_blank">Mouser</a>, Part #24LC512 chez <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV</a>.</td>
+      <td class="TABCOLOR2">au moins 1 x 24LC512-I/P, Part #4915665 chez <a href="https://www.farnell.com" target="_blank">Farnell</a>, Part #579-24LC512-I/P chez <a href="https://www.mouser.com" target="_blank">Mouser</a>, Part #24LC512 chez <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV</a>.</td>
       <td class="TABCOLOR2">env. 3 EUR</td>
     </tr>
     <tr>
@@ -391,7 +370,7 @@ que le SID. Voir aussi la page <a href="mbhp_sid.html">MBHP_SID</a> comment r&ea
       <td class="TABCOLOR2">env.&nbsp;0..6 EUR</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>St&eacute;r&eacute;o SID</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>St&eacute;r&eacute;o SID</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mbhp_sid.html">+1
@@ -409,16 +388,16 @@ command&eacute; chez des sp&eacute;cialistes (mot cl&eacute;: Hong Kong)</td>
       <td class="TABCOLOR2">0..20 EUR</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Surface de Contr&ocirc;le</strong></font><font size="3"><strong> Minimale </strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Surface de Contr&ocirc;le</strong></span><span class="fs-medium"><strong> Minimale </strong></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Composants</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
-      <td class="TABCOLOR1" width="120"><font size="2"><strong>Prix</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Composants</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
+      <td class="TABCOLOR1" width="120"><span class="fs-small"><strong>Prix</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mbhp_lcd.html">2x20 LCD</a></td>
-      <td class="TABCOLOR2">par ex. Part #LCD 202A LED chez <a href="http://www.reichelt.de" target="_blank">Reichelt</a></td>
+      <td class="TABCOLOR2">par ex. Part #LCD 202A LED chez <a href="https://www.reichelt.de" target="_blank">Reichelt</a></td>
       <td class="TABCOLOR2">env.&nbsp;10..15 EUR</td>
     </tr>
     <tr>
@@ -435,7 +414,7 @@ platine d'essai. Sinon vous pouvez utiliser un module DINX4.</td>
       <td class="TABCOLOR2">1 encodeur</td>
       <td class="TABCOLOR2">Un encodeur avec d&eacute;tente est
 recommad&eacute; ici, pour permettre une &eacute;dition pr&eacute;cise
-des param&egrave;tres. M-SW-ROT chez <a href="http://www.voti.nl/winkel/producten.html#M-SW-ROT" target="_blank">Voti</a> ou encodeurs Bourns chez <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV's Shop</a> </td>
+des param&egrave;tres. M-SW-ROT chez <a href="https://www.voti.nl/winkel/producten.html#M-SW-ROT" target="_blank">Voti</a> ou encodeurs Bourns chez <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV's Shop</a> </td>
       <td class="TABCOLOR2">env.&nbsp;1..2 EUR</td>
     </tr>
     <tr>
@@ -446,14 +425,14 @@ des param&egrave;tres. M-SW-ROT chez <a href="http://www.voti.nl/winkel/producte
     <tr>
       <td class="TABCOLOR2">Platine d'essai</td>
       <td class="TABCOLOR2">pour y monter vos boutons/encodeurs/LCD.<br>
-par ex. H25PR200 chez <a href="http://www.reichelt.de" target="_blank">Reichelt</a></td>
+par ex. H25PR200 chez <a href="https://www.reichelt.de" target="_blank">Reichelt</a></td>
       <td class="TABCOLOR2">2.25 EUR</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>configuration Multi SID</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>configuration Multi SID</strong></span></td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
     </tr>
     <tr>
       <td colspan="3" class="TABCOLOR2">Composants et Modules suppl&eacute;mentaires:<br>
@@ -472,10 +451,10 @@ s&eacute;par&eacute;e pour les modules Core </li>
       </td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Surface de Contr&ocirc;le Compl&egrave;te (Step C)</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Surface de Contr&ocirc;le Compl&egrave;te (Step C)</strong></span></td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
     </tr>
     <tr>
       <td colspan="3" class="TABCOLOR2">Composants et Modules suppl&eacute;mentaires:
@@ -491,7 +470,7 @@ car elle dispose d'une sortie +5V s&eacute;par&eacute;e pour les modules Core
         <li>14 encodeurs rotatifs de plus (au contraire de
 l'encodeur pour la Datawheel, ici des encodeurs sans d&eacute;tente
 sont pr&eacute;f&eacute;rables, m&ecirc;me si ceux avec d&eacute;tente
-fonctionneront aussi. par ex. M-SW-ROT chez <a href="http://www.voti.nl/winkel/producten.html#M-SW-ROT" target="_blank">Voti</a>&nbsp;ou encodeurs Bourns chez <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV's Shop</a>)</li>
+fonctionneront aussi. par ex. M-SW-ROT chez <a href="https://www.voti.nl/winkel/producten.html#M-SW-ROT" target="_blank">Voti</a>&nbsp;ou encodeurs Bourns chez <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV's Shop</a>)</li>
         <li>32&nbsp;boutons suppl&eacute;mentaires</li>
         <li>99 LEDs</li>
         <li>env. 2-3 platines d'essai pour monter les boutons/encodeurs/LEDs</li>
@@ -518,19 +497,19 @@ rentrer dans la boite. Un PCB unique pr&eacute;senterait ici l'avantage
 d'offrir plus de robustesse, pour un co&ucirc;t moins
 &eacute;lev&eacute;.
 
-Wilba a cr&eacute;&eacute; un PCB sp&eacute;cial pour sa MB-6582, qu'il pr&eacute;sente sur <a href="http://www.midibox.org/dokuwiki/doku.php?id=wilba_mb_6582" target="_blank">cette page du Wiki</a>.
+Wilba a cr&eacute;&eacute; un PCB sp&eacute;cial pour sa MB-6582, qu'il pr&eacute;sente sur <a href="https://www.midibox.org/dokuwiki/doku.php?id=wilba_mb_6582" target="_blank">cette page du Wiki</a>.
 Une commande group&eacute;e pour ces PCBs a &eacute;t&eacute;
 initi&eacute;e pour ceux qui sont int&eacute;ress&eacute; par cette
 solution "tout-en-un"&nbsp; - d&eacute;tails sur le Wiki.
 
 ## Ressources
 
-- **Firmware**: voir <a href="http://www.midibox.org/forum/index.php?topic=9457.0" target="_blank">ce sujet du forum</a>
+- **Firmware**: voir <a href="https://www.midibox.org/forum/index.php?topic=9457.0" target="_blank">ce sujet du forum</a>
 - **Diagramme de Connection pour les boutons & encodeurs**: [mbsid_v2_din_default.pdf](midibox_sid_cs/mbsid_v2_din_default.pdf)
 - **Diagramme de Connection** **pour les LEDs**: [mbsid_v2_dout_default.pdf](midibox_sid_cs/mbsid_v2_dout_default.pdf)
 - **Diagramme de Connection** **pour l'alimentation**: [mbhp_8xsid_c64_psu_optimized.pdf](mbhp/mbhp_8xsid_c64_psu_optimized.pdf)
 - **Diagramme de d'interconnection pour le MBNet et les connections MIDI&nbsp;** [mbsid_v2_communication.pdf](midibox_sid/mbsid_v2_communication.pdf)
-- **Photos**: <a href="http://www.midibox.org/midibox_sid_photos/" target="_blank">midibox_sid_photos/</a>
-- **Frontpanel template**: [mbsidv2_front.fpd](midibox_sid_cs/mbsidv2_front.fpd) - &eacute;ditable avec Frontpanel Designer, disponible sur le site de <a href="http://www.schaeffer-apparatebau.de" target="_blank">Schaeffer Apparatebau</a> (\*)
+- **Photos**: <a href="https://www.midibox.org/midibox_sid_photos/" target="_blank">midibox_sid_photos/</a>
+- **Frontpanel template**: [mbsidv2_front.fpd](midibox_sid/mbsidv2_front.fpd) - &eacute;ditable avec Frontpanel Designer, disponible sur le site de <a href="http://www.schaeffer-apparatebau.de" target="_blank">Schaeffer Apparatebau</a> (\*)
 
 <!-- FOOTER -->

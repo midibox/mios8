@@ -17,20 +17,20 @@ cliquez sur les images pour les agrandir..
 <table align="center" cellpadding="0" cellspacing="20">
               <tbody>
                 <tr>
-                  <td><a href="http://www.midiox.com/" target="_blank"><img src="howtodebug/moxtitle.gif" alt="Link to the MIDI-OX site" width="160"></a></td>
-                  <td><img src="images/1x1dot.gif" alt="" width="10"></td>
+                  <td><a href="https://www.midiox.com/" target="_blank"><img src="howtodebug/moxtitle.gif" alt="Link to the MIDI-OX site" width="160"></a></td>
+                  <td class="gap"></td>
                   <td><span class="NORM">T&eacute;l&eacute;chargez
-MIDI-OX depuis <a href="http://www.midiox.com/" target="_blank">ce site</a>.</span></td>
+MIDI-OX depuis <a href="https://www.midiox.com/" target="_blank">ce site</a>.</span></td>
                 </tr>
                 <tr>
-                  <td><a href="howtodebug/snap1.gif"><img src="howtodebug/snap1.gif" alt="snap1.gif" width="160"></a></td>
-                  <td><img src="images/1x1dot.gif" alt="" width="10"></td>
+                  <td><a href="howtodebug/snap1.gif"><img src="howtodebug/snap1.gif" width="160" alt="Lancez MIDI-OX et configurez les ports MIDI IN/OUT ."></a></td>
+                  <td class="gap"></td>
                   <td><span class="NORM">Lancez MIDI-OX et configurez
 les ports MIDI IN/OUT .</span></td>
                 </tr>
                 <tr>
-                  <td><a href="howtodebug/midi_menu.gif"><img src="howtodebug/midi_menu.gif" alt="midi_menu.gif" width="160"></a></td>
-                  <td><img src="images/1x1dot.gif" alt="" width="10"></td>
+                  <td><a href="howtodebug/midi_menu.gif"><img src="howtodebug/midi_menu.gif" width="160" alt="Assurez-vous que les &eacute;v&egrave;nements se pr&eacute;sentant au port MIDI IN ne sont pas renvoy&eacute;s au port MIDI..."></a></td>
+                  <td class="gap"></td>
                   <td><span class="NORM">Assurez-vous que les
 &eacute;v&egrave;nements se pr&eacute;sentant au port MIDI IN ne sont
 pas renvoy&eacute;s au port MIDI OUT , </span><span class="NORM">vous
@@ -47,15 +47,15 @@ tests des ports TX et RX .<br>
               <tbody>
                 <tr>
                   <td><a href="howtodebug/test_tx.hex.zip"><img src="howtodebug/download.jpg" alt="Download Tx Firmware" width="160"></a></td>
-                  <td><img src="images/1x1dot.gif" alt="" width="10"></td>
+                  <td class="gap"></td>
                   <td><span class="NORM">T&eacute;l&eacute;chargez le</span><span class="NORM"> Firmware</span><span class="NORM">&nbsp;</span><span class="NORM"> <a href="howtodebug/test_tx.hex.zip">Test Tx</a>&nbsp;
 et flashez-le dans votre&nbsp; PIC.</span><span class="NORM"> Ce
 firmware est compatible avec toute la serie des</span><span class="NORM">
 PIC16F87x avec une horloge @ 20 MHz (oscillator clock).</span></td>
                 </tr>
                 <tr>
-                  <td><a href="howtodebug/midibox_debug_tx.gif"><img src="howtodebug/midibox_debug_tx.gif" alt="midibox_debug_tx.gif" width="160"></a></td>
-                  <td><img src="images/1x1dot.gif" alt="" width="10"></td>
+                  <td><a href="howtodebug/midibox_debug_tx.gif"><img src="howtodebug/midibox_debug_tx.gif" width="160" alt="Connectez le MIDI OUT de votre MIDIbox au MIDI IN de votre ordinateur ."></a></td>
+                  <td class="gap"></td>
                   <td><span class="NORM">Connectez le MIDI OUT de votre
 MIDIbox au MIDI IN de votre ordinateur . Allumez votre MIDIbox .
 Observez les messages dans la fen&ecirc;tre de MIDI-OX . Toutes les 0.5
@@ -64,8 +64,8 @@ Dans le cas contraire , Re-v&eacute;rifiez dans un premier temps la
 configuration des ports MIDI dans MIDI-OX .</span></td>
                 </tr>
                 <tr>
-                  <td><a href="howtodebug/midi_out_led.gif"><img src="howtodebug/midi_out_led.gif" alt="midi_out_led.gif" width="160"></a></td>
-                  <td><img src="images/1x1dot.gif" alt="" width="10"></td>
+                  <td><a href="howtodebug/midi_out_led.gif"><img src="howtodebug/midi_out_led.gif" width="160" alt="Si le probl&egrave;me persiste , d&eacute;connectez le cable MIDI&nbsp; et connectez une LED au port MIDI OUT ."></a></td>
+                  <td class="gap"></td>
                   <td><span class="NORM">Si le probl&egrave;me persiste
 , d&eacute;connectez le cable MIDI&nbsp; et connectez une LED au port
 MIDI OUT . La LED doit clignoter toutes les 0.5 secondes. Sinon , c'est
@@ -78,8 +78,8 @@ lorsque le (-) (patte courte) est connect&eacute; au pin Tx et le (+)
 (patte longue) via une resistance au +5V.</span></td>
                 </tr>
                 <tr>
-                  <td><a href="howtodebug/midi_out_fix.gif"><img src="howtodebug/midi_out_fix.gif" alt="midi_out_fix.gif" width="160"></a></td>
-                  <td><img src="images/1x1dot.gif" alt="" width="10"></td>
+                  <td><a href="howtodebug/midi_out_fix.gif"><img src="howtodebug/midi_out_fix.gif" width="160" alt="Si la LED clignote mais que votre PC ne re&ccedil;oit toujours pas de messages MIDI , v&eacute;rifiez la polarit&eacute; sur..."></a></td>
+                  <td class="gap"></td>
                   <td><span class="NORM">Si la</span><span class="NORM"></span><span class="NORM"> LED clignote mais que votre PC ne re&ccedil;oit toujours
 pas de </span><span class="NORM">messages </span><span class="NORM">MIDI
 , v&eacute;rifiez la polarit&eacute; sur votre fiche MIDI . L'inversion
@@ -102,12 +102,12 @@ MIDIBOX, elle , en est pourvue ).</span></td>
               <tbody>
                 <tr>
                   <td><a href="howtodebug/test_rxtx.hex.zip"><img src="howtodebug/download.jpg" alt="Download RxTx Firmware" width="160"></a></td>
-                  <td><img src="images/1x1dot.gif" alt="" width="10"></td>
+                  <td class="gap"></td>
                   <td><span class="NORM">T&eacute;l&eacute;chargez le </span><span class="NORM">Firmware</span><span class="NORM"> <a href="howtodebug/test_rxtx.hex.zip">Test RxTx</a>&nbsp; </span><span class="NORM">et flashez-le dans votre&nbsp; PIC.</span><span class="NORM"> Ce firmware est compatible avec toute la serie des</span><span class="NORM"> PIC16F87x avec une horloge @ 20 MHz (oscillator clock).</span></td>
                 </tr>
                 <tr>
-                  <td><a href="howtodebug/midibox_debug_rxtx.gif"><img src="howtodebug/midibox_debug_rxtx.gif" alt="midibox_debug_rxtx.gif" width="160"></a></td>
-                  <td><img src="images/1x1dot.gif" alt="" width="10"></td>
+                  <td><a href="howtodebug/midibox_debug_rxtx.gif"><img src="howtodebug/midibox_debug_rxtx.gif" width="160" alt="Connectez le MIDI OUT de votre MIDIbox au MIDI IN de votre ordinateur et le MIDI IN de votre MIDIbox au MIDI OUT de votre..."></a></td>
+                  <td class="gap"></td>
                   <td><span class="NORM">Connectez le MIDI OUT de votre
 MIDIbox au MIDI IN de votre ordinateur et le</span><span class="NORM">
 MIDI IN de votre MIDIbox au MIDI OUT de votre ordinateur. </span><span class="NORM">Allumez votre MIDIbox</span><span class="NORM">. Lancez
@@ -123,8 +123,8 @@ haut). Si les messages apparaissent comme sur l'illustration&nbsp;
 (chacun deux fois), votre MIDIbox fonctionne correctement.</span></td>
                 </tr>
                 <tr>
-                  <td><a href="howtodebug/midi_cable_led.gif"><img src="howtodebug/midi_cable_led.gif" alt="midi_cable_led.gif" width="160"></a></td>
-                  <td><img src="images/1x1dot.gif" alt="" width="10"></td>
+                  <td><a href="howtodebug/midi_cable_led.gif"><img src="howtodebug/midi_cable_led.gif" width="160" alt="Si le &quot;renvoi&quot; du MIDI ne se fait pas, d&eacute;connectez le cable MIDI du port MIDI IN de la MIDIbox et branchez..."></a></td>
+                  <td class="gap"></td>
                   <td><span class="NORM">Si le "renvoi" du MIDI ne se
 fait pas, d&eacute;connectez le cable MIDI du </span><span class="NORM"></span><span class="NORM">port MIDI IN de la MIDIbox et branchez une LED sur le
 jack MIDI. La LED doit clignoter lorsque le&nbsp; PC envoit des
@@ -134,8 +134,8 @@ d&eacute;fectueux .<br>
                   </span></td>
                 </tr>
                 <tr>
-                  <td><a href="howtodebug/midi_in_fix.gif"><img src="howtodebug/midi_in_fix.gif" alt="midi_in_fix.gif" width="160"></a></td>
-                  <td><img src="images/1x1dot.gif" alt="" width="10"></td>
+                  <td><a href="howtodebug/midi_in_fix.gif"><img src="howtodebug/midi_in_fix.gif" width="160" alt="Si laLED clignote et que la MIDIbox ne re&ccedil;oit aucun message MIDI, v&eacute;rifiez la polarit&eacute; sur vos embases..."></a></td>
+                  <td class="gap"></td>
                   <td><span class="NORM">Si laLED clignote et que la
 MIDIbox ne re&ccedil;oit aucun message MIDI, v&eacute;rifiez la
 polarit&eacute; sur vos embases MIDI IN et OUT .&nbsp;</span><span class="NORM"> L'inversion des deux pins TX est une des erreurs les

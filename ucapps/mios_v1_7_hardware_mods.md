@@ -2,7 +2,7 @@
 
 # MIOS V1.7 hardware mods
 
-This page summarizes all hardware modifications which are required from MIOS V1.7 and higher. The reasons for these changes are described in <a href="http://www.midibox.org/forum/index.php?topic=2682.0" target="_blank">this forum article</a>.
+This page summarizes all hardware modifications which are required from MIOS V1.7 and higher. The reasons for these changes are described in <a href="https://www.midibox.org/forum/index.php?topic=2682.0" target="_blank">this forum article</a>.
 
 ## separate DIN/DOUT Shift Register clock
 
@@ -11,7 +11,7 @@ This means **no** change on the wiring to J8/J9, this means only that J10:SC sho
 
 ## BankStick connection to the Core
 
-The IIC clock line J4:SC (BankStick) is now connected to pin (#28/RD5) of the core module. Thats an easy change, since it's normaly an isolated cable. Take a look into the [MBHP_CORE schematic](mbhp/mbhp_core.pdf) or the [MBHP_CORE PCB quick view](mbhp/mbhp_core.gif) to locate the correct pin.
+The IIC clock line J4:SC (BankStick) is now connected to pin (#28/RD5) of the core module. Thats an easy change, since it's normaly an isolated cable. Take a look into the [MBHP_CORE schematic](mbhp/mbhp_core_v3.pdf) or the [MBHP_CORE PCB quick view](mbhp/mbhp_core_v3.gif) to locate the correct pin.
 
 ## SID module connection to the Core
 

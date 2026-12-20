@@ -4,7 +4,7 @@
 
 # AOUT LC&nbsp;
 
-<center><img src="mbhp/mbhp_aout_lc.jpg" height="251" width="378"></center>
+<div><img src="mbhp/mbhp_aout_lc.jpg" height="251" width="378"></div>
 
 Le module MBHP_AOUT_LC (Low Cost) a pour
 vocation d'offrir une interface de sorties analogiques
@@ -12,7 +12,7 @@ r&eacute;alisable avec des composants faciles &agrave; se procurer,
 dans quelque pays que ce soit. Je me suis lanc&eacute; dans ce projet
 apr&eacute;s une discussion avec Karl
 Dalen, sur la difficult&eacute; de trouver des projets DIY de DACs
-reposants sur une interface s&eacute;rie. Il me proposa [ces circuits](http://www.midibox.org/users/kd/KDdac.pdf),
+reposants sur une interface s&eacute;rie. Il me proposa [ces circuits](https://www.midibox.org/users/kd/KDdac.pdf),
 et j'ai opt&eacute; pour la solution bas&eacute;e sur des composants
 "discrets", car c'&eacute;tait la plus simple &agrave; mettre en
 oeuvre. Puisqu'il s'est av&eacute;r&eacute; que nous n'&eacute;tions
@@ -39,7 +39,7 @@ vocation d'offrir une plateforme "Do-It-Yourself", nous laisserons donc
 cette critique au monde auquel elle appartient, celui des projets
 commerciaux ;) . Malgr&eacute;s tout, il est toujours possible de
 remplacer le r&eacute;seau de r&eacute;sistances par un DAC disposant
-d'une interface parall&egrave;le (voir les [sch&eacute;mas](http://www.midibox.org/users/kd/KDdac.pdf)
+d'une interface parall&egrave;le (voir les [sch&eacute;mas](https://www.midibox.org/users/kd/KDdac.pdf)
 de Karl), tout en concervant l'avantage de cette conception, c'est
 &agrave; dire la possibilit&eacute; d'acc&eacute;der aux DACs via une
 "cha&icirc;ne s&eacute;rie" (-&gt; moins de pins sur l'uC sont
@@ -58,7 +58,7 @@ filtres ou oscillateurs audio, elles vous couteraient plus
 ch&egrave;res que les chips du modules AOUT classique, et sont aussi
 dures &agrave; trouver!). Le meilleur moyen afin d'obtenir un
 r&eacute;sultat optimal, c'est tout simplement de commander un lot de
-100 pi&egrave;ces (par exemple chez <a href="http://www.conrad.com" target="_blank">Conrad</a>:
+100 pi&egrave;ces (par exemple chez <a href="https://www.conrad.com" target="_blank">Conrad</a>:
 lot de 100 \* r&eacute;sistances film m&eacute;tal 10k : 1.33 EUR,
 num&eacute;ro de commande
 \#408280), et de les tester afin de s&eacute;lectionner celles dont les
@@ -94,7 +94,7 @@ pas totalement d&eacute;courag&eacute;, voici deux exemples audio
 repr&eacute;sentatifs des r&eacute;sultats que l'on peut esp&eacute;rer
 obtenir avec un module AOUT_LC connect&eacute; entre une MIDIbox SID et
 un filtre
-CEM3378: <a href="http://www.midibox.org/forum/index.php?topic=5538.0" target="_blank">Forum Posting #1</a>, <a href="http://www.midibox.org/forum/index.php?topic=5633.0" target="_blank">Forum Posting #2</a>.
+CEM3378: <a href="https://www.midibox.org/forum/index.php?topic=5538.0" target="_blank">Forum Posting #1</a>, <a href="https://www.midibox.org/forum/index.php?topic=5633.0" target="_blank">Forum Posting #2</a>.
 <dl>
    <dt></dt>
               <h2>  T&eacute;l&eacute;chargements </h2>
@@ -104,14 +104,14 @@ CEM3378: <a href="http://www.midibox.org/forum/index.php?topic=5538.0" target="_
                 <table border="0" cellpadding="0" cellspacing="5" width="100%">
     <tbody>
                     <tr>
-      <td colspan="4" class="TABCOLOR1"><font size="3">les mod&egrave;les de PCB peuvent &ecirc;tre ouverts, modifi&eacute;s et convertis 
-avec</font><font size="3">&nbsp;<a href="http://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a></font></td>
+      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">les mod&egrave;les de PCB peuvent &ecirc;tre ouverts, modifi&eacute;s et convertis 
+avec</span><span class="fs-medium">&nbsp;<a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Module</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Sch&eacute;ma</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Layout</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Aper&ccedil;u</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Module</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Sch&eacute;ma</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Layout</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Aper&ccedil;u</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><i>MBHP_AOUT_LC_V1</i></td>
@@ -126,20 +126,20 @@ avec</font><font size="3">&nbsp;<a href="http://www.cadsoft.de/download.htm" tar
                 <table border="0" cellpadding="0" cellspacing="5" width="100%">
     <tbody>
                     <tr>
-      <td colspan="4" class="TABCOLOR1"><font size="3">Informations Compl&eacute;mentaires</font></td>
+      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">Informations Compl&eacute;mentaires</span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Fichiers</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Taille</strong></font></td>
-      <td class="TABCOLOR1" nowrap="nowrap"><font size="2"><strong>Description</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Fichiers</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Taille</strong></span></td>
+      <td class="TABCOLOR1" nowrap="nowrap"><span class="fs-small"><strong>Description</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mbhp/mbhp_aout_lc_orderlist.txt">mbhp_aout_lc_orderlist.txt</a></td>
       <td class="TABCOLOR2">1k</td>
-      <td class="TABCOLOR2">Liste de commande chez <a href="http://www.reichelt.de/" target="_blank">Reichelt</a></td>
+      <td class="TABCOLOR2">Liste de commande chez <a href="https://www.reichelt.de/" target="_blank">Reichelt</a></td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://www.midibox.org/dokuwiki/doku.php?id=bipolar_12v_psu">bipolar_12v_psu</a></td>
+      <td class="TABCOLOR2"><a href="https://www.midibox.org/dokuwiki/doku.php?id=bipolar_12v_psu">bipolar_12v_psu</a></td>
       <td class="TABCOLOR2">Wiki</td>
       <td class="TABCOLOR2">Wiki article about bipolar PSUs (required to get a +/- 12V voltage)</td>
     </tr>
@@ -159,7 +159,7 @@ premier canal peut aussi bien &ecirc;tre contr&ocirc;ler avec une
 r&eacute;solution de 12bit ou de 8bit, le second canal avec une
 r&eacute;solution de 4bit ou 8bit&nbsp;:</p>
                 <p></p>
-                <center><img src="mbhp/mbhp_aout_lc_res_options.gif" height="100" width="548"></center>
+                <div><img src="mbhp/mbhp_aout_lc_res_options.gif" height="100" width="548"></div>
                 <p></p>
                 <p class="DESC">L'option 12/4 bit est utilis&eacute;e avec la <a href="midibox_sid.html">MIDIbox SID</a> (l'ouverture du filtre est pilot&eacute; sur 12bit, la r&eacute;sonnance sur seulement 4bit).<br>
 Dans le firmware de la <a href="midibox_cv.html">MIDIbox CV</a> il est
@@ -191,28 +191,28 @@ diff&egrave;rent d'un projet sur l'autre:<br>
                 <table border="0" cellpadding="0" cellspacing="5" width="100%">
      <tbody>
                     <tr>
-       <td class="TABCOLOR1"><font size="2"><strong>Sch&eacute;mas</strong></font></td>
-       <td class="TABCOLOR1"><font size="2"><strong>AOUT_LC:J1:SO</strong></font></td>
-       <td class="TABCOLOR1"><font size="2"><strong>AOUT_LC:J1:SC</strong></font></td>
-       <td class="TABCOLOR1"><font size="2"><strong>AOUT_LC:J1:RC</strong></font></td>
+       <td class="TABCOLOR1"><span class="fs-small"><strong>Sch&eacute;mas</strong></span></td>
+       <td class="TABCOLOR1"><span class="fs-small"><strong>AOUT_LC:J1:SO</strong></span></td>
+       <td class="TABCOLOR1"><span class="fs-small"><strong>AOUT_LC:J1:SC</strong></span></td>
+       <td class="TABCOLOR1"><span class="fs-small"><strong>AOUT_LC:J1:RC</strong></span></td>
      </tr>
      <tr>
        <td class="TABCOLOR2"><a href="midibox_cv/mbcv_aout_lc_interconnections.pdf">MIDIbox CV</a></td>
-       <td class="TABCOLOR2"><font size="2"><strong>CORE:J10:RC (RC4)</strong></font></td>
-       <td class="TABCOLOR2"><font size="2"><strong>CORE:J10:MD (RD5)</strong></font></td>
-       <td class="TABCOLOR2"><font size="2"><strong>CORE:J10:SO (RC5)</strong></font></td>
+       <td class="TABCOLOR2"><span class="fs-small"><strong>CORE:J10:RC (RC4)</strong></span></td>
+       <td class="TABCOLOR2"><span class="fs-small"><strong>CORE:J10:MD (RD5)</strong></span></td>
+       <td class="TABCOLOR2"><span class="fs-small"><strong>CORE:J10:SO (RC5)</strong></span></td>
      </tr>
      <tr>
-       <td class="TABCOLOR2"><a href="midibox_fm/mbfm_aout_lc_interconnections.pdf">MIDIbox FM</a></td>
-       <td class="TABCOLOR2"><font size="2"><strong>CORE:J6:SC (RC1)</strong></font></td>
-       <td class="TABCOLOR2"><font size="2"><strong>CORE:J6:RC (RC0)</strong></font></td>
-       <td class="TABCOLOR2"><font size="2"><strong>CORE:J6:SI (RC3)</strong></font></td>
+       <td class="TABCOLOR2">MIDIbox FM</td>
+       <td class="TABCOLOR2"><span class="fs-small"><strong>CORE:J6:SC (RC1)</strong></span></td>
+       <td class="TABCOLOR2"><span class="fs-small"><strong>CORE:J6:RC (RC0)</strong></span></td>
+       <td class="TABCOLOR2"><span class="fs-small"><strong>CORE:J6:SI (RC3)</strong></span></td>
      </tr>
      <tr>
        <td class="TABCOLOR2"><a href="midibox_sid/mbsid_aout_lc_interconnections.pdf">MIDIbox SID (*)</a></td>
-       <td class="TABCOLOR2"><font size="2"><strong>CORE:J6:SC (RC1)</strong></font></td>
-       <td class="TABCOLOR2"><font size="2"><strong>CORE:J6:RC (RC0)</strong></font></td>
-       <td class="TABCOLOR2"><font size="2"><strong>CORE:J6:SI (RC3)</strong></font></td>
+       <td class="TABCOLOR2"><span class="fs-small"><strong>CORE:J6:SC (RC1)</strong></span></td>
+       <td class="TABCOLOR2"><span class="fs-small"><strong>CORE:J6:RC (RC0)</strong></span></td>
+       <td class="TABCOLOR2"><span class="fs-small"><strong>CORE:J6:SI (RC3)</strong></span></td>
      </tr>
                   </tbody>
                 </table>
@@ -230,7 +230,7 @@ diff&egrave;rent d'un projet sur l'autre:<br>
                 <table cellpadding="0" cellspacing="0">
     <tbody>
                     <tr>
-      <td><img src="mbhp/mbhp_aout_lc_1.jpg" alt="" border="0" height="182" width="280"></td>
+      <td><img src="mbhp/mbhp_aout_lc_1.jpg" border="0" height="182" width="280" alt="Commencez par souder les 7 ponts qui vous &eacute;vitent d'avoir &agrave; r&eacute;aliser un PCB &agrave; deux..."></td>
       <td class="TABCOLOR2">Commencez par souder les 7 ponts
 qui vous &eacute;vitent d'avoir &agrave; r&eacute;aliser un PCB
 &agrave; deux couches.&nbsp;Utilisez pour cela le reste des pattes de vos r&eacute;sistances et condensateurs que 
@@ -238,22 +238,22 @@ vous avez d&eacute;j&agrave; mont&eacute;s, et attendez d'avoir fini tous vos mo
 jeter! :-)</td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_aout_lc_2.jpg" alt="" border="0" height="172" width="280"></td>
+      <td><img src="mbhp/mbhp_aout_lc_2.jpg" border="0" height="172" width="280" alt="Montez tous les composants &agrave; l'exception des ICs et v&eacute;rifiez les tensions d'alimentation (voir le..."></td>
       <td class="TABCOLOR2">Montez tous les composants &agrave; l'exception des ICs et v&eacute;rifiez les tensions d'alimentation (voir le <a href="mbhp/mbhp_aout_lc.pdf">sch&eacute;ma</a>)</td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_aout_lc_3.jpg" alt="" border="0" height="185" width="280"></td>
+      <td><img src="mbhp/mbhp_aout_lc_3.jpg" border="0" height="185" width="280" alt="Ajouter le c&acirc;ble entre les pin #9 de l' IC2 et le pin J2, au dos du PCB."></td>
       <td class="TABCOLOR2">Ajouter le c&acirc;ble entre les
 pin #9 de l' IC2 et le pin J2, au dos du PCB. Notez que ce c&acirc;ble
 n'est requis que lorsque plusieurs modules MBHP_AOUT_LC sont
 cha&icirc;n&eacute;s.)</td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_aout_lc_4.jpg" alt="" border="0" height="192" width="280"></td>
+      <td><img src="mbhp/mbhp_aout_lc_4.jpg" border="0" height="192" width="280" alt="Montez les jumpers et le c&acirc;ble n&eacute;cessaires pour s&eacute;lectionner la r&eacute;solution&nbsp;sur le connecteur..."></td>
       <td class="TABCOLOR2">Montez les jumpers et le c&acirc;ble n&eacute;cessaires pour s&eacute;lectionner la r&eacute;solution&nbsp;sur le connecteur J3.</td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_aout_lc_5.jpg" alt="" border="0" height="180" width="280"></td>
+      <td><img src="mbhp/mbhp_aout_lc_5.jpg" border="0" height="180" width="280" alt="Installez les ICs et v&eacute;rifiez de nouveaux les tensions d'alimentation."></td>
       <td class="TABCOLOR2">Installez les ICs et
 v&eacute;rifiez de nouveaux les tensions d'alimentation. Vous pouvez
 maintenant connecter le module &agrave; votre&nbsp;MIDIbox - Les

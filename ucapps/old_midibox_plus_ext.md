@@ -1,4 +1,4 @@
-<!-- HEADER 3 Low-Cost MIDI-Knobbox -->
+<!-- HEADER 3 MIDIbox Plus 16 Pot Extension -->
 
 [--> Enough from the old stuff, go back to the MIDIbox page](midibox.html)
 
@@ -6,7 +6,7 @@
 
 ### Created in June 2000
 
-<center><img src="midibox/midibox_plus_ext_foto.jpg" width="575"></center>
+<div></div>
 
 With the 16 Pot Extension it is very easy (and cheap!) to upgrade the
 [MIDIbox Plus](old_midibox_plus.html) for 16 Pots. If you want to control

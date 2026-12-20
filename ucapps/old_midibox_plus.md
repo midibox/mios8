@@ -1,4 +1,4 @@
-<!-- HEADER 3 Low-Cost MIDI-Knobbox -->
+<!-- HEADER 3 MIDIbox Plus (expired) -->
 
 [--> Enough from the old stuff, go back to the MIDIbox page](midibox.html)
 
@@ -6,7 +6,7 @@
 
 ### Created in January 2000
 
-<center><img src="midibox/midibox_plus_foto.jpg" width="575"></center>
+<div><img src="midibox/midibox_plus_foto.jpg" width="575"></div>
 
 The MIDIbox Plus is a completly redesign of the first MIDIbox
 with better hardware (PIC16F874) and new functions:
@@ -71,7 +71,7 @@ You can switch between the modes via doubleclick on any layer button.
 <tr>
    <td>
       <p class="INFO">Fader Mode</p>
-      <img src="midibox/midibox_plus_display1.jpg" width="250" height="75">
+      <img src="midibox/midibox_plus_display1.jpg" width="250" height="75" alt="Value Mode">
    </td>
    <td>
       <p class="INFO">Value Mode</p>
@@ -604,7 +604,7 @@ cascade the box to get 16, 24, 32 or more pots.
    <dt><h2>  Alternative Modes </h2></dt>
    <dd>
 <p class="DESC">Three alternative modes are available. They were created for today pobular sequencers and software synthesizers. You can enter this mode by switching MIDIbox off, selecting the respective button, switching MIDIbox on again. Informations about this modes can be found at the <a href="old_midibox_intro_de.html">Tutorial Section</a>.
-</p><center>
+</p><div>
    <table align="CENTER" border cellspacing="2" cellpadding="3">
    <tr>
    <th> <p class="INFO">Button</p> </th>
@@ -635,7 +635,7 @@ cascade the box to get 16, 24, 32 or more pots.
    <td> <p class="INFO">Snapper &amp; Direct Mode</p></td>
    </tr>
    </table>
-</center>
+</div>
    </dd>
 </dl>
 
@@ -643,7 +643,7 @@ cascade the box to get 16, 24, 32 or more pots.
    <dt><h2>  Demo-Song </h2></dt>
    <dd>
 <p class="DESC">Demo Songs I made with MIDIbox, AWE64 and SBLive Value can be downloaded at
-<a href="http://www.mp3.de/home/frequencies" target="_blank">http://www.mp3.de/home/frequencies</a>
+<a href="https://www.mp3.de/home/frequencies" target="_blank">https://www.mp3.de/home/frequencies</a>
    </p></dd>
 </dl>
 

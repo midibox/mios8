@@ -1,4 +1,4 @@
-<!-- HEADER 3 MIOS C Example -->
+<!-- HEADER 3 MIOS C Example: Printing special characters on a LCD -->
 
 ### Printing special characters on a LCD
 

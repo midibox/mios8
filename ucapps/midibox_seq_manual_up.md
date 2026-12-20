@@ -26,28 +26,28 @@ The upgrade will cost you ca. US $50..$60 (+ shipping)
 
 <table cellspacing="0" cellpadding="0">
   <tr>
-    <td><img src="midibox_seq/mbseqv3_v4_upgrade1.jpg" width="280" height="166" border="0" alt=""></td>
+    <td><img src="midibox_seq/mbseqv3_v4_upgrade1.jpg" width="280" height="166" border="0" alt="After the MBHP_CORE_STM32F4 module has been built and tested, you can start to disconnect the cables from your old MBHP_CORE..."></td>
     <td class="TABCOLOR2">After the <a href="mbhp_core_stm32f4.html">MBHP_CORE_STM32F4 module</a> has been built and tested, you can start to disconnect the cables from your old MBHP_CORE module and mount the new one into the case. Hopefully there is enough place for the four MIDI sockets and the USB port at the rear side like in this example (upgrade of Marco Kern's MIDIbox).</td>
   </tr>
   <tr>
-    <td><img src="midibox_seq/mbseqv3_v4_upgrade4.jpg" width="280" height="210" border="0" alt=""></td>
+    <td><img src="midibox_seq/mbseqv3_v4_upgrade4.jpg" width="280" height="210" border="0" alt="To give you another example - the slot for USB/MIDI of Francois Buat's MIDIbox SEQ."></td>
     <td class="TABCOLOR2">To give you another example - the slot for USB/MIDI of Francois Buat's MIDIbox SEQ.</td>
   </tr>
   <tr>
-    <td><img src="midibox_seq/mbseqv3_v4_upgrade5.jpg" width="280" height="138" border="0" alt=""></td>
+    <td><img src="midibox_seq/mbseqv3_v4_upgrade5.jpg" width="280" height="138" border="0" alt="Desolder the 16 wire ribbon cables from the two 2x40 LCDs, and create a new one with 1:1 pinning."></td>
     <td class="TABCOLOR2">Desolder the 16 wire ribbon cables from the two 2x40 LCDs, and create a new one with 1:1 pinning.
       <ul class="CL">
         <li><a href="mbhp/mbhp_lcd_pinout_mios32.pdf">J15 pinout of the MBHP_CORE_STM32F4 module</a>
         </li><li><a href="midibox_seq/mbseqv3_v4_upgrade6.jpg">close-up of the wiring</a>
-        </li><li><a href="http://www.google.com" target="_blank">google for the datasheet of your LCD if you are still unsure about the pinout.</a>.
+        </li><li><a href="https://www.google.com" target="_blank">google for the datasheet of your LCD if you are still unsure about the pinout.</a>.
       </li></ul>
   </td></tr>
   <tr>
-    <td><img src="midibox_seq/mbseqv3_v4_upgrade2.jpg" width="280" height="210" border="0" alt=""></td>
+    <td><img src="midibox_seq/mbseqv3_v4_upgrade2.jpg" width="280" height="210" border="0" alt="Create a &quot;splitter&quot; cable for the DIN/DOUT modules by using a 2x10 ribbon cable, one side with a 10 pin female IDC..."></td>
     <td class="TABCOLOR2">Create a "splitter" cable for the DIN/DOUT modules by using a 2x10 ribbon cable, one side with a 10 pin female IDC connector which will be plugged into J8/J9 of the MBHP_CORE_STM32F4 module, the other side splitted for connection to the first DIN and DOUT as shown in <a href="midibox_seq/mbseq_v4_interconnections.pdf">this interconnection diagram</a>.</td>
   </tr>
   <tr>
-    <td><img src="midibox_seq/mbseqv3_v4_upgrade3.jpg" width="280" height="116" border="0" alt=""></td>
+    <td><img src="midibox_seq/mbseqv3_v4_upgrade3.jpg" width="280" height="116" border="0" alt="DIN/DOUT modules and the LCD should be connected to the MBHP_CORE_STM32F4 module now."></td>
     <td class="TABCOLOR2">DIN/DOUT modules and the LCD should be connected to the MBHP_CORE_STM32F4 module now. Power-on the core to check if they are working (download the firmware if this hasn't been done yet!)</td>
   </tr>
 </table>

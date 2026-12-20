@@ -12,7 +12,7 @@ monitor MIDI con funci&oacute;n MIDI Thru para PC, para poder ver las
 se&ntilde;ales MIDI entrantes. La mayor&iacute;a de los monitores MIDI
 dan la posibilidad de redireccionar los datos MIDI hacia otro
 dispositivo MIDI como tu tarjeta de sonido o alg&uacute;n software
-sintetizador. Recomiendo la herramienta <a href="http://www.midiox.com/" target="_blank">MIDI-OX</a> de Jamie O'Connell y Jerry Jorgenrud, que es realmente estupenda!
+sintetizador. Recomiendo la herramienta <a href="https://www.midiox.com/" target="_blank">MIDI-OX</a> de Jamie O'Connell y Jerry Jorgenrud, que es realmente estupenda!
 
 <img src="midibox64e/midibox64e_intro_pic.jpg" alt="MIDIbox64E" height="423" width="720">
 <table class="BOX" align="center" border="1" cellpadding="3" cellspacing="2" width="100%">
@@ -348,7 +348,7 @@ configuraci&oacute;n de Reaktos aqu&iacute; abajo.</p></td>
   </tr>
   <tr>   
      <td><img src="midibox64e_tutor/cs48.gif" alt="EncMode" height="38" width="194"></td>
-     <td><p class="DESC">Se puede manejar a velocidad 00 +/- con los productos <a href="http://www.steinberg.de" target="_blank">Steinberg</a>.</p></td>
+     <td><p class="DESC">Se puede manejar a velocidad 00 +/- con los productos <a href="https://www.steinberg.de" target="_blank">Steinberg</a>.</p></td>
   </tr>
   <tr>   
      <td><img src="midibox64e_tutor/cs49.gif" alt="EncMode" height="38" width="194"></td>
@@ -365,7 +365,7 @@ configuraci&oacute;n de velocidad tambi&eacute;n podr&iacute;a enviar
   </tr>
   <tr>   
      <td><img src="midibox64e_tutor/cs50_1.gif" alt="EncMode" height="38" width="194"></td>
-     <td><p class="DESC">Un modo relativo especial que env&iacute;a eventos de incrementaci&oacute;n/ decrecimiento como se describe en la <a href="http://www.midi.org" target="_blank">especificaci&oacute;n MIDI</a>: Bn 60 xx para incrementar y Bn 61 xx para decrecer (n = n&uacute;mero de canal, xx = n&uacute;mero de par&aacute;metro).</p></td>
+     <td><p class="DESC">Un modo relativo especial que env&iacute;a eventos de incrementaci&oacute;n/ decrecimiento como se describe en la <a href="https://www.midi.org" target="_blank">especificaci&oacute;n MIDI</a>: Bn 60 xx para incrementar y Bn 61 xx para decrecer (n = n&uacute;mero de canal, xx = n&uacute;mero de par&aacute;metro).</p></td>
   </tr>
   </tbody></table>
   </td>
@@ -596,7 +596,7 @@ encoders mientras el bot&oacute;n est&eacute; siendo presionado</li>
 
 ## Configuraci&oacute;n v&iacute;a descarga SysEx
 
-Mira el&nbsp;[SysEx HowTo](howtosysex.html)
+Mira el&nbsp;[SysEx HowTo](howto_tools_mbsyx.html)
 para m&aacute;s informaci&oacute;n. Recuerda que algunas
 caracter&iacute;sticas como los valores Min/Max para los encoders, o
 patrones para los LEDs, ... solo se pueden configurar v&iacute;a SysEx.
@@ -625,6 +625,6 @@ Hay que conectar MIDI In/Out a MIDI Out/In de tu ordenador. Ahora tienes dos pos
 
 ## FAQ, Pistas & Trucos
 
-Puedes encontrar los conocimientos compilados en la [Wiki MIDIbox&nbsp;](http://wiki.midibox.org/) y el&nbsp; <a href="http://forum.midibox.org/" target="_blank">Foro MIDIbox</a><span style="text-decoration: underline;">.</span><a href="http://midibox64.mystifistisk.net/" target="_blank"></a><a href="http://forum.ucapps.de"></a>
+Puedes encontrar los conocimientos compilados en la [Wiki MIDIbox&nbsp;](https://wiki.midibox.org/) y el&nbsp; <a href="https://forum.midibox.org/" target="_blank">Foro MIDIbox</a><span style="text-decoration: underline;">.</span><a href="http://midibox64.mystifistisk.net/" target="_blank"></a><a href="http://forum.ucapps.de"></a>
 
 <!-- FOOTER -->

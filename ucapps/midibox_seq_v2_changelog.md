@@ -1,4 +1,4 @@
-<!-- HEADER 3 ChangeLog of MIDIbox SEQ -->
+<!-- HEADER 3 ChangeLog of MIDIbox SEQ V2 -->
 
 # MIDIbox SEQ Change Log
 

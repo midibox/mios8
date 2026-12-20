@@ -2,7 +2,7 @@
 
 # MIDIbox Hardware Platform, le Module Analog IN
 
-<center><img src="mbhp/mbhp_ainx4.jpg" height="428" width="500"></center>
+<div><img src="mbhp/mbhp_ainx4.jpg" height="428" width="500"></div>
 
 Les
 multiplexeurs 4051 &eacute;quipant le module AIN sont
@@ -21,13 +21,13 @@ pots ou faders n&eacute;cessite deux de ces modules.
                 <table border="0" cellpadding="0" cellspacing="5" width="100%">
                   <tbody>
                     <tr>
-                      <td colspan="4" class="TABCOLOR1"><font size="3">les mod&egrave;les de PCB peuvent &ecirc;tre ouverts, modifi&eacute;s et convertis avec</font><font size="3">&nbsp;<a href="http://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a></font></td>
+                      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">les mod&egrave;les de PCB peuvent &ecirc;tre ouverts, modifi&eacute;s et convertis avec</span><span class="fs-medium">&nbsp;<a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a></span></td>
                     </tr>
                     <tr>
-                      <td class="TABCOLOR1"><font size="2"><strong>Module</strong></font></td>
-                      <td class="TABCOLOR1"><font size="2"><strong>Sch&eacute;ma</strong></font></td>
-                      <td class="TABCOLOR1"><font size="2"><strong>Layout</strong></font></td>
-                      <td class="TABCOLOR1"><font size="2"><strong>Aper&ccedil;u</strong></font></td>
+                      <td class="TABCOLOR1"><span class="fs-small"><strong>Module</strong></span></td>
+                      <td class="TABCOLOR1"><span class="fs-small"><strong>Sch&eacute;ma</strong></span></td>
+                      <td class="TABCOLOR1"><span class="fs-small"><strong>Layout</strong></span></td>
+                      <td class="TABCOLOR1"><span class="fs-small"><strong>Aper&ccedil;u</strong></span></td>
                     </tr>
                     <tr>
                       <td class="TABCOLOR2"><i>MBHP_AINX4_V2</i></td>
@@ -42,17 +42,17 @@ pots ou faders n&eacute;cessite deux de ces modules.
                 <table border="0" cellpadding="0" cellspacing="5" width="100%">
                   <tbody>
                     <tr>
-                      <td colspan="4" class="TABCOLOR1"><font size="3">Additional informations</font></td>
+                      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">Additional informations</span></td>
                     </tr>
                     <tr>
-                      <td class="TABCOLOR1"><font size="2"><strong>Fichier</strong></font></td>
-                      <td class="TABCOLOR1"><font size="2"><strong>Taille</strong></font></td>
-                      <td class="TABCOLOR1" nowrap="nowrap"><font size="2"><strong>Description</strong></font></td>
+                      <td class="TABCOLOR1"><span class="fs-small"><strong>Fichier</strong></span></td>
+                      <td class="TABCOLOR1"><span class="fs-small"><strong>Taille</strong></span></td>
+                      <td class="TABCOLOR1" nowrap="nowrap"><span class="fs-small"><strong>Description</strong></span></td>
                     </tr>
                     <tr>
                       <td class="TABCOLOR2"><a href="mbhp/mbhp_ainx4_orderlist.txt">mbhp_ainx4_orderlist.txt</a></td>
                       <td class="TABCOLOR2">1k</td>
-                      <td class="TABCOLOR2">Liste de commande chez <a href="http://www.reichelt.de/" target="_blank">Reichelt</a>&nbsp;</td>
+                      <td class="TABCOLOR2">Liste de commande chez <a href="https://www.reichelt.de/" target="_blank">Reichelt</a>&nbsp;</td>
                     </tr>
                     <tr>
                       <td class="TABCOLOR2"><a href="mbhp/mbhp_ainx4_64pots.pdf">mbhp_ainx4_64pots.pdf</a></td>
@@ -87,9 +87,9 @@ pots ou faders n&eacute;cessite deux de ces modules.
                 <table class="BOX" border="1" cellpadding="0" cellspacing="5" width="100%">
                   <tbody>
                     <tr>
-                      <td class="TABCOLOR1"><font size="2"><strong>Nom</strong></font></td>
-                      <td class="TABCOLOR1"><font size="2"><strong>Nbre de pins</strong></font></td>
-                      <td class="TABCOLOR1" nowrap="nowrap"><font size="2"><strong>Description</strong></font></td>
+                      <td class="TABCOLOR1"><span class="fs-small"><strong>Nom</strong></span></td>
+                      <td class="TABCOLOR1"><span class="fs-small"><strong>Nbre de pins</strong></span></td>
+                      <td class="TABCOLOR1" nowrap="nowrap"><span class="fs-small"><strong>Description</strong></span></td>
                     </tr>
                     <tr>
                       <td class="TABCOLOR2">J1, J2, J3, J4</td>
@@ -140,7 +140,7 @@ Les deux autres pins du port J6 sur le module CORE (J6:Vd et J6:Vs) ne doivent p
               <dt></dt>
               <h2>  Composants Utilis&eacute;s </h2>
               <dd>
-                <p class="DESC">Voici la liste des composants utilis&eacute;s. Une liste de commande compl&egrave;te chez <a href="http://www.reichelt.de/" target="_blank">Reichelt</a> est disponible <a href="mbhp/mbhp_ainx4_orderlist.txt">ici</a>, pour les U.S.A. une liste de commande chez MOUSER est disponible sur le site de <a href="http://mbhp.coinoptech.com/" target="_blank">SmashTV's</a>, et si vous avez fait une liste pour un fournisseur dans votre pays,
+                <p class="DESC">Voici la liste des composants utilis&eacute;s. Une liste de commande compl&egrave;te chez <a href="https://www.reichelt.de/" target="_blank">Reichelt</a> est disponible <a href="mbhp/mbhp_ainx4_orderlist.txt">ici</a>, pour les U.S.A. une liste de commande chez MOUSER est disponible sur le site de <a href="http://mbhp.coinoptech.com/" target="_blank">SmashTV's</a>, et si vous avez fait une liste pour un fournisseur dans votre pays,
 n'h&eacute;sitez pas &agrave; me la faire parvenir, elle sera
 publi&eacute;e ici.</p>
               </dd>
@@ -148,9 +148,9 @@ publi&eacute;e ici.</p>
                 <table class="BOX" border="1" cellpadding="0" cellspacing="5" width="100%">
                   <tbody>
                     <tr>
-                      <td class="TABCOLOR1"><font size="2"><strong>Nom</strong></font></td>
-                      <td class="TABCOLOR1"><font size="2"><strong>Valeur</strong></font></td>
-                      <td class="TABCOLOR1" nowrap="nowrap"><font size="2"><strong>Description</strong></font></td>
+                      <td class="TABCOLOR1"><span class="fs-small"><strong>Nom</strong></span></td>
+                      <td class="TABCOLOR1"><span class="fs-small"><strong>Valeur</strong></span></td>
+                      <td class="TABCOLOR1" nowrap="nowrap"><span class="fs-small"><strong>Description</strong></span></td>
                     </tr>
                     <tr>
                       <td class="TABCOLOR2">IC1, IC2, IC3, IC4</td>
@@ -197,7 +197,7 @@ pins sont n&eacute;cessaires.</td>
                 <table cellpadding="0" cellspacing="0">
                   <tbody>
                     <tr>
-                      <td><img src="mbhp/mbhp_ain_1.jpg" alt="" border="0" height="123" width="280"></td>
+                      <td><img src="mbhp/mbhp_ain_1.jpg" border="0" height="123" width="280" alt="Commencez par souder les 9 ponts, ces derniers vous &eacute;vitent d'avoir &agrave; r&eacute;aliser un pcb double-face..."></td>
                       <td class="TABCOLOR2">Commencez par souder les 9 ponts, ces derniers
 vous &eacute;vitent d'avoir &agrave; r&eacute;aliser un pcb double-face
 (2-layer). Utilisez pour cela le reste des pattes de vos
@@ -206,7 +206,7 @@ mont&eacute;s, et attendez d'avoir fini tous vos modules avant de les
 jeter! :-)</td>
                     </tr>
                     <tr>
-                      <td><img src="mbhp/mbhp_ain_3.jpg" alt="" border="0" height="123" width="280"></td>
+                      <td><img src="mbhp/mbhp_ain_3.jpg" border="0" height="123" width="280" alt="Montez les supports (sockets) et les connecteurs."></td>
                       <td class="TABCOLOR2">Montez les supports (sockets) et les connecteurs.<br>
                       <b>Note:</b>
 les experts de l'analogique sugg&egrave;re de ne pas utiliser de supports
@@ -215,20 +215,20 @@ d&eacute;butants, je recommande malgr&eacute;s tout d'utiliser des
 supports pour CI! </td>
                     </tr>
                     <tr>
-                      <td><img src="mbhp/mbhp_ain_4.jpg" alt="" border="0" height="118" width="280"></td>
+                      <td><img src="mbhp/mbhp_ain_4.jpg" border="0" height="118" width="280" alt="4 ponts suppl&eacute;mentaires doivent &ecirc;tres r&eacute;alis&eacute;s avec du c&acirc;ble isol&eacute; entre les sorties..."></td>
                       <td class="TABCOLOR2">4 ponts suppl&eacute;mentaires doivent
 &ecirc;tres r&eacute;alis&eacute;s avec du c&acirc;ble isol&eacute;
 entre les sorties analogiques des 4051 et J5 .</td>
                     </tr>
                     <tr>
-                      <td><img src="mbhp/mbhp_ain_5.jpg" alt="" border="0" height="272" width="280"></td>
+                      <td><img src="mbhp/mbhp_ain_5.jpg" border="0" height="272" width="280" alt="Cette image montre comment connecter deux modules AINX4 ensembles. les connecteurs J6&nbsp; (pins d'adressage) doivent..."></td>
                       <td class="TABCOLOR2">Cette image montre comment connecter deux modules
 AINX4 ensembles. les connecteurs J6&nbsp;
 (pins d'adressage) doivent &ecirc;tre soud&eacute;s "droits" (1:1),
 c'est &eacute;galement le cas pour les pins d'alimentation J5 .</td>
                     </tr>
                     <tr>
-                      <td><img src="mbhp/mbhp_ain_10.jpg" alt="" border="0" height="126" width="280"></td>
+                      <td><img src="mbhp/mbhp_ain_10.jpg" border="0" height="126" width="280" alt="Montez&nbsp;&eacute;galement les quatre condensateurs de &quot;bypass&quot; entre Vss et la masse de chaque chip, sur la..."></td>
                       <td class="TABCOLOR2">Montez&nbsp;&eacute;galement les quatre
 condensateurs de "bypass" entre Vss et la masse de chaque chip, sur la
 face inf&eacute;rieure du PCB et aussi pr&egrave;s que possible de
@@ -240,19 +240,19 @@ gaine&nbsp;thermo-r&eacute;tractible (en allemand : Schrumpfschlauch)
 afin d'isoler la pate des condensateur qui va &agrave; la masse.</td>
                     </tr>
                     <tr>
-                      <td><img src="mbhp/mbhp_ain_6.jpg" alt="" border="0" height="305" width="280"></td>
+                      <td><img src="mbhp/mbhp_ain_6.jpg" border="0" height="305" width="280" alt="Ajoutez maintenant le c&acirc;ble pour la connection au module CORE."></td>
                       <td class="TABCOLOR2">Ajoutez maintenant le c&acirc;ble pour la connection au module CORE. R&eacute;f&eacute;rez-vous aussi au <a href="mbhp/mbhp_midibox64.gif">Diagramm</a><a href="mbhp/mbhp_midibox64.gif">e </a><a href="mbhp/mbhp_midibox64.gif">des Modules pour la</a><a href="mbhp/mbhp_midibox64.gif"> MIDIbox64&nbsp;</a> et au fichier <a href="mbhp/mbhp_ainx4_64pots.pdf">mbhp_ainx4_64pots.pdf</a>&nbsp; pour plus de d&eacute;tails</td>
                     </tr>
                     <tr>
-                      <td><img src="mbhp/mbhp_ain_7.jpg" alt="" border="0" height="254" width="280"></td>
+                      <td><img src="mbhp/mbhp_ain_7.jpg" border="0" height="254" width="280" alt="Connection au module CORE."></td>
                       <td class="TABCOLOR2">Connection au module CORE.</td>
                     </tr>
                     <tr>
-                      <td><img src="mbhp/mbhp_ain_8.jpg" alt="" border="0" height="142" width="280"></td>
+                      <td><img src="mbhp/mbhp_ain_8.jpg" border="0" height="142" width="280" alt="Deux modules AINX4 connect&eacute;s &agrave; 64 pots (vue arri&egrave;re)"></td>
                       <td class="TABCOLOR2">Deux modules AINX4 connect&eacute;s &agrave; 64 pots (vue arri&egrave;re)</td>
                     </tr>
                     <tr>
-                      <td><img src="mbhp/mbhp_ain_9.jpg" alt="" border="0" height="142" width="280"></td>
+                      <td><img src="mbhp/mbhp_ain_9.jpg" border="0" height="142" width="280" alt="Deux modules AINX4 connect&eacute;s &agrave;&nbsp; 64 pots (vue de face)."></td>
                       <td class="TABCOLOR2">Deux modules AINX4 connect&eacute;s
 &agrave;&nbsp; 64 pots (vue de face). C'est &agrave; vous de
 d&eacute;finir comment fixer les modules au chassis...</td>

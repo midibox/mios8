@@ -4,7 +4,7 @@
 
 # &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;Manuel Utilisateur
 
-<center><a href="midibox_fm/mbfm_frontpanel.gif"><img src="midibox_fm/mbfm_frontpanel.jpg" height="109" width="575"></a></center>
+<div><a href="midibox_fm/mbfm_frontpanel.gif"><img src="midibox_fm/mbfm_frontpanel.jpg" height="109" width="575"></a></div>
 
 Ce manuel est avant tout destin&eacute; &agrave; ceux qui envisagent d'ajouter une Surface de Contr&ocirc;le &agrave; leur [MIDIbox FM](midibox_fm.html)
 . Les utilisateurs qui ont opt&eacute; pour la solution&nbsp;Low-Cost

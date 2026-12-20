@@ -4,7 +4,7 @@
 
 ### Date de Cr&eacute;ation: 2004/2005
 
-<center><img src="midibox_fm/midibox_fm.jpg" height="105" width="578"></center>
+<div><img src="midibox_fm/midibox_fm.jpg" height="105" width="578"></div>
 
 La MIDIbox FM utilise le chip sonore Yamaha YMF262&nbsp; ([aussi appell&eacute; OPL3](mbhp_opl3.html))
 pour g&eacute;n&eacute;rer les c&eacute;l&egrave;bres
@@ -225,7 +225,7 @@ externe a &eacute;t&eacute; ajout&eacute; pour envelopper un peu tout
   </tr>
   <tr>
     <td> <span class="NORM">**MP3**"http://www.ucapps.de/mp3/midibox_fm/mbfm_demo6.mp3"#dddddd**<br>
-Cette d&eacute;mo concerne l'utilisation du module AOUT (sorties CV) - un filtre analogique type Moog externe (<a href="http://www.euronet.nl/%7Erja/Emusic/Moog/" target="_blank">sch&eacute;ma par Rick Jansen</a>)
+Cette d&eacute;mo concerne l'utilisation du module AOUT (sorties CV) - un filtre analogique type Moog externe (<a href="https://www.euronet.nl/%7Erja/Emusic/Moog/" target="_blank">sch&eacute;ma par Rick Jansen</a>)
 a &eacute;t&eacute; connect&eacute; &agrave; l'une des huit sorties CV.
 Comme que je ne poss&egrave;de qu'un exemplaire de ce filtre, les
 diff&eacute;rents sons ont &eacute;t&eacute; enregistr&eacute;s les uns
@@ -238,7 +238,7 @@ Pouvez-vous sortir des sons pareils avec un synth&eacute; FM classique? ;-)</spa
     <td> <span class="NORM">**MP3**"http://www.ucapps.de/mp3/midibox_fm/PimpMyBehringer.mp3"#dddddd**<br>
 Une d&eacute;mo qui utilise la MIDIbox FM + 4 modules
 MBHP_AOUT_LC&nbsp; + 4 filtres CEM3378&nbsp; - mon setup actuel. Voir
-aussi&nbsp;<a href="http://www.midibox.org/forum/index.php?topic=6542.0" target="_blank">cet article du forum</a>.</span>
+aussi&nbsp;<a href="https://www.midibox.org/forum/index.php?topic=6542.0" target="_blank">cet article du forum</a>.</span>
     </td>
   </tr>
                   </tbody>
@@ -252,17 +252,17 @@ aussi&nbsp;<a href="http://www.midibox.org/forum/index.php?topic=6542.0" target=
    <dd>
                 <p class="INFO">un aper&ccedil;u de l'&eacute;diteur bas&eacute; sur <a href="jsynthlib.html">JSynthLib</a> , les fen&ecirc;tres pour les patches et les percussions:</p>
                 <p class="DESC"></p>
-                <center><a href="midibox_fm/mbfm_patch_panel_pre1.gif"><img src="midibox_fm/mbfm_patch_panel_pre1.jpg" height="334" width="575"></a></center>
+                <div><a href="midibox_fm/mbfm_patch_panel_pre1.gif"><img src="midibox_fm/mbfm_patch_panel_pre1.jpg" height="334" width="575"></a></div>
                 <br>
-                <center><a href="midibox_fm/mbfm_patch_panel_pre1.gif">Cliquez ici pour agrandir</a></center>
+                <div><a href="midibox_fm/mbfm_patch_panel_pre1.gif">Cliquez ici pour agrandir</a></div>
                 <p></p>
                 <p class="DESC"></p>
-                <center><a href="midibox_fm/mbfm_drum_panel_pre1.gif"><img src="midibox_fm/mbfm_drum_panel_pre1.jpg" height="431" width="575"></a></center>
+                <div><a href="midibox_fm/mbfm_drum_panel_pre1.gif"><img src="midibox_fm/mbfm_drum_panel_pre1.jpg" height="431" width="575"></a></div>
                 <br>
-                <center><a href="midibox_fm/mbfm_drum_panel_pre1.gif">Cliquez ici pour agrandir</a></center>
+                <div><a href="midibox_fm/mbfm_drum_panel_pre1.gif">Cliquez ici pour agrandir</a></div>
                 <p></p>
                 <p class="DESC"></p>
-                <center><a href="midibox_fm/mbfm_ens_panel_pre1.gif"><img src="midibox_fm/mbfm_ens_panel_pre1.gif" height="211" width="501"></a></center>
+                <div><a href="midibox_fm/mbfm_ens_panel_pre1.gif"><img src="midibox_fm/mbfm_ens_panel_pre1.gif" height="211" width="501"></a></div>
    </dd>
             </dl>
 
@@ -305,22 +305,22 @@ LEDs. Aucun module DINX4 ou DOUTX4 n'est requis pour cette extension.</p>
 trouverez ci-dessous une liste des co&ucirc;ts de la "MIDIbox FM" -
 vous pouvez aussi tenter d'&eacute;conomiser un peu en choisisant des
 boutons moins chers, en r&eacute;alisant vous m&ecirc;me le boitier ou
-la fa&ccedil;ade ou en organisant des achats group&eacute;s sur le&nbsp;<a href="http://forum.midibox.org/" target="_blank">Forum</a><a href="http://forum.midibox.org" target="_blank"> MIDIbox</a>!</p>
-                <p class="INFO">Vous pouvez commander des PCBs pr&ecirc;t &agrave; l'emploi sur les sites <a href="http://www.mikes-elektronikseite.de/midiseite.htm" target="_blank">www.mikes-elektronikseite.de</a> ou <a href="http://mbhp.coinoptech.com/" target="_blank">http://mbhp.coinoptech.com</a>. SmashTV propose &eacute;galement des kits complets pour les modules CORE, DINX4 et DOUTX4 !!!</p>
-                <p class="INFO">Les prix et les num&eacute;ros de commandes sont pour <a href="http://www.reichelt.de" target="_blank">Reichelt</a>
+la fa&ccedil;ade ou en organisant des achats group&eacute;s sur le&nbsp;<a href="https://forum.midibox.org/" target="_blank">Forum</a><a href="https://forum.midibox.org" target="_blank"> MIDIbox</a>!</p>
+                <p class="INFO">Vous pouvez commander des PCBs pr&ecirc;t &agrave; l'emploi sur les sites <a href="https://www.mikes-elektronikseite.de/midiseite.htm" target="_blank">www.mikes-elektronikseite.de</a> ou <a href="http://mbhp.coinoptech.com/" target="_blank">http://mbhp.coinoptech.com</a>. SmashTV propose &eacute;galement des kits complets pour les modules CORE, DINX4 et DOUTX4 !!!</p>
+                <p class="INFO">Les prix et les num&eacute;ros de commandes sont pour <a href="https://www.reichelt.de" target="_blank">Reichelt</a>
 sauf sp&eacute;cification contraire. Vous trouverez une liste de sites
-de ventes de composants en dehors de l'allemagne sur la page <a href="http://www.midibox.org/dokuwiki/where_to_order_components">WhereToOrder</a>.</p>
+de ventes de composants en dehors de l'allemagne sur la page <a href="https://www.midibox.org/dokuwiki/where_to_order_components">WhereToOrder</a>.</p>
    </dd>
               <dd>
                 <table border="0" cellpadding="0" cellspacing="5" width="100%">
     <tbody>
                     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Configuration Minimale</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Configuration Minimale</strong></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Composants</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Prix</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Composants</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Prix</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mbhp_core.html">1 module&nbsp; MBHP_CORE</a><br>
@@ -358,14 +358,14 @@ meilleure alternative (et pas cher), qu'il me le dise!</td>
     </tr>
     <tr>
       <td class="TABCOLOR2">BankStick</td>
-      <td class="TABCOLOR2">1 x 24C256, Composant #ST 24C256 BN6 chez <a href="http://www.reichelt.de" target="_blank">Reichelt</a>. Note: les EEPROM Atmel
+      <td class="TABCOLOR2">1 x 24C256, Composant #ST 24C256 BN6 chez <a href="https://www.reichelt.de" target="_blank">Reichelt</a>. Note: les EEPROM Atmel
 ne dispose que de deux lignes "chip select", ce qui signifie qu'avec
 celle-ci, vous ne pourrez connecter que 4 BankSticks en
 parall&egrave;le (voir aussi la page <a href="mbhp_bankstick.html">BankStick</a></td>
       <td class="TABCOLOR2">ca. 2 EUR</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Boitier + Surface de Contr&ocirc;le optionnelle</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Boitier + Surface de Contr&ocirc;le optionnelle</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mbhp_din.html">1 module DINX4</a><br>
@@ -403,12 +403,12 @@ parall&egrave;le (voir aussi la page <a href="mbhp_bankstick.html">BankStick</a>
     </tr>
     <tr>
       <td class="TABCOLOR2">5 encodeurs</td>
-      <td class="TABCOLOR2">ex. :  M-SW-ROT de <a href="http://www.voti.nl/winkel/producten.html#M-SW-ROT" target="_blank">Voti</a> ou les encodeurs Bourns de <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV's Shop</a> </td>
+      <td class="TABCOLOR2">ex. :  M-SW-ROT de <a href="https://www.voti.nl/winkel/producten.html#M-SW-ROT" target="_blank">Voti</a> ou les encodeurs Bourns de <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV's Shop</a> </td>
       <td class="TABCOLOR2">env.&nbsp;6 EUR</td>
     </tr>
     <tr>
       <td class="TABCOLOR2">5 Knobs</td>
-      <td class="TABCOLOR2">5 x "DK13-164 black-soft" chez <a href="http://www.albs.de" target="_blank">Albs</a></td>
+      <td class="TABCOLOR2">5 x "DK13-164 black-soft" chez <a href="https://www.albs.de" target="_blank">Albs</a></td>
       <td class="TABCOLOR2">env.&nbsp;5 EUR</td>
     </tr>
     <tr>
@@ -418,7 +418,7 @@ parall&egrave;le (voir aussi la page <a href="mbhp_bankstick.html">BankStick</a>
     </tr>
     <tr>
       <td class="TABCOLOR2">Boitier</td>
-      <td class="TABCOLOR2">19" 2U rack #460 018 from <a href="http://www.pollin.de" target="_blank">Pollin</a></td>
+      <td class="TABCOLOR2">19" 2U rack #460 018 from <a href="https://www.pollin.de" target="_blank">Pollin</a></td>
       <td class="TABCOLOR2">env.&nbsp;30 EUR</td>
     </tr>
     <tr>
@@ -438,12 +438,12 @@ parall&egrave;le (voir aussi la page <a href="mbhp_bankstick.html">BankStick</a>
                 <table border="0" cellpadding="0" cellspacing="5" width="100%">
     <tbody>
                     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Sch&eacute;mas &amp; PCBs</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Sch&eacute;mas &amp; PCBs</strong></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Fichier</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Taille</strong></font></td>
-      <td class="TABCOLOR1" nowrap="nowrap"><font size="2"><strong>Description</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Fichier</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Taille</strong></span></td>
+      <td class="TABCOLOR1" nowrap="nowrap"><span class="fs-small"><strong>Description</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mbhp.html">MBHP</a></td>
@@ -464,7 +464,7 @@ sont requis.Pour la Surface de Contr&ocirc;le (optionnelle), ajoutez un
       <td class="TABCOLOR2">Connections des LED</td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://www.midibox.org/midibox_fm_photos/">Pictures</a></td>
+      <td class="TABCOLOR2"><a href="https://www.midibox.org/midibox_fm_photos/">Pictures</a></td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">Quelques photos des entrailles de la MIDIbox FM</td>
     </tr>
@@ -479,7 +479,7 @@ sont requis.Pour la Surface de Contr&ocirc;le (optionnelle), ajoutez un
       <td class="TABCOLOR2">La face arri&egrave;re</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Firmware</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Firmware</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mios_download.html">MIOS Download</a></td>
@@ -492,7 +492,7 @@ sont requis.Pour la Surface de Contr&ocirc;le (optionnelle), ajoutez un
       <td class="TABCOLOR2">ChangeLog de la MIDIbox FM&nbsp;</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Documentation</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Documentation</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="midibox_fm_manual.html">Manual</a></td>
@@ -500,7 +500,7 @@ sont requis.Pour la Surface de Contr&ocirc;le (optionnelle), ajoutez un
       <td class="TABCOLOR2">Manuel Utilisateur</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>CC/SysEx</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>CC/SysEx</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="midibox_fm/midibox_fm_cc_voice.txt">midibox_fm_cc_voice.txt</a></td>
@@ -523,7 +523,7 @@ sont requis.Pour la Surface de Contr&ocirc;le (optionnelle), ajoutez un
       <td class="TABCOLOR2">L'impl&eacute;mention SysEx&nbsp;</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Preset Patches</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Preset Patches</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="http://www.ucapps.de/midibox_fm/preset_patches_20050212.zip">preset_patches_20050212.zip</a></td>
@@ -538,20 +538,20 @@ Generator. Consultez le fichier README.txt pour plus d'informations</td>
       <td class="TABCOLOR2">Editeur pour la MIDIbox FM, bas&eacute; sur JSynthLib </td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://www.automatic-brain.de/midibox/" target="_blank">www.automatic-brain.de/midibox</a></td>
+      <td class="TABCOLOR2"><a href="https://www.automatic-brain.de/midibox/" target="_blank">www.automatic-brain.de/midibox</a></td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">Patch Manager par TL pour la MIDIbox FM, pour Windows</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Misc.</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Misc.</strong></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://wiki.midibox.org" target="_blank">MIDIbox Wiki</a></td>
+      <td class="TABCOLOR2"><a href="https://wiki.midibox.org" target="_blank">MIDIbox Wiki</a></td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">Des informations suppl&eacute;mentaires sur les MIDIbox, le MIOS et la MIDIbox FM</td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://forum.midibox.org">MIDIbox Forum</a></td>
+      <td class="TABCOLOR2"><a href="https://forum.midibox.org">MIDIbox Forum</a></td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">Le support du Forum MIDIbox</td>
     </tr>
@@ -564,8 +564,8 @@ Generator. Consultez le fichier README.txt pour plus d'informations</td>
   <dt></dt>
               <h2>  &nbsp;Exemples de Constructions </h2>
   <dd>
-                <p class="INFO"><img src="13.jpg" height="433" width="575"><br>
-L'int&eacute;rieur de la MIDIbox FM - <a href="http://www.midibox.org/midibox_fm_photos/">d'autres photos ici</a>.</p>
+                <p class="INFO"><img src="https://www.midibox.org/midibox_gallery/13.jpg" height="433" width="575"><br>
+L'int&eacute;rieur de la MIDIbox FM - <a href="https://www.midibox.org/midibox_fm_photos/">d'autres photos ici</a>.</p>
               </dd>
             </dl>
 

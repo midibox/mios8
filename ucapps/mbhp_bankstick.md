@@ -2,12 +2,12 @@
 
 # MIDIbox Hardware Platform, BankStick
 
-<center><img src="mbhp/mbhp_bankstick.jpg" width="442" height="188"></center>
+<div><img src="mbhp/mbhp_bankstick.jpg" width="442" height="188"></div>
 
 The BankStick is supported by many MIDIbox projects as exchangeable, hot plug&playable storage device. It consists of a 32k or 64k I2C EEPROM (24LC256, resp. 24LC512).
 
 These EEPROMs allow to configure an address at the three chip select pins #1, #2 and #3, so that up to 8 EEPROMs can be connected together, and accessed individually by the [MBHP_CORE](mbhp_core.html) module:
-<center><img src="mbhp/mbhp_multi_bankstick.gif" width="550" height="257"></center>
+<div><img src="mbhp/mbhp_multi_bankstick.gif" width="550" height="257"></div>
 
 ([link to .pdf](mbhp/mbhp_multi_bankstick.pdf)).\
 When multiple EEPROMs are put on the same "chain", pins 4-8 will be connected together (like you have in this picture)... but E0/E1/E2 must be different, they give that IC it's "ID". It's simplified a bit... you would connect up the 5V and ground pins also... this means you can join many pins of one IC together and then just connect each IC to a common wire.\
@@ -15,7 +15,7 @@ You can remove any of the ICs in this schematic.... ie. you can have just two, o
 
 MIOS applications allow to swap a BankStick during runtime on a similar way like known from USB memory sticks. For my own MIDIboxes I'm mostly using a Sub-D socket, since the EEPROM fits nice into the case. But you are free to use a different plug type and/or case for the EEPROM if you like.\
 Circuit:
-<center><img src="mbhp/mbhp_bankstick.gif" width="554" height="233"></center>
+<div><img src="mbhp/mbhp_bankstick.gif" width="554" height="233"></div>
 
 ## Manufactures
 
@@ -26,10 +26,10 @@ IIC EEPROMs are mainly manufactured by Microchip, Atmel and ST. They are compati
 
 ## Availability
 
-- *24C256*, Part #ST 24C256 BN6 at <a href="http://www.reichelt.de" target="_blank">Reichelt</a> for EUR 1.20 (the part number implies that this is an EEPROM from ST, but since 2004 they deliver an Atmel device with CS (chip select) inputs
-- *24LC256-I/P*, Part #150234-14 at <a href="http://www.conrad.com" target="_blank">Conrad</a> for around EUR 2.80
-- *24LC256-E/P-ND* at <a href="http://www.digikey.com" target="_blank">Digikey</a> for around US $2.40
-- *579-24LC256-I/P* at <a href="http://www.mouser.com" target="_blank">Mouser</a> for around US $1.70
+- *24C256*, Part #ST 24C256 BN6 at <a href="https://www.reichelt.de" target="_blank">Reichelt</a> for EUR 1.20 (the part number implies that this is an EEPROM from ST, but since 2004 they deliver an Atmel device with CS (chip select) inputs
+- *24LC256-I/P*, Part #150234-14 at <a href="https://www.conrad.com" target="_blank">Conrad</a> for around EUR 2.80
+- *24LC256-E/P-ND* at <a href="https://www.digikey.com" target="_blank">Digikey</a> for around US $2.40
+- *579-24LC256-I/P* at <a href="https://www.mouser.com" target="_blank">Mouser</a> for around US $1.70
 
 ## MIOS Support
 

@@ -9,7 +9,7 @@
 ## Initial Installation of the Master Core
 
 - **1)** Chargez le [bootloader MIOS](mios_bootstrap.html) dans le microcontr&ocirc;leur avec votre programmateur de PIC (par exemple le [MBHP_BURNER](mbhp_burner.html)). Le fichier .hex est disponible dans le r&eacute;pertoire pic18f4685/burner de [l'archive MIOS update](mios_download.html).\
-  Si vous avez achet&eacute; votre PIC chez <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV</a> ou chez <a href="http://forum.midibox.org" target="_blank">Doc</a>,
+  Si vous avez achet&eacute; votre PIC chez <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV</a> ou chez <a href="https://forum.midibox.org" target="_blank">Doc</a>,
   le PIC est d&eacute;j&agrave; "pr&eacute;-programm&eacute;", dans ce
   cas, vous n'avez plus qu'&agrave; uploader le code restant via MIDI
   (pas de programmateur de PIC requis)
@@ -59,7 +59,7 @@ relier vos modules Slaves &agrave; votre interface MIDI :
   uploader avec succ&eacute;s le code pour le PIC Master).
 - **b)** modifiez le c&acirc;blage MIDI &agrave;
   l'interieur de votre MIDIbox. Tout d&eacute;pend de votre
-  impl&eacute;mentation mat&eacute;rielle. Par exemple, sur le <a href="http://www.midibox.org/dokuwiki/wilba_mb_6582" target="_blank">circuit MB-6582</a> vous disposez de jumper vous permettant de modifier le routing des ports MIDI Out.
+  impl&eacute;mentation mat&eacute;rielle. Par exemple, sur le <a href="https://www.midibox.org/dokuwiki/wilba_mb_6582" target="_blank">circuit MB-6582</a> vous disposez de jumper vous permettant de modifier le routing des ports MIDI Out.
 
 ## Mettre le Firmware &agrave; Jour avec une Nouvelle Version
 

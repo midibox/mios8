@@ -2,7 +2,7 @@
 
 # MIDIbox Hardware Platform, Digital OUT Module
 
-<center><img src="mbhp/mbhp_dout_r5.jpg" width="500" height="228"></center>
+<div><img src="mbhp/mbhp_dout_r5.jpg" width="500" height="228"></div>
 
 The DOUT module comes with multiple serial registers 74HC595; every register provides 8 digital outputs, which are updated with the latch enable signal RCLK and shifted out with the clock signal SCLK. The advantage of using such shift registers is, that they can be cascaded to a long chain without the need of more than 5 cables to the core module. The DOUT board has been designed on a way which allows to cascade not only the ICs on the board, but also several DOUT modules. But note that it depends on the firmware how much outputs are processed by the core module:
 - MIOS8 based applications typically allow to cascade up to 4 modules (=16 DOUT SRs), makes up to 128 digital outputs
@@ -10,20 +10,20 @@ The DOUT module comes with multiple serial registers 74HC595; every register pro
 
 Some applications also allow to scan the shift registers in a so called "matrix" configuration. E.g. a 8x8 matrix (which is driven by a two DOUT SRs) can drive up to 64 LEDs, a 16x16 matrix could drive up to 256 LEDs. But normally 8x8 matrices are perferred due to higher duty cycle: 8x8 matrices make LED visible at 12.5% of the time which is normally bright enough, 16x16 matrices make LED visible at only 6.2% of the time which is mostly too dark!.
 
-**Please note:** due to historical reasons, the "first LED" is usually located at D7 of an output connector, while on a [MBHP_DIN](mbhp_din.html) module the "first button" is located at D0 of an output connector. See also <a href="http://www.midibox.org/dokuwiki/doku.php?id=din_dout_pintable" target="_blank">this Wiki page</a>. This might be confusing, on the other hand changing these assignments for newer MIDIbox projects might confuse users even more! Therefore please bear with me that this assignment won't be changed anymore (it also has layout advantages)!
+**Please note:** due to historical reasons, the "first LED" is usually located at D7 of an output connector, while on a [MBHP_DIN](mbhp_din.html) module the "first button" is located at D0 of an output connector. See also <a href="https://www.midibox.org/dokuwiki/doku.php?id=din_dout_pintable" target="_blank">this Wiki page</a>. This might be confusing, on the other hand changing these assignments for newer MIDIbox projects might confuse users even more! Therefore please bear with me that this assignment won't be changed anymore (it also has layout advantages)!
 <dl>
   <dt><h2>  Download </h2></dt>
   <dd>
-  <p class="DESC"><b>Note:</b> To reduce effort only the DOUTX4 variant is available at <a href="http://www.mikes-elektronikseite.de" target="_blank">Mikes PCB shop</a> and <a href="https://modularaddict.com/manufacturer/midibox" target="_blank">Modular Addict's MIDIbox Shop</a>. If you don't want to etch the modules by yourself, just use the DOUTX4 and stuff just only the ICs which are really required.</p>
+  <p class="DESC"><b>Note:</b> To reduce effort only the DOUTX4 variant is available at <a href="https://www.mikes-elektronikseite.de" target="_blank">Mikes PCB shop</a> and <a href="https://modularaddict.com/manufacturer/midibox" target="_blank">Modular Addict's MIDIbox Shop</a>. If you don't want to etch the modules by yourself, just use the DOUTX4 and stuff just only the ICs which are really required.</p>
   <dd><table border="0" cellspacing="5" cellpadding="0">
     <tr>
-      <td colspan="4" class="TABCOLOR1">PCB data, can be viewed, modified and converted with <a href="http://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a>. The .pdf based schematic has been created with <a href="http://opencircuitdesign.com/xcircuit" target="_blank">xcircuit</a>. There are no special eagle schematics available, since components have been netlisted in the .brd file directly!</td>
+      <td colspan="4" class="TABCOLOR1">PCB data, can be viewed, modified and converted with <a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a>. The .pdf based schematic has been created with <a href="https://opencircuitdesign.com/xcircuit" target="_blank">xcircuit</a>. There are no special eagle schematics available, since components have been netlisted in the .brd file directly!</td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Module</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Schematic</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Layout Data (old PCB)</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Quick-view (old PCB)</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Module</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Schematic</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Layout Data (old PCB)</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Quick-view (old PCB)</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><i>MBHP_DOUTX4_V1</i></td>
@@ -56,10 +56,10 @@ Some applications also allow to scan the shift registers in a so called "matrix"
       <td class="TABCOLOR2"><a href="mbhp/mbhp_dout_mtc_v1.gif">mbhp_dout_mtc.gif</a></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Module</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Schematic</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Layout Data (revised PCB)</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Quick-view (revised PCB)</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Module</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Schematic</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Layout Data (revised PCB)</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Quick-view (revised PCB)</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><i>MBHP_DOUTX4_R5</i></td>
@@ -70,22 +70,22 @@ Some applications also allow to scan the shift registers in a so called "matrix"
   </table></dd>
   <dd><table border="0" cellspacing="5" cellpadding="0">
     <tr>
-      <td colspan="4" class="TABCOLOR1"><font size="3">Additional informations</font></td>
+      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">Additional informations</span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>File</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Size</strong></font></td>
-      <td nowrap class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>File</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Size</strong></span></td>
+      <td nowrap class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mbhp/mbhp_doutx4_orderlist.txt">mbhp_doutx4_orderlist.txt</a></td>
       <td class="TABCOLOR2">1k</td>
-      <td class="TABCOLOR2"><a href="http://www.reichelt.de/" target="_blank">Reichelt</a> orderlist for old layout</td>
+      <td class="TABCOLOR2"><a href="https://www.reichelt.de/" target="_blank">Reichelt</a> orderlist for old layout</td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mbhp/mbhp_doutx4_r5_orderlist.txt">mbhp_doutx4_r5_orderlist.txt</a></td>
       <td class="TABCOLOR2">1k</td>
-      <td class="TABCOLOR2"><a href="http://www.reichelt.de/" target="_blank">Reichelt</a> orderlist for SmashTV layout</td>
+      <td class="TABCOLOR2"><a href="https://www.reichelt.de/" target="_blank">Reichelt</a> orderlist for SmashTV layout</td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mbhp/mbhp_doutx4_32leds.pdf">mbhp_doutx4_32leds.pdf</a></td>
@@ -127,9 +127,9 @@ Some applications also allow to scan the shift registers in a so called "matrix"
 <p class="DESC">Following interfaces are provided by the DOUTX4 module:</p>
   <dd><table class="BOX" width="100%" border="1" cellspacing="5" cellpadding="0">
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Name</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>No. of pins</strong></font></td>
-      <td nowrap class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Name</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>No. of pins</strong></span></td>
+      <td nowrap class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2">J1</td>
@@ -158,9 +158,9 @@ Some applications also allow to scan the shift registers in a so called "matrix"
    <dd>
    <dd><table class="BOX" width="100%" border="1" cellspacing="5" cellpadding="0">
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Part Name</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Value</strong></font></td>
-      <td nowrap class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Part Name</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Value</strong></span></td>
+      <td nowrap class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2">IC1, IC2, IC3, IC4</td>
@@ -194,10 +194,10 @@ Some applications also allow to scan the shift registers in a so called "matrix"
 <dl>
   <dt><h2>  Soldering Guide </h2></dt>
   <dd>
-  <p class="DESC">This soldering guide explains how to build a DOUT module based on the revised layout from <a href="https://modularaddict.com/manufacturer/midibox" target="_blank">SmashTV</a>. If you want to build a DOUT module based on the old layout (e.g. from <a href="http://www.mikes-elektronikseite.de" target="_blank">Mike</a>) please continue at <a href="mbhp_dout_oldpcb.html">this page</a>.</p>
+  <p class="DESC">This soldering guide explains how to build a DOUT module based on the revised layout from <a href="https://modularaddict.com/manufacturer/midibox" target="_blank">SmashTV</a>. If you want to build a DOUT module based on the old layout (e.g. from <a href="https://www.mikes-elektronikseite.de" target="_blank">Mike</a>) please continue at <a href="mbhp_dout_oldpcb.html">this page</a>.</p>
   <dd><table cellspacing="0" cellpadding="0">
     <tr>
-      <td><img src="mbhp/mbhp_dout_r5_2.jpg" width="280" height="139" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_dout_r5_2.jpg" width="280" height="139" border="0" alt="It's always a good idea to start with the smallest components to simplify mounting."></td>
       <td class="TABCOLOR2">It's always a good idea to start with the smallest components to simplify mounting.<br>
 So, start with the caps:
 <ul>
@@ -205,19 +205,19 @@ So, start with the caps:
 </li></ul>
     </td></tr>
     <tr>
-      <td><img src="mbhp/mbhp_dout_r5_3.jpg" width="280" height="143" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_dout_r5_3.jpg" width="280" height="143" border="0" alt="Continue with the 4 IC sockets."></td>
       <td class="TABCOLOR2">Continue with the 4 IC sockets.</td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_dout_r5_4.jpg" width="280" height="142" border="0" alt=""></td>
-      <td class="TABCOLOR2">And then solder the resistors - here I'm using the nice 8x220 Ohm arrays (which look like ICs). Unfortunately they are only available at <a href="http://www.mouser.com" target="_blank">Mouser</a> (652-4116R-1LF-220). Alternatively mount 32 discrete 220 Ohm resistors (not shown here).</td>
+      <td><img src="mbhp/mbhp_dout_r5_4.jpg" width="280" height="142" border="0" alt="And then solder the resistors - here I'm using the nice 8x220 Ohm arrays (which look like ICs)."></td>
+      <td class="TABCOLOR2">And then solder the resistors - here I'm using the nice 8x220 Ohm arrays (which look like ICs). Unfortunately they are only available at <a href="https://www.mouser.com" target="_blank">Mouser</a> (652-4116R-1LF-220). Alternatively mount 32 discrete 220 Ohm resistors (not shown here).</td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_dout_r5_5.jpg" width="280" height="132" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_dout_r5_5.jpg" width="280" height="132" border="0" alt="Thereafter mount the 2x5 SIL headers."></td>
       <td class="TABCOLOR2">Thereafter mount the 2x5 SIL headers. As you can see, we are using "polarized" headers for J1 and J2, and DIL headers for J3-J6, so that the silkscreen (which shows the pin names) won't be hidden. It's your personal choice to use "polarized" headers for these connections as well.</td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_dout_r5_6.jpg" width="280" height="129" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_dout_r5_6.jpg" width="280" height="129" border="0" alt="Finally put the 74HC595 ICs into the sockets."></td>
       <td class="TABCOLOR2">Finally put the 74HC595 ICs into the sockets. Your module is now ready for use!</td>
     </tr>
     <tr>

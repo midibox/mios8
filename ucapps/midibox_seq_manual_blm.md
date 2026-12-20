@@ -6,15 +6,15 @@
 
 # User Manual --- 16x16+X Button/LED Matrix
 
-<center><iframe width="560" height="315" src="https://www.youtube.com/embed/tSkaGWImzII" frameborder="0" allowfullscreen></iframe></center>
+<div><iframe width="560" height="315" src="https://www.youtube.com/embed/tSkaGWImzII" frameborder="0" allowfullscreen></iframe></div>
 
-<center><iframe width="560" height="315" src="https://www.youtube.com/embed/i-ClNqM_2eE" frameborder="0" allowfullscreen></iframe></center>
+<div><iframe width="560" height="315" src="https://www.youtube.com/embed/i-ClNqM_2eE" frameborder="0" allowfullscreen></iframe></div>
 
 ## General informations and discussions about this project
 
-<a href="http://midibox.org/forums/index.php?/forum/43-midibox-blm/" target="_blank">Link to special "MIDIbox BLM" forum section</a>
+<a href="https://forum.midibox.org/c/midibox-blm/42" target="_blank">Link to special "MIDIbox BLM" forum section</a>
 
-<a href="http://wiki.midibox.org/doku.php?id=mididocs:seq:blm16x16_x" target="_blank">Link to special Wiki Page, maintained by the user community</a>
+<a href="https://wiki.midibox.org/doku.php?id=mididocs:seq:blm16x16_x" target="_blank">Link to special Wiki Page, maintained by the user community</a>
 
 ## Supported features by MIDIbox SEQ V4
 
@@ -76,12 +76,12 @@ Here a <a href="mbhp/mbhp_core_stm32_midi3_extension.pdf" target="_blank">schema
 - <a href="midibox_blm/blm_connector_mbseq.pdf" target="_blank">schematic for BLM connector (MBSEQ Side)</a>
 - <a href="midibox_blm/blm_connector_core.pdf" target="_blank">schematic for BLM connector (MBHP_CORE Side)</a>
 - <a href="midibox_blm/blm_connector_minicore.pdf" target="_blank">schematic for BLM connector (Latigid On's MINICORE Side)</a>
-- <a href="http://midibox.org/forums/gallery/album/51-tk-blm16x16-x/" target="_blank">Pictures of the prototype</a>
+- <a href="https://midibox.org/forums/gallery/album/51-tk-blm16x16-x/" target="_blank">Pictures of the prototype</a>
 
 No special configuration has to be done in the MBSEQ_HW.V4 file. Please don't be confused about BLM\_\* and BLM8x8\_\* parameters. BLM\_\* parameters configure the (expired) 4x16 BLM which was provided by MBSEQ V3 but isn't so powerful as BLM16x16+X. BLM8x8\_\* parameters configure a special matrix for Wilba's Frontpanel to save some shift registers.
 
 The only configuration which is required has to be done in the MIDI-&gt;Misc menu as shown in this picture:
-<center><img class="lcd" src="midibox_seq/cs4/midi4.gif" width="962" height="38" alt="MIDI Cfg"></center>
+<div><img class="lcd" src="midibox_seq/cs4/midi4.gif" width="962" height="38" alt="MIDI Cfg"></div>
 
 Once selected, MIDIbox SEQ V4 will start an auto-detection at this MIDI port and configure the BLM16x16+X firmware remotely.
 
@@ -90,10 +90,10 @@ Once selected, MIDIbox SEQ V4 will start an auto-detection at this MIDI port and
 ## Virtual BLM16x16+X
 
 The virtual MIDIbox BLM16x16+X runs on a Windows PC or Mac and allows you to evaluate the new possibilities before building the hardware:
-<center><img src="midibox_blm/midibox_blm16x16_virtual.png" width="853" height="830"></center>
+<div><img src="midibox_blm/midibox_blm16x16_virtual.png" width="853" height="830" alt="The virtual MIDIbox BLM16x16+X runs on a Windows PC or Mac and allows you to evaluate the new possibilities before building..."></div>
 
 To establish the communication between MIDIbox SEQ and the BLM emulation, select an unused USB MIDI port (e.g. USB4) in the BLM application and in the MENU+MIDI menu of your MIDIbox SEQ V4:
-<center><img class="lcd" src="midibox_seq/cs4/midi4_usb4.gif" width="962" height="38" alt="MIDI Cfg"></center>
+<div><img class="lcd" src="midibox_seq/cs4/midi4_usb4.gif" width="962" height="38" alt="MIDI Cfg"></div>
 
 **Important:** the BLM modes are normaly selected with the SHIFT button. Since it isn't possible to select two button functions with a mouse (if you don't own a touchscreen...), the SHIFT function can alternatively be activated with the space key of your computer keyboard.\
 **/Update:** since v1.1 the shift button functions are selectable (and displayed) with a second extra column at the left side of the BLM.
@@ -107,14 +107,14 @@ Note: meanwhile the code base has been updated to 64bit systems --- if you notic
 
 ## Lemur based BLM16x16+X for iPad
 
-After I got my first experiences with <a href="http://itunes.apple.com/de/app/lemur/id481290621?mt=8" target="_blank">Lemur for iPad</a> I must say that this software is really a master piece!
+After I got my first experiences with <a href="https://apps.apple.com/de/app/lemur/id6739544164" target="_blank">Lemur for iPad</a> I must say that this software is really a master piece!
 
-In distance to <a href="http://itunes.apple.com/de/app/touchosc/id288120394?mt=8" target="_blank">TouchOSC</a> the controllers are fully programmable with an easy to learn script language.
+In distance to <a href="https://itunes.apple.com/de/app/touchosc/id288120394?mt=8" target="_blank">TouchOSC</a> the controllers are fully programmable with an easy to learn script language.
 
 And in distance to OSC it's also possible to work with MIDI at low-level -&gt; means: at bit basis (e.g. a MBSID Editor is feasible)!
 
 Within a couple of hours I was able to implement a complete BLM16x16+X emulation:
-<center><img src="midibox_blm/blm16x16+x_lemur3.png" width="800" alt="Lemur"></center>
+<div><img src="midibox_blm/blm16x16+x_lemur3.png" width="800" alt="Lemur"></div>
 
 The user interface feels much better than the Juce implementation, and due to the easy to use Lemur Editor it's possible for everybody to customize the user interface!
 
@@ -125,10 +125,10 @@ Thereafter start the Lemur Daemon for a MIDI;lt&-;gt&OSC connection, and on MBSE
 E.g. to USB3 like I did...
 
 This MIDI port can be select in Lemur as well:
-<center><img src="midibox_blm/blm16x16+x_lemur2.jpg" width="800" alt="Lemur"></center>
+<div><img src="midibox_blm/blm16x16+x_lemur2.jpg" width="800" alt="Lemur"></div>
 
 Now you are ready for having some Multitouch BLM fun!
-<center><img src="midibox_blm/blm16x16+x_lemur1.jpg" width="800" alt="Lemur"></center>
+<div><img src="midibox_blm/blm16x16+x_lemur1.jpg" width="800" alt="Lemur"></div>
 
 **Update:** with MBSEQV4L V4.055 the BLM is also supported by [MIDIbox SEQ Lite](midibox_seq_lite.html)!
 
@@ -146,6 +146,6 @@ Setup procedure (commands can be entered in MIOS Terminal):\
 - store
 
 In Lemur, set the IP address of your MIDIbox with port 8000
-<center><img src="midibox_blm/blm16x16+x_lemur4.jpg" width="800" alt="Lemur"></center>
+<div><img src="midibox_blm/blm16x16+x_lemur4.jpg" width="800" alt="Lemur"></div>
 
 <!-- FOOTER -->

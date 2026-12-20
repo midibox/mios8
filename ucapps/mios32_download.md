@@ -6,11 +6,11 @@
 
 <table width="800" border="0" cellspacing="5" cellpadding="0">
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Bootloader for STM32F10x, STM32F4xx and LPC17xx derivatives</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Bootloader for STM32F10x, STM32F4xx and LPC17xx derivatives</strong></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>File</strong></font></td>
-      <td colspan="2" nowrap class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>File</strong></span></td>
+      <td colspan="2" nowrap class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mios32/mios32_bootloader_v1_019.zip">mios32_bootloader_v1_019.zip</a></td>
@@ -19,22 +19,22 @@ In distance to MIOS8, MIOS32 doesn't require a separate installation since it is
 Please note that commercial use is not allowed without my permission!</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Documentation</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Documentation</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mios32_c.html">LINK</a></td>
       <td colspan="2" class="TABCOLOR2">Programming Tutorial</td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://www.midibox.org/mios32/manual">LINK</a></td>
+      <td class="TABCOLOR2"><a href="https://www.midibox.org/mios32/manual">LINK</a></td>
       <td colspan="2" class="TABCOLOR2">Functions overview for MIOS32</td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://wiki.midibox.org">MIDIbox Wiki</a></td>
+      <td class="TABCOLOR2"><a href="https://wiki.midibox.org">MIDIbox Wiki</a></td>
       <td colspan="2" class="TABCOLOR2">The MIDIbox Wiki</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Tools</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Tools</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mios_studio.html" target="_blank">LINK</a></td>
@@ -49,7 +49,7 @@ Please note that commercial use is not allowed without my permission!</td>
       <td colspan="2" class="TABCOLOR2">Upload Guide for Experts (MIOS32 version)</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Drivers</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Drivers</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="gm5/midibox.org_gm5_WIN32_1.0.10.zip">midibox.org_gm5_WIN32_1.0.10.zip</a></td>
@@ -61,7 +61,7 @@ The GM5 driver is currently not supported for the MBHP_CORE_STM32F4 module, but 
       <td colspan="2" class="TABCOLOR2">USB MIDI driver for 64bit Windows.</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>STM32F1 Applications</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>STM32F1 Applications</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mios32/usb_midi_2x2_v1_010.zip">usb_midi_2x2_v1_010.zip</a></td>
@@ -79,7 +79,7 @@ The GM5 driver is currently not supported for the MBHP_CORE_STM32F4 module, but 
       <td class="TABCOLOR2"><a href="https://github.com/midibox/mios32/tree/master/apps/sequencers/midibox_seq_v4" target="_blank">SOURCE</a></td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>STM32F4 Applications</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>STM32F4 Applications</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mios32/usb_midi_2x2_v1_010.zip">usb_midi_2x2_v1_010.zip</a></td>
@@ -112,7 +112,7 @@ The GM5 driver is currently not supported for the MBHP_CORE_STM32F4 module, but 
       <td class="TABCOLOR2"><a href="https://github.com/midibox/mios32/tree/master/apps/controllers/midibox_ng_v1" target="_blank">SOURCE</a></td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>LPC17 Applications</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>LPC17 Applications</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mios32/usb_midi_2x2_v1_010.zip">usb_midi_2x2_v1_010.zip</a></td>
@@ -155,7 +155,7 @@ The GM5 driver is currently not supported for the MBHP_CORE_STM32F4 module, but 
       <td class="TABCOLOR2"><a href="https://github.com/midibox/mios32/tree/master/apps/controllers/midibox_ng_v1" target="_blank">SOURCE</a></td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Diagnosis Applications for all Cores</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Diagnosis Applications for all Cores</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mios32/ainser_jitter_mon_v1_002.zip">ainser_jitter_mon_v1_002.zip</a></td>

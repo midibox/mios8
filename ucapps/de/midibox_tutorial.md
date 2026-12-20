@@ -4,7 +4,7 @@
 
 Die MIDIbox ist fertiggebaut, die Stromversorgung sichergestellt, das MIDI-Kabel angest&ouml;bselt - und was nun? Dieser kleine Einf&uuml;hrungskurs soll einen Einblick &uuml;ber die Bedienung der Box geben.
 
-F&uuml;r einen ersten Test sollte man sich unbedingt einen MIDI-Monitor mit MIDI-Thru-Funktion f&uuml;r den PC besorgen, damit die gesendeten MIDI-Daten beobachtet und an einen Software-Synthesizer oder eine Soundkarte (AWE32/64 nat&uuml;rlich) weitergeleitet werden k&ouml;nnen. Den <a href="http://www.midiox.com" target="_blank">MIDI-OX</a> von Jamie O'Connell und Jerry Jorgenrud kann ich daf&uuml;r w&auml;rmstens empfehlen!
+F&uuml;r einen ersten Test sollte man sich unbedingt einen MIDI-Monitor mit MIDI-Thru-Funktion f&uuml;r den PC besorgen, damit die gesendeten MIDI-Daten beobachtet und an einen Software-Synthesizer oder eine Soundkarte (AWE32/64 nat&uuml;rlich) weitergeleitet werden k&ouml;nnen. Den <a href="https://www.midiox.com" target="_blank">MIDI-OX</a> von Jamie O'Connell und Jerry Jorgenrud kann ich daf&uuml;r w&auml;rmstens empfehlen!
 
 Sobald MIDIbox und Rechner betriebsbereit sind, kanns auch schon losgehen.
 <table class="BOX" width="100%" align="CENTER" border cellspacing="2" cellpadding="3">
@@ -181,7 +181,7 @@ Im folgenden eine Vorstellung der verschiedenen Untermen&uuml;s:
 <tr>
   <td><p><img src="midibox_tutor/mb_m_sysex.jpg" width="161" height="47" alt="SysEx"></p><p class="INFO">Speichern und Austauschen von Bank-Setups per SysEx Dump</p></td>
   <td>
-    <p class="DESC">N&auml;here Informationen im <a href="howtosysex.html">SysEx HowTo</a>. Manche Funktionen, wie beispielsweise Min/Max-Werte f&uuml;r die Potis, lassen sich ausschliesslich via SysEx einstellen.
+    <p class="DESC">N&auml;here Informationen im <a href="howto_tools_mbsyx.html">SysEx HowTo</a>. Manche Funktionen, wie beispielsweise Min/Max-Werte f&uuml;r die Potis, lassen sich ausschliesslich via SysEx einstellen.
   </p></td>
 </tr>
 <tr>
@@ -225,10 +225,10 @@ Im folgenden eine Vorstellung der verschiedenen Untermen&uuml;s:
 ## Ansteuerung von MIDI-Ger&auml;ten mit NRPN oder SysEx-Controllern
 
 Mit fr&uuml;heren Versionen der MIDIbox Plus war es m&ouml;glich, AWE/SBlive, XG und GM Synthesizer direkt anzusteuern. Die Konvertierung der Poti-Werte zu NRPN oder SysEx-Controllern geschah intern. Dies verbrauchte viel Programmspeicher und machte es mir nahezu unm&ouml;glich, neue Features hinzuzuf&uuml;gen, denn RAM-Erweiterungen f&uuml;r PIC-Mikrocontroller gibt es leider nicht. ;-)\
-Doch mit der MIDI Mapping Funktion von <a href="http://www.midiox.com" target="_blank">MIDI-OX</a> wurde alles ganz anders. Der MIDI-Mapper erlaubt es, empfangene Controller-Werte in beliebige MIDI-Events umzuwandeln. Mit Hilfe dieses Tools kann man endlich Soundkarten und Synthesizer ansteuern, die ich nie vorgesehen hatte - und in der MIDIbox wurde wieder gen&uuml;gend Speicher fuer Funktionen frei, die bei kommerziellen MIDI-Controllern schwer oder gar nicht aufzufinden sind. :)
+Doch mit der MIDI Mapping Funktion von <a href="https://www.midiox.com" target="_blank">MIDI-OX</a> wurde alles ganz anders. Der MIDI-Mapper erlaubt es, empfangene Controller-Werte in beliebige MIDI-Events umzuwandeln. Mit Hilfe dieses Tools kann man endlich Soundkarten und Synthesizer ansteuern, die ich nie vorgesehen hatte - und in der MIDIbox wurde wieder gen&uuml;gend Speicher fuer Funktionen frei, die bei kommerziellen MIDI-Controllern schwer oder gar nicht aufzufinden sind. :)
 
 ## FAQ, Tips & Tricks
 
-Please find the collected knowledge in the [MIDIbox Wiki](http://wiki.midibox.org) and at the [MIDIbox Forum](http://forum.ucapps.de).
+Please find the collected knowledge in the [MIDIbox Wiki](https://wiki.midibox.org) and at the [MIDIbox Forum](http://forum.ucapps.de).
 
 <!-- FOOTER -->

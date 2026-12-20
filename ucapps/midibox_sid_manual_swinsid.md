@@ -19,9 +19,9 @@ The DAC is connected to the "master" AVR only. The "slave" AVR transfers the sam
 Each AVR has a dedicated chip-select input to differ between SID register accesses directed to the left, right or both audio channels, which qualifies this solution perfectly for MIDIbox SID. Like known from the [MBHP_SID](mbhp_sid.html) module, two 74HC595 are required as serial->parallel interface to [MIDIbox Core](mbhp_core.html).
 
 Note that thanks to the interface compatibility, it is possible to control two MBHP_SID modules, and one Stereo-SwinSID module from the same MBHP_CORE in parallel!
-<center><img src="midibox_sid/swinsid_prototype.jpg" width="500" height="374"><br>A picture of the prototype. Note that at the second AVR has been added later (a stereo option wasn't planned at the beginning) - therefore it's placed with a different orientation.</center>
+<div><img src="midibox_sid/swinsid_prototype.jpg" width="500" height="374"><br>A picture of the prototype. Note that at the second AVR has been added later (a stereo option wasn't planned at the beginning) - therefore it's placed with a different orientation.</div>
 
-Virtually all 16bit I2S DACs are compatible to SwinSID, even newer ones which require a second "system clock" (256xsampling frequency) for digital interpolation. Swinkels is using a TDA1543 (unfortunately discontinued, but still available e.g. at <a href="http://www.voti.nl" target="_blank">Voti</a>), I tested a TDA1387 (poor quality, cannibalized from an old Soundblaster AWE32 soundcard), and a PCM1725 (best quality, available e.g. at <a href="http://www.farnell.com" target="_blank">Farnell</a>). TDA1387 and PCM1725 require SMD soldering-skills, whereas TDA1543 comes in a DIY-friendly Dual-Inline package!
+Virtually all 16bit I2S DACs are compatible to SwinSID, even newer ones which require a second "system clock" (256xsampling frequency) for digital interpolation. Swinkels is using a TDA1543 (unfortunately discontinued, but still available e.g. at <a href="https://www.voti.nl" target="_blank">Voti</a>), I tested a TDA1387 (poor quality, cannibalized from an old Soundblaster AWE32 soundcard), and a PCM1725 (best quality, available e.g. at <a href="https://www.farnell.com" target="_blank">Farnell</a>). TDA1387 and PCM1725 require SMD soldering-skills, whereas TDA1543 comes in a DIY-friendly Dual-Inline package!
 
 ## Pros & Cons
 
@@ -59,7 +59,7 @@ Following samples have been created with SwinSID, controlled from a MIDIbox SID 
 **MP3**"http://www.ucapps.de/mp3/swinsid/swinsid_wizardry.mp3"#ffffff**
 **Wizardry**\
 Demonstration of the available waveforms (w/o noise waveform) *\[1\]*\
-The tune is based on the C64 game, .sid file taken from <a href="http://www.hvsc.c64.org" target="_blank">HVSC</a>, converted with <a href="http://www.remix64.com/new_sid2midi_version.html" target="_blank">sid2midi</a>, played with the [Multi Engine](midibox_sid_manual_m.html). Song Author: Mike Alsop
+The tune is based on the C64 game, .sid file taken from <a href="https://www.hvsc.c64.org" target="_blank">HVSC</a>, converted with <a href="https://www.remix64.com/new_sid2midi_version.html" target="_blank">sid2midi</a>, played with the [Multi Engine](midibox_sid_manual_m.html). Song Author: Mike Alsop
 
 **MP3**"http://www.ucapps.de/mp3/swinsid/swinsid_fm_seq.mp3"#ffffff**
 **FM sounds**\
@@ -71,7 +71,7 @@ A recording made during prototyping phase which demonstrates the self resonating
 
 **MP3**"http://www.ucapps.de/mp3/swinsid/swinsid_preview2.mp3"#ffffff**
 **Bassline Fun**\
-SwinSID controlled from the [Bassline Engine](midibox_sid_manual_b.hml). In the background FM modulated oscillators through a reverb effect. *\[2\], \[3\]*
+SwinSID controlled from the [Bassline Engine](midibox_sid_manual_b.html). In the background FM modulated oscillators through a reverb effect. *\[2\], \[3\]*
 
 **MP3**"http://www.ucapps.de/mp3/swinsid/swinsid_drums.mp3"#ffffff**
 **New food for the drum machine**\

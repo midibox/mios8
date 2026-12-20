@@ -6,7 +6,7 @@
 
 MIDIbox CV V2 is the successor of [MIDIbox CV V1](midibox_cv_v1.html) with focus on digital, high-resolution modulation of CV outputs and an enhanced control surface.
 
-This project is currently under development, please follow the progress <a href="http://midibox.org/forums/topic/16415-midibox-cv-v2-concept/" target="_blank">in this forum article</a> and feel free to contribute with your ideas!
+This project is currently under development, please follow the progress <a href="https://forum.midibox.org/t/midibox-cv-v2-concept/16126" target="_blank">in this forum article</a> and feel free to contribute with your ideas!
 
 Here a video which has been created with an early prototype:
 <div><iframe width="560" height="315" src="https://www.youtube.com/embed/utr23hp2nRM" frameborder="0" allowfullscreen></iframe></div>
@@ -90,7 +90,7 @@ MIDIbox CV V2 stores patches and configuration data on a SD Card. For MBHP_CORE_
 
 Following MBHP based modules are recommended:
 - [MBHP_AOUT](mbhp_aout.html): was the first AOUT module, and is still popular, although the two MAX525 makes it expensive.
-- [MBHP_AOUT_NG](http://www.midibox.org/dokuwiki/aout_ng): the preferred AOUT module, which uses the TLV5630, and also provides a bipolar option for +/- 5V
+- [MBHP_AOUT_NG](https://www.midibox.org/dokuwiki/aout_ng): the preferred AOUT module, which uses the TLV5630, and also provides a bipolar option for +/- 5V
 
 <h3 class="left"> * CV Gates</h3>
 
@@ -137,7 +137,7 @@ The inputs have to be protected against too low/high voltage ranges with diodes 
 <h3 class="left"> * SCS</h3>
 
 The optional Standard Control Surface (SCS) allows to edit some (but not all) configuration values without the need of a computer.
-<center><img src="midibox_cv/midibox_cv2_scs.jpg" width="550" height="227"></center>
+<div><img src="midibox_cv/midibox_cv2_scs.jpg" width="550" height="227"></div>
 
 A **detented** rotary encoder and 6 buttons are directly connected to J10 of the core module to control the menu system:\
 [Schematic of the Standard Control Surface](midibox_ng/mbng_scs.pdf)\
@@ -147,7 +147,7 @@ The [MIDIO128](midio128.html) and [MIDIbox NG](midibox_ng.html) project use the 
 <h3 class="left"> * Scope displays</h3>
 
 Up to 4 SSD1306 based "scope displays" can be connected to display CV output waveforms with a selectable oversampling rate and trigger level:
-<center><img src="midibox_cv/midibox_cv2_scopes.jpg" width="550" height="289"></center>
+<div><img src="midibox_cv/midibox_cv2_scopes.jpg" width="550" height="289" alt="Up to 4 SSD1306 based &quot;scope displays&quot; can be connected to display CV output waveforms with a selectable..."></div>
 
 Interconnection diagrams:
 - **MBHP_CORE_LPC17:** [mbhp_lcd_ssd1306_alt_port\_\_lpc17.pdf](mbhp/mbhp_lcd_ssd1306_alt_port__lpc17.pdf) (connections to J5A and J28)
@@ -157,24 +157,24 @@ Interconnection diagrams:
 <h3 class="left"> * Dedicated Buttons</h3>
 
 Up to 32 free assignable button functions are available. The buttons have to be connected to a [MBHP_DIN](mbhp_din.html) module, and can be assigned to functions in the DEFAULT.CV2 file.
-<center><img src="midibox_cv/midibox_cv2_userbuttons.jpg" width="550" height="410"></center>
+<div><img src="midibox_cv/midibox_cv2_userbuttons.jpg" width="550" height="410"></div>
 
 <h3 class="left"> * Rotary Encoders and LED Rings</h3>
 
 Up to 32 free assignable rotary encoder functions with support for LED rings are available. The encoders have to be connected to a [MBHP_DIN](mbhp_din.html) module, the LED rings to four shift registers of a [MBHP_DOUT](mbhp_dout.html) module.
-<center><img src="midibox_cv/midibox_cv2_lre8x2.jpg" width="550" height="137"></center>
+<div><img src="midibox_cv/midibox_cv2_lre8x2.jpg" width="550" height="137"></div>
 
-A complete frontpanel PCB with encoders, LED rings, DIN and DOUT shift registers has been created by Fairlightiii and is documented at <a href="http://www.midibox.org/dokuwiki/doku.php?id=mb-lre8x2cs_pcb" target="_blank">this page</a>. Up to two LRE8x2 are supported by the firmware.
+A complete frontpanel PCB with encoders, LED rings, DIN and DOUT shift registers has been created by Fairlightiii and is documented at <a href="https://www.midibox.org/dokuwiki/doku.php?id=mb-lre8x2cs_pcb" target="_blank">this page</a>. Up to two LRE8x2 are supported by the firmware.
 <h3 class="left"> * iPad + Lemur</h3>
 
-The Lemur based control surface gives you full remote access to MIDIbox CV V2! I used it during the development phase, and maintain it frequently (to test new features), therefore it's the reference for full parameter access. If you don't own an iPad yet, you could buy it second-hand via <a href="http://www.ebay.de" target="_blank">Ebay</a>; even an iPad of the first generation (search for iPad1) will work with a sufficient performance!
+The Lemur based control surface gives you full remote access to MIDIbox CV V2! I used it during the development phase, and maintain it frequently (to test new features), therefore it's the reference for full parameter access. If you don't own an iPad yet, you could buy it second-hand via <a href="https://www.ebay.de" target="_blank">Ebay</a>; even an iPad of the first generation (search for iPad1) will work with a sufficient performance!
 
-Lemur is available at <a href="https://itunes.apple.com/us/app/lemur/id481290621?mt=8" target="_blank">iTunes</a> for ca. 25 EUR, and it's definitely worth the money. Especially due to the scripting capabilities I was able to create sophisticated control panels which communicate via NRPN parameters (= 14bit value range) bidirectionally! Means: the parameters used by MIDIbox CV V2 are in sync with the panels!
-<center><img src="midibox_cv/v2_mockup/mbcv_mockup1_3.png" width="550"></center>
+Lemur is available in the <a href="https://apps.apple.com/de/app/lemur/id6739544164" target="_blank">App Store</a>, and it's definitely worth the money. Especially due to the scripting capabilities I was able to create sophisticated control panels which communicate via NRPN parameters (= 14bit value range) bidirectionally! Means: the parameters used by MIDIbox CV V2 are in sync with the panels!
+<div><img src="midibox_cv/v2_mockup/mbcv_mockup1_3.png" width="550"></div>
 
 The .jzml file for Lemur is part of the installation package, and can be found in the lemur/ directory.
 <h3 class="left"> * Frontpanel PCBs</h3>
 
-Currently under discussion, see the <a href="http://midibox.org/forums/topic/16415-midibox-cv-v2-concept/" target="_blank">forum thread</a> for further details.
+Currently under discussion, see the <a href="https://forum.midibox.org/t/midibox-cv-v2-concept/16126" target="_blank">forum thread</a> for further details.
 
 <!-- FOOTER -->

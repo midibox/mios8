@@ -1,21 +1,21 @@
-<!-- HEADER 3 MIDIbox SID -->
+<!-- HEADER 3 MIDIbox SID V1 -->
 
 # MIDIbox SID V1
 
 ### Created 2002/2003
 
-<center><img src="midibox_sid/midibox_sid_cs2.jpg" width="575" height="502"></center>
+<div><img src="midibox_sid/midibox_sid_cs2.jpg" width="575" height="502"></div>
 
 **NOTE:** This design is expired! In 2007 MIDIbox SID V2 has been developed which replaced the old version. See [this page](midibox_sid.html) for more details.
 
 Are you tired of virtual synthesizers, samplers and wavetable machines? Are you seeking for the unique sound of the vintage homecomputer days. Did you know that the sound device from one of the most popular computers of the 80's - the C64 - can produce awesome sounds like a modern synth? Did you ever build a low-budget synthesizer by your own? Well, maybe the MIDIbox SID could be interesting for you. :-)
 
 MIDIbox SID allows you to control the SID sound chip over MIDI. This isn't a revolutionary idea, some people realized something similar some years before:
-- <a href="http://web.archive.org/web/20070309055445/http://stud1.tuwien.ac.at/~e9426444/index.html" target="_blank">SID Homepage</a> by Andreas Varga with some interesting technical background informations
-- <a href="http://hct.ece.ubc.ca/research/sidgroove/indexold.html" target="_blank">SIDgroove</a> a DIY SID synthesizer, Master/Slave design, well documented
+- <a href="https://web.archive.org/web/20070309055445/http://stud1.tuwien.ac.at/~e9426444/index.html" target="_blank">SID Homepage</a> by Andreas Varga with some interesting technical background informations
+- <a href="https://hct.ece.ubc.ca/research/sidgroove/indexold.html" target="_blank">SIDgroove</a> a DIY SID synthesizer, Master/Slave design, well documented
 - <a href="http://www.buchi.de/" target="_blank">Parallel SID</a> - another DIY SID synthesizer - thanks to Buchi for the warning regarding the Audio Out of the SID!
-- <a href="http://catchpole.net/sidrack.html" target="_blank">SIDrack</a> by Christian Catchpole
-- <a href="http://www.funet.fi/pub/cbm/schematics/computers/c64/" target="_blank">C64 schematics</a> gives usefull informations for the filter caps and the output amplifier
+- <a href="https://catchpole.net/sidrack.html" target="_blank">SIDrack</a> by Christian Catchpole
+- <a href="https://www.funet.fi/pub/cbm/schematics/computers/c64/" target="_blank">C64 schematics</a> gives usefull informations for the filter caps and the output amplifier
 - <a href="http://www.sidstation.com" target="_blank">SidStation</a> - a commercial product with SID inside
 - <a href="http://www.hardsid.com/" target="_blank">HardSID</a> - another commercial product with SID inside
 
@@ -51,14 +51,14 @@ Following features are planned:
 - see the plans for [MIDIbox SID V2](midibox_sid_v2_wishlist.html)
 
 *Addendum: Due to never-ending questions regarding the advantages of this microcontroller based project, I'm forced to write more explicitely:* The MIDIbox SID has been designed to get sounds out of the SID which cannot be achieved with other solutions. In difference to programs that are running on the C64 like the <a href="http://www.df.lth.se/~triad/triad/ftp/MIDI/" target="_blank">Triad MIDIslave</a>, <a href="http://gallium.prg.dtu.dk/anyware/" target="_blank">AnyWare M64</a> or the <a href="http://www.prophet64.com/" target="_blank">Prophet64</a>, MIDIbox SID features more software implemented high-resolution modulation sources (LFOs, EGs), independent sound engines for all 3 voices and a low-latency MIDI interface (no note drops...) - these capabilities can only be realized with a CPU that runs much faster than the 6502. In difference to the PC based <a href="http://www.hardsid.com" target="_blank">HardSID</a>, MIDIbox SID features a higher refresh rate (from the HardSID functional description: "up to 500Hz refresh rate - very low latency. No other SID synth can compare to the HardSID Synth" they oversaw that the non-PC solution MIDIbox SID has an update rate of 1220 Hz! ;-). In addition, MIDIbox SID provides real live playing feeling and unique add-ons like the modulation matrix, complex, chord based arpeggiator textures, CV outputs for analog extensions and the subtle control surface of course.
-<center><img src="midibox_sid/midibox_sid.jpg" width="575" height="347"></center>
+<div><img src="midibox_sid/midibox_sid.jpg" width="575" height="347"></div>
 
 The picture above shows the minimum hardware requirements to get the SID synthesizer running. In this low-cost configuration, the parameters are only accessible via MIDI - a list of available CC's can be found [here](midibox_sid/sid_cc_implementation_chart.txt). How to manage so much settings??? Although it would be possible to change them all with a common MIDI controller, this solution isn't be very usefull (ca. 90 pots and 130 buttons are required - most commercial controllers don't support LCD messages or only provide a LED digit display which makes the controlling even more difficult). So, a MIDI controller is only usefull to change the most important parameters of the oscillators, the filters, the envelopes and the LFOs, other CCs cannot be handled ergonomically.\
 With a computer the possibilities are better. I created a nice [control panel](midibox_sid/mbsid_environment_v1_1.gif) for Logic Audio, which gives me access over the complete MIDIbox SID engine :-) - Note that such panels can also be realized with Cubase and Cakewalk Sonar (feel free to publish your creation here!).\
 Since V1.2, the MIDIbox SID can also interact with a JSynthLib based editor which runs on every OS which supports java (Windows/Mac OS/Linux/Solaris/...):
-<center><a href="midibox_sid/mbsid_editor_preview2.gif"><img src="midibox_sid/mbsid_editor_preview2_pre.gif" width="540" height="323"></a></center>
+<div><a href="midibox_sid/mbsid_editor_preview2.gif"><img src="midibox_sid/mbsid_editor_preview2_pre.gif" width="540" height="323" alt="Since V1.2, the MIDIbox SID can also interact with a JSynthLib based editor which runs on every OS which supports java..."></a></div>
 
-<center><a href="midibox_sid/mbsid_editor_preview2.gif">Click here for full size view</a></center>
+<div><a href="midibox_sid/mbsid_editor_preview2.gif">Click here for full size view</a></div>
 
 However - nothing is better than a physical interface. These additional info pages describe how the MIDIbox SID can be enriched by a lot of LEDs, buttons and rotary encoders: [Step A](midibox_sid_cs.html), [Step B](midibox_sid_csB.html), [Step C](midibox_sid_csC.html).
 <dl><dt><h2> MIDIbox SID Demo Samples </h2></dt>
@@ -75,7 +75,7 @@ However - nothing is better than a physical interface. These additional info pag
   </td></tr>                                                             
   <tr><td colspan="2">
     **MP3**"http://www.ucapps.de/mp3/midibox_sid/mbsid_moog_demo.mp3"#dddddd**<br>
-    <span class="NORM">This is the "Delta Theme" from Rob Hubbard played with an external Moog filter, which is controlled by the AOUT module. See also <a href="http://www.midibox.org/forum/index.php?topic=2821.0" target="_blank">this forum article</a> for more informations and samples. </span>
+    <span class="NORM">This is the "Delta Theme" from Rob Hubbard played with an external Moog filter, which is controlled by the AOUT module. See also <a href="https://www.midibox.org/forum/index.php?topic=2821.0" target="_blank">this forum article</a> for more informations and samples. </span>
   </td></tr>                                                             
   <tr><td colspan="2">
     **MP3**"http://www.ucapps.de/mp3/midibox_sid/mbsid_demo2.mp3"#dddddd**<br>
@@ -121,7 +121,7 @@ I was asked how many voices have been overlapped for this sample - well, only <b
     </td>
   </tr>                                                             
   <tr>
-    <td> <a href="http://mp3.de/frequencies" target="_blank">LINK</a></td>
+    <td> <a href="https://mp3.de/frequencies" target="_blank">LINK</a></td>
     <td> <span class="NORM">Find the Song 'Lovesong for my SIDs' at this page :-)</span>
     </td>
   </tr>                                                             
@@ -140,12 +140,12 @@ I was asked how many voices have been overlapped for this sample - well, only <b
    <dd>
     <table width="100%" border="0" cellspacing="5" cellpadding="0">
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Minimal requirements</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Minimal requirements</strong></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>PIC16F</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong><a href="mios.html">PIC18F</a></strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>PIC16F</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong><a href="mios.html">PIC18F</a></strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><img src="images/bullet.gif" alt=""></td>
@@ -160,7 +160,7 @@ I was asked how many voices have been overlapped for this sample - well, only <b
       Costs:
       <ul class="CL">
          <li>all parts for the core and SID module (without the SID itself): ca. 25 EUR + shipping</li>
-         <li>one vectorboard: ca. 3 EUR, or premade PCBs (available at <a href="http://www.mikes-elektronikseite.de" target="_blank">www.mikes-elektronikseite.de</a> and <a href="http://mbhp.coinoptech.com/" target="_blank">http://mbhp.coinoptech.com</a>): 12 EUR/US $14 + shipping</li>
+         <li>one vectorboard: ca. 3 EUR, or premade PCBs (available at <a href="https://www.mikes-elektronikseite.de" target="_blank">www.mikes-elektronikseite.de</a> and <a href="http://mbhp.coinoptech.com/" target="_blank">http://mbhp.coinoptech.com</a>): 12 EUR/US $14 + shipping</li>
          <li>a power supply unit (of C64 PSU not re-used): ca. 6 EUR</li>
       </ul>
       Optional ("nice-to-have") extensions:
@@ -175,12 +175,12 @@ I was asked how many voices have been overlapped for this sample - well, only <b
 </td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Control Unit (Step A)</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Control Unit (Step A)</strong></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>PIC16F</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong><a href="mios.html">PIC18F</a></strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>PIC16F</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong><a href="mios.html">PIC18F</a></strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2">no</td>
@@ -198,12 +198,12 @@ I was asked how many voices have been overlapped for this sample - well, only <b
       </td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Multi SID solution (Step B)</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Multi SID solution (Step B)</strong></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>PIC16F</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong><a href="mios.html">PIC18F</a></strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>PIC16F</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong><a href="mios.html">PIC18F</a></strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2">no</td>
@@ -221,12 +221,12 @@ I was asked how many voices have been overlapped for this sample - well, only <b
       </td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Complete Control Surface (Step C)</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Complete Control Surface (Step C)</strong></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>PIC16F</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong><a href="mios.html">PIC18F</a></strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>PIC16F</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong><a href="mios.html">PIC18F</a></strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2">no</td>
@@ -240,7 +240,7 @@ I was asked how many voices have been overlapped for this sample - well, only <b
         <li>an improved PSU (ca. 1A) - the C64 PSU should be preferred due to the separate +5V output for the core module(s)
         </li><li>3 <a href="mbhp_din.html">DINX4</a> modules</li>
         <li>2 <a href="mbhp_dout.html">DOUTX4</a> modules</li>
-        <li>14 additional rotary encoders (in difference to the datawheel, non-detented encoders are recommended here, but detented will also work fine, for example M-SW-ROT from <a href="http://www.voti.nl/winkel/producten.html#M-SW-ROT" target="_blank">Voti</a> or the Bourns encoders from <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV's Shop</a>)</li>
+        <li>14 additional rotary encoders (in difference to the datawheel, non-detented encoders are recommended here, but detented will also work fine, for example M-SW-ROT from <a href="https://www.voti.nl/winkel/producten.html#M-SW-ROT" target="_blank">Voti</a> or the Bourns encoders from <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV's Shop</a>)</li>
         <li>32 additional buttons</li>
         <li>99 LEDs</li>
         <li>a nice frontpanel</li>
@@ -255,7 +255,7 @@ I was asked how many voices have been overlapped for this sample - well, only <b
 <dl>
   <dt><h2>  Questions &amp; Answers </h2></dt>
   <dd>
-    <p class="DESC">This addendum is now part of the <a href="http://wiki.midibox.org" target="_blank">MIDIbox Wiki</a>. Search for MIDIboxSIDFAQ</p>
+    <p class="DESC">This addendum is now part of the <a href="https://wiki.midibox.org" target="_blank">MIDIbox Wiki</a>. Search for MIDIboxSIDFAQ</p>
   </dd>
 </dl>
 
@@ -263,12 +263,12 @@ I was asked how many voices have been overlapped for this sample - well, only <b
   <dt><h2>  Download </h2></dt>
   <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Schematics &amp; PCBs</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Schematics &amp; PCBs</strong></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>File</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Size</strong></font></td>
-      <td nowrap class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>File</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Size</strong></span></td>
+      <td nowrap class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mbhp.html">MBHP</a></td>
@@ -296,7 +296,7 @@ I was asked how many voices have been overlapped for this sample - well, only <b
       <td class="TABCOLOR2">Walkthrough</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Firmware</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Firmware</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mios_download.html">MIOS Download</a></td>
@@ -324,7 +324,7 @@ I was asked how many voices have been overlapped for this sample - well, only <b
       <td class="TABCOLOR2">MIDIbox SID ChangeLog</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Preset Patches</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Preset Patches</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="midibox_sid/preset_patches_20060820.zip">preset_patches_20060820.zip</a></td>
@@ -332,12 +332,12 @@ I was asked how many voices have been overlapped for this sample - well, only <b
       <td class="TABCOLOR2">128+55 Preset Patches for MIDIbox SID + 4096 Random Patches + Random Generator. Please read the README.txt for further informations</td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://www.automatic-brain.de/midibox/" target="_blank">www.automatic-brain.de/midibox</a></td>
+      <td class="TABCOLOR2"><a href="https://www.automatic-brain.de/midibox/" target="_blank">www.automatic-brain.de/midibox</a></td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">TL's MIDIbox SID Patch Manager for Windows</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>SysEx Editor</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>SysEx Editor</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="jsynthlib.html">JSynthLib</a></td>
@@ -345,25 +345,25 @@ I was asked how many voices have been overlapped for this sample - well, only <b
       <td class="TABCOLOR2">JSynthLib based MIDIbox SID editor</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Blogs (a lot of pictures of the creation process!)</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Blogs (a lot of pictures of the creation process!)</strong></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://www.midibox.org/forum/index.php?topic=5277.0" target="_blank">Forum Article</a></td>
+      <td class="TABCOLOR2"><a href="https://www.midibox.org/forum/index.php?topic=5277.0" target="_blank">Forum Article</a></td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">Blog by Wisefire</td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://www.midibox.org/forum/index.php?topic=5950.0" target="_blank">Forum Article</a></td>
+      <td class="TABCOLOR2"><a href="https://www.midibox.org/forum/index.php?topic=5950.0" target="_blank">Forum Article</a></td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">German Blog by Dimi</td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://www.midibox.org/forum/index.php?topic=5955.0" target="_blank">Forum Article</a></td>
+      <td class="TABCOLOR2"><a href="https://www.midibox.org/forum/index.php?topic=5955.0" target="_blank">Forum Article</a></td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">German Blog by Mesak</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Tutorials</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Tutorials</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="howto_sid_wavetables_1.html">#1</a></td>
@@ -386,15 +386,15 @@ I was asked how many voices have been overlapped for this sample - well, only <b
       <td class="TABCOLOR2">Bassline Tutorial</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Misc.</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Misc.</strong></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://wiki.midibox.org" target="_blank">MIDIbox Wiki</a></td>
+      <td class="TABCOLOR2"><a href="https://wiki.midibox.org" target="_blank">MIDIbox Wiki</a></td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">A lot of additional informations on MIDIbox, MIOS and MIDIbox SID</td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://forum.midibox.org">MIDIbox Forum</a></td>
+      <td class="TABCOLOR2"><a href="https://forum.midibox.org">MIDIbox Forum</a></td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">Support at the MIDIbox Forum</td>
     </tr>
@@ -411,17 +411,17 @@ I was asked how many voices have been overlapped for this sample - well, only <b
   <dt><h2>  Construction examples</h2></dt>
   <p class="INFO"><img src="midibox_sid/mbsid_stereo.jpg" width="575" height="431"><br>Two MIDIbox SID without control surface - the low-cost solution</p>
   <p class="INFO"><img src="midibox_sid/midibox_sid_crazy.jpg" width="575" height="431"><br><b>SID Crazy:</b> A view on Ian Hurlock's floor after he cannibalized some old C64s ;-)</p>
-  <p class="INFO"><img src="http://www.midibox.org/midibox_gallery/thomas4.jpg" width="575" height="431"><br>Thomas's MIDIbox SID</p>
-  <p class="INFO"><img src="http://www.midibox.org/midibox_gallery/arto1.jpg" width="575" height="431"><br>Arto's MIDIbox SID</p>
-  <p class="INFO"><img src="http://www.midibox.org/midibox_gallery/dan_sid1.jpg" width="320" height="240"><br>d2k's MIDIbox SID</p>
-  <p class="INFO"><img src="http://www.midibox.org/midibox_gallery/pay_c9.jpg" width="575" height="431"><br>PayC's MIDIbox SID (it's the upper one ;-)</p>
-  <p class="INFO"><img src="http://www.midibox.org/midibox_gallery/paul1.jpg" width="575" height="431"><br>Trapstate's MIDIbox SID</p>
-  <p class="INFO"><img src="http://www.midibox.org/midibox_gallery/michele1.jpg" width="575" height="316"><br>Majo's MIDIbox SID</p>
-  <p class="INFO"><img src="http://www.midibox.org/midibox_gallery/chriss2.jpg" width="575" height="431"><br>Chriss' MIDIbox SID</p>
-  <p class="INFO"><img src="http://www.midibox.org/midibox_gallery/matteo9.jpg" width="575" height="375"><br>Matteo's MIDIbox SID</p>
-  <p class="INFO"><img src="http://www.midibox.org/midibox_gallery/seppoman2.jpg" width="575" height="204"><br>Seppoman's MIDIbox SID</p>
-  <p class="INFO"><img src="http://www.midibox.org/midibox_gallery/steven1.jpg" width="575" height="431"><br>Steven's MIDIbox SID</p>
-  <p class="INFO"><img src="http://www.midibox.org/midibox_gallery/jurbo2.jpg" width="575" height="431"><br>Jurbo's MIDIbox SID</p>
+  <p class="INFO"><img src="https://www.midibox.org/midibox_gallery/thomas4.jpg" width="575" height="431"><br>Thomas's MIDIbox SID</p>
+  <p class="INFO"><img src="https://www.midibox.org/midibox_gallery/arto1.jpg" width="575" height="431"><br>Arto's MIDIbox SID</p>
+  <p class="INFO"><img src="https://www.midibox.org/midibox_gallery/dan_sid1.jpg" width="320" height="240"><br>d2k's MIDIbox SID</p>
+  <p class="INFO"><img src="https://www.midibox.org/midibox_gallery/pay_c9.jpg" width="575" height="431"><br>PayC's MIDIbox SID (it's the upper one ;-)</p>
+  <p class="INFO"><img src="https://www.midibox.org/midibox_gallery/paul1.jpg" width="575" height="431"><br>Trapstate's MIDIbox SID</p>
+  <p class="INFO"><img src="https://www.midibox.org/midibox_gallery/michele1.jpg" width="575" height="316"><br>Majo's MIDIbox SID</p>
+  <p class="INFO"><img src="https://www.midibox.org/midibox_gallery/chriss2.jpg" width="575" height="431"><br>Chriss' MIDIbox SID</p>
+  <p class="INFO"><img src="https://www.midibox.org/midibox_gallery/matteo9.jpg" width="575" height="375"><br>Matteo's MIDIbox SID</p>
+  <p class="INFO"><img src="https://www.midibox.org/midibox_gallery/seppoman2.jpg" width="575" height="204"><br>Seppoman's MIDIbox SID</p>
+  <p class="INFO"><img src="https://www.midibox.org/midibox_gallery/steven1.jpg" width="575" height="431"><br>Steven's MIDIbox SID</p>
+  <p class="INFO"><img src="https://www.midibox.org/midibox_gallery/jurbo2.jpg" width="575" height="431"><br>Jurbo's MIDIbox SID</p>
   <p class="INFO">more pictures can be found in the <a href="midibox_gallery.html">MIDIbox Gallery</a></p>
 </dl>
 

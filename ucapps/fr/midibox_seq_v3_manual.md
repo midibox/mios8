@@ -4,7 +4,7 @@
 
 # Manuel Utilisateur
 
-<center><a href="midibox_seq/mbseq_panel_v3.gif"><img src="midibox_seq/mbseq_panel_v3_small.gif" height="161" width="575"></a></center>
+<div><a href="midibox_seq/mbseq_panel_v3.gif"><img src="midibox_seq/mbseq_panel_v3_small.gif" height="161" width="575"></a></div>
 
 <!-- TOC -->
 
@@ -146,7 +146,7 @@ boutons F:</span><span class="NORM"><br>
 cette touche enfonc&eacute;e tout en appuyant sur l'un des bouton
 GP
 pour acc&eacute;der directement au Menu correspondant.</span><span class="NORM">.&nbsp;</span><span class="NORM">L'assignement
-des pages Menu aux boutons GP est document&eacute;</span><span class="NORM">&nbsp;<a href="midibox_seq/mbseq_din_v3.pdf">ici</a>.</span></td>
+des pages Menu aux boutons GP est document&eacute;</span><span class="NORM">&nbsp;<a href="midibox_seq/mbseq_v3_din.pdf">ici</a>.</span></td>
     </tr>
     <tr>
       <td> <span class="BIG">SELECT</span></td>
@@ -270,7 +270,7 @@ C'est l'&eacute;cran principal, qui
 s'affiche au d&eacute;marrage de la machine. Vous pouvez revenir
 &agrave; cet &eacute;cran depuis n'importe quelle page Menu en pressant
 le bouton EDIT.
-<center><img class="lcd" src="midibox_seq/cs3/main.gif" alt="Edit Screen" height="38" width="962"></center>
+<div><img class="lcd" src="midibox_seq/cs3/main.gif" alt="Edit Screen" height="38" width="962"></div>
 
 La **ligne sup&eacute;rieure** affiche les informations suivantes:
 - **G1T1:** le num&eacute;ro de Groupe/Piste&nbsp;(1,2,3,4)
@@ -312,7 +312,7 @@ Ils peuvent &ecirc;tre modifi&eacute;s directement &agrave; l'aide des
 fonction du Layer s&eacute;lectionn&eacute;. Par exemple, pour le Layer
 C, la gatelength, visualis&eacute;e &agrave; l'aide de bargraphe
 verticaux, peut &ecirc;tre &eacute;dit&eacute;e:
-<center><img class="lcd" src="midibox_seq/cs3/menu01_02.gif" alt="Edit Length" height="38" width="962"></center>
+<div><img class="lcd" src="midibox_seq/cs3/menu01_02.gif" alt="Edit Length" height="38" width="962"></div>
 
 ## Gatelength
 
@@ -323,50 +323,36 @@ programmer des "glides" (legato) et de faire jouer un
 &eacute;v&egrave;nement plusieurs fois.
 
 La gatelength peut &ecirc;tre &eacute;dit&eacute;e sur une plage de 0% &agrave; 100% sur une r&eacute;solution de 23 pas.
-<center><img class="lcd" src="midibox_seq/cs3/menu01_03.gif" alt="" height="38" width="962"></center>
+<div><img class="lcd" src="midibox_seq/cs3/menu01_03.gif" alt="" height="38" width="962"></div>
 
-<center><img class="lcd" src="midibox_seq/cs3/menu01_04.gif" alt="" height="38" width="962"></center>
+<div><img class="lcd" src="midibox_seq/cs3/menu01_04.gif" alt="" height="38" width="962"></div>
 
 Dans l'exemple audio suivant, les
 gatelength de tous les pas sont &eacute;dit&eacute;es
 simultan&eacute;ment &agrave; l'aide d'un seul encodeur - gr&acirc;ce
 au bouton ALL&nbsp;:
-<div><script language="JavaScript" src="http://www.ucapps.de/audio_player/audio-player.js"></script></div>
 
-<div><object type="application/x-shockwave-flash" data="http://www.ucapps.de/audio_player/player.swf" id="audioplayer1" height="24" width="290">
-            <param name="movie" value="http://www.ucapps.de/audio_player/player.swf">
-            <param name="FlashVars" value="playerID=1&bg=0xffffff&soundFile=http://www.ucapps.de/mp3/midibox_seq/mbseqv3_gl_normal.mp3">
-            <param name="quality" value="high">
-            <param name="menu" value="false">
-            <param name="bgcolor" value="#ffffff">
-            <param name="wmode" value="transparent">
-            </object></div>
+
+<div>**MP3**"http://www.ucapps.de/mp3/midibox_seq/mbseqv3_gl_normal.mp3"#ffffff**</div>
 
 L'exemple suivant illustre la fonction
 glide. La longueur de piste a &eacute;t&eacute; ramen&eacute;e &agrave;
 4 steps. Les notes suivantes sont jou&eacute;es avec une gatelength
 fixe de 92%:
-<center><img class="lcd" src="midibox_seq/cs3/menu01_05.gif" alt="" height="38" width="962"></center>
+<div><img class="lcd" src="midibox_seq/cs3/menu01_05.gif" alt="" height="38" width="962"></div>
 
 La length est ensuite r&eacute;gl&eacute;e
 sur "glide" pour le pas 2 - la note va &ecirc;tre rallong&eacute;e pour
 durer jusqu'au pas 3, afin de d&eacute;clencher un Glide pour les
 synth&eacute;s qui disposent d'une fonction "fingered portamento" ou
 "SusKey"
-<center><img class="lcd" src="midibox_seq/cs3/menu01_06.gif" alt="" height="38" width="962"></center>
+<div><img class="lcd" src="midibox_seq/cs3/menu01_06.gif" alt="" height="38" width="962"></div>
 
 Pour finir le Glide est activ&eacute; pour le pas 3:
-<center><img class="lcd" src="midibox_seq/cs3/menu01_07.gif" alt="" height="38" width="962"></center>
+<div><img class="lcd" src="midibox_seq/cs3/menu01_07.gif" alt="" height="38" width="962"></div>
 
 Voici ce que &ccedil;a donne:
-<div><object type="application/x-shockwave-flash" data="http://www.ucapps.de/audio_player/player.swf" id="audioplayer2" height="24" width="290">
-            <param name="movie" value="http://www.ucapps.de/audio_player/player.swf">
-            <param name="FlashVars" value="playerID=2&bg=0xffffff&soundFile=http://www.ucapps.de/mp3/midibox_seq/mbseqv3_gl_glide.mp3">
-            <param name="quality" value="high">
-            <param name="menu" value="false">
-            <param name="bgcolor" value="#ffffff">
-            <param name="wmode" value="transparent">
-            </object></div>
+<div>**MP3**"http://www.ucapps.de/mp3/midibox_seq/mbseqv3_gl_glide.mp3"#ffffff**</div>
 
 Le r&eacute;glage "multi trigger" permet de
 faire jouer plusieurs fois un pas (par exemple: 2x12 ou encore 3x16
@@ -411,26 +397,19 @@ Dans l'exemple suivant, diff&eacute;rents
 triggers" sont programm&eacute;s pour la caisse claire. Voici une
 capture d'&eacute;cran d'une s&eacute;quence de 32 pas (la
 s&eacute;quence est jou&eacute;e deux fois dans le mp3):
-<center><img class="lcd" src="midibox_seq/cs3/menu01_08a.gif" alt="" height="38" width="962"></center>
+<div><img class="lcd" src="midibox_seq/cs3/menu01_08a.gif" alt="" height="38" width="962"></div>
 
-<center><img class="lcd" src="midibox_seq/cs3/menu01_08b.gif" alt="" height="38" width="962"></center>
+<div><img class="lcd" src="midibox_seq/cs3/menu01_08b.gif" alt="" height="38" width="962"></div>
 
 voici le fichier audio:
-<div><object type="application/x-shockwave-flash" data="http://www.ucapps.de/audio_player/player.swf" id="audioplayer2" height="24" width="290">
-            <param name="movie" value="http://www.ucapps.de/audio_player/player.swf">
-            <param name="FlashVars" value="playerID=3&bg=0xffffff&soundFile=http://www.ucapps.de/mp3/midibox_seq/mbseqv3_gl_multi.mp3">
-            <param name="quality" value="high">
-            <param name="menu" value="false">
-            <param name="bgcolor" value="#ffffff">
-            <param name="wmode" value="transparent">
-            </object></div>
+<div>**MP3**"http://www.ucapps.de/mp3/midibox_seq/mbseqv3_gl_multi.mp3"#ffffff**</div>
 
 ## Page Track Event (raccourci: MENU+bouton GP #2)
 
 Ce menu vous permet de configuer le type
 d'&eacute;v&egrave;nement MIDI qui doit &ecirc;tre envoy&eacute; par la
 piste, ainsi que le canal MIDI et le port MIDI.
-<center><img class="lcd" src="midibox_seq/cs3/menu05_01.gif" alt="Track Event" height="38" width="962"></center>
+<div><img class="lcd" src="midibox_seq/cs3/menu05_01.gif" alt="Track Event" height="38" width="962"></div>
 
 - **Assignation des Layers:** &eacute;galement
   app&eacute;l&eacute; "Event Mode". Une piste contient 3 Layers, pilotant chacun
@@ -442,14 +421,14 @@ piste, ainsi que le canal MIDI et le port MIDI.
   <table border="0" cellpadding="1" cellspacing="1" width="550">
     <tbody>
                       <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Mode</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Function</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Layer A</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Layer B</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Layer C</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Const.#1</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Const.#2</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Const.#3</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Mode</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Function</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Layer A</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Layer B</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Layer C</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Const.#1</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Const.#2</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Const.#3</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2">1</td>
@@ -608,7 +587,7 @@ piste, ainsi que le canal MIDI et le port MIDI.
 
 ## Ports IIC
 
-En raison du bug EUSART affectant le PIC18F4620 (voir&nbsp;[cette page du Wiki](http://www.midibox.org/dokuwiki/doku.php?id=mios_pic18f4620)), au minimum un module [MBHP_IIC_MIDI](mbhp_iic_midi.html)
+En raison du bug EUSART affectant le PIC18F4620 (voir&nbsp;[cette page du Wiki](https://www.midibox.org/dokuwiki/doku.php?id=mios_pic18f4620)), au minimum un module [MBHP_IIC_MIDI](mbhp_iic_midi.html)
 doit &ecirc;tre install&eacute; pour la MIDIbox SEQ, pour assurer une
 sortie MIDI stable. Ce module reste &eacute;conomique, et il est
 tr&eacute;s facile d'en installer jusqu'&agrave; 4 afin de multiplier
@@ -673,14 +652,7 @@ loopback avec des valeurs diff&eacute;rentes pour le Divider, cela peut
 produire des r&eacute;sultats innatendus!*
 
 Dans le MP3 suivant, une piste Loopback transpose une seconde piste jouant une ligne de basse:
-<div><object type="application/x-shockwave-flash" data="http://www.ucapps.de/audio_player/player.swf" id="audioplayer2" height="24" width="290">
-            <param name="movie" value="http://www.ucapps.de/audio_player/player.swf">
-            <param name="FlashVars" value="playerID=4&bg=0xffffff&soundFile=http://www.ucapps.de/mp3/midibox_seq/mbseqv3_loopback.mp3">
-            <param name="quality" value="high">
-            <param name="menu" value="false">
-            <param name="bgcolor" value="#ffffff">
-            <param name="wmode" value="transparent">
-            </object></div>
+<div>**MP3**"http://www.ucapps.de/mp3/midibox_seq/mbseqv3_loopback.mp3"#ffffff**</div>
 
 De 0:00 &agrave; 0:07 la ligne de basse est jou&eacute;e avec pour base C-3, de
 0:07 &agrave; 0:23 la ligne de basse est jou&eacute;e &agrave; l'octave au dessus (C-4)
@@ -703,9 +675,9 @@ charte canaux MIDI:
 <table border="0" cellpadding="1" cellspacing="1" width="575">
   <tbody>
                 <tr>
-    <td class="TABCOLOR1"><font size="2"><strong>Ev&egrave;nement</strong></font></td>
-    <td class="TABCOLOR1"><font size="2"><strong>Chn.</strong></font></td>
-    <td class="TABCOLOR1"><font size="2"><strong>comportement</strong></font></td>
+    <td class="TABCOLOR1"><span class="fs-small"><strong>Ev&egrave;nement</strong></span></td>
+    <td class="TABCOLOR1"><span class="fs-small"><strong>Chn.</strong></span></td>
+    <td class="TABCOLOR1"><span class="fs-small"><strong>comportement</strong></span></td>
   </tr>
   <tr>
     <td class="TABCOLOR2">CC</td>
@@ -863,7 +835,7 @@ fichier setup_mbseq_v3.asm
 ## Page Track Mode (Shortcut: MENU+GP Button #3)
 
 Vous pouvez ici s&eacute;lectionner les options suivantes:
-<center><img class="lcd" src="midibox_seq/cs3/menu06_01.gif" alt="Track Mode" height="38" width="962"></center>
+<div><img class="lcd" src="midibox_seq/cs3/menu06_01.gif" alt="Track Mode" height="38" width="962"></div>
 
 - **Track Mode:**
   - **Normal:** pas de transposition ni d'arp&eacute;giateur
@@ -880,18 +852,11 @@ Vous pouvez ici s&eacute;lectionner les options suivantes:
     Un pas configur&eacute; sur"1+0" jouera la note C-3, "1-1"&nbsp;jouera la note C-2, "1+1"&nbsp;jouera la note C-4\
     2+0 jouera la seconde note de l'accord (E-3), 3+0 la troisi&egrave;me (G-3), 4+0 la quatri&egrave;me&nbsp;(B-3).\
     Exemple Audio:
-    <div><object type="application/x-shockwave-flash" data="http://www.ucapps.de/audio_player/player.swf" id="audioplayer2" height="24" width="290">
-                        <param name="movie" value="http://www.ucapps.de/audio_player/player.swf">
-                        <param name="FlashVars" value="playerID=5&bg=0xffffff&soundFile=http://www.ucapps.de/mp3/midibox_seq/mbseqv3_arp.mp3">
-                        <param name="quality" value="high">
-                        <param name="menu" value="false">
-                        <param name="bgcolor" value="#ffffff">
-                        <param name="wmode" value="transparent">
-                        </object></div>
+    <div>**MP3**"http://www.ucapps.de/mp3/midibox_seq/mbseqv3_arp.mp3"#ffffff**</div>
 
     Difficile d'imaginer comme il est simple de cr&eacute;er des textures
     arp&eacute;g&eacute;es complexe sans avoir test&eacute; vous-m&ecirc;me
-    cette fonction:) - la <a href="http://www.youtube.com/watch?v=UtnUMpykQLc" target="_blank">vid&eacute;o Session #4</a> est un bon exemple d'arp&egrave;ges cr&eacute;&eacute;s en quelques minutes.\
+    cette fonction:) - la <a href="https://www.youtube.com/watch?v=UtnUMpykQLc" target="_blank">vid&eacute;o Session #4</a> est un bon exemple d'arp&egrave;ges cr&eacute;&eacute;s en quelques minutes.\
     Lorsqu'en tournant l'encodeur dans le menu Edit vous s&eacute;lectionnez
     "Arp Event" pour un pas, vous remarquerez que l'&eacute;v&egrave;nement est affich&eacute; sous la forme "x\*y".\
     Il s'agit d'&eacute;v&egrave;nement "Multi-Arp". Le s&eacute;quenceur
@@ -902,14 +867,7 @@ Vous pouvez ici s&eacute;lectionner les options suivantes:
     suivant.\
     Cette fonction a &eacute;t&eacute; expliqu&eacute;e en d&eacute;tail dans le [Tutorial #4](midibox_seq_tutorial4.html) du MBSEQ V2, c'est la m&ecirc;me chose pour le MBSEQ V3\
     Exemple Audio pour les Multi-Arp Events:
-    <div><object type="application/x-shockwave-flash" data="http://www.ucapps.de/audio_player/player.swf" id="audioplayer2" height="24" width="290">
-                        <param name="movie" value="http://www.ucapps.de/audio_player/player.swf">
-                        <param name="FlashVars" value="playerID=6&bg=0xffffff&soundFile=http://www.ucapps.de/mp3/midibox_seq/mbseq_tutorial4_3.mp3">
-                        <param name="quality" value="high">
-                        <param name="menu" value="false">
-                        <param name="bgcolor" value="#ffffff">
-                        <param name="wmode" value="transparent">
-                        </object></div>
+    <div>**MP3**"http://www.ucapps.de/mp3/midibox_seq/mbseq_tutorial4_3.mp3"#ffffff**</div>
 - **Hold:** la derni&egrave;re note ou le
   dernier accord est tenu jusqu'&agrave; ce qu'une nouvelle note/accord
   soit jou&eacute; (seulement pour les modes Tranpose/Arpeggiator).
@@ -930,7 +888,7 @@ Vous pouvez ici s&eacute;lectionner les options suivantes:
 ## Page Track Direction (Shortcut: MENU+GP Button #4)
 
 Vous pouvez ici s&eacute;lectionner les options suivantes :
-<center><img class="lcd" src="midibox_seq/cs3/menu07_01.gif" alt="Direction" height="38" width="962"></center>
+<div><img class="lcd" src="midibox_seq/cs3/menu07_01.gif" alt="Direction" height="38" width="962"></div>
 
 - **Forward, Backward, Pendulum, PingPong, Random Direction, Random Step, Random Direction + Step:** le nom des fonctions est explicite...
 - **Progression Parameters:** cette fonction vous permet de jouer les pas dans le d&eacute;sordre et de mani&egrave;re discontinue.\
@@ -943,22 +901,15 @@ Dans le MP3 suivant, vous entendrez une
 s&eacute;quence statique modul&eacute;e par diff&eacute;rentes valeurs
 Step Fwd/Jump Back/Replay, valeurs &eacute;dit&eacute;es en temps
 r&eacute;els pendant le jeu de la s&eacute;quence:
-<center><img class="lcd" src="midibox_seq/cs3/menu01_09.gif" alt="" height="38" width="962"></center>
+<div><img class="lcd" src="midibox_seq/cs3/menu01_09.gif" alt="" height="38" width="962"></div>
 
 Et voil&agrave; ce que &ccedil;a donne :
-<div><object type="application/x-shockwave-flash" data="http://www.ucapps.de/audio_player/player.swf" id="audioplayer2" height="24" width="290">
-            <param name="movie" value="http://www.ucapps.de/audio_player/player.swf">
-            <param name="FlashVars" value="playerID=7&bg=0xffffff&soundFile=http://www.ucapps.de/mp3/midibox_seq/mbseqv3_progression.mp3">
-            <param name="quality" value="high">
-            <param name="menu" value="false">
-            <param name="bgcolor" value="#ffffff">
-            <param name="wmode" value="transparent">
-            </object></div>
+<div>**MP3**"http://www.ucapps.de/mp3/midibox_seq/mbseqv3_progression.mp3"#ffffff**</div>
 
 ## Page Track Clock Divider (Shortcut: MENU+GP Button #5)
 
 Vous pouvez ici s&eacute;lectionner les options suivantes :
-<center><img class="lcd" src="midibox_seq/cs3/menu08_01.gif" alt="Clock Divider" height="38" width="962"></center>
+<div><img class="lcd" src="midibox_seq/cs3/menu08_01.gif" alt="Clock Divider" height="38" width="962"></div>
 
 - <b>Clock Divider:</b>le MBSEQ V3 travaille avec une r&eacute;solution allant jusqu'&agrave;
   96 ppqn, ce qui repr&eacute;sente 4 fois la r&eacute;solution normale d'une horloge MIDI standard de 24 ppqn.
@@ -984,14 +935,7 @@ Vous pouvez ici s&eacute;lectionner les options suivantes :
   Exemple pour une piste cadenc&eacute;e sur une base temporelle
   "triplet"16T. Une ligne de basse jou&eacute;e sur une base temporelle
   normale "16" s'ajoute &agrave; 0:03, un pattern rythmique &agrave; 0:07:
-  <div><object type="application/x-shockwave-flash" data="http://www.ucapps.de/audio_player/player.swf" id="audioplayer2" height="24" width="290">
-                  <param name="movie" value="http://www.ucapps.de/audio_player/player.swf">
-                  <param name="FlashVars" value="playerID=8&bg=0xffffff&soundFile=http://www.ucapps.de/mp3/midibox_seq/mbseqv3_triple.mp3">
-                  <param name="quality" value="high">
-                  <param name="menu" value="false">
-                  <param name="bgcolor" value="#ffffff">
-                  <param name="wmode" value="transparent">
-                  </object></div>
+  <div>**MP3**"http://www.ucapps.de/mp3/midibox_seq/mbseqv3_triple.mp3"#ffffff**</div>
 - **Synch to Measure:** le clock divider, mais aussi
   la position de song et les param&egrave;tres de progression seront
   remis &agrave; z&eacute;ro &agrave; chaque nouvelle mesure.
@@ -1005,21 +949,14 @@ plusieurs pistes avec des r&eacute;glages diff&eacute;rents comme 7 ou
 13 : c'est de l'Experi-"mental"!*
 
 S&eacute;quence rythmique avec diff&eacute;rents clock dividers:
-<div><object type="application/x-shockwave-flash" data="http://www.ucapps.de/audio_player/player.swf" id="audioplayer2" height="24" width="290">
-            <param name="movie" value="http://www.ucapps.de/audio_player/player.swf">
-            <param name="FlashVars" value="playerID=9&bg=0xffffff&soundFile=http://www.ucapps.de/mp3/midibox_seq/mbseqv3_clkdivider.mp3">
-            <param name="quality" value="high">
-            <param name="menu" value="false">
-            <param name="bgcolor" value="#ffffff">
-            <param name="wmode" value="transparent">
-            </object></div>
+<div>**MP3**"http://www.ucapps.de/mp3/midibox_seq/mbseqv3_clkdivider.mp3"#ffffff**</div>
 
 (offrez au batteur une autre bi&egrave;re ;-)...
 
 ## Page Track Length (Shortcut: MENU+GP Button #6)
 
 Vous pouvez ici s&eacute;lectionner les options suivantes :
-<center><img class="lcd" src="midibox_seq/cs3/menu09_01.gif" alt="Track Length" height="38" width="962"></center>
+<div><img class="lcd" src="midibox_seq/cs3/menu09_01.gif" alt="Track Length" height="38" width="962"></div>
 
 - **Length:** chaque piste peut jouer de 1 &agrave; 32 pas
 - **Loop:** vous pouvez ici d&eacute;finir un "point
@@ -1038,14 +975,7 @@ Vous pouvez ici s&eacute;lectionner les options suivantes :
 *Hot tip: jouez plusieurs piste avec des track lenght de 3, 5, 13, 15, 27..la musique du futur...*
 
 3 pistes avec diff&eacute;rentes tracklengths:
-<div><object type="application/x-shockwave-flash" data="http://www.ucapps.de/audio_player/player.swf" id="audioplayer2" height="24" width="290">
-            <param name="movie" value="http://www.ucapps.de/audio_player/player.swf">
-            <param name="FlashVars" value="playerID=10&bg=0xffffff&soundFile=http://www.ucapps.de/mp3/midibox_seq/mbseqv3_tracklen.mp3">
-            <param name="quality" value="high">
-            <param name="menu" value="false">
-            <param name="bgcolor" value="#ffffff">
-            <param name="wmode" value="transparent">
-            </object></div>
+<div>**MP3**"http://www.ucapps.de/mp3/midibox_seq/mbseqv3_tracklen.mp3"#ffffff**</div>
 
 &ccedil;a commence par une piste avec
 lenght=16, s'y ajoute une piste avec length=9, et une troisi&egrave;me
@@ -1055,7 +985,7 @@ A partir de 0:25, les trois pistes jouent ensemble.
 ## Page Track Transpose (Shortcut: MENU+GP Button #7)
 
 Vous pouvez ici s&eacute;lectionner les options suivantes :
-<center><img class="lcd" src="midibox_seq/cs3/menu10_01.gif" alt="Transpose" height="38" width="962"></center>
+<div><img class="lcd" src="midibox_seq/cs3/menu10_01.gif" alt="Transpose" height="38" width="962"></div>
 
 - **Octave Transpose:** transposition des notes d'une
   piste par
@@ -1071,7 +1001,7 @@ Vous pouvez ici s&eacute;lectionner les options suivantes :
 ## Page Track Groove (Shortcut: MENU+GP Button #8)
 
 Vous pouvez ici s&eacute;lectionner les options suivantes :
-<center><img class="lcd" src="midibox_seq/cs3/menu11_01.gif" alt="Groove" height="38" width="962"></center>
+<div><img class="lcd" src="midibox_seq/cs3/menu11_01.gif" alt="Groove" height="38" width="962"></div>
 
 - **Groove Style:** pour alt&eacute;rer le micro-timing d'une piste - les styles suivant ont &eacute;t&eacute; impl&eacute;ment&eacute;s:
   - **Shuffle:** chaque deuxi&egrave;me pas sera
@@ -1114,7 +1044,7 @@ additionnels, param&egrave;tres qui peuvent &ecirc;tres
 activ&eacute;s/d&eacute;sactivit&eacute;s individuellement pour chaque
 pas &agrave; l'aide des 16 boutons GP en mode Edit. Les fonctions
 suivantes peuvent &ecirc;tre assign&eacute;es aux trois Trigger Layers:
-<center><img class="lcd" src="midibox_seq/cs3/menu12_01.gif" alt="Trigger Assignments" height="38" width="962"></center>
+<div><img class="lcd" src="midibox_seq/cs3/menu12_01.gif" alt="Trigger Assignments" height="38" width="962"></div>
 
 - **Gate:** d&eacute;finit si un pas doit &ecirc;tre
   jou&eacute; ou non. Si le Gate n'est assign&eacute; &agrave; aucun
@@ -1142,7 +1072,7 @@ suivantes peuvent &ecirc;tre assign&eacute;es aux trois Trigger Layers:
 
 ## Manual Step Trigger (Shortcut: MENU+GP Button #11)
 
-<center><img class="lcd" src="midibox_seq/cs3/menu14_01.gif" alt="Manual Step Trigger" height="38" width="962"></center>
+<div><img class="lcd" src="midibox_seq/cs3/menu14_01.gif" alt="Manual Step Trigger" height="38" width="962"></div>
 
 Appuyer sur un bouton GP pour
 d&eacute;clencher un pas manuellement. Seuls las pas des pistes
@@ -1157,7 +1087,7 @@ Via ce menu, vous pouvez r&eacute;aliser un
 "morphing" en douceur entre deux patterns. La valeur "Morph" (0-127)
 peut &ecirc;tre pilot&eacute;e depuis ce menu, ou &agrave; l'aide d'un
 contr&ocirc;leur MIDI externe (par ex. avec la ModWheel):
-<center><img class="lcd" src="midibox_seq/cs3/menu15_01.gif" alt="Morphing" height="38" width="962"></center>
+<div><img class="lcd" src="midibox_seq/cs3/menu15_01.gif" alt="Morphing" height="38" width="962"></div>
 
 - **Grp. Target** le pattern cible vers lequel le pattern actuel doit &ecirc;tre "morph&eacute;"
 - **Val.** la position dans la course du morphing - peut &ecirc;tre pilot&eacute; &agrave; <span class="INFO">l'aide d'un contr&ocirc;leur MIDI externe</span>
@@ -1165,24 +1095,10 @@ contr&ocirc;leur MIDI externe (par ex. avec la ModWheel):
 - **Barre Vertical sur la droite:** repr&eacute;sentation graphique de la valeur de morphing
 
 Morphing lent entre deux pattern "arp":
-<div><object type="application/x-shockwave-flash" data="http://www.ucapps.de/audio_player/player.swf" id="audioplayer2" height="24" width="290">
-            <param name="movie" value="http://www.ucapps.de/audio_player/player.swf">
-            <param name="FlashVars" value="playerID=11&bg=0xffffff&soundFile=http://www.ucapps.de/mp3/midibox_seq/mbseqv3_morph.mp3">
-            <param name="quality" value="high">
-            <param name="menu" value="false">
-            <param name="bgcolor" value="#ffffff">
-            <param name="wmode" value="transparent">
-            </object></div>
+<div>**MP3**"http://www.ucapps.de/mp3/midibox_seq/mbseqv3_morph.mp3"#ffffff**</div>
 
 Morphing rapide entre deux patterns "CC" :
-<div><object type="application/x-shockwave-flash" data="http://www.ucapps.de/audio_player/player.swf" id="audioplayer2" height="24" width="290">
-            <param name="movie" value="http://www.ucapps.de/audio_player/player.swf">
-            <param name="FlashVars" value="playerID=12&bg=0xffffff&soundFile=http://www.ucapps.de/mp3/midibox_seq/mbseqv3_morph2.mp3">
-            <param name="quality" value="high">
-            <param name="menu" value="false">
-            <param name="bgcolor" value="#ffffff">
-            <param name="wmode" value="transparent">
-            </object></div>
+<div>**MP3**"http://www.ucapps.de/mp3/midibox_seq/mbseqv3_morph2.mp3"#ffffff**</div>
 
 (4 pistes CC sont utilis&eacute;es pour piloter diff&eacute;rent filtres bandpass)
 
@@ -1192,7 +1108,7 @@ La MIDIbox SEQ peut fonctionner en MIDI-clock master
 ou slave. L'horloge MIDI (24ppqn) est multipli&eacute;e par 4 en interne (96ppqn),
 ce qui signifie qu'un 16i&egrave;me de note correspond &agrave; 24 microticks.
 Les Microticks sont utilis&eacute;s pour la gatelength et plus particuli&egrave;rement pour la fonction groove.
-<center><img class="lcd" src="midibox_seq/cs3/menu16_01.gif" alt="BPM" height="38" width="962"></center>
+<div><img class="lcd" src="midibox_seq/cs3/menu16_01.gif" alt="BPM" height="38" width="962"></div>
 
 - **BPM Clock Mode** permet de basculer entre les modes "master", "slave" et "auto" .
   - En mode **master**, le tempo sera
@@ -1233,7 +1149,7 @@ Les Microticks sont utilis&eacute;s pour la gatelength et plus particuli&egrave;
 ## Page Metronome (acc&eacute;ssible uniquement depuis le Menu principal)
 
 Les options suivantes sont disponibles:
-<center><img class="lcd" src="midibox_seq/cs3/menu18_01.gif" alt="Metronome" height="38" width="962"></center>
+<div><img class="lcd" src="midibox_seq/cs3/menu18_01.gif" alt="Metronome" height="38" width="962"></div>
 
 - **on/off:** m&ecirc;me fonction que le bouton METRONOME
 - **Channel:** le canal MIDI sur lequel sera envoy&eacute; le m&eacute;tronome (port MIDI Out par d&eacute;faut)
@@ -1243,7 +1159,7 @@ Les options suivantes sont disponibles:
 ## Page Save (Shortcut: MENU+GP Button #14)
 
 Pour sauver le Pattern du Groupe actuellement s&eacute;lectionn&eacute;
-<center><img class="lcd" src="midibox_seq/cs3/menu17_01.gif" alt="Save" height="38" width="962"></center>
+<div><img class="lcd" src="midibox_seq/cs3/menu17_01.gif" alt="Save" height="38" width="962"></div>
 
 Comme c'est indiqu&eacute; sur
 l'&eacute;cran LCD de droite, pour confirmer la&nbsp;sauvegarde du
@@ -1253,7 +1169,7 @@ maintenir enfonc&eacute;e pendant deux secondes la touche SELECT.
 ## Page MIDI (Shortcut: MENU+GP Button #15)
 
 Les options suivantes sont disponibles:
-<center><img class="lcd" src="midibox_seq/cs3/menu19_01.gif" alt="MIDI Cfg" height="38" width="962"></center>
+<div><img class="lcd" src="midibox_seq/cs3/menu19_01.gif" alt="MIDI Cfg" height="38" width="962"></div>
 
 - **Keyboard Channel:** le canal MIDI via lequel
   seront contr&ocirc;l&eacute;s les arpeggiator/transposer, et &nbsp;sur
@@ -1291,7 +1207,7 @@ Les options suivantes sont disponibles:
 ## Page SysEx (Shortcut: MENU+GP Button #16)
 
 Pour envoyer un dump SysEx du pattern en cours d'&eacute;dition:
-<center><img class="lcd" src="midibox_seq/cs3/menu20_01.gif" alt="SysEx" height="38" width="962"></center>
+<div><img class="lcd" src="midibox_seq/cs3/menu20_01.gif" alt="SysEx" height="38" width="962"></div>
 
 Vous pouvez utiliser un gestionnaire SysEx
 comme MIDI-Ox pour recevoir le dump et stocker les donn&eacute;es sur
@@ -1305,7 +1221,7 @@ jamais essay&eacute;!
 
 *Hot tip: Si vous souhaitez
 sauvegard&eacute; l'int&eacute;gralit&eacute; des donn&eacute;es d'un
-BankStick, utilisez la fonction MIOS d&eacute;crite&nbsp;[ici](mios/mios_backup.txt).*
+BankStick, utilisez la fonction MIOS d&eacute;crite&nbsp;[ici](https://github.com/midibox/mios8/blob/master/doc/mios/mios_backup.txt).*
 
 ## Page Record&nbsp; (Shortcut: UTILITY (F1)-&gt;Rec)
 
@@ -1323,7 +1239,7 @@ d'une note sera &eacute;galement enregistr&eacute;e, elle peut durer
 plus d'un pas. Si une nouvelle note est jou&eacute;e par dessus une
 note qui occupe plusieurs pas, celle-ci sera automatiquement
 "splitt&eacute;e".
-<center><img class="lcd" src="midibox_seq/cs3/menu21_01.gif" alt="Record" height="38" width="962"></center>
+<div><img class="lcd" src="midibox_seq/cs3/menu21_01.gif" alt="Record" height="38" width="962"></div>
 
 Le mode **realtime record** pour
 l'instant n'enregistre que des &eacute;v&egrave;nement de notes/CC
@@ -1363,7 +1279,7 @@ premi&egrave;re note sera enregistr&eacute;e sur le premier pas.
 ## Page Utility (Shortcut: MENU+GP Button #10 or F1)
 
 Ce menu propose diff&eacute;rentes fonctions pour l'&eacute;dition des pistes:
-<center><img class="lcd" src="midibox_seq/cs3/menu23_01.gif" alt="Utility" height="38" width="962"></center>
+<div><img class="lcd" src="midibox_seq/cs3/menu23_01.gif" alt="Utility" height="38" width="962"></div>
 
 - **Copy:** transf&egrave;re la piste s&eacute;lectionn&eacute;e dans le tampon de copie.\
   Tant que vous maintenez enfonc&eacute; le bouton GP en dessous de
@@ -1430,7 +1346,7 @@ fa&ccedil;on statique dans les layers, et peuvent donc &ecirc;tres
 modifi&eacute;es (dans la page EDIT, ou &agrave; l'aide des fonctions
 d'&eacute;dition Scroll, Move, ...) jusqu'&agrave; ce le
 r&eacute;sultat vous convienne.
-<center><img class="lcd" src="midibox_seq/cs3/menu27_01.gif" alt="Random" height="38" width="962"></center>
+<div><img class="lcd" src="midibox_seq/cs3/menu27_01.gif" alt="Random" height="38" width="962"></div>
 
 - **Generate:** g&eacute;n&egrave;re un nouveau pattern en fonction des param&egrave;tres &eacute;dit&eacute;s sur l'&eacute;cran de droite.
 - **Clr:** &eacute;fface les layers
@@ -1459,7 +1375,7 @@ r&eacute;sultat vous convienne.
 ## Page Options (Shortcut: UTIL (F1)-&gt;Opt.)
 
 Ce menu donne acc&eacute;s &agrave; diff&eacute;rentes fonctions sp&eacute;ciales:
-<center><img class="lcd" src="midibox_seq/cs3/menu25_01.gif" alt="Record" height="38" width="962"></center>
+<div><img class="lcd" src="midibox_seq/cs3/menu25_01.gif" alt="Record" height="38" width="962"></div>
 
 - **Sync. Pattern Change:** En activant cette option,
   les changements de pattern r&eacute;alis&eacute;s en mode PATTERN ou
@@ -1513,7 +1429,7 @@ Vous disposez de 7 pages,
 s&eacute;lectionnables avec la Datawheel, ou &agrave; l'aide des boutons
 Rew/Fwd si aucune Song n'est en lecture: Port MIDI, Canal MIDI, Prog.Change, Volume,
 Panorama, CC1-2
-<center><img class="lcd" src="midibox_seq/cs3/menu24_01.gif" alt="Mixer Map" height="38" width="962"></center>
+<div><img class="lcd" src="midibox_seq/cs3/menu24_01.gif" alt="Mixer Map" height="38" width="962"></div>
 
 Les valeurs peuvent &ecirc;tre
 modifi&eacute;es (et &eacute;mises) &agrave; l'aide des encodeurs GP. La
@@ -1534,7 +1450,7 @@ directement vers les ports MIDI - vous pouvez s&eacute;lectionner
 n'importe quel port, y compris les ports Loopback et AOUT!
 
 Une page "utility" peut &ecirc;tre affich&eacute;e &agrave; l'aide du bouton SELECT:
-<center><img class="lcd" src="midibox_seq/cs3/menu24_02.gif" alt="Mixer Utilities" height="38" width="962"></center>
+<div><img class="lcd" src="midibox_seq/cs3/menu24_02.gif" alt="Mixer Utilities" height="38" width="962"></div>
 
 Ce menu vous permet :
 - de changer et de charger une des Mixer Maps (parmis 127)
@@ -1557,7 +1473,7 @@ En mode Song, il est possible de dumper une ou plusieures Mixer Maps avant de ba
 ## &nbsp;Page Mute
 
 Ce menu vous permet de muter/d&eacute;muter les 16 pistes &agrave; l'aide des 16 boutons GP:
-<center><img class="lcd" src="midibox_seq/cs3/menu02_01.gif" alt="Mute Screen" height="38" width="962"></center>
+<div><img class="lcd" src="midibox_seq/cs3/menu02_01.gif" alt="Mute Screen" height="38" width="962"></div>
 
 Chaque piste dispose d'un bargraphe indiquant l'activit&eacute; MIDI.\
 En plus, vous pouvez lorsque la page Mute est affich&eacute;e,
@@ -1584,12 +1500,12 @@ Exemples:
 *Hot tip: vous pouvez r&eacute;aliser de
 bons Breaks en activant la touche SOLO puis en s&eacute;lectionnant
 diff&eacute;rentes pistes - l'une apr&eacute;s l'autre - pendant la
-lecture. Cette technique est illustr&eacute;e @ 2:44 de la* <a href="http://www.youtube.com/watch?v=bgjET6dNA14" target="_blank"><i></i></a>*<a href="http://www.youtube.com/watch?v=bgjET6dNA14" target="_blank">Video</a><a href="http://www.youtube.com/watch?v=bgjET6dNA14" target="_blank"> Session #3</a>.*
+lecture. Cette technique est illustr&eacute;e @ 2:44 de la* <a href="https://www.youtube.com/watch?v=bgjET6dNA14" target="_blank"><i></i></a>*<a href="https://www.youtube.com/watch?v=bgjET6dNA14" target="_blank">Video</a><a href="https://www.youtube.com/watch?v=bgjET6dNA14" target="_blank"> Session #3</a>.*
 
 ## Page Pattern
 
 Vous pouvez via cette page changer instan&eacute;ment les patterns des quatres groupes de pistes:
-<center><img class="lcd" src="midibox_seq/cs3/menu03_01.gif" alt="Pattern" height="38" width="962"></center>
+<div><img class="lcd" src="midibox_seq/cs3/menu03_01.gif" alt="Pattern" height="38" width="962"></div>
 
 Les boutons GP et TRACK disposent de fonctions sp&eacute;ciales dans ce mode, pour une meilleure ergonomie:
 - **Boutons Track:** s&eacute;lectionnent l'un des quatres groupes:
@@ -1622,7 +1538,7 @@ Le second mode (le principal) permet quant
 &agrave; lui de programmer des encha&icirc;nements et bouclages de sets
 de Patterns. Vous pouvez basculer entre les modes Song et Phrase en
 rappuyant sur le bouton SONG.
-<center><img class="lcd" src="midibox_seq/cs3/menu04_01.gif" alt="Song" height="38" width="962"></center>
+<div><img class="lcd" src="midibox_seq/cs3/menu04_01.gif" alt="Song" height="38" width="962"></div>
 
 - **Song:** Actuellement 16 songs peuvent
   &ecirc;tre stock&eacute;es dans un BankStick d&eacute;di&eacute;.&nbsp;
@@ -1647,7 +1563,7 @@ param&egrave;tre&nbsp;"Song", le bouton Layer B s&eacute;lectionne le
 param&egrave;tre "Position", le bouton Layer C s&eacute;lectionne le
 param&egrave;tre "Action".
 
-Une d&eacute;monstration du mode Song est disponible dans la&nbsp; <a href="http://www.youtube.com/watch?v=gyffClGnFN4" target="_blank">video</a><a href="http://www.youtube.com/watch?v=gyffClGnFN4" target="_blank"> Session #2</a>
+Une d&eacute;monstration du mode Song est disponible dans la&nbsp; <a href="https://www.youtube.com/watch?v=gyffClGnFN4" target="_blank">video</a><a href="https://www.youtube.com/watch?v=gyffClGnFN4" target="_blank"> Session #2</a>
 
 Revenons au Mode Phrase:
 s&eacute;lectionnez le param&egrave;tre "Position" avec le bouton Layer
@@ -1672,7 +1588,7 @@ aurez de nouveau acc&eacute;s au changements de Patterns.
 Un menu bien cach&eacute;: uniquement
 acc&eacute;ssible depuis le menu principal (appuyez sur le bouton EXIT
 et tournez la Datawheel jusqu'&agrave; l'entr&eacute;e "Format"):
-<center><img class="lcd" src="midibox_seq/cs3/menu26_01.gif" alt="Format" height="38" width="962"></center>
+<div><img class="lcd" src="midibox_seq/cs3/menu26_01.gif" alt="Format" height="38" width="962"></div>
 
 Cette menu permet de voir le nombre de
 BankSticks install&eacute;s et leurs assignements tels que

@@ -7,7 +7,7 @@
 MIDIbox NG is the "next generation" controller, running on a [MBHP_CORE_LPC17](mbhp_core_lpc17.html) or [MBHP_CORE_STM32F4](mbhp_core_stm32f4.html) module.\
 It replaces the old PIC based projects [MIDIbox64](midibox64.html), [MIDIbox64E](midibox16e.html) and [MIDIbox LC](midibox_lc.html)
 
-The firmware is currently in beta state. Details can be found in <a href="http://midibox.org/forums/topic/17498-midibox-ng-release-feedback/" target="_blank">in this forum article</a>.
+The firmware is currently in beta state. Details can be found in <a href="https://forum.midibox.org/t/midibox-ng-release-feedback/17146" target="_blank">in this forum article</a>.
 
 Meanwhile also the creation of the [User Manual](midibox_ng_manual.html) is in progress.
 
@@ -24,7 +24,7 @@ Meanwhile also the creation of the [User Manual](midibox_ng_manual.html) is in p
 - up to 128 rotary encoders connected to [MBHP_DIN](mbhp_din.html) modules
 - up to 128 pots/faders connected to [MBHP_AINSER64](mbhp_ainser64.html) modules - the [MBHP_AINSER8](mbhp_ainser8.html) module is supported as well.
 - up to 32 motorfaders connected to [MBHP_MF_NG](mbhp_mf_ng.html) modules
-- up to 32 CV output channels connected to [MBHP_AOUT](mbhp_aout.html), [MBHP_AOUT_LC](mbhp_aout_lc.html) or <a href="http://www.midibox.org/dokuwiki/aout_ng" target="_blank">MBHP_AOUT_NG</a> modules
+- up to 32 CV output channels connected to [MBHP_AOUT](mbhp_aout.html), [MBHP_AOUT_LC](mbhp_aout_lc.html) or <a href="https://www.midibox.org/dokuwiki/aout_ng" target="_blank">MBHP_AOUT_NG</a> modules
 - up to 64 [character or graphical displays](midibox_ng_manual_lcd.html) can be connected!
 - up to 2 velocity sensitive keyboards can be connected (like known from [MIDIbox KB](midibox_kb.html))
 

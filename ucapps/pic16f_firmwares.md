@@ -15,8 +15,8 @@ The MBHP_CORE module has to be stuffed with a PIC16F877 and a 20 MHz crystal! Al
 <dl>
    <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Program</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Program</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="midibox/midibox64_v101b.zip">midibox64_v101b.zip</a></td>
@@ -47,7 +47,7 @@ The MBHP_CORE module has to be stuffed with a PIC16F877 and a 20 MHz crystal! Al
       <td class="TABCOLOR2">MIDImon V1.011 - note that only the 16 last events are stored in the trace buffer, that the MTC decoder is not reliable, and that the Song position counter overruns at 99</td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="midimerger/midimerger_v1004.hex.zip">midimerger_v1004.hex.zip</a></td>
+      <td class="TABCOLOR2">midimerger_v1004.hex.zip</td>
       <td class="TABCOLOR2">MIDImerger V1.004 - there is no MIOS replacement yet</td>
     </tr>
     <tr>

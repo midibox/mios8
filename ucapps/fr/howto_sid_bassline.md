@@ -94,7 +94,7 @@ Les param&egrave;tres les plus importants pour le mode 303 sont:
 ## Cr&eacute;er des Patterns avec JSynthLib
 
 Dans JSynthLib, l'option #0 du moteur sonore (SE) doit &ecirc;tre activ&eacute; pour le mode 303, et l'option #2 pour le glide &agrave; temps constant:
-<center><img src="midibox_sid/jsynthlib/tb303_option.gif" height="141" width="334"></center>
+<div><img src="midibox_sid/jsynthlib/tb303_option.gif" height="141" width="334" alt="Dans JSynthLib, l'option #0 du moteur sonore (SE) doit &ecirc;tre activ&eacute; pour le mode 303, et l'option #2 pour le..."></div>
 
 Le mode Portamento doit &ecirc;tre r&eacute;gl&eacute; sur "Fingered" (SusKey).\
 Le mode Play doit &ecirc;tre r&eacute;gl&eacute; sur "WT Seq only" si
@@ -109,7 +109,7 @@ assign&eacute;e au CC#9 (note Voix 1) - d'autres CCs ne
 g&eacute;n&egrave;reront aucun changements, ceci afin d'assurer une
 compatibilt&eacute; avec le mode Normal. La piste 3 peut piloter
 n'importe quel param&egrave;tre, par ex. le CutOff du filtre (CC#46):
-<center><img src="midibox_sid/jsynthlib/wt3.gif" height="299" width="363"></center>
+<div><img src="midibox_sid/jsynthlib/wt3.gif" height="299" width="363"></div>
 
 ## Cr&eacute;er des Patterns avec la Surface de Contr&ocirc;le
 
@@ -117,10 +117,10 @@ La Surface de Contr&ocirc;le dispose d'une
 page menu sp&eacute;ciale pour les param&egrave;tres du moteur sonore:
 SEO. Dans cette page, les flags 303 et E2P
 (Envelope-to-Pitch) doivent &ecirc;tre activ&eacute;s:
-<center><img src="midibox_sid_cs/seo1.gif" height="38" width="242"></center>
+<div><img src="midibox_sid_cs/seo1.gif" height="38" width="242" alt="Dans cette page, les flags 303 et E2P (Envelope-to-Pitch) doivent &ecirc;tre activ&eacute;s"></div>
 
 Et il y a une autre page sp&eacute;ciale pour le mode 303, pour acc&eacute;der aux param&egrave;tres les plus importants:
-<center><img src="midibox_sid_cs/303_1.gif" height="38" width="578"></center>
+<div><img src="midibox_sid_cs/303_1.gif" height="38" width="578" alt="Et il y a une autre page sp&eacute;ciale pour le mode 303, pour acc&eacute;der aux param&egrave;tres les plus importants"></div>
 
 - **Pos:** position du S&eacute;quenceur, comme dans le menu WT&nbsp;
 - **Mod:** mode Step&nbsp; (-/Ply/Jmp/End),&nbsp;comme dans le menu WT
@@ -198,7 +198,7 @@ for the Wavetable, and you have to set the wavetable rate to 127. </span></td>
         ajouter un filtre analogique, et contr&ocirc;ler le CutOff et la
         R&eacute;sonnance directement depuis la MIDIbox SID!<br>
         La solution la plus &eacute;conomique (et absolument suffisante) reste d'utiliser un module <a href="mbhp_aout_lc.html">MBHP_AOUT_LC</a>&nbsp;. La r&eacute;solution plus &eacute;lev&eacute;e du module <a href="mbhp_aout.html">MBHP_AOUT</a> n'est pas n&eacute;cessaire pour piloter des filtres.<br>
-        J'ai test&eacute; un filtre Moog "ladder" (<a href="http://www.euronet.nl/%7Erja/Emusic/Moog/" target="_blank">Sch&eacute;ma de Rick Jansen</a>)
+        J'ai test&eacute; un filtre Moog "ladder" (<a href="https://www.euronet.nl/%7Erja/Emusic/Moog/" target="_blank">Sch&eacute;ma de Rick Jansen</a>)
         et un filtre Low-Pass sur circuit int&eacute;gr&eacute; CEM3378. Ils
         fonctionnent tous deux tr&eacute;s bien! Je suppose que &ccedil;a
         serait encore mieux avec le circuit original du filtre des TB-303 - ce

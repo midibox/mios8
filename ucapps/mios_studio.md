@@ -2,16 +2,16 @@
 
 # MIOS Studio 2
 
-<center><img src="mios_studio/mios_studio.png" width="803" height="676"></center>
+<div><img src="mios_studio/mios_studio.png" width="803" height="676"></div>
 
-MIOS Studio 2 is a <a href="http://www.rawmaterialsoftware.com/juce.php" target="_blank">Juce</a> based, platform-independent MIDI processing environment which allows to upload an application binary to a [MIOS8](mbhp_core.html), [STM32F1](mbhp_core_stm32.html), [STM32F4](mbhp_core_stm32f4.html) and [LPC17](mbhp_core_lpc17.html) core. It also provides MIDI monitors, a virtual MIDI keyboard, a terminal to communicate with MIOS32 applications (partly also used by MIOS8 applications), a SysEx transfer tool and configuration tools for [MIDIO128](midio128.html) and [MIDIbox CV V1](midibox_cv_v1.html), a SysEx Librarian and a Filebrowser.
+MIOS Studio 2 is a <a href="https://juce.com/" target="_blank">Juce</a> based, platform-independent MIDI processing environment which allows to upload an application binary to a [MIOS8](mbhp_core.html), [STM32F1](mbhp_core_stm32.html), [STM32F4](mbhp_core_stm32f4.html) and [LPC17](mbhp_core_lpc17.html) core. It also provides MIDI monitors, a virtual MIDI keyboard, a terminal to communicate with MIOS32 applications (partly also used by MIOS8 applications), a SysEx transfer tool and configuration tools for [MIDIO128](midio128.html) and [MIDIbox CV V1](midibox_cv_v1.html), a SysEx Librarian and a Filebrowser.
 
 <!-- TOC -->
 
 ## Four simple steps to upload a MIOS application
 
 Start MIOS Studio and select the IN (1) and OUT (2) port of the MIDI interface to which you core module is connected:
-<center><img src="mios_studio/mios_studio_4steps.png" width="802" height="386"></center>
+<div><img src="mios_studio/mios_studio_4steps.png" width="802" height="386" alt="Start MIOS Studio and select the IN (1) and OUT (2) port of the MIDI interface to which you core module is connected"></div>
 
 MIOS Studio will automatically try to contact the core whenever a new MIDI port has been selected, and determine the run state. The detected application will be displayed in the query window.
 
@@ -25,25 +25,25 @@ Thereafter press the start button to upload the binary (4).
 
 ## MIOS Terminal
 
-The MIOS Terminal is a very helpful debugging tool for MIOS32 applications. It displays strings which are sent with the <a href="http://midibox.org/mios32/manual/group___m_i_o_s32___m_i_d_i.html#gf5287553167123159564141481c02146" target="_blank">MIOS32_MIDI_SendDebugMessage</a> or <a href="http://midibox.org/mios32/manual/group___m_i_o_s32___m_i_d_i.html#g29d708043a134724a68a9dad3c8e897b" target="_blank">MIOS32_MIDI_SendDebugHexDump</a> function.
+The MIOS Terminal is a very helpful debugging tool for MIOS32 applications. It displays strings which are sent with the <a href="https://midibox.org/mios32/manual/group___m_i_o_s32___m_i_d_i.html#gf5287553167123159564141481c02146" target="_blank">MIOS32_MIDI_SendDebugMessage</a> or <a href="https://midibox.org/mios32/manual/group___m_i_o_s32___m_i_d_i.html#g29d708043a134724a68a9dad3c8e897b" target="_blank">MIOS32_MIDI_SendDebugHexDump</a> function.
 
 Some MIOS32 applications even provide an interactive command interface:
-<center><img src="mios_studio/mios_studio_terminal32.png" width="802" height="218"></center>
+<div><img src="mios_studio/mios_studio_terminal32.png" width="802" height="218" alt="Some MIOS32 applications even provide an interactive command interface"></div>
 
 A small number of MIOS8 applications are sending messages to the terminal as well, e.g. to give you instructions for testing pin connections:
-<center><img src="mios_studio/mios_studio_terminal8.png" width="801" height="331"></center>
+<div><img src="mios_studio/mios_studio_terminal8.png" width="801" height="331"></div>
 
 Note: MIOS8 won't respond to a command string sent to the PIC microcontroller. This feature is provided by MIOS32 only!
 
 ## SysEx Tool
 
 A simple SysEx upload/download/load/save/edit tool which should be self-explaining:
-<center><img src="mios_studio/mios_studio_sysex.png" width="863" height="529"></center>
+<div><img src="mios_studio/mios_studio_sysex.png" width="863" height="529" alt="A simple SysEx upload/download/load/save/edit tool which should be self-explaining"></div>
 
 ## SysEx Librarian
 
 The SysEx Librarian allows to upload/download/load/save/organize banks of various MIDIboxes (and other MIDI devices):
-<center><img src="mios_studio/mios_studio_sysex_lib2.png" width="727" height="550"></center>
+<div><img src="mios_studio/mios_studio_sysex_lib2.png" width="727" height="550" alt="The SysEx Librarian allows to upload/download/load/save/organize banks of various MIDIboxes (and other MIDI devices)"></div>
 
 Beside of the classic send/receive/load/save functions for banks/patches/buffers (current patch), it provides a "Transaction" and "Assembly" bank. The Assembly bank is a temporal storage which allows to compose a new bank from different .syx files or received dumps. Once it's ready, the Transaction bank can be completely cleared, the Assembly bank can be moved into the Transaction bank, and then stored into a new .syx file, and/or transfered to the MIDIbox
 
@@ -54,7 +54,7 @@ Beside of the classic send/receive/load/save functions for banks/patches/buffers
 ## OSC Tool
 
 This tool allows you to send and receive OSC datagrams:
-<center><img src="mios_studio/mios_studio_osc.png" width="853" height="553"></center>
+<div><img src="mios_studio/mios_studio_osc.png" width="853" height="553" alt="This tool allows you to send and receive OSC datagrams"></div>
 
 Similar to the SysEx window, there is one frame to enter data that should be sent, and another frame which displays received messages.
 
@@ -88,17 +88,17 @@ Here some examples. To improve the readability, we always take /foo/bar as the f
 ## MIDIO128 Tool
 
 Allows you to configure the (old, PIC based) [MIDIO128 V2](midio128_v2.html) application:
-<center><img src="mios_studio/mios_studio_midio128.png" width="862" height="528"></center>
+<div><img src="mios_studio/mios_studio_midio128.png" width="862" height="528" alt="Allows you to configure the (old, PIC based) MIDIO128 V2 application"></div>
 
 ## MIDIbox CV Tool
 
 Allows you to configure the [MIDIbox CV V1](midibox_cv_v1.html) application:
-<center><img src="mios_studio/mios_studio_mbcv.png" width="862" height="293"></center>
+<div><img src="mios_studio/mios_studio_mbcv.png" width="862" height="293" alt="Allows you to configure the MIDIbox CV V1 application"></div>
 
 ## MIOS Filebrowser
 
 The Filebrowser allows to access a SD Card, which is connected to a MIOS32 based core, via USB MIDI:
-<center><img src="mios_studio/mios_studio_filebrowser.png" width="952" height="550"></center>
+<div><img src="mios_studio/mios_studio_filebrowser.png" width="952" height="550" alt="The Filebrowser allows to access a SD Card, which is connected to a MIOS32 based core, via USB MIDI"></div>
 
 It's for example supported by [MIDIbox SEQ](midibox_seq.html), [MIDIO128](midio128.html), [MIDIbox NG](midibox_ng.html), and by all future applications which get use of a SD Card to store informations.
 
@@ -181,6 +181,6 @@ Firstly it should be highlighted, that the Juce based MIOS Studio 2 solved all M
 
 Currently there is only one known issue:
 - **Windows7 64bit:** the SysEx communication gets stucked if a MIOS32 core opens more than one USB port (like MIDIbox SEQ V4).\
-  **Workarounds** ensure that your are using MIOS32 Bootloader V1.010 or higher, and install the [GM5 device driver](mios32_download.html). Alternatively you could install the Korg USB driver as reported <a href="http://midibox.org/forums/topic/16072-alternative-usb-midi-driver-for-windows-7-64bit/" target="_blank">here</a>, but the GM5 driver seems to be better.
+  **Workarounds** ensure that your are using MIOS32 Bootloader V1.010 or higher, and install the [GM5 device driver](mios32_download.html). Alternatively you could install the Korg USB driver as reported <a href="https://forum.midibox.org/t/alternative-usb-midi-driver-for-windows-7-64bit/15812" target="_blank">here</a>, but the GM5 driver seems to be better.
 
 <!-- FOOTER -->

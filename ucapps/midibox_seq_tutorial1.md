@@ -61,7 +61,7 @@ My channel assignments (you propably have to change it for your equipment):
     <td> <span class="BIG"><a href="http://www.c64.org/HVSC/MUSICIANS/G/Galway_Martin/Miami_Vice.sid">SID</a></span></td>
     <td><span class="NORM">
       <table align="LEFT" cellspacing="2" cellpadding="3">
-        <tr><td>For the case that you don't already know this tune, here a hint: it's the beginning of the "Miami Vice" ingame music, composed by Martin Galway - master of the SIDs! :-)<br>You can use <a href="http://sidplay2.sourceforge.net/" target="_blank">SIDPLAY2</a> to playback the .sid file.</td></tr>
+        <tr><td>For the case that you don't already know this tune, here a hint: it's the beginning of the "Miami Vice" ingame music, composed by Martin Galway - master of the SIDs! :-)<br>You can use <a href="https://sidplay2.sourceforge.net/" target="_blank">SIDPLAY2</a> to playback the .sid file.</td></tr>
       </table>
     </span></td>
   </tr>

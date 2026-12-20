@@ -6,9 +6,9 @@
 
 ### Created 2011
 
-<center><img src="midibox_seq/mbseqv4l_2.jpg" width="575" height="431"></center>
+<p><img src="midibox_seq/mbseqv4l_2.jpg" width="575" height="431" style="display:block;width:100%;height:auto"></p>
 
-<a href="http://midibox.org/forums/topic/15979-midibox-seq-v4lite/" target="_blank">Link to Forum Article</a>
+<a href="https://forum.midibox.org/t/midibox-seq-v4lite/15726" target="_blank">Link to Forum Article</a>
 
 MIDIbox SEQ V4 Lite (in short: MBSEQV4L) is a minimalistic but powerful "MIDI sequence looper" which allows to apply various MIDI effects to spice up the original recording. The sequencer never has to be stopped! Even when a new sequence should be entered, loaded or stored from/on a SD Card, MIDI effects are added, etc. It will always run in sync with the internal or externally supplied clock.
 
@@ -60,9 +60,9 @@ Following samples demonstrate the MIDI effects which can be applied on a recorde
 ## Demo Video
 
 Following video has been recorded during a session with the first prototype which was built on a veroboard. The MBHP_CORE_LPC17 module was under the table, the MIDI keyboard has been used to enter notes. The [MIDIbox SEQ](midibox_seq.html) in background was only used as a OSC->MIDI proxy for the short iPad live jam. More details about the video are described at the Vimeo page:
-<center>
-<iframe src="http://player.vimeo.com/video/28838483?title=0&byline=0&portrait=0" width="600" height="338" frameborder="0" webkitallowfullscreen allowfullscreen></iframe><p><a href="http://vimeo.com/28838483" target="_blank">MIDIbox SEQ V4L Teaser (made with the first Prototype)</a></p>
-</center>
+<div>
+<iframe src="https://player.vimeo.com/video/28838483?title=0&byline=0&portrait=0" width="600" height="338" frameborder="0" webkitallowfullscreen allowfullscreen></iframe><p><a href="https://vimeo.com/28838483" target="_blank">MIDIbox SEQ V4L Teaser (made with the first Prototype)</a></p>
+</div>
 
 ## The Concept
 
@@ -94,14 +94,14 @@ MIDI events and clocks are received from all available MIDI INs, USB and OSC (Et
 
 A complete kit isn't planned yet for this project due to the difficult and time consuming handling.
 
-But most components are widely available and can be purchased from various sources. Prices and ordering numbers are from <a href="http://www.reichelt.de" target="_blank">Reichelt</a> if not specified. A list of alternative electronic shops outside germany can be found in the <a href="http://www.midibox.org/dokuwiki/doku.php?id=where_to_order_components" target="_blank">Wiki</a>
+But most components are widely available and can be purchased from various sources. Prices and ordering numbers are from <a href="https://www.reichelt.de" target="_blank">Reichelt</a> if not specified. A list of alternative electronic shops outside germany can be found in the <a href="https://www.midibox.org/dokuwiki/doku.php?id=where_to_order_components" target="_blank">Wiki</a>
 
 Premade PCBs are available as well, but due to the DIY friendly design the circuit could also be built on verboards.
 <table width="575" border="0" cellspacing="5" cellpadding="0">
   <tr>
-    <td class="TABCOLOR1" width="100"><font size="2"><strong>Part</strong></font></td>
-    <td class="TABCOLOR1" width="375"><font size="2"><strong>Description</strong></font></td>
-    <td class="TABCOLOR1" width="100"><font size="2"><strong>Price</strong></font></td>
+    <td class="TABCOLOR1" width="100"><span class="fs-small"><strong>Part</strong></span></td>
+    <td class="TABCOLOR1" width="375"><span class="fs-small"><strong>Description</strong></span></td>
+    <td class="TABCOLOR1" width="100"><span class="fs-small"><strong>Price</strong></span></td>
   </tr>
   <tr>
     <td class="TABCOLOR2"><a href="mbhp_core_lpc17.html">LPCXPRESSO LPC1769</a></td>
@@ -112,7 +112,7 @@ Premade PCBs are available as well, but due to the DIY friendly design the circu
   <tr>
     <td class="TABCOLOR2"><a href="mbhp_core_lpc17.html">MBHP_CORE_LPC17</a><br>module</td>
     <td class="TABCOLOR2">The LPCXPRESSO module is hooked on this board.<br>
-    Please note that meanwhile SmashTV also provides a <a href="http://www.midibox-shop.com/buy_lvo.html" target="_blank">"Low Value Order"</a> option which is especially interesting for Europeans: buy the PCB only (-&gt; low shipping costs, no taxes), and buy the <a href="mbhp/mbhp_core_lpc17_orderlist.txt">remaining parts</a> at <a href="http://www.reichelt.de" target="_blank">Reichelt</a> or a similar shop in your country.
+    Please note that meanwhile SmashTV also provides a <a href="http://www.midibox-shop.com/buy_lvo.html" target="_blank">"Low Value Order"</a> option which is especially interesting for Europeans: buy the PCB only (-&gt; low shipping costs, no taxes), and buy the <a href="mbhp/mbhp_core_lpc17_orderlist.txt">remaining parts</a> at <a href="https://www.reichelt.de" target="_blank">Reichelt</a> or a similar shop in your country.
     </td>
     <td class="TABCOLOR2">Kit in <a href="http://www.midibox-shop.com" target="_blank">SmashTV's Shop</a>: ca. 27 EUR</td>
   </tr>
@@ -131,21 +131,21 @@ The PCB can be ordered at the <a href="http://www.midibox-shop.com/buy_lvo.html"
     <td class="TABCOLOR2">Frontpanel Components</td>
     <td class="TABCOLOR2">
       <ul class="CL">
-        <li>48 Mini Buttons (e.g. <a href="http://www.reichelt.de/Kurzhubtaster/TASTER-3301B/index.html?ACTION=3&GROUPID=3278&ARTICLE=27893&SHOW=1&START=0&OFFSET=16&;PROVID=2402" target="_blank&quot;">Reichelt: TASTER 3301B</a>)
-        </li><li>48 green LEDs (e.g. <a href="http://www.reichelt.de/LEDs-standard-hell/LED-3MM-ST-GN/index.html?ACTION=3&GROUPID=3018&ARTICLE=6829&SHOW=1&START=0&OFFSET=16&;PROVID=2402" target="_blank&quot;">Reichelt: LED 3MM ST GN</a>)
-        </li><li>16 red LEDs (e.g. <a href="http://www.reichelt.de/LEDs-standard-hell/LED-3MM-ST-RT/index.html?ACTION=3&GROUPID=3018&ARTICLE=6828&SHOW=1&START=0&OFFSET=16&;PROVID=2402" target="_blank&quot;">Reichelt: LED 3MM ST RT</a>)
-        </li><li>48 Diodes (e.g. <a href="http://www.reichelt.de/1N-UF-AA-Dioden/1N-4148/index.html?ACTION=3&GROUPID=2987&ARTICLE=1730&SHOW=1&START=0&OFFSET=16&;PROVID=2402" target="_blank&quot;">Reichelt: 1N 4148</a>)
-        </li><li>8 BC337 Transistors (e.g. <a href="http://www.reichelt.de/BC-Transistoren/BC-337-16/index.html?ACTION=3&GROUPID=2881&ARTICLE=4985&SHOW=1&START=0&OFFSET=16&;PROVID=2402" target="_blank&quot;">Reichelt: BC337</a>)
-        </li><li>8 1k Resistors (e.g. <a href="http://www.reichelt.de/1-4W-5-1-0-k-Ohm-9-1-k-Ohm/1-4W-1-0K/index.html?ACTION=3&GROUPID=3065&ARTICLE=1315&SHOW=1&START=0&OFFSET=16&;PROVID=2402" target="_blank&quot;">Reichelt: 1/4W 1,0K</a>)
-        </li><li>8 100 Ohm Resistors (e.g. <a href="http://www.reichelt.de/1-4W-5-100-Ohm-910-Ohm/1-4W-100/index.html?ACTION=3&GROUPID=3064&ARTICLE=1336&SHOW=1&START=0&OFFSET=16&;PROVID=2402" target="_blank&quot;">Reichelt: 1/4W 100</a>)
-        </li><li>1 2x8 DIL Header (e.g. <a href="http://www.reichelt.de/Pfosten-Wannenstecker/WSL-16G/index.html?ACTION=3&GROUPID=3231&ARTICLE=22822&SHOW=1&START=0&OFFSET=16&;PROVID=2402" target="_blank&quot;">Reichelt: WSL 16G</a>)
-        </li><li>2 2x8 DIL Sockets (e.g. <a href="http://www.reichelt.de/Pfosten-Wannenstecker/PFL-16/index.html?ACTION=3&GROUPID=3231&ARTICLE=14573&SHOW=1&START=0&OFFSET=16&;PROVID=2402" target="_blank&quot;">Reichelt: PFL 16</a>)
-        </li><li>3 2x5 DIL Headers (e.g. <a href="http://www.reichelt.de/Pfosten-Wannenstecker/WSL-10G/index.html?ACTION=3&GROUPID=3231&ARTICLE=22816&SHOW=1&START=0&OFFSET=16&;PROVID=2402" target="_blank&quot;">Reichelt: WSL 10G</a>)
-        </li><li>6 2x5 DIL Sockets (e.g. <a href="http://www.reichelt.de/Pfosten-Wannenstecker/PFL-10/index.html?ACTION=3&GROUPID=3231&ARTICLE=14571&SHOW=1&START=0&OFFSET=16&;PROVID=2402" target="_blank&quot;">Reichelt: PFL 10</a>)
-        </li><li>14 18mm bolt spacers (e.g. <a href="http://www.reichelt.de/Distanzhuelsen-etc-/DA-18MM/index.html?ACTION=3&GROUPID=3365&ARTICLE=44789&SHOW=1&START=0&OFFSET=16&;PROVID=2402" target="_blank&quot;">Reichelt: DA 18MM</a>)
-        </li><li>7 5mm bolt spacers (e.g. <a href="http://www.reichelt.de/Distanzhuelsen-etc-/DA-5MM/index.html?;ACTION=3;LA=444;GROUP=C77;GROUPID=3365;ARTICLE=7021;START=0;SORT=artnr;OFFSET=16;SID=11TVLbZ38AAAIAAG9MIgIec1e46ae3eb4fc2fe4e011f269170227" target="_blank&quot;">Reichelt: DA 5MM</a>)
-        </li><li>some 10mm M3 Screws (e.g. <a href="http://www.reichelt.de/Zylinderkopf-Schlitz-DIN84-/SZK-M3X10-200/index.html?ACTION=3&GROUPID=2753&ARTICLE=65694&SHOW=1&START=0&OFFSET=16&;PROVID=2402" target="_blank&quot;">Reichelt: SZK M3X10-200</a>)
-        </li><li>some M3 hexagon nuts (e.g. <a href="http://www.reichelt.de/6-kant-Muttern/SK-M3/index.html?ACTION=3&GROUPID=2761&ARTICLE=18083&SHOW=1&START=0&OFFSET=16&;PROVID=2402" target="_blank">Reichelt: SK M3</a>)
+        <li>48 Mini Buttons (e.g. <a href="https://www.reichelt.de/Kurzhubtaster/TASTER-3301B/index.html?ACTION=3&GROUPID=3278&ARTICLE=27893&SHOW=1&START=0&OFFSET=16&;PROVID=2402" target="_blank&quot;">Reichelt: TASTER 3301B</a>)
+        </li><li>48 green LEDs (e.g. <a href="https://www.reichelt.de/LEDs-standard-hell/LED-3MM-ST-GN/index.html?ACTION=3&GROUPID=3018&ARTICLE=6829&SHOW=1&START=0&OFFSET=16&;PROVID=2402" target="_blank&quot;">Reichelt: LED 3MM ST GN</a>)
+        </li><li>16 red LEDs (e.g. <a href="https://www.reichelt.de/LEDs-standard-hell/LED-3MM-ST-RT/index.html?ACTION=3&GROUPID=3018&ARTICLE=6828&SHOW=1&START=0&OFFSET=16&;PROVID=2402" target="_blank&quot;">Reichelt: LED 3MM ST RT</a>)
+        </li><li>48 Diodes (e.g. <a href="https://www.reichelt.de/1N-UF-AA-Dioden/1N-4148/index.html?ACTION=3&GROUPID=2987&ARTICLE=1730&SHOW=1&START=0&OFFSET=16&;PROVID=2402" target="_blank&quot;">Reichelt: 1N 4148</a>)
+        </li><li>8 BC337 Transistors (e.g. <a href="https://www.reichelt.de/BC-Transistoren/BC-337-16/index.html?ACTION=3&GROUPID=2881&ARTICLE=4985&SHOW=1&START=0&OFFSET=16&;PROVID=2402" target="_blank&quot;">Reichelt: BC337</a>)
+        </li><li>8 1k Resistors (e.g. <a href="https://www.reichelt.de/1-4W-5-1-0-k-Ohm-9-1-k-Ohm/1-4W-1-0K/index.html?ACTION=3&GROUPID=3065&ARTICLE=1315&SHOW=1&START=0&OFFSET=16&;PROVID=2402" target="_blank&quot;">Reichelt: 1/4W 1,0K</a>)
+        </li><li>8 100 Ohm Resistors (e.g. <a href="https://www.reichelt.de/1-4W-5-100-Ohm-910-Ohm/1-4W-100/index.html?ACTION=3&GROUPID=3064&ARTICLE=1336&SHOW=1&START=0&OFFSET=16&;PROVID=2402" target="_blank&quot;">Reichelt: 1/4W 100</a>)
+        </li><li>1 2x8 DIL Header (e.g. <a href="https://www.reichelt.de/Pfosten-Wannenstecker/WSL-16G/index.html?ACTION=3&GROUPID=3231&ARTICLE=22822&SHOW=1&START=0&OFFSET=16&;PROVID=2402" target="_blank&quot;">Reichelt: WSL 16G</a>)
+        </li><li>2 2x8 DIL Sockets (e.g. <a href="https://www.reichelt.de/Pfosten-Wannenstecker/PFL-16/index.html?ACTION=3&GROUPID=3231&ARTICLE=14573&SHOW=1&START=0&OFFSET=16&;PROVID=2402" target="_blank&quot;">Reichelt: PFL 16</a>)
+        </li><li>3 2x5 DIL Headers (e.g. <a href="https://www.reichelt.de/Pfosten-Wannenstecker/WSL-10G/index.html?ACTION=3&GROUPID=3231&ARTICLE=22816&SHOW=1&START=0&OFFSET=16&;PROVID=2402" target="_blank&quot;">Reichelt: WSL 10G</a>)
+        </li><li>6 2x5 DIL Sockets (e.g. <a href="https://www.reichelt.de/Pfosten-Wannenstecker/PFL-10/index.html?ACTION=3&GROUPID=3231&ARTICLE=14571&SHOW=1&START=0&OFFSET=16&;PROVID=2402" target="_blank&quot;">Reichelt: PFL 10</a>)
+        </li><li>14 18mm bolt spacers (e.g. <a href="https://www.reichelt.de/Distanzhuelsen-etc-/DA-18MM/index.html?ACTION=3&GROUPID=3365&ARTICLE=44789&SHOW=1&START=0&OFFSET=16&;PROVID=2402" target="_blank&quot;">Reichelt: DA 18MM</a>)
+        </li><li>7 5mm bolt spacers (e.g. <a href="https://www.reichelt.de/Distanzhuelsen-etc-/DA-5MM/index.html?;ACTION=3;LA=444;GROUP=C77;GROUPID=3365;ARTICLE=7021;START=0;SORT=artnr;OFFSET=16;SID=11TVLbZ38AAAIAAG9MIgIec1e46ae3eb4fc2fe4e011f269170227" target="_blank&quot;">Reichelt: DA 5MM</a>)
+        </li><li>some 10mm M3 Screws (e.g. <a href="https://www.reichelt.de/Zylinderkopf-Schlitz-DIN84-/SZK-M3X10-200/index.html?ACTION=3&GROUPID=2753&ARTICLE=65694&SHOW=1&START=0&OFFSET=16&;PROVID=2402" target="_blank&quot;">Reichelt: SZK M3X10-200</a>)
+        </li><li>some M3 hexagon nuts (e.g. <a href="https://www.reichelt.de/6-kant-Muttern/SK-M3/index.html?ACTION=3&GROUPID=2761&ARTICLE=18083&SHOW=1&START=0&OFFSET=16&;PROVID=2402" target="_blank">Reichelt: SK M3</a>)
       </li></ul>
     </td>
     <td class="TABCOLOR2">ca. 13 EUR</td>
@@ -161,23 +161,23 @@ Accordingly the total price of a complete MBSEQV4L is around 100 EUR + shipping 
 
 ## Acryl Case
 
-Christian created a nice minimalistic acryl case, see also <a href="http://midibox.org/forums/topic/15979-midibox-seq-v4lite/page__st__60__p__143354#entry143354" target="_blank">this forum article</a>.
-<center><img src="midibox_seq/mbseqv4l_acryl_case1.jpg" width="575" height="263"></center>
+Christian created a nice minimalistic acryl case, see also <a href="https://forum.midibox.org/t/midibox-seq-v4lite/15726" target="_blank">this forum article</a>.
+<p><img src="midibox_seq/mbseqv4l_acryl_case1.jpg" width="575" height="263" style="display:block;width:100%;height:auto"></p>
 
-<center><img src="midibox_seq/mbseqv4l_acryl_case2.jpg" width="575" height="259"></center>
+<p><img src="midibox_seq/mbseqv4l_acryl_case2.jpg" width="575" height="259" style="display:block;width:100%;height:auto"></p>
 
-By using <a href="http://www.ucapps.de/midibox_seq/mbseqv4l_acryl_case.zip" target="_blank">this .svg file</a> it can be directly ordered at <a href="http://www.formulor.de/" target="_blank">Formulor</a> in Germany.
+By using <a href="http://www.ucapps.de/midibox_seq/mbseqv4l_acryl_case.zip" target="_blank">this .svg file</a> it can be directly ordered at <a href="https://www.formulor.de/" target="_blank">Formulor</a> in Germany.
 
-Some guys already considered to create a new <a href="http://www.ponoko.com/" target="_blank">Ponoko Case</a>, please follow <a href="http://midibox.org/forums/topic/15979-midibox-seq-v4lite/page__st__60__p__143354#entry143354" target="_blank">the thread</a> regarding this topic.\
+Some guys already considered to create a new <a href="https://www.ponoko.com/" target="_blank">Ponoko Case</a>, please follow <a href="https://forum.midibox.org/t/midibox-seq-v4lite/15726" target="_blank">the thread</a> regarding this topic.\
 Alternative cases are definitely welcomed!!!
 
 Please note that Christian was using spacers with different lengths, my recommended sizes (5 mm + 2x18 mm) are already in the order list above. Together with the Screws and Nuts they are mounted as shown in this picture:
-<center><img src="midibox_seq/mbseqv4l_acryl_case3.jpg" width="575" height="206"></center>
+<div><img src="midibox_seq/mbseqv4l_acryl_case3.jpg" width="575" height="206"></div>
 
 Additional notes to distance between frontpanel and PCB: transistors have to be clipped after soldering so that they fit under the case. Sometimes it might also be necessary to adjust the LEDs if they touch the acryl. This can be done by heading up the legs from the bottom side, and pressing the LED against the PCB - this has to be done quickly (in less than 5 seconds), so that the LED won't be heat up too much!
 
 And last but not least: jumper J15_S of the MBHP_CORE_LPC17 module has to select the 5V option, otherwise buttons and LEDs won't work correctly:
-<center><img src="midibox_seq/mbseqv4l_3.jpg" width="575" height="431"></center>
+<div><img src="midibox_seq/mbseqv4l_3.jpg" width="575" height="431" alt="And last but not least: jumper J15_S of the MBHP_CORE_LPC17 module has to select the 5V option, otherwise buttons and LEDs..."></div>
 
 ## Additional Hardware Options
 
@@ -233,7 +233,7 @@ So far we only noticed a minor issue when an app changes the number of USB MIDI 
 - connect the core module to USB again
 
 Thereafter you should see an interface with the new names and the right number of USB MIDI Ports:
-<a href="mios32/macos_midi_setup.png"><img src="mios32/macos_midi_setup.png" width="550"></a>
+<a href="mios32/macos_midi_setup.png"><img src="mios32/macos_midi_setup.png" width="550" alt="Thereafter you should see an interface with the new names and the right number of USB MIDI Ports"></a>
 
 ## Button Functions
 
@@ -516,7 +516,7 @@ Thereafter you should see an interface with the new names and the right number o
 
 ## User Documentation
 
-[Wiki page maintained by the MIDIbox community](http://www.midibox.org/dokuwiki/doku.php?id=mididocs:index)
+[Wiki page maintained by the MIDIbox community](https://www.midibox.org/dokuwiki/doku.php?id=mididocs:index)
 
 ## License
 

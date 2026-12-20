@@ -60,7 +60,7 @@
     FF 05 11 | Decrecer banco del BankStick con sobrecarga
   - FF 05 12 | Incrementa banco del BankStick sin sobrecarga\
     FF 05 13 | Incrementa banco del BankStick con sobrecarga\
-    Ejemplo de base para panel:: [aqu&iacute;](http://www.midibox.org/midibox_gallery/matthias1.jpg)
+    Ejemplo de base para panel:: [aqu&iacute;](https://www.midibox.org/midibox_gallery/matthias1.jpg)
   - PayC ha a&ntilde;adido algunas mejoras especiales para pantallas de&nbsp;4x16
   - archivos
     separados para LCDs de 2x16, 2x20, 4x16 y 4x20 para simplificar futuras
@@ -333,7 +333,7 @@
   - soporte para extensi&oacute;n de motor opcional (ver [midibox64_mf.pdf](midibox/midibox64_mf.pdf)).
     Puedes encontrar m&aacute;s informaci&oacute;n sobre esta
     extensi&oacute;n que posibilita manejar hasta&nbsp;64 Motorfaders
-    /Motor-potes mirando [aqu&iacute;](midibox64_mf.html).\
+    /Motor-potes mirando [aqu&iacute;](midibox/midibox64_mf.pdf).\
     Se pueden conectar hasta 64 dispositivos a motor, hay que establecer el n&uacute;mero en el archivo .ini (ver [mk_syx.zip](midibox/mk_syx.zip)).
   - se
     ha mejorado el controlador de LED&nbsp;: se puede apagar/encender cada

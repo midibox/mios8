@@ -1,4 +1,4 @@
-<!-- HEADER 3 MIOS C Example -->
+<!-- HEADER 3 MIOS C Example: Sending 7bit MIDI Events on Rotary Encoder movements -->
 
 ### Sending 7bit MIDI Events on Rotary Encoder movements
 

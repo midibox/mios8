@@ -6,9 +6,9 @@
 
 ### Created 2008-2010
 
-<center><img src="midibox_seq/mbseq_case30.jpg" width="575" height="255"></center>
+<p><img src="midibox_seq/mbseq_case30.jpg" width="575" height="255" style="display:block;width:100%;height:auto"></p>
 
-<center><img src="midibox_seq/mbseq_case32.jpg" width="575" height="154"></center>
+<p><img src="midibox_seq/mbseq_case32.jpg" width="575" height="154" style="display:block;width:100%;height:auto"></p>
 
 ## Features
 
@@ -131,35 +131,35 @@ Tracks can be muted and solo'ed to build up a phrase. But the most important: ev
 ## Demos
 
 During the development phase of MIDIbox SEQ V4 I created some videos to demonstrate the new possibilities to the community. I think that they give a nice impression about what you can expect from the project, but please note: my musical skills are limited! I'm more a slave of my algorithms than an artist! ;-)
-<center>
+<div>
 <iframe src="https://player.vimeo.com/video/5250512" width="640" height="480" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe>
 <p><a href="https://vimeo.com/5250512">MIDIbox SEQ V4 Teaser #2</a></p>
-</center>
+</div>
 
-<center>
+<div>
 <iframe src="https://player.vimeo.com/video/3046696" width="640" height="483" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe>
 <p><a href="https://vimeo.com/3046696">MIDIbox SEQ V4 Teaser</a></p>
-</center>
+</div>
 
-<center>
+<div>
 <iframe width="640" height="360" src="https://www.youtube.com/embed/CrlMPq6zybY" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
 <p><a href="https://www.youtube.com/watch?v=CrlMPq6zybY">TK and Hawkeye - Air Time</a></p>
-</center>
+</div>
 
-<center>
+<div>
 <iframe width="640" height="360" src="https://www.youtube.com/embed/i-ClNqM_2eE" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
 <p><a href="https://www.youtube.com/watch?v=i-ClNqM_2eE">MIDIbox SEQ V4 and BLM16x16+X New Case Demo</a></p>
-</center>
+</div>
 
-<center>
+<div>
 <iframe width="640" height="360" src="https://www.youtube.com/embed/MkFrYHgEjag" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
 <p><a href="https://www.youtube.com/watch?v=MkFrYHgEjag">MIDIbox SEQ V4 Antilog Frontpanel Prototype Demo</a></p>
-</center>
+</div>
 
-<center>
+<div>
 <iframe width="640" height="360" src="https://www.youtube.com/embed/UJ3Wof8eCqc" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 <p><a href="https://www.youtube.com/watch?v=UJ3Wof8eCqc">Ande here from the productive version: MIDIbox SEQ V4+ midiphy Frontpanel Demo</a></p>
-</center>
+</div>
 
 ## License
 

@@ -12,7 +12,7 @@ Les diff&eacute;rences principales:
 - le quartz 1 MHz a &eacute;t&eacute; retir&eacute; du circuit.
   Si l'horloge du SID n'est pas synchronis&eacute;e au PIC, il peut
   arriver que le gate d'un DCO soit d&eacute;clench&eacute;
-  involontairement. Vous trouverez plus de d&eacute;tails dans <a href="http://www.midibox.org/forum/index.php?topic=5748.0" target="_blank">cet article du forum</a>\
+  involontairement. Vous trouverez plus de d&eacute;tails dans <a href="https://www.midibox.org/forum/index.php?topic=5748.0" target="_blank">cet article du forum</a>\
   Il est maintenant fortement recommand&eacute; de synchronis&eacute; le module SID depuis le module CORE ::J7:SO/PIC Pin #17
 - La connectique sur J2 a &eacute;t&eacute; r&eacute;arrang&eacute;e, afin qu'une connection 1:1 vers J10 du [module](mbhp_core.html) [Core](mbhp_core.html) soit de nouveau possible
 - R1 (une r&eacute;sistance 10k "pull-up") a &eacute;t&eacute;
@@ -32,13 +32,13 @@ Les diff&eacute;rences principales:
                 <table border="0" cellpadding="0" cellspacing="5" width="100%">
     <tbody>
                     <tr>
-      <td colspan="4" class="TABCOLOR1"><font size="3">Les mod&egrave;les de PCB peuvent &ecirc;tre ouverts, modifi&eacute;s et convertis avec</font><font size="3">&nbsp;<a href="http://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a></font></td>
+      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">Les mod&egrave;les de PCB peuvent &ecirc;tre ouverts, modifi&eacute;s et convertis avec</span><span class="fs-medium">&nbsp;<a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Module</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Sch&eacute;ma</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Layout</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Aper&ccedil;u</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Module</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Sch&eacute;ma</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Layout</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Aper&ccedil;u</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><i>MBHP_SID_V2</i></td>
@@ -57,7 +57,7 @@ Les diff&eacute;rences principales:
   <dd>
                 <p class="INFO">Ce diagramme montre de quelle mani&egrave;re doit &ecirc;tre connect&eacute; au module CORE un module SID V2:
   </p>
-                <center><img src="mbhp/mbhp_sid_v2_core_interconnections.gif" height="730" width="300"></center>
+                <div><img src="mbhp/mbhp_sid_v2_core_interconnections.gif" height="730" width="300"></div>
                 <p>
                 </p>
               </dd>
@@ -72,7 +72,7 @@ Les diff&eacute;rences principales:
                 <table cellpadding="0" cellspacing="0">
     <tbody>
                     <tr>
-      <td><img src="mbhp/mbhp_sid_1.jpg" alt="" border="0" height="332" width="280"></td>
+      <td><img src="mbhp/mbhp_sid_1.jpg" border="0" height="332" width="280" alt="Commencez par souder les 5 ponts, ces derniers vous &eacute;vitent d'avoir &agrave; r&eacute;aliser un pcb double-face..."></td>
       <td class="TABCOLOR2">Commencez par souder les 5 ponts, ces derniers
 vous &eacute;vitent d'avoir &agrave; r&eacute;aliser un pcb double-face
 (2-layer). Utilisez pour cela le reste des pattes de vos
@@ -81,7 +81,7 @@ mont&eacute;s, et attendez d'avoir fini tous vos modules avant de les
 jeter! :-)</td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_sid_6.jpg" alt="" border="0" height="206" width="280"></td>
+      <td><img src="mbhp/mbhp_sid_6.jpg" border="0" height="206" width="280" alt="Montez les deux condensateurs &quot;bypass&quot; sur la partie inf&eacute;rieure du PCB entre les pins Vss et la masse de..."></td>
       <td class="TABCOLOR2">Montez les deux condensateurs "bypass" sur la
 partie inf&eacute;rieure du PCB entre les pins Vss et la masse de
 chaque
@@ -90,14 +90,14 @@ d'alimentation +5V des 74HC595. Ils am&eacute;liorent
 l'int&eacute;grit&eacute; de l'alimentation&nbsp;.</td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_sid_2.jpg" alt="" border="0" height="265" width="280"></td>
+      <td><img src="mbhp/mbhp_sid_2.jpg" border="0" height="265" width="280" alt="Montez tous les autres composants &agrave; l'exception des trois ICs."></td>
       <td class="TABCOLOR2">Montez tous les autres composants &agrave;
 l'exception des trois ICs. Alimentez le module et v&eacute;rifiez les
 tensions entre les pins IC1:Vdd(28) et
 IC1:Vss(14) - vous devez avoir 12V pour le SID 6581, 9V pour leSID 8580&nbsp;.</td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_sid_3.jpg" alt="" border="0" height="290" width="280"></td>
+      <td><img src="mbhp/mbhp_sid_3.jpg" border="0" height="290" width="280" alt="Connectez maintenant le port J2 du module SID&nbsp;au port J10 du module CORE comme d&eacute;crit plus haut - ce n'est pas..."></td>
       <td class="TABCOLOR2">Connectez maintenant le port J2 du module SID&nbsp;au port J10 du module CORE comme d&eacute;crit <b>plus haut - ce n'est pas une connection 1:1&nbsp;!</b><br>
 Assurez-vous de la valeur des tensions suivantes:<br>
 IC1:Vcc(25) - IC1:Vss(14) = 5V<br>
@@ -106,7 +106,7 @@ IC3:Vdd(16) - IC3:Vss(8) = 5V<br>
                       </td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_sid_4.jpg" alt="" border="0" height="365" width="280"></td>
+      <td><img src="mbhp/mbhp_sid_4.jpg" border="0" height="365" width="280" alt="Comme il est expliqu&eacute; plus haut, l'horloge doit &ecirc;tre fourni par le Core:J7 (PIC Pin #17, qui est..."></td>
       <td class="TABCOLOR2">Comme il est
 expliqu&eacute; plus haut, l'horloge doit &ecirc;tre fourni par le
 Core:J7 (PIC Pin

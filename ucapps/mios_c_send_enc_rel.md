@@ -1,4 +1,4 @@
-<!-- HEADER 3 MIOS C Example -->
+<!-- HEADER 3 MIOS C Example: Sending relative MIDI Events on Rotary Encoder movements -->
 
 ### Sending relative MIDI Events on Rotary Encoder movements
 

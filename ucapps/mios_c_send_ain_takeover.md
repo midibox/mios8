@@ -1,4 +1,4 @@
-<!-- HEADER 3 MIOS C Example -->
+<!-- HEADER 3 MIOS C Example: Realizing a Soft-Takeover function for pots -->
 
 ### Realizing a Soft-Takeover function for pots
 

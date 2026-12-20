@@ -2,13 +2,13 @@
 
 # MIDIbox Hardware Platform, Module IIC MIDI&nbsp;
 
-<center><img src="mbhp/mbhp_iic_midi_sideview.jpg" height="464" width="550"></center>
+<div><img src="mbhp/mbhp_iic_midi_sideview.jpg" height="464" width="550"></div>
 
 Le module IIC MIDI procure un
 pontage entre
 les interfaces MIDI et IIC, et a &eacute;t&eacute;
 con&ccedil;u
-principalement pour les micro-contr&ocirc;leurs PIC16F88 de <a href="http://www.microchip.com" target="_blank">Microchip</a>,
+principalement pour les micro-contr&ocirc;leurs PIC16F88 de <a href="https://www.microchip.com" target="_blank">Microchip</a>,
 il fonctionne avec un firmware sp&eacute;cial (et pas sous MIOS!).
 
 IIC et MIDI sont toutes deux
@@ -47,7 +47,7 @@ Le firmware a
 d&eacute;vellop&eacute; pour g&eacute;rer
 jusqu'&agrave; 4 esclaves IIC
 MIDI&nbsp; via le bus IIC, avec un module CORE ma&icirc;tre:
-<center><img src="mbhp/mbhp_iic_midi_bus.gif" height="250" width="550"></center>
+<div><img src="mbhp/mbhp_iic_midi_bus.gif" height="250" width="550"></div>
 
 Chaque esclave a besoin d'une
 adresse
@@ -101,7 +101,7 @@ Cas d'Utilisation </h2>
 &eacute;t&eacute; d&eacute;vellop&eacute; pour
 r&eacute;pondre aux besoins suivant: </p>
                 <ul class="CL">
-                  <li>afin de contourner le <a href="http://forum.microchip.com/tm.aspx?m=85120" target="_blank">bug silicone EUSART</a>,
+                  <li>afin de contourner le <a href="https://forum.microchip.com/tm.aspx?m=85120" target="_blank">bug silicone EUSART</a>,
 que l'on retrouve sur la plupart des nouveaux PICs comme le PIC18F4620
 (64k flash) et le&nbsp; PIC18F4550 (USB), et qui affecte la
 stabilit&eacute; du port
@@ -157,7 +157,7 @@ l'adresse 0x10. en retirant des jumpers, les addresses 0x12, 0x14 ou
 module esclave a besoin d'une adresse unique sur le bus IIC, de fait
 n'utiliser jamais la m&ecirc;me configuration pour plus d'un module!</b><br>
                 </p>
-                <center><img src="mbhp/mbhp_iic_midi_jumpers.gif" height="204" width="551"></center>
+                <div><img src="mbhp/mbhp_iic_midi_jumpers.gif" height="204" width="551"></div>
                 <p></p>
                 <p class="DESC">Le Port J4 est un port
 "MIDIbox Link",
@@ -193,7 +193,7 @@ ceci causerait un court-circuit!</p>
                 <p class="DESC">Le diagramme
 simplifi&eacute; des inter-connections:<br>
                 </p>
-                <center><img src="mbhp/mbhp_iic_midi_interconnections.gif" height="429" width="550"></center>
+                <div><img src="mbhp/mbhp_iic_midi_interconnections.gif" height="429" width="550"></div>
                 <p></p>
                 <p class="DESC">Une r&eacute;sistance
 pull-up de 1k est
@@ -230,11 +230,11 @@ sch&eacute;ma est disponible&nbsp;<a href="mbhp/mbhp_burner_16f88_adapter.pdf">i
                 <p class="DESC">Photos de l'adaptateur 40
 pins vers 18 pins:<br>
                 </p>
-                <center><img src="mbhp/mbhp_burner_16f88_adapter.jpg" height="200" width="345"></center>
+                <div><img src="mbhp/mbhp_burner_16f88_adapter.jpg" height="200" width="345"></div>
                 <p></p>
                 <p class="DESC">La tension de
 programmation est de 13.1V (puce PIC16F!), vous devez utiliser le
-programme <a href="http://www.sprut.de/electronic/soft/pbrenner.htm" target="_blank">PBrenner</a>&nbsp;.</p>
+programme <a href="https://www.sprut.de/electronic/soft/pbrenner.htm" target="_blank">PBrenner</a>&nbsp;.</p>
               </dd>
             </dl>
 
@@ -284,7 +284,7 @@ d'&eacute;change (Stop) doit &ecirc;tre transmis afin de
 lib&eacute;rer
 le bus:<br>
                 </p>
-                <center><img src="mbhp/mbhp_iic_midi_tx.gif" height="57" width="548"></center>
+                <div><img src="mbhp/mbhp_iic_midi_tx.gif" height="57" width="548"></div>
                 <p></p>
                 <p class="DESC">Le tampon Tx a une taille
 de 96 bytes.
@@ -349,16 +349,16 @@ de paquet". Si il est &agrave; 0, le ma&icirc;tre peut
 abandonner
 l'&eacute;change en envoyant un NAK et un "Stop":<br>
                 </p>
-                <center><img src="mbhp/mbhp_iic_midi_rx_type0.gif" height="53" width="554"></center>
+                <div><img src="mbhp/mbhp_iic_midi_rx_type0.gif" height="53" width="554"></div>
                 <p></p>
                 <p class="DESC">Si le type de paquet n'est
 pas &agrave; z&eacute;ro, le ma&icirc;tre doit lire trois
 bytes suppl&eacute;mentaires:<br>
                 </p>
-                <center><img src="mbhp/mbhp_iic_midi_rx_type_ne_0.gif" height="101" width="550"></center>
+                <div><img src="mbhp/mbhp_iic_midi_rx_type_ne_0.gif" height="101" width="550"></div>
                 <p></p>
                 <p class="DESC">L'encodage d'un "paquet"
-est inspir&eacute; des sp&eacute;cifications <a href="http://www.usb.org/developers/devclass_docs" target="_blank">USB MIDI</a>&nbsp;.
+est inspir&eacute; des sp&eacute;cifications <a href="https://www.usb.org/documents" target="_blank">USB MIDI</a>&nbsp;.
 L'utilisation de ce format a un avantage: un routeur
 MIDI-&gt;IIC-&gt;USB&nbsp;a besoin de renvoyer
 simplement&nbsp;le
@@ -380,9 +380,9 @@ s
                 </p><table border="0" cellpadding="1" cellspacing="1" width="100%">
                   <tbody>
                     <tr>
-                      <td class="TABCOLOR1"><font size="2"><strong>Type</strong></font></td>
-                      <td class="TABCOLOR1"><font size="2"><strong>Taille</strong></font></td>
-                      <td class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
+                      <td class="TABCOLOR1"><span class="fs-small"><strong>Type</strong></span></td>
+                      <td class="TABCOLOR1"><span class="fs-small"><strong>Taille</strong></span></td>
+                      <td class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
                     </tr>
                     <tr>
                       <td class="TABCOLOR2">0x00</td>
@@ -584,15 +584,15 @@ Download </h2>
                 <table border="0" cellpadding="0" cellspacing="5" width="100%">
                   <tbody>
                     <tr>
-                      <td colspan="4" class="TABCOLOR1"><font size="3">les mod&egrave;les de PCB peuvent
-&ecirc;tre ouverts, modifi&eacute;s et convertis avec&nbsp;<a href="http://www.cadsoft.de/download.htm" target="_blank">Eagle
-Light</a></font></td>
+                      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">les mod&egrave;les de PCB peuvent
+&ecirc;tre ouverts, modifi&eacute;s et convertis avec&nbsp;<a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle
+Light</a></span></td>
                     </tr>
                     <tr>
-                      <td class="TABCOLOR1"><font size="2"><strong>Module</strong></font></td>
-                      <td class="TABCOLOR1"><font size="2"><strong>Sch&eacute;mas</strong></font></td>
-                      <td class="TABCOLOR1"><font size="2"><strong>Layout</strong></font></td>
-                      <td class="TABCOLOR1"><font size="2"><strong>Aper&ccedil;u</strong></font></td>
+                      <td class="TABCOLOR1"><span class="fs-small"><strong>Module</strong></span></td>
+                      <td class="TABCOLOR1"><span class="fs-small"><strong>Sch&eacute;mas</strong></span></td>
+                      <td class="TABCOLOR1"><span class="fs-small"><strong>Layout</strong></span></td>
+                      <td class="TABCOLOR1"><span class="fs-small"><strong>Aper&ccedil;u</strong></span></td>
                     </tr>
                     <tr>
                       <td class="TABCOLOR2"><i>MBHP_IIC_MIDI</i></td>
@@ -614,12 +614,12 @@ pr&eacute;vu</td>
                 <table border="0" cellpadding="0" cellspacing="5" width="100%">
                   <tbody>
                     <tr>
-                      <td colspan="4" class="TABCOLOR1"><font size="3">Firmware</font></td>
+                      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">Firmware</span></td>
                     </tr>
                     <tr>
-                      <td class="TABCOLOR1"><font size="2"><strong>Fichier</strong></font></td>
-                      <td class="TABCOLOR1"><font size="2"><strong>Taille</strong></font></td>
-                      <td class="TABCOLOR1" nowrap="nowrap"><font size="2"><strong>Description</strong></font></td>
+                      <td class="TABCOLOR1"><span class="fs-small"><strong>Fichier</strong></span></td>
+                      <td class="TABCOLOR1"><span class="fs-small"><strong>Taille</strong></span></td>
+                      <td class="TABCOLOR1" nowrap="nowrap"><span class="fs-small"><strong>Description</strong></span></td>
                     </tr>
                     <tr>
                       <td class="TABCOLOR2"><a href="mbhp/mbhp_iic_midi_v1_0c.zip">mbhp_iic_midi_v1_0c.zip</a></td>
@@ -635,17 +635,17 @@ source pour le&nbsp; PIC16F88</td>
                 <table border="0" cellpadding="0" cellspacing="5" width="100%">
                   <tbody>
                     <tr>
-                      <td colspan="4" class="TABCOLOR1"><font size="3">Informations compl&eacute;mentaires</font></td>
+                      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">Informations compl&eacute;mentaires</span></td>
                     </tr>
                     <tr>
-                      <td class="TABCOLOR1"><font size="2"><strong>Fichier</strong></font></td>
-                      <td class="TABCOLOR1"><font size="2"><strong>Taille</strong></font></td>
-                      <td class="TABCOLOR1" nowrap="nowrap"><font size="2"><strong>Description</strong></font></td>
+                      <td class="TABCOLOR1"><span class="fs-small"><strong>Fichier</strong></span></td>
+                      <td class="TABCOLOR1"><span class="fs-small"><strong>Taille</strong></span></td>
+                      <td class="TABCOLOR1" nowrap="nowrap"><span class="fs-small"><strong>Description</strong></span></td>
                     </tr>
                     <tr>
                       <td class="TABCOLOR2"><a href="mbhp/mbhp_iic_midi_orderlist.txt">mbhp_iic_midi_orderlist.txt</a></td>
                       <td class="TABCOLOR2">1k</td>
-                      <td class="TABCOLOR2">liste de commande chez <a href="http://www.reichelt.de/" target="_blank">Reichelt</a>&nbsp;</td>
+                      <td class="TABCOLOR2">liste de commande chez <a href="https://www.reichelt.de/" target="_blank">Reichelt</a>&nbsp;</td>
                     </tr>
                   </tbody>
                 </table>
@@ -656,7 +656,7 @@ source pour le&nbsp; PIC16F88</td>
 
 <dl>
               <dd>
-                <p class="DESC">Une application de bouclage logiciel (iic_midi_sw_loopback) est disponible &agrave; la section <a href="../precedents%20upload/mios_download.html">MIOS Download</a>&nbsp;,
+                <p class="DESC">Une application de bouclage logiciel (iic_midi_sw_loopback) est disponible &agrave; la section <a href="mios_download.html">MIOS Download</a>&nbsp;,
 qui d&eacute;tecte les modules esclaves connect&eacute;s, et renvoie
 directement les &eacute;v&egrave;nements MIDI entrants vers les ports
 de sorties de ces m&ecirc;mes modules MBHP_IIC_MIDI esclaves.C'est

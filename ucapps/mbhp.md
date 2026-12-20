@@ -2,7 +2,7 @@
 
 # The MIDIbox Hardware Platform
 
-<center><img src="mbhp/mbhp.jpg" alt="" width="499" height="300"></center>
+<div><img src="mbhp/mbhp.jpg" alt="" width="499" height="300"></div>
 
 The MIDIbox Hardware Platform is the consequential continuation of my work on MIDI controllers in the last years. It brings down every design to one standardized environment with reusable and exchangeable modules.\
 Well, this method is nothing new, did you ever saw the inner life of an old television, or a HIFI system, or a computer, or - of course - a modular synthesizer system? All are consisting of smaller or larger units, which interact over dedicated interfaces. This way of thinking, which simplifies the understanding of complex technical applications, is now also promoted by the MBHP.
@@ -21,9 +21,9 @@ Here are some example diagramms of MIDI applications which can be realized with 
 <dl>
    <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Project</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Module Diagramm</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Project</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Module Diagramm</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="midibox64.html">MIDIbox64</a></td>
@@ -82,7 +82,7 @@ Here are some example diagramms of MIDI applications which can be realized with 
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="midibox_sid.html">MIDIbox SID</a></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_sid.gif">mbhp_sid.gif</a></td>
+      <td class="TABCOLOR2"><a href="mbhp/mbhp_sid_v3.gif">mbhp_sid.gif</a></td>
       <td class="TABCOLOR2">A MIDI synthesizer</td>
     </tr>
     <tr>
@@ -92,7 +92,7 @@ Here are some example diagramms of MIDI applications which can be realized with 
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="midibox_seq.html">MIDIbox SEQ V4</a></td>
-      <td class="TABCOLOR2"><a href="midibox_seq/mbseq_v4_interconnections.gif">mbhp_seq.gif</a></td>
+      <td class="TABCOLOR2"><a href="midibox_seq/mbseq_v4_interconnections.pdf">mbhp_seq.gif</a></td>
       <td class="TABCOLOR2">A MIDI sequencer for the STM32 and LPC17</td>
     </tr>
   </table></dd>
@@ -110,7 +110,7 @@ Schematics and PCB layouts are published on the MBHP pages for people who want t
 
 Alternatively, premade PCBs and even complete Kits can be ordered at:
 - <a href="https://modularaddict.com/manufacturer/midibox" target="_blank">Modular Addict's MIDIbox Shop</a>: located in USA (ships worldwide) - PCBs, Kits, preburned PICs, Encoders, Potentiometers, LEDs, and other MIDIbox parts.
-- <a href="http://www.mikes-elektronikseite.de" target="_blank">Mikes Elektronikseite</a>: located in Germany (ships worldwide too) - PCBs, Kits, preburned PIC18F452, Parts
+- <a href="https://www.mikes-elektronikseite.de" target="_blank">Mikes Elektronikseite</a>: located in Germany (ships worldwide too) - PCBs, Kits, preburned PIC18F452, Parts
 
 **Compare prices and service before ordering!**
 

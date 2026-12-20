@@ -4,7 +4,7 @@
 
 ### Created in May 2002, redesign of the never completed [MIDIbox2 project](midibox/midibox_2_foto.jpg) from 1999
 
-<center><img src="midibox16e/midibox16e.jpg" width="575"></center>
+<div><img src="midibox16e/midibox16e.jpg" width="575" style="display:block;width:100%;height:auto"></div>
 
 # Check the long feature list at the bottom :-)
 
@@ -12,12 +12,12 @@
   <dt><h2>  Download </h2></dt>
   <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Schematics &amp; PCBs</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Schematics &amp; PCBs</strong></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>File</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Size</strong></font></td>
-      <td nowrap class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>File</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Size</strong></span></td>
+      <td nowrap class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mbhp.html">MBHP</a></td>
@@ -25,7 +25,7 @@
       <td class="TABCOLOR2">see MIDIbox Hardware Platform</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Firmware</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Firmware</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mios_download.html">MIOS Download</a></td>
@@ -48,15 +48,15 @@
       <td class="TABCOLOR2">MIDIbox64E ChangeLog</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Panel Layout</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Panel Layout</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="midibox16e/midibox16e.fpd">midibox16e.fpd</a></td>
       <td class="TABCOLOR2">12k</td>
-      <td class="TABCOLOR2">The panel layout has been created with <a href="http://www.schaeffer-apparatebau.de/FPD_index.htm" target="_blank">Frontplattendesigner</a>, a very usefull program by <a href="http://www.schaeffer-apparatebau.de" target="_blank">Schaeffer Apparatebau</a>. I mailed them my file and got back the ready made panel in between 9 days! :-) The panel fits to the TEKO364 chassis, which can be purchased at <a href="http://www.reichelt.de" target="_blank">Reichelt</a>. Feel free to use this file as template for your own panel.</td>
+      <td class="TABCOLOR2">The panel layout has been created with <a href="http://www.schaeffer-apparatebau.de/FPD_index.htm" target="_blank">Frontplattendesigner</a>, a very usefull program by <a href="http://www.schaeffer-apparatebau.de" target="_blank">Schaeffer Apparatebau</a>. I mailed them my file and got back the ready made panel in between 9 days! :-) The panel fits to the TEKO364 chassis, which can be purchased at <a href="https://www.reichelt.de" target="_blank">Reichelt</a>. Feel free to use this file as template for your own panel.</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>.syx File Generator</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>.syx File Generator</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="midibox/mk_syx.zip">mk_syx.zip</a></td>
@@ -69,18 +69,18 @@
       <td class="TABCOLOR2">Regarding the SysEx format</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Editor &amp; Download Manager</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Editor &amp; Download Manager</strong></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://miostools.midibox.org" target="_blank">miostools.midibox.org</a></td>
+      <td class="TABCOLOR2"><a href="https://miostools.midibox.org" target="_blank">miostools.midibox.org</a></td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">MIDIbox64E Editor by <a href="mailto:serge@programmeert.com">Serge</a></td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Tutorial</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Tutorial</strong></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://www.midibox.org/midibox16e_photos/index.html" target="_blank">Photos</a></td>
+      <td class="TABCOLOR2"><a href="https://www.midibox.org/midibox16e_photos/index.html" target="_blank">Photos</a></td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">Making of...</td>
     </tr>
@@ -90,10 +90,10 @@
       <td class="TABCOLOR2">The MIDIbox64E tutorial</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Misc.</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Misc.</strong></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://www.suckow.de/ralf/ledmatrix4x20/">LINK</a></td>
+      <td class="TABCOLOR2"><a href="https://www.suckow.de/ralf/ledmatrix4x20/">LINK</a></td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">4x20 LED matrix extension for RGB LEDs by Ralf Suckow</td>
     </tr>
@@ -103,7 +103,7 @@
       <td class="TABCOLOR2">Support at the MIDIbox Forum</td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://wiki.midibox.org" target="_blank">MIDIbox Wiki</a></td>
+      <td class="TABCOLOR2"><a href="https://wiki.midibox.org" target="_blank">MIDIbox Wiki</a></td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">A lot of additional informations on MIDIbox and MIOS</td>
     </tr>
@@ -113,7 +113,7 @@
       <td class="TABCOLOR2">Optional MIDI Thru Port</td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://www.midibox.org/users/tor_arne/midibox_cubase_setup.xml.zip" target="_blank">midibox_cubase_setup.xml.zip</a></td>
+      <td class="TABCOLOR2"><a href="https://www.midibox.org/users/tor_arne/midibox_cubase_setup.xml.zip" target="_blank">midibox_cubase_setup.xml.zip</a></td>
       <td class="TABCOLOR2">3k</td>
       <td class="TABCOLOR2">Cubase Remote Control Setup for MIDIbox64 by <a href="mailto:torarne@utepils.com">Tor Arne</a></td>
     </tr>
@@ -154,7 +154,7 @@
 <dl>
   <dt><h2>  Availability of Rotary Encoders </h2></dt>
   <dd><p class="DESC"><b>Hint:</b> rotary encoders which are not mechanically detented (in German: <i>"ohne mechanische Rasterung"</i>), should be preferred for MIDIbox64e, otherwise the quadroubled resolution feature of the firmware will not work correctly and you have to life with the rough resolution of a common encoder handler. So called "vertical types" are useful for mounting. There are also encoders available with built-in switch (button), which could be connected to some free DIN inputs.<br>
-A list of rotary encoders can be found in the MIDIbox Wiki at <a href="http://wiki.midibox.org" target="_blank">wiki.midibox.org  ->  WhereToOrder</a>.</p>
+A list of rotary encoders can be found in the MIDIbox Wiki at <a href="https://wiki.midibox.org" target="_blank">wiki.midibox.org  ->  WhereToOrder</a>.</p>
   </dd>
 </dl>
 
@@ -163,11 +163,11 @@ A list of rotary encoders can be found in the MIDIbox Wiki at <a href="http://wi
    <dt><h2>  Configuration </h2></dt>
    <dd>
 <p class="DESC">If your MIDIbox is stuffed with a display, most parameters can be configured directly on the box. The integrated MIDI-Learn function helps you to assign MIDI events to the pots and buttons fast &amp; easy. Optionally you can use the <a href="midibox/mk_syx.zip">mk_syx</a> script to convert a .ini textfile to a .syx binary SysEx dump file, which can be uploaded via MIDI. The script has been written in perl and runs under Windows, Macintosh, Be-OS, Linux, ...<br>
-<a href="mailto:serge@programmeert.com">Serge</a> developed a Windows GUI which is available under <a href="http://miostools.midibox.org">miostools.midibox.org</a>.<br>Here are some snapshots:<br>
-</p><center><img src="howto_tools/vmb64e_1.gif" width="578" height="455"></center>
-<center><img src="howto_tools/vmb64e_2.gif" width="578" height="455"></center>
-<center><img src="howto_tools/vmb64e_3.gif" width="578" height="455"></center>
-<center><img src="howto_tools/vmb64e_4.gif" width="578" height="455"></center>
+<a href="mailto:serge@programmeert.com">Serge</a> developed a Windows GUI which is available under <a href="https://miostools.midibox.org">miostools.midibox.org</a>.<br>Here are some snapshots:<br>
+</p><div><img src="howto_tools/vmb64e_1.gif" width="578" height="455"></div>
+<div><img src="howto_tools/vmb64e_2.gif" width="578" height="455"></div>
+<div><img src="howto_tools/vmb64e_3.gif" width="578" height="455"></div>
+<div><img src="howto_tools/vmb64e_4.gif" width="578" height="455"></div>
    </dd>
 </dl>
 

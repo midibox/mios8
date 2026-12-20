@@ -35,14 +35,14 @@ Following drum kits and sequences are part of the preset library. They are playe
 ## Root Menu
 
 This is the root menu of the Drum Engine:
-<center><img src="midibox_sid/cs2/d_root1.gif" width="434" height="38" alt="Root"></center>
+<div><img src="midibox_sid/cs2/d_root1.gif" width="434" height="38" alt="Root"></div>
 
 The root menu gives you quick access the submenus, which are described below.
 
 ## "Shift" Menu
 
 To initialise a drum patch, press the SHIFT (formerly LINK) button, and press the second select button below the LCD to change to the Dr (Drum) engine:
-<center><img src="midibox_sid/cs2/d_shift1.gif" width="242" height="38" alt="Shift"></center>
+<div><img src="midibox_sid/cs2/d_shift1.gif" width="242" height="38" alt="Shift"></div>
 
 Take note, that the default patch is a very "cheap" one where all sound parameters are set to their default value in order to give you a proper start for editing a new drum kit.
 
@@ -51,7 +51,7 @@ Better drum kits can be found in the preset bank from A033 upwards
 ## SEQuencer menu
 
 As the TRx0x-style sequencer is the most important feature of the drum engine, the appr. page can be entered with the first item of the root menu.
-<center><img src="midibox_sid/cs2/d_seq1.gif" width="338" height="38" alt="Sequencer"></center>
+<div><img src="midibox_sid/cs2/d_seq1.gif" width="338" height="38" alt="Sequencer"></div>
 
 A sequence pattern consists of 8 tracks with 16 steps, and 8 patterns are embedded within a patch.
 
@@ -82,7 +82,7 @@ The step editor displays the 16 steps of the selected track, and allows you to m
 - Track 8 Controls Instrument #15 (primary: \* and A) and #16 (secondary: S)
 
 The advantage of this method: it saves memory (8 sequences available instead of 4), and it allows to realize the typical Open/Close HH or High/Low Tom scheme from a single track.
-<center><img src="midibox_sid/cs2/d_edt1.gif" width="242" height="38" alt="Sequencer Edit"></center>
+<div><img src="midibox_sid/cs2/d_edt1.gif" width="242" height="38" alt="Sequencer Edit"></div>
 
 - **G/A/S:** toggles the selected step between Off/Gate On/Accented/Secondary mode
 - **Rot:** activates a rotate function, which allows you to scroll the pattern left/right. Press the button again to deactivate this function.
@@ -94,7 +94,7 @@ The step is selected with the main encoder.\
 Take note that the track can be selected with the Up/Down buttons of the control surface while in this page. Additionally, tracks can be directly selected with the 8 mod target buttons (named with E1/E2/L1/...L6).
 
 The sequencer configuration page contains following items:
-<center><img src="midibox_sid/cs2/d_sqc1.gif" width="290" height="38" alt="Sequencer Config"></center>
+<div><img src="midibox_sid/cs2/d_sqc1.gif" width="290" height="38" alt="Sequencer Config"></div>
 
 - **On:** enables/disables the sequencer function. *If disabled, drums can be directly played via MIDI!*
 - **Seq:** selects the initial pattern after a patch change. A pattern is normaly started **and selected** by pressing a note on a keyboard. So, this value is only relevant if you are using an alternative start method (e.g. MIDI start event if MBSID Clock generator in slave mode)
@@ -106,7 +106,7 @@ The sequencer configuration page contains following items:
 ## DRuM menu menu
 
 This is the only page where drum instruments are edited:
-<center><img class="lcd" src="midibox_sid/cs2/d_drm1.gif" width="626" height="38" alt="Drums"></center>
+<div><img class="lcd" src="midibox_sid/cs2/d_drm1.gif" width="626" height="38" alt="Drums"></div>
 
 - **Ins(trument):** selects the drum instrument (1..16)
 - **Mdl (Model):** selects the drum model - the number of available models depends on the firmware version
@@ -130,7 +130,7 @@ This is the only page where drum instruments are edited:
 Within the filter menu you can control the parameters of the SID filter. Each SID has only one 12db multistate filter, which can be assigned to the three oscillators and/or to the external audio input. Note that by default changes will take place for the left and right channel. By selecting a single channel within the "Shift" menu, you can do modifications for the two filters separately.
 
 Use the voice assigmment option within the DRM menu (-> VAs) if only specific drum instruments should be filtered.
-<center><img src="midibox_sid/cs2/d_fil1.gif" width="338" height="38" alt="Filter"></center>
+<div><img src="midibox_sid/cs2/d_fil1.gif" width="338" height="38" alt="Filter"></div>
 
 - **Chn (Channel):** assigns the filter to oscillator channel 1/2/3
 - **Cut (CutOff):** sets the cutoff frequency (12bit value) from 000 to FFF (hexadecimal format).
@@ -146,7 +146,7 @@ Use the voice assigmment option within the DRM menu (-> VAs) if only specific dr
 ## ConFiGuration menu
 
 Some basic settings for the MBSID Drum engine are collected here.
-<center><img src="midibox_sid/cs2/d_cfg1.gif" width="242" height="38" alt="Configuration"></center>
+<div><img src="midibox_sid/cs2/d_cfg1.gif" width="242" height="38" alt="Configuration"></div>
 
 - **ACh:** audio channel (Left/Right) - selects the left/right or both audio channels. Selection is only relevant for the Vol(ume) parameter.
 - **Vol (Volume):** adjusts the output volume of the SID.
@@ -160,26 +160,26 @@ Some basic settings for the MBSID Drum engine are collected here.
 
 ## KNoBs menu
 
-<center><img src="midibox_sid/cs2/d_knb1.gif" width="626" height="38" alt="Knobs"></center>
+<div><img src="midibox_sid/cs2/d_knb1.gif" width="626" height="38" alt="Knobs"></div>
 
 Knob assignments are available as well. The special coding of the parameter table (see [MIDIbox SID V2 parameter chart](https://github.com/midibox/mios8/blob/master/apps/synthesizers/midibox_sid_v2/doc/mbsidv2_parameter_chart.txt)) allows to control sound parameters individually for a specific, or the currently selected drum instrument.
 
 ## EXTernal menu
 
-<center><img class="lcd" src="midibox_sid/cs2/d_ext1.gif" width="770" height="38" alt="Externals"></center>
+<div><img class="lcd" src="midibox_sid/cs2/d_ext1.gif" width="770" height="38" alt="Externals"></div>
 
 In difference to the [Lead Engine](midibox_sid_manual_l.html), CV outputs are not available as modulation target. The static voltage levels and switch states can be changed here.
 
 ## SAVe menu
 
 ...is available as well of course! :)
-<center><img src="midibox_sid/cs2/d_sav1.gif" width="242" height="38" alt="Save"></center>
+<div><img src="midibox_sid/cs2/d_sav1.gif" width="242" height="38" alt="Save"></div>
 
-<center><img src="midibox_sid/cs2/d_sav2.gif" width="242" height="38" alt="Save"></center>
+<div><img src="midibox_sid/cs2/d_sav2.gif" width="242" height="38" alt="Save"></div>
 
 ## RaNDom Generator menu
 
-<center><img src="midibox_sid/cs2/d_rnd1.gif" width="338" height="38" alt="Random"></center>
+<div><img src="midibox_sid/cs2/d_rnd1.gif" width="338" height="38" alt="Random"></div>
 
 Parts of a drum patch can be randomized with a single push on the button.\
 Please note, that good results can be found faster by using the randomize function within the DRM and SEQ editor page, because it only changes the currently selected item, and doesn't overwrite the parameters/patterns of the remaining instruments/sequences.

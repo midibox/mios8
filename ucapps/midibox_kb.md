@@ -33,11 +33,11 @@ The main difference between the two applications is, that MIDIbox KB is optimize
 All schematics are subject to change without notice!
 <table width="100%" border="0" cellspacing="5" cellpadding="0">
     <tr>
-      <td colspan="2" class="TABCOLOR1"><font size="3">Supported Keyboard Types</font></td>
+      <td colspan="2" class="TABCOLOR1"><span class="fs-medium">Supported Keyboard Types</span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Schematic</strong></font></td>
-      <td nowrap class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Schematic</strong></span></td>
+      <td nowrap class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="midibox_kb/midibox_kb_scanmatrix_type1.pdf">midibox_kb_scanmatrix_type1.pdf</a></td>
@@ -52,7 +52,7 @@ All schematics are subject to change without notice!
       <td class="TABCOLOR2">Type #3 Keyboard with Velocity (alternating switch)</td>
     </tr>
     <tr>
-      <td colspan="2" class="TABCOLOR1"><font size="3">Fatar DR Adapters to <a href="mbhp_dio_matrix.html">MBHP_DIO_MATRIX</a> module</font></td>
+      <td colspan="2" class="TABCOLOR1"><span class="fs-medium">Fatar DR Adapters to <a href="mbhp_dio_matrix.html">MBHP_DIO_MATRIX</a> module</span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="midibox_kb/midibox_kb_fatar_df_61_interconnections.pdf">midibox_kb_fatar_df_61_interconnections.pdf</a></td>

@@ -4,7 +4,7 @@
 
 ### Date de Cr&eacute;ation: Avril 2002
 
-<center><img src="midifilter/midifilter.jpg" width="575"></center>
+<div><img src="midifilter/midifilter.jpg" width="575"></div>
 
 J'ai r&eacute;alis&eacute; ce projet en 2002, avant d'avoir cr&eacute;er le [MIOS](mios.html)&nbsp;.
 Ce boitier propose quelques fonctionnalit&eacute;s pour le traitements
@@ -32,7 +32,7 @@ d&eacute;j&agrave; disponible sur la page [download](mios_download.html)
 , elles vous donneront un aper&ccedil;u des possibilit&eacute;s du MIOS
 (et des exemples de programmation). Les membres de la communaut&eacute;
 MIDIbox &eacute;changent des conseils et ses trouvailles dans la
-section [C Programming](http://www.midibox.org/forum/index.php?board=25.0) du Forum, allez voir de ce c&ocirc;t&eacute; l&agrave; aussi.
+section [C Programming](https://www.midibox.org/forum/index.php?board=25.0) du Forum, allez voir de ce c&ocirc;t&eacute; l&agrave; aussi.
 
 Pour un simple boitier permettant de traiter les donn&eacute;es MIDI, un module [MBHP_CORE](mbhp.html)
 suffit, l'application peut ensuite &ecirc;tre charg&eacute;e dans le

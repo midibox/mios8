@@ -6,7 +6,7 @@
 
 # User Manual --- Frontpanel
 
-<center><a href="midibox_seq/mbseq_panel_v3_with_v4_labels.gif"><img src="midibox_seq/mbseq_panel_v3_with_v4_labels_small.gif" width="575" height="160" align="center">MIDIbox SEQ V3/V4 panel</a></center>
+<div><a href="midibox_seq/mbseq_panel_v3_with_v4_labels.gif"><img src="midibox_seq/mbseq_panel_v3_with_v4_labels_small.gif" width="575" height="160" align="center">MIDIbox SEQ V3/V4 panel</a></div>
 
 ## Buttons/LEDs of "Traditional" Frontpanel Layout
 
@@ -97,7 +97,7 @@ The GP LEDs will show the so called "selection pattern". This pattern can be cha
   </tr>
   <tr>
     <td> <span class="BIG">MENU</span></td>
-    <td> <span class="NORM">press this button together with a GP button in order to jump to a menu page directly. The page assignments are documented <a href="midibox_seq/mbseq_din_v4.pdf">here</a>.</span></td>
+    <td> <span class="NORM">press this button together with a GP button in order to jump to a menu page directly. The page assignments are documented <a href="midibox_seq/mbseq_v4_din.pdf">here</a>.</span></td>
   </tr>
   <tr>
     <td> <span class="BIG">SELECT</span></td>
@@ -152,11 +152,11 @@ The GP LEDs will show the so called "selection pattern". This pattern can be cha
 
 ## Additional Buttons/LEDs of MIDIbox SEQ V4 Frontpanel Layout
 
-<center><a href="midibox_seq/mbseq_panel_v4.gif"><img src="midibox_seq/mbseq_panel_v4_small.gif" width="575" height="178" align="center">Enhanced (optional) MIDIbox SEQ V4 panel</a></center>
+<div><a href="midibox_seq/mbseq_panel_v4.gif"><img src="midibox_seq/mbseq_panel_v4_small.gif" width="575" height="178" align="center">Enhanced (optional) MIDIbox SEQ V4 panel</a></div>
 
 If you are planning to create your own frontpanel, following additional buttons and LEDs are recommended, which are new for MIDIbox SEQ V4, and therefore haven't been considered in the MBSEQ V2 frontpanel layout. The buttons can be connected to any free DIN (button) and DOUT (LED) pin, and they have to be enabled in the MBSEQ_HW.V4 file.
 
-The picture shows <a href="http://www.midibox.org/dokuwiki/doku.php?id=wilba_mb_seq" target="_blank">Wilba's Frontpanel layout</a>. A special PCB is available which replaces the DIN and DOUT modules. All buttons, encoders and LEDs are directly mounted on the PCB together with the DIN/DOUT shift registers.
+The picture shows <a href="https://www.midibox.org/dokuwiki/doku.php?id=wilba_mb_seq" target="_blank">Wilba's Frontpanel layout</a>. A special PCB is available which replaces the DIN and DOUT modules. All buttons, encoders and LEDs are directly mounted on the PCB together with the DIN/DOUT shift registers.
 
 The frontpanel PCB can be connected to the MBHP_CORE_STM32 resp. MBHP_CORE_LPC17 module with a simple 1:1 cable to J8/J9 of the core (see [this picture](midibox_seq/mbseq_v4_wilbas_pcb_connections.jpg)).
 <table class="BOX" width="575" align="CENTER" border cellspacing="2" cellpadding="3">

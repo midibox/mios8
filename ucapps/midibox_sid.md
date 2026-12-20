@@ -1,10 +1,10 @@
-<!-- HEADER 3 MIDIbox SID -->
+<!-- HEADER 3 MIDIbox SID V2 -->
 
 # MIDIbox SID V2
 
 ### Created 2002-2007
 
-<center><img src="midibox_sid/midibox_sid_cs2.jpg" width="575" height="502"></center>
+<div><img src="midibox_sid/midibox_sid_cs2.jpg" width="575" height="502" style="display:block;width:100%;height:auto"></div>
 
 - **MP3**"http://www.ucapps.de/mp3/midibox_sid/mbsidv2_demo1.mp3"#ffffff** <span class="LI"><a href="midibox_sid_manual_l.html"><b>Lead Engine</b></a></span>
 - **MP3**"http://www.ucapps.de/mp3/midibox_sid/mbsid_v2_tk2_soundbank_demo.mp3"#ffffff** <span class="LI"><a href="midibox_sid_manual_b.html"><b>Bassline Engine</b></a></span>
@@ -13,28 +13,28 @@
 - **MP3**"http://www.ucapps.de/mp3/midibox_sid/mbsidv2_superpoly_experiment.mp3"#ffffff** <span class="LI"><a href="midibox_sid_manual_e.html"><b>Superpoly</b></a></span>
 - **MP3**"http://www.ucapps.de/mp3/midibox_sid/j00lz-MB_6582_Test3.mp3"#ffffff** <span class="LI">Demo by j00lz</span>
 
-<center>
+<div>
 <iframe src="https://player.vimeo.com/video/1633684" width="640" height="483" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe>
 <p><a href="https://vimeo.com/1633684">MIDIbox SID V2 Bassline Demo #3 c64</a> from <a href="https://vimeo.com/ucapps">Thorsten Klose</a> on <a href="https://vimeo.com">Vimeo</a>.</p>
-</center>
+</div>
 
-<center>
+<div>
 <iframe src="https://player.vimeo.com/video/1634079" width="640" height="483" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe>
 <p><a href="https://vimeo.com/1634079">MIDIbox SID V2 Bassline Demo #5</a> from <a href="https://vimeo.com/ucapps">Thorsten Klose</a> on <a href="https://vimeo.com">Vimeo</a>.</p>
-</center>
+</div>
 
-<center>
+<div>
 <iframe src="https://player.vimeo.com/video/8003266" width="640" height="360" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe>
 <p><a href="https://vimeo.com/8003266">sammichSID, MB-808, MIDIbox SEQ</a> from <a href="https://vimeo.com/ucapps">Thorsten Klose</a> on <a href="https://vimeo.com">Vimeo</a>.</p>
-</center>
+</div>
 
-<center><iframe width="560" height="315" src="https://www.youtube.com/embed/2DkwQ9ldVxk" frameborder="0" allowfullscreen></iframe>
-<br><a href="http://www.youtube.com/watch?v=2DkwQ9ldVxk" target="_blank">Demo Tune by Robert Engstrand</a></center>
+<div><iframe width="560" height="315" src="https://www.youtube.com/embed/2DkwQ9ldVxk" frameborder="0" allowfullscreen></iframe>
+<br><a href="https://www.youtube.com/watch?v=2DkwQ9ldVxk" target="_blank">Demo Tune by Robert Engstrand</a></div>
 
 [Users Manual of MIDIbox SID V2](midibox_sid_manual.html) (provides a lot of details and additional sound samples)
 
 [Link to old MIDIbox SID V1 page](midibox_sid_v1.html)
-<center><img src="midibox_sid/midibox_sid_v2_inside.jpg" width="575" height="431"><br><i>The home of 4xPIC18F4685 and 8xSIDs</i></center>
+<div><img src="midibox_sid/midibox_sid_v2_inside.jpg" width="575" height="431" style="display:block;width:100%;height:auto"><br><i>The home of 4xPIC18F4685 and 8xSIDs</i></div>
 
 MIDIbox SID is a non-commercial & "DIY-only" project. Beside of the common SID functions (three oscillators, triangle/saw/pulse/noise and mixed waveforms, independent envelope generators for the amplitudes, sync & ringmodulation, 12db multistate low/band/highpass/notch filter) it features four different software based synthesizer engine implementations:
 
@@ -105,11 +105,11 @@ MIDIbox SID is a non-commercial & "DIY-only" project. Beside of the common SID f
 - control the internal sequencers from your MIDI keyboard - concept is focused on live jam sessions
 - listen to good old C64 tunes on original SID chips by using the ASID protocol (SidStation)
 - control your analog synths from the [mighty sound engine](midibox_sid_manual_cv.html)!
-- [Modular](mbhp.html) and <a href="http://www.midibox.org/dokuwiki/wilba_mb_6582" target="_blank">complete</a> PCB solutions available
+- [Modular](mbhp.html) and <a href="https://www.midibox.org/dokuwiki/wilba_mb_6582" target="_blank">complete</a> PCB solutions available
 - extend the source code by individual features
-- a <a href="http://forum.midibox.org" target="_blank">helpful DIY community</a>
+- a <a href="https://forum.midibox.org" target="_blank">helpful DIY community</a>
 
-<center><img src="midibox_sid/mb-6582.jpg" width="500" height="333"><br><a href="http://www.midibox.org/dokuwiki/wilba_mb_6582" target="_blank">MIDIbox SID V2 in a MB-6582 case made by Wilba</a></center>
+<div><img src="midibox_sid/mb-6582.jpg" width="500" height="333" style="display:block;width:100%;height:auto"><br><a href="https://www.midibox.org/dokuwiki/wilba_mb_6582" target="_blank">MIDIbox SID V2 in a MB-6582 case made by Wilba</a></div>
 
 ## License
 

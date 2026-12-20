@@ -41,7 +41,7 @@ The MIDIO128 V3 application consists of:
   Without the control surface patches can only be edited with a PC/Mac
 - up to 8 pots/faders connected to J5A/J5B of the core module
 
-<center><a href="midio128/midio128_v3_interconnections.pdf"><img src="midio128/midio128_v3_interconnections.png" width="550" height="425"></a></center>
+<div><a href="midio128/midio128_v3_interconnections.pdf"><img src="midio128/midio128_v3_interconnections.png" width="550" height="425"></a></div>
 
 ## Controlling Reed Relays
 
@@ -103,15 +103,15 @@ So far we only noticed a minor issue when an app changes the number of USB MIDI 
 - connect the core module to USB again
 
 Thereafter you should see an interface with the new names and the right number of USB MIDI Ports:
-<a href="mios32/macos_midi_setup.png"><img src="mios32/macos_midi_setup.png" width="550"></a>
+<a href="mios32/macos_midi_setup.png"><img src="mios32/macos_midi_setup.png" width="550" alt="Thereafter you should see an interface with the new names and the right number of USB MIDI Ports"></a>
 
 ## The Control Surface
 
-<center><img src="midio128/midio128_v3_cs.jpg" width="550" height="554"></center>
+<div><img src="midio128/midio128_v3_cs.jpg" width="550" height="554"></div>
 
 The optional control surface allows to edit most configuration values without the need of a computer. The detented rotary encoder and buttons can be directly connected to J10 of the MBHP_CORE_LPC17, resp. J10A of the MBHP_CORE_STM32F4 module, no special DIN shift register is required (see also [this schematic](midio128/midio128_v3_interconnections.pdf)).
 
-Meanwhile also a PCB is available which has been created by Ilmentator - see <a href="http://www.midibox.org/dokuwiki/doku.php?id=scs_pcb&#midibox_scs_standard_control_surface_module" target="_blank">this Wiki page</a>.
+Meanwhile also a PCB is available which has been created by Ilmentator - see <a href="https://www.midibox.org/dokuwiki/doku.php?id=scs_pcb&#midibox_scs_standard_control_surface_module" target="_blank">this Wiki page</a>.
 
 After startup the main screen will be displayed:\
 <img src="midio128/cs3/main1.gif" width="242" height="38" alt="Screen">\
@@ -215,7 +215,7 @@ Each OSC port has an individual remote IP, a remote port (to which OSC packets w
   - **Text Msg (Integer):** uses human readable pathes, values are in integer format
   - **Text Msg (Float):** uses human readable pathes, values are in float format
   - **MPP (Pianist Pro):** selects format which is used by <a href="http://moocowmusic.com/PianistPro/index.html" target="_blank">Pianist Pro</a>
-  - **TOSC (TouchOSC):** selects format which is used by <a href="http://hexler.net/software/touchosc" target="_blank">TouchOSC</a>
+  - **TOSC (TouchOSC):** selects format which is used by <a href="https://hexler.net/software/touchosc" target="_blank">TouchOSC</a>
 
 See the [MIDIbox OSC page](midibox_osc.html) for more details about the OSC protocol.
 
@@ -269,13 +269,13 @@ allows to store and restore a patch on SD Card of a given name.
 
 Patches are stored in "CSV" (character separated values) format on SD Card, the items are delimited with semicolons.
 
-This format allows to edit patches with a common text editor, but also in a spreadsheet with Microsoft Excel or <a href="http://www.openoffice.org" target="_blank">OpenOffice</a>.
+This format allows to edit patches with a common text editor, but also in a spreadsheet with Microsoft Excel or <a href="https://www.openoffice.org" target="_blank">OpenOffice</a>.
 Most simple solution: mount the SD Card, search for the .MIO patch (e.g. "DEFAULT.MIO"), rename it to "DEFAULT.CSV" and double-click on the file.\
 Open Office will ask you for some formatting parameters, just use the default setup:
-<center><a href="midio128/midio128_v3_spreadsheet1.png"><img src="midio128/midio128_v3_spreadsheet1.png" width="550"></a></center>
+<div><a href="midio128/midio128_v3_spreadsheet1.png"><img src="midio128/midio128_v3_spreadsheet1.png" width="550" alt="Open Office will ask you for some formatting parameters, just use the default setup"></a></div>
 
 Now each cell will contain a single configuration value, and you can simply edit/copy/paste/etc... - vertically and horizontally!
-<center><a href="midio128/midio128_v3_spreadsheet2.png"><img src="midio128/midio128_v3_spreadsheet2.png" width="550"></a></center>
+<div><a href="midio128/midio128_v3_spreadsheet2.png"><img src="midio128/midio128_v3_spreadsheet2.png" width="550"></a></div>
 
 Note that some columns (such as USB2..4, RES1..4, etc...) have no effect yet, and are reserved for future extensions.
 *(more details on the value formats required? This should be selfexplaining...)*
@@ -297,7 +297,7 @@ Once enabled, the SD Card should be automatically mounted by your operating syst
 ## Accessing Files from MIOS Studio
 
 The Filebrowser of [MIOS Studio](mios_studio.html) allows to access the SD Card via USB MIDI:
-<center><img src="mios_studio/mios_studio_filebrowser.png" width="952" height="550"></center>
+<div><img src="mios_studio/mios_studio_filebrowser.png" width="952" height="550" alt="The Filebrowser of MIOS Studio allows to access the SD Card via USB MIDI"></div>
 
 The "Update" button retrieves the directory structure. Once it has been read, files and directories can be selected in the directory tree.\
 Existing files can be downloaded to your computer at a speed of ca. 40..50 kb/s.\
@@ -308,7 +308,7 @@ The edit functions allow to modify files in text or binary (hex) format, which i
 
 Some configuration values can be edited from the MIOS Terminal which is part of [MIOS Studio](mios_studio.html).\
 Enter "help" to get a list of available commands:
-<center><a href="midio128/midio128_v3_terminal.png"><img src="midio128/midio128_v3_terminal.png" width="550"></a></center>
+<div><a href="midio128/midio128_v3_terminal.png"><img src="midio128/midio128_v3_terminal.png" width="550" alt="Enter &quot;help&quot; to get a list of available commands"></a></div>
 
 In future it could be possible to edit any configuration parameter from the terminal, which might be helpful for runtime editing if MIDIO128 is used without a control surface.
 

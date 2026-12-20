@@ -4,7 +4,7 @@
 
 ### Entstanden in den Jahren 1998-2001
 
-<center><img src="midibox/midibox_plus_foto.jpg" width="575"></center>
+<div><img src="midibox/midibox_plus_foto.jpg" width="575"></div>
 
 <!-- TOC -->
 
@@ -32,7 +32,7 @@
    <dt><h2>  Die Hardware </h2></dt>
    <dd>
 <p class="DESC">Das Herzst&uuml;ck der MIDIbox besteht aus einem PIC16F874 (oder PIC16F877) von
-<a href="http://www.microchip.com" target="_blank">Microchip</a>, der mit 20 MHz getaktet ist
+<a href="https://www.microchip.com" target="_blank">Microchip</a>, der mit 20 MHz getaktet ist
 und somit eine ausreichend hohe Performance zum Handling der Potentiomenter
 und zum Versenden der MIDI-Messages bietet. Als AD-Umsetzer kommt der interne 8-Kanal ADC zum Einsatz. Mit Hilfe zweier externer Multiplexer kann die Box auf 16 Kan&auml;le erweitert werden. Ebenfalls angeschlossen ist ein HD 44780-kompatibles LC-Display (Industriestandard).</p>
    </dd>
@@ -63,7 +63,7 @@ zugeschickt wird.</p>
    <dt><h2>  Fertige Leiterplatte </h2></dt>
    <dd>
 <p class="DESC">Die g&uuml;nstigste (aber vielleicht auch fehleranf&auml;lligste) L&ouml;sung ist der Aufbau auf einer Lochrasterplatine. In den letzten Jahren haben aber auch verschiedene Leute Leiterplattenlayouts zum &auml;tzen einer Platine erstellt (siehe Download-Sektion).<br>
-Aufgrund der vielen Anfragen habe ich mich letztendlich dazu entschlossen, eine neue Leiterplatte mit der Freeware "Eagle-Light" zu layouten, so dass man die Platine nach belieben ab&auml;ndern und von einem PCB-Hersteller anfertigen lassen kann. Genauso wie die <a href="mbhp.html">MBHP</a> Module, kann man die Leiterplatte auch direkt im Online-Shop von <a href="http://www.mikes-elektronikseite.de/midiseite.htm" target="_blank">"Mikes Elektronikseite"</a> f&uuml;r gerade mal 6 Euro bestellen! :-)
+Aufgrund der vielen Anfragen habe ich mich letztendlich dazu entschlossen, eine neue Leiterplatte mit der Freeware "Eagle-Light" zu layouten, so dass man die Platine nach belieben ab&auml;ndern und von einem PCB-Hersteller anfertigen lassen kann. Genauso wie die <a href="mbhp.html">MBHP</a> Module, kann man die Leiterplatte auch direkt im Online-Shop von <a href="https://www.mikes-elektronikseite.de/midiseite.htm" target="_blank">"Mikes Elektronikseite"</a> f&uuml;r gerade mal 6 Euro bestellen! :-)
    </p></dd>
 </dl>
 
@@ -83,7 +83,7 @@ Aufgrund der vielen Anfragen habe ich mich letztendlich dazu entschlossen, eine 
 und Mausbedienung bisher am Sound-T&uuml;fteln hinderten, und wieviel man
 aus Soundkarten wie die SBLive, AWE oder XG herausholen kann, ohne irgendwelche Samples zu klauen.<br>
 </p><p class="DESC">Demo-Songs, die ich mit einer AWE64, SBLive Value, Yamaha AN1x und nat&uuml;rlich der MIDIbox erstellt habe, sind unter
-<a href="http://www.mp3.de/home/frequencies" target="_blank">http://www.mp3.de/home/frequencies</a>
+<a href="https://www.mp3.de/home/frequencies" target="_blank">https://www.mp3.de/home/frequencies</a>
 zu finden.
    </p></dd>
 </dl>
@@ -92,12 +92,12 @@ zu finden.
   <dt><h2>  Download </h2></dt>
   <dd><table border="0" cellspacing="5" cellpadding="0">
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Schaltpl&auml;ne</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Schaltpl&auml;ne</strong></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Datei</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Gr&ouml;sse</strong></font></td>
-      <td nowrap class="TABCOLOR1"><font size="2"><strong>Beschreibung</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Datei</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Gr&ouml;sse</strong></span></td>
+      <td nowrap class="TABCOLOR1"><span class="fs-small"><strong>Beschreibung</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="midibox/midibox_plus_8.pdf">midibox_plus_8.pdf</a></td>
@@ -130,7 +130,7 @@ zu finden.
       <td class="TABCOLOR2">Optional MIDIbox-to-COM Interface</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>PCBs</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>PCBs</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="midibox/midibox_plus_pcb_dave_v2.zip">midibox_plus_pcb_dave_v2.zip</a></td>
@@ -150,10 +150,10 @@ zu finden.
     <tr>
       <td class="TABCOLOR2"><a href="midibox/mplus_pcb_v1.brd">mplus_pcb_v1.brd</a></td>
       <td class="TABCOLOR2">51k</td>
-      <td class="TABCOLOR2">Dies ist das neue, gegen&uuml;ber dem finalen Schaltplan konsistente Board. Die .brd Datei kann mit <a href="http://www.cadsoft.de/cgi-bin/download.pl?page=/home/cadsoft/html_public/download.htm.de&dir=pub/program/4.0" target="_blank">Eagle Light</a> angesehen, modifiziert und konvertiert werden.</td>
+      <td class="TABCOLOR2">Dies ist das neue, gegen&uuml;ber dem finalen Schaltplan konsistente Board. Die .brd Datei kann mit <a href="https://www.cadsoft.de/cgi-bin/download.pl?page=/home/cadsoft/html_public/download.htm.de&dir=pub/program/4.0" target="_blank">Eagle Light</a> angesehen, modifiziert und konvertiert werden.</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Firmwares</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Firmwares</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="midibox/midibox_plus_v1910.zip">midibox_plus_v1910.zip</a></td>
@@ -166,7 +166,7 @@ zu finden.
       <td class="TABCOLOR2">ChangeLog of MIDIbox Plus Firmware</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>.syx File Generator</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>.syx File Generator</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="midibox/mk_syx.zip">mk_syx.zip</a></td>
@@ -179,7 +179,7 @@ zu finden.
       <td class="TABCOLOR2">SysEx Formatbeschreibung</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Editor &amp; Download Manager</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Editor &amp; Download Manager</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="http://serge.uCApps.de" target="_blank">serge.uCApps.de</a></td>
@@ -192,7 +192,7 @@ zu finden.
       <td class="TABCOLOR2">Preset file with for MPlus editor. Has to be copied into the same directory like the program.</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Misc.</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Misc.</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="http://forum.ucapps.de">MIDIbox Forum</a></td>
@@ -205,7 +205,7 @@ zu finden.
       <td class="TABCOLOR2">Beschreibung zur MIDIbox Plus</td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://www.midibox.org/users/heico/midibox_plus_hardware_tutorial.zip">midibox_plus_hardware_tutorial.zip</a></td>
+      <td class="TABCOLOR2"><a href="https://www.midibox.org/users/heico/midibox_plus_hardware_tutorial.zip">midibox_plus_hardware_tutorial.zip</a></td>
       <td class="TABCOLOR2">6.8MB!</td>
       <td class="TABCOLOR2">Dieses sehr professionelle Tutorial wurde von <a href="mailto:contact@heicoart.de">Heico</a> erstellt. Es ist mit zahlreichen Bildern und Videos illustriert und eignet sich besonders f&uuml;r Anf&auml;nger, die vorher noch nie mit Elektronikbauteilen gebastelt haben.<br>Es basiert auf dem alten Design - wer bereits dieses Board aufgebaut hat und die neueste Firmware benutzen moechte, muss ein zus&auml;tzliches Kabel zwischen Pin #23 des PIC Prozessors und dem R/W Eingang des LCD l&ouml;ten (hier der <a href="midibox/midibox_plus_16_old.pdf">alte Schaltplan</a> mit der &Auml;nderung). Achtung: einige Bauteile unterscheiden sich vom aktuellen Hardware-Stand!</td>
     </tr>
@@ -215,7 +215,7 @@ zu finden.
       <td class="TABCOLOR2">Erweiterungsschaltungen f&uuml;r die MIDIbox</td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://wiki.midibox.org" target="_blank">MIDIbox Wiki</a></td>
+      <td class="TABCOLOR2"><a href="https://wiki.midibox.org" target="_blank">MIDIbox Wiki</a></td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">A lot of additional informations on MIDIbox</td>
     </tr>
@@ -225,7 +225,7 @@ zu finden.
       <td class="TABCOLOR2">Optionaler MIDI Thru Port</td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://www.midibox.org/users/tor_arne/midibox_cubase_setup.xml.zip" target="_blank">midibox_cubase_setup.xml.zip</a></td>
+      <td class="TABCOLOR2"><a href="https://www.midibox.org/users/tor_arne/midibox_cubase_setup.xml.zip" target="_blank">midibox_cubase_setup.xml.zip</a></td>
       <td class="TABCOLOR2">3k</td>
       <td class="TABCOLOR2">Cubase Remote Control Setup for MIDIbox64 by <a href="mailto:torarne@utepils.com">Tor Arne</a></td>
     </tr>
@@ -245,14 +245,14 @@ zu finden.
 <dl>
   <dt><h2>  Soldering Guide </h2></dt>
   <dd>
-<p class="DESC">Hier ein paar kurze Hinweise zum neuen <a href="midibox/mplus_pcb_v1.brd">mplus_pcb_v1.brd</a> (<a href="midibox/mplus_pcb_v1.gif">mplus_pcb_v1.gif</a>) board zum selber-&auml;tzen oder selber-bestellen auf <a href="http://www.mikes-elektronikseite.de/midiseite.htm" target="_blank">"Mikes Elektronikseite"</a>. Die Bauteile gibt es bei <a href="http://www.reichelt.de" target="_blank">Reichelt</a>, hier die <a href="midibox/midibox_plus_orderlist.txt">St&uuml;ckliste</a>.</p>
+<p class="DESC">Hier ein paar kurze Hinweise zum neuen <a href="midibox/mplus_pcb_v1.brd">mplus_pcb_v1.brd</a> (<a href="midibox/mplus_pcb_v1.gif">mplus_pcb_v1.gif</a>) board zum selber-&auml;tzen oder selber-bestellen auf <a href="https://www.mikes-elektronikseite.de/midiseite.htm" target="_blank">"Mikes Elektronikseite"</a>. Die Bauteile gibt es bei <a href="https://www.reichelt.de" target="_blank">Reichelt</a>, hier die <a href="midibox/midibox_plus_orderlist.txt">St&uuml;ckliste</a>.</p>
   <dd><table cellspacing="0" cellpadding="0">
     <tr>
-      <td><img src="midibox/mplus_pcb_1.jpg" width="280" height="225" border="0" alt=""></td>
+      <td><img src="midibox/mplus_pcb_1.jpg" width="280" height="225" border="0" alt="Start with soldering the 7 bridges and 2 isolated cables which save you from creating a 2-layer board."></td>
       <td class="TABCOLOR2">Start with soldering the 7 bridges and 2 isolated cables which save you from creating a 2-layer board. You can use the cutted legs of caps and resistors, before you throw them away! :-)<br>The exact location of the bridges can be seen <a href="midibox/mplus_pcb_v1.gif">here</a> in form of red tracks.</td>
     </tr>
     <tr>
-      <td><img src="midibox/mplus_pcb_2.jpg" width="280" height="150" border="0" alt=""></td>
+      <td><img src="midibox/mplus_pcb_2.jpg" width="280" height="150" border="0" alt="The 20 MHz crystal has to be soldered at the bottom side."></td>
       <td class="TABCOLOR2">The 20 MHz crystal has to be soldered at the bottom side. Take care that the metal case doesn't get in touch with tracks; isolation can be ensured by using an adhesive tape (sticky tape, "tesa film") underneath the crystal.</td>
     </tr>
     <tr>
@@ -260,36 +260,36 @@ zu finden.
       <td class="TABCOLOR2"></td>
     </tr>
     <tr>
-      <td><img src="midibox/mplus_pcb_4.jpg" width="280" height="249" border="0" alt=""></td>
+      <td><img src="midibox/mplus_pcb_4.jpg" width="280" height="249" border="0" alt="Solder the parts except for the ICs."></td>
       <td class="TABCOLOR2">Solder the parts except for the ICs. Take care for the polarity of the diodes and caps (see <a href="midibox/mplus_pcb_v1.gif">PCB layout</a> again)!<br></td>
     </tr>
     <tr>
-      <td><img src="midibox/mplus_pcb_5.jpg" width="280" height="193" border="0" alt=""></td>
+      <td><img src="midibox/mplus_pcb_5.jpg" width="280" height="193" border="0" alt="Apply power to the module after all parts except the ICs are mounted."></td>
       <td class="TABCOLOR2">Apply power to the module after all parts except the ICs are mounted. Check the voltage levels between the most important pins with a multimeter (analog or digital doesn't matter) before plugging the ICs into the sockets:<br>
 IC1:MCLR(1) - IC1:Vss(12) = 5V<br>
 IC1:Vdd(11) - IC1:Vss(12) = 5V<br>
 IC1:Vdd(32) - IC1:Vss(31) = 5V
     </td></tr>
     <tr>
-      <td><img src="midibox/mplus_pcb_6.jpg" width="280" height="173" border="0" alt=""></td>
+      <td><img src="midibox/mplus_pcb_6.jpg" width="280" height="173" border="0" alt="If it hasn't been done before: now you should program the firmware into the PIC."></td>
       <td class="TABCOLOR2">If it hasn't been done before: now you should program the firmware into the PIC. Here a picture of the <a href="mbhp_burner.html">PIC</a> programmer in action.</td>
     </tr>
     <tr>
-      <td><img src="midibox/mplus_pcb_7.jpg" width="280" height="234" border="0" alt=""></td>
+      <td><img src="midibox/mplus_pcb_7.jpg" width="280" height="234" border="0" alt="A picture of a finished board - now it's time to connect the LEDs, buttons, pots, display, ..."></td>
       <td class="TABCOLOR2">A picture of a finished board - now it's time to connect the LEDs, buttons, pots, display, ... (<b>disconnect the power supply when you change anything on the circuit!<b>)</b></b></td>
     </tr>
     <tr>
-      <td><img src="midibox/mplus_pcb_8.jpg" width="280" height="212" border="0" alt=""></td>
+      <td><img src="midibox/mplus_pcb_8.jpg" width="280" height="212" border="0" alt="This picture shows how the (optional) LCD display has to be connected with a ribbon cable."></td>
       <td class="TABCOLOR2">This picture shows how the (optional) LCD display has to be connected with a ribbon cable. With a "Displaytech 16*2 LCD" it's just a 1:1 connection, for other displays the order of pins may differ (refer to the appr. datasheet!).</td>
     </tr>
     <tr>
-      <td><img src="midibox/mplus_pcb_9.jpg" width="280" height="172" border="0" alt=""></td>
+      <td><img src="midibox/mplus_pcb_9.jpg" width="280" height="172" border="0" alt="All components mounted - follow this link for the Tutorial"></td>
       <td class="TABCOLOR2">All components mounted - <a href="midibox_tutorial_de.html">follow this link</a> for the Tutorial</td>
     </tr>
   </table></dd>
   </dd>
 </dl>
 
-<center><img src="midibox/midibox_keyboard.jpg" width="575" alt="Reduced MIDIbox Hardware built into a MIDI Keyboard from the Fleamarket (total cost for Keyboard & MIDIbox: about 40 EUR)"></center>
+<div><img src="midibox/midibox_keyboard.jpg" width="575" alt="Reduced MIDIbox Hardware built into a MIDI Keyboard from the Fleamarket (total cost for Keyboard & MIDIbox: about 40 EUR)"></div>
 
 <!-- FOOTER -->

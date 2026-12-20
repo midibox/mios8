@@ -1,4 +1,4 @@
-<!-- HEADER 3 Low-Cost MIDI Knobbox -->
+<!-- HEADER 3 Low-Cost MIDI Knobbox (expired) -->
 
 [--> Enough from the old stuff, go back to the MIDIbox page](midibox.html)
 
@@ -8,14 +8,14 @@
 
 ### Created in June 1998, published in Elektor 2/2000
 
-<center><img src="midibox/midibox_foto.jpg" width="575"></center>
+<div><img src="midibox/midibox_foto.jpg" width="575"></div>
 
 <a name="Hardware"></a>
 <dl>
    <dt><h2>  The Hardware </h2></dt>
    <dd>
 <p class="DESC">The main part of the MIDIbox is the Microcontroller PIC 16F84 by 
-<a href="http://www.microchip.com" target="_blank">Microchip</a>, which is clocked
+<a href="https://www.microchip.com" target="_blank">Microchip</a>, which is clocked
 with 10 MHz. It gives enough performance to handle the potentiometers and to
 send MIDI data. The AD converter MAX 186 by <a href="http://www.maxim-ic.com" target="_blank">Maxim</a>
 is used to measure the voltage from the potentiometers and convert it into
@@ -166,9 +166,9 @@ stole it from soundfont archives. Yeah, its really cool. :)
 Here are some examples which were recorded at the first week after
 the MIDIbox was running:</p>
    <dl>
-      <dt> <img src="images/bullet.gif" alt=""> <a href="http://www.ucapps.de/mp3/midibox/bsp1.mp3">bsp1.mp3</a> <font size="-1"> <i>(140k)</i> LFO experiments </font></dt>
-      <dt> <img src="images/bullet.gif" alt=""> <a href="http://www.ucapps.de/mp3/midibox/bsp2.mp3">bsp2.mp3</a> <font size="-1"> <i>(154k)</i> Drum Jam </font></dt>
-      <dt> <img src="images/bullet.gif" alt=""> <a href="http://www.ucapps.de/mp3/midibox/bsp3.mp3">bsp3.mp3</a> <font size="-1"> <i>(119k)</i> Techno-Sequence (melody taken from radio... ;) </font></dt>
+      <dt> <img src="images/bullet.gif" alt=""> <a href="http://www.ucapps.de/mp3/midibox/bsp1.mp3">bsp1.mp3</a> <span class="fs-smaller"> <i>(140k)</i> LFO experiments </span></dt>
+      <dt> <img src="images/bullet.gif" alt=""> <a href="http://www.ucapps.de/mp3/midibox/bsp2.mp3">bsp2.mp3</a> <span class="fs-smaller"> <i>(154k)</i> Drum Jam </span></dt>
+      <dt> <img src="images/bullet.gif" alt=""> <a href="http://www.ucapps.de/mp3/midibox/bsp3.mp3">bsp3.mp3</a> <span class="fs-smaller"> <i>(119k)</i> Techno-Sequence (melody taken from radio... ;) </span></dt>
    </dl>
    </dd>
 </dl>

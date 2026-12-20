@@ -4,7 +4,7 @@
 
 # Options Mat&eacute;rielles
 
-<center><a href="midibox_seq/mbseq_v3_interconnections.pdf"><img src="midibox_seq/mbseq_v3_interconnections.gif" width="575" height="586"></a></center>
+<div><a href="midibox_seq/mbseq_v3_interconnections.pdf"><img src="midibox_seq/mbseq_v3_interconnections.gif" width="575" height="586"></a></div>
 
 Voici quelques explications &agrave; propos des diff&eacute;rentes options mat&eacute;rielles support&eacute;es par la [MIDIbox SEQ V3](midibox_seq.html). La plupart de ces options sont configurables dans le fichier setup_mbseq_v3.asm lorsqu'elle ne sont pas activ&eacute;es par d&eacute;faut. Si vous changez une option, vous devez alors r&eacute;assembler votre application avant de l'uploader dans votre MIDIbox, la proc&eacute;dure est d&eacute;crite dans le tutoriel [MPASM](howto_tools_mpasm.html)
 
@@ -43,7 +43,7 @@ Voici quelques explications &agrave; propos des diff&eacute;rentes options mat&e
   </dt>
   <dd>
    <p class="DESC">A  la diff&eacute;rence de ce qui est sugg&eacute;r&eacute;  pour les  encodeurs destin&eacute;s au contr&ocirc;leurs bas&eacute;s  sur le  MIOS, pour le MIDIbox SEQ je recommande fortement des <strong>encodeurs  rotatifs avec d&eacute;tente (detended)</strong>!  C'est &agrave; dire des encodeurs qui tournent par "pas", en  faisant  des petits "click" plus ou moins perceptibles.Bien s&ucirc;r, le  MIOS  propose trois types d'encodeurs, et tous fonctionnent avec  l'application. Mais pour un s&eacute;quenceur, o&ugrave; vous  voulez  s&eacute;lectionner les notes  exactement et non "en douceur", les encodeurs rotatifs avec  d&eacute;tente sont vraiment plus adapt&eacute;s.</p>
-   <p class="DESC">Notez qu'il existe deux types d'encodeurs rotatifs (voir aussi <a href="http://www.midibox.org/dokuwiki/doku.php?id=encoder_specifications">cette page du Wiki</a>). Le fichier setup_mbseq_v3.asm a &eacute;t&eacute; pr&eacute;-configur&eacute; sur "MIOS_ENC_MODE_DETENTED2", ce qui correspond au type d'encodeur le plus fr&eacute;quent (ceux propos&eacute;s par Voti/SmashTV). Si vous constatez que vos encodeurs ne fonctionne que dans une seule direction, changez le type pour "MIOS_ENC_MODE_DETENTED" &agrave; la fin du fichier setup.</p>
+   <p class="DESC">Notez qu'il existe deux types d'encodeurs rotatifs (voir aussi <a href="https://www.midibox.org/dokuwiki/doku.php?id=encoder_specifications">cette page du Wiki</a>). Le fichier setup_mbseq_v3.asm a &eacute;t&eacute; pr&eacute;-configur&eacute; sur "MIOS_ENC_MODE_DETENTED2", ce qui correspond au type d'encodeur le plus fr&eacute;quent (ceux propos&eacute;s par Voti/SmashTV). Si vous constatez que vos encodeurs ne fonctionne que dans une seule direction, changez le type pour "MIOS_ENC_MODE_DETENTED" &agrave; la fin du fichier setup.</p>
   </dd>
 </dl>
 
@@ -97,7 +97,7 @@ Voici quelques explications &agrave; propos des diff&eacute;rentes options mat&e
    <p class="DESC">Une autre option mat&eacute;rielle permet d'utiliser  64 boutons GP au lieu de 16, ou d'utiliser 64 boutons en plus des 16 boutons16 GP.</p>
    <p class="DESC">Toutes les options disponibles , et les r&eacute;glages appropri&eacute;s sont d&eacute;cris dans les fichiers CHANGELOG.txt et setup_mbseq_v3.asm de l'application.</p>
    <p class="DESC"><a href="mbhp/button_duoled_matrix.pdf">Pinning of Button/Duo-LED matrix</a> <i>(Note: le circuit n&eacute;cessite d'&ecirc;tre am&eacute;lior&eacute; pour les LEDs de forte intensit&eacute;!)</i></p>
-   <p class="DESC">J'ai construit une matrice de  Bouton/Duo-LED  dans un boitier s&eacute;par&eacute; pour ma MIDIbox SEQ, et install&eacute; juste au dessus dans mon rack- <a href="http://www.midibox.org/midibox_seq_blm_ext/">photos</a>. <b>WARNING:</b> il n'existe pas de PCB pr&eacute;-imprim&eacute;- d&eacute;conseill&eacute; donc pour les d&eacute;butants!</p>
+   <p class="DESC">J'ai construit une matrice de  Bouton/Duo-LED  dans un boitier s&eacute;par&eacute; pour ma MIDIbox SEQ, et install&eacute; juste au dessus dans mon rack- <a href="https://www.midibox.org/midibox_seq_blm_ext/">photos</a>. <b>WARNING:</b> il n'existe pas de PCB pr&eacute;-imprim&eacute;- d&eacute;conseill&eacute; donc pour les d&eacute;butants!</p>
   </dd>
 </dl>
 
@@ -116,7 +116,7 @@ Voici quelques explications &agrave; propos des diff&eacute;rentes options mat&e
     <h2>  Modules MBHP_IIC_MIDI </h2>
   </dt>
   <dd>
-    <p class="DESC">Dans la mesure ou le  PIC18F4620 est affect&eacute; par le bug EUSART  (voir aussi <a href="http://www.midibox.org/dokuwiki/doku.php?id=mios_pic18f4620">cette page du Wiki</a>), au minimum un module <a href="mbhp_iic_midi.html">MBHP_IIC_MIDI</a> doit &ecirc;tre utilis&eacute; pour la MIDIbox SEQ, pour assurer la stabilit&eacute; de la sortie MIDI.. Ce module reste &eacute;conomique, et il est tr&eacute;s simple d'en instaler jusqu'&agrave; 4 pour multiplier le nombre de sortie MIDI.</p>
+    <p class="DESC">Dans la mesure ou le  PIC18F4620 est affect&eacute; par le bug EUSART  (voir aussi <a href="https://www.midibox.org/dokuwiki/doku.php?id=mios_pic18f4620">cette page du Wiki</a>), au minimum un module <a href="mbhp_iic_midi.html">MBHP_IIC_MIDI</a> doit &ecirc;tre utilis&eacute; pour la MIDIbox SEQ, pour assurer la stabilit&eacute; de la sortie MIDI.. Ce module reste &eacute;conomique, et il est tr&eacute;s simple d'en instaler jusqu'&agrave; 4 pour multiplier le nombre de sortie MIDI.</p>
     <p class="DESC">Le principal avantage d'utiliser plusieurs ports  MIDI est la r&eacute;duction de la latence(car les &eacute;v&egrave;nements MIDI peuvent &ecirc;tre envoy&eacute;s en parall&egrave;le), et cela simplifie la gestion des canaux MIDI (si chacun de vos synth&eacute;s est connect&eacute; sur un port diff&eacute;rent, vous n'avez plus &agrave; vous occuper de configuer des canaux MIDI diff&eacute;rents)</p>
     <p class="DESC">L'entr&eacute;e MIDI du module MBHP_IIC_MIDI n'est pas prise en charge, de fait la version <a href="mbhp/mbhp_iic_midi_out_only.pdf">"OUT only"</a> est suffisante.</p>
     <p class="DESC">Le diagramme suivant indique les  <a href="midibox_seq/mbseq_v3_interconnections.pdf">interconnections entre modules</a></p>
@@ -171,14 +171,14 @@ Voici quelques explications &agrave; propos des diff&eacute;rentes options mat&e
      <h2>  Co&ucirc;t de Fabrication</h2>
    </dt>
    <dd>
-   <p class="INFO">Voici une liste pour le setup classique de la  "MIDIbox SEQ V3"  - vous pouvez  r&eacute;duire le co&ucirc;t de revient en choisissant des  boutons plus  &eacute;conomiques, un boitier et un panneau moins cher ou en  organisant des achats collectifs sur le <a href="http://forum.midibox.org" target="_blank">MIDIbox Forum</a>!</p>
-   <p class="INFO">Notez que des PCBs  pr&ecirc;ts &agrave; l'emploi peuvent &ecirc;tre  command&eacute;s sur le site <a href="http://www.mikes-elektronikseite.de/midiseite.htm" target="_blank">www.mikes-elektronikseite.de</a> ou <a href="http://mbhp.coinoptech.com/" target="_blank">http://mbhp.coinoptech.com</a>. Ils propose &eacute;galement des kits complets pour les modules et d'autres composants (comme les encodeurs rotatifs).</p>
-   <p class="INFO">Les prix et num&eacute;raux de commandes sont pour  <a href="http://www.reichelt.de" target="_blank">Reichelt</a> si rien n'est sp&eacute;cifi&eacute;. Une liste des magasins d'&eacute;lectronique en dehors de l'Allemagne est disponible sur le <a href="http://www.midibox.org/dokuwiki/doku.php?id=where_to_order_components">Wiki</a></p>
+   <p class="INFO">Voici une liste pour le setup classique de la  "MIDIbox SEQ V3"  - vous pouvez  r&eacute;duire le co&ucirc;t de revient en choisissant des  boutons plus  &eacute;conomiques, un boitier et un panneau moins cher ou en  organisant des achats collectifs sur le <a href="https://forum.midibox.org" target="_blank">MIDIbox Forum</a>!</p>
+   <p class="INFO">Notez que des PCBs  pr&ecirc;ts &agrave; l'emploi peuvent &ecirc;tre  command&eacute;s sur le site <a href="https://www.mikes-elektronikseite.de/midiseite.htm" target="_blank">www.mikes-elektronikseite.de</a> ou <a href="http://mbhp.coinoptech.com/" target="_blank">http://mbhp.coinoptech.com</a>. Ils propose &eacute;galement des kits complets pour les modules et d'autres composants (comme les encodeurs rotatifs).</p>
+   <p class="INFO">Les prix et num&eacute;raux de commandes sont pour  <a href="https://www.reichelt.de" target="_blank">Reichelt</a> si rien n'est sp&eacute;cifi&eacute;. Une liste des magasins d'&eacute;lectronique en dehors de l'Allemagne est disponible sur le <a href="https://www.midibox.org/dokuwiki/doku.php?id=where_to_order_components">Wiki</a></p>
    <dd><table width="550" border="0" cellspacing="5" cellpadding="0">
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Partie</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Prix</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Partie</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Prix</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mbhp_core.html">1 MBHP_CORE</a><br>module</td>
@@ -210,12 +210,12 @@ Voici quelques explications &agrave; propos des diff&eacute;rentes options mat&e
     <tr>
       <td class="TABCOLOR2">LCDs</td>
       <td class="TABCOLOR2">deux &eacute;crans  2x40 Displaytech "LCD 402A LED"<br>
-        <i>Astuce: vous pouvez la plupart du temps trouver de tels &eacute;crans LCD sur <a href="http://www.ebay.com" target="_blank">EBay</a> pour moins de 10 EUR!</i></td>
+        <i>Astuce: vous pouvez la plupart du temps trouver de tels &eacute;crans LCD sur <a href="https://www.ebay.com" target="_blank">EBay</a> pour moins de 10 EUR!</i></td>
       <td class="TABCOLOR2">ca. 50 EUR</td>
     </tr>
     <tr>
       <td class="TABCOLOR2">BankSticks</td>
-      <td class="TABCOLOR2">au moins  3 x 24LC512-I/P pour les Patterns/Song/Mixer Map, Part #4915665 chez <a href="http://www.farnell.com" target="_blank">Farnell</a>, Part #579-24LC512-I/P chez <a href="http://www.mouser.com" target="_blank">Mouser</a></td>
+      <td class="TABCOLOR2">au moins  3 x 24LC512-I/P pour les Patterns/Song/Mixer Map, Part #4915665 chez <a href="https://www.farnell.com" target="_blank">Farnell</a>, Part #579-24LC512-I/P chez <a href="https://www.mouser.com" target="_blank">Mouser</a></td>
       <td class="TABCOLOR2">ca. 9 EUR</td>
     </tr>
     <tr>
@@ -230,12 +230,12 @@ Voici quelques explications &agrave; propos des diff&eacute;rentes options mat&e
     </tr>
     <tr>
       <td class="TABCOLOR2">17 encoders</td>
-      <td class="TABCOLOR2">Par exemple  M-SW-ROT chez <a href="http://www.voti.nl/winkel/producten.html#M-SW-ROT" target="_blank">Voti</a> ou les encodeurs Bourns chez <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV's Shop</a> </td>
+      <td class="TABCOLOR2">Par exemple  M-SW-ROT chez <a href="https://www.voti.nl/winkel/producten.html#M-SW-ROT" target="_blank">Voti</a> ou les encodeurs Bourns chez <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV's Shop</a> </td>
       <td class="TABCOLOR2">ca. 20 EUR</td>
     </tr>
     <tr>
       <td class="TABCOLOR2">16 Knobs<br>1 datawheel</td>
-      <td class="TABCOLOR2">12 x "DK13-164 black-soft", 4 x "DK13-164 gray-soft", 1 x "DK38-144" chez <a href="http://www.albs.de" target="_blank">Albs</a></td>
+      <td class="TABCOLOR2">12 x "DK13-164 black-soft", 4 x "DK13-164 gray-soft", 1 x "DK38-144" chez <a href="https://www.albs.de" target="_blank">Albs</a></td>
       <td class="TABCOLOR2">ca. 12 EUR</td>
     </tr>
     <tr>
@@ -250,7 +250,7 @@ Voici quelques explications &agrave; propos des diff&eacute;rentes options mat&e
     </tr>
     <tr>
       <td class="TABCOLOR2">Case</td>
-      <td class="TABCOLOR2">rack 19" 3U  #460 019 chez <a href="http://www.pollin.de" target="_blank">Pollin</a></td>
+      <td class="TABCOLOR2">rack 19" 3U  #460 019 chez <a href="https://www.pollin.de" target="_blank">Pollin</a></td>
       <td class="TABCOLOR2">ca. 33 EUR</td>
     </tr>
     <tr>

@@ -4,7 +4,7 @@
 
 # User Manual
 
-<center><img src="midibox_seq/mbseq_v4.jpg" width="575" height="175"></center>
+<div><img src="midibox_seq/mbseq_v4.jpg" width="575" height="175"></div>
 
 ## Chapters
 
@@ -21,12 +21,12 @@
 
 ## User Documentation
 
-- <a href="http://wiki.midibox.org/doku.php?id=mididocs:seq:beginners_guide:start" target="_blank">The MIDIbox SEQ V4 Beginner's Guide</a>\
+- <a href="https://wiki.midibox.org/doku.php?id=mididocs:seq:beginners_guide:start" target="_blank">The MIDIbox SEQ V4 Beginner's Guide</a>\
   A \*must read\* for all beginners (print it out!)
-- <a href="http://www.midibox.org/dokuwiki/doku.php?id=mididocs:midibox_seq_v4" target="_blank&quot;">Additional wiki pages</a> maintained by the MIDIbox community
+- <a href="https://www.midibox.org/dokuwiki/doku.php?id=mididocs:midibox_seq_v4" target="_blank&quot;">Additional wiki pages</a> maintained by the MIDIbox community
 
 ## Open Questions?
 
-Please visit the <a href="http://midibox.org/forums/forum/33-midibox-seq/" target="_blank">MIDIbox SEQ forum section</a> for further information.
+Please visit the <a href="https://forum.midibox.org/c/midibox-seq/31" target="_blank">MIDIbox SEQ forum section</a> for further information.
 
 <!-- FOOTER -->

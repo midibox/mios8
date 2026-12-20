@@ -2,7 +2,7 @@
 
 # MIDIbox Hardware Platform
 
-<center><img src="mbhp/mbhp.jpg" alt="" width="499" height="300"></center>
+<div><img src="mbhp/mbhp.jpg" alt="" width="499" height="300"></div>
 
 La MIDIbox Hardware Platform est le
 r&eacute;sultat de mon travail sur les controleurs MIDI depuis
@@ -44,10 +44,10 @@ la page d'introduction sur le nouveau [MIOS](mios.html) !
                 <table border="0" cellpadding="0" cellspacing="5" width="100%">
                   <tbody>
                     <tr>
-                      <td class="TABCOLOR1"><font size="2"><strong>Project</strong></font></td>
-                      <td class="TABCOLOR1"><font size="2"><strong>Module
-Diagramm</strong></font></td>
-                      <td class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
+                      <td class="TABCOLOR1"><span class="fs-small"><strong>Project</strong></span></td>
+                      <td class="TABCOLOR1"><span class="fs-small"><strong>Module
+Diagramm</strong></span></td>
+                      <td class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
                     </tr>
                     <tr>
                       <td class="TABCOLOR2"><a href="midibox64.html">MIDIbox64</a></td>
@@ -114,7 +114,7 @@ programmable <br>
                     <tr>
                       <td class="TABCOLOR2"><a href="midibox_sid.html">MIDIbox
 SID</a></td>
-                      <td class="TABCOLOR2"><a href="mbhp/mbhp_sid.gif">mbhp_sid.gif</a></td>
+                      <td class="TABCOLOR2"><a href="mbhp/mbhp_sid_v3.gif">mbhp_sid.gif</a></td>
                       <td class="TABCOLOR2">Un synth&eacute;tiseur MIDI</td>
                     </tr>
                   </tbody>
@@ -136,7 +136,7 @@ Schematics and PCB layouts are published on the MBHP pages for people who want t
 
 Alternatively, premade PCBs and even complete Kits can be ordered at:
 - <a href="http://www.avishowtech.com/mbhp/buy.html" target="_blank">SmashTV's MIDIbox Store</a>: located in USA (ships worldwide) - PCBs, Kits, preburned PICs and STM32, Encoders, Potentiometers, LEDs, and other MIDIbox parts.
-- <a href="http://www.mikes-elektronikseite.de" target="_blank">Mikes Elektronikseite</a>: located in Germany (ships worldwide too) - PCBs, Kits, preburned PIC18F452, Parts
+- <a href="https://www.mikes-elektronikseite.de" target="_blank">Mikes Elektronikseite</a>: located in Germany (ships worldwide too) - PCBs, Kits, preburned PIC18F452, Parts
 
 **Compare prices and service before ordering!**
 

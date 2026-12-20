@@ -4,7 +4,7 @@
 
 ### Creado en 2001-2002
 
-<center><img src="midibox/midibox64_foto.jpg" width="575"></center>
+<div><img src="midibox/midibox64_foto.jpg" width="575"></div>
 
 <a name="features"></a>
 <dl>
@@ -92,11 +92,11 @@ Aprendizaje MIDI te ayuda a asignar eventos MIDI a los potes y botones
 r&aacute;pida y facilmente. Opcionalmente puedes usar el script <a href="midibox/mk_syx.zip">mk_syx</a>
 para convertir un archivo de texto .ini en un archivo binario de descarga SysEx .syx,
 que se puede cargar v&iacute;a MIDI. El script se ha escrito en PERL y funciona bajo Windows, Macintosh, Be-OS, Linux, ...<br>
-<a href="mailto:serge@programmeert.com">Serge</a> desarroll&oacute; un GUI de Windows disponible en <a href="http://miostools.midibox.org">miostools.midibox.org</a>.<br>Aqu&iacute; teneis algunos pantallazos:<br>
-</p><center><img src="howto_tools/vmb64_1.gif" height="452" width="577"></center>
-<center><img src="howto_tools/vmb64_2.gif" height="452" width="577"></center>
-<center><img src="howto_tools/vmb64_3.gif" height="452" width="577"></center>
-<center><img src="howto_tools/vmb64_4.gif" height="452" width="577"></center>
+<a href="mailto:serge@programmeert.com">Serge</a> desarroll&oacute; un GUI de Windows disponible en <a href="https://miostools.midibox.org">miostools.midibox.org</a>.<br>Aqu&iacute; teneis algunos pantallazos:<br>
+</p><div><img src="howto_tools/vmb64_1.gif" height="452" width="577"></div>
+<div><img src="howto_tools/vmb64_2.gif" height="452" width="577"></div>
+<div><img src="howto_tools/vmb64_3.gif" height="452" width="577"></div>
+<div><img src="howto_tools/vmb64_4.gif" height="452" width="577"></div>
    </dd>
 </dl>
 
@@ -112,16 +112,16 @@ un secuenciador de 16 pistas de estilo anal&oacute;gico :-) </p></dd></dl>
   <dt></dt><h2>  Descarga </h2>
   <dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
     <tbody><tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Esquemas y PCBs</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Esquemas y PCBs</strong></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Archivo</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Tama&ntilde;o</strong></font></td>
-      <td class="TABCOLOR1" nowrap="nowrap"><font size="2"><strong>Descripci&oacute;n</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Archivo</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Tama&ntilde;o</strong></span></td>
+      <td class="TABCOLOR1" nowrap="nowrap"><span class="fs-small"><strong>Descripci&oacute;n</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mbhp.html">MBHP</a></td>
-      <td class="TABCOLOR2">enlace</td><td class="TABCOLOR2">ver Plataforma de Hardware</td></tr><tr><td colspan="3" class="TABCOLOR1"><font size="3"><strong>Firmware</strong></font></td>
+      <td class="TABCOLOR2">enlace</td><td class="TABCOLOR2">ver Plataforma de Hardware</td></tr><tr><td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Firmware</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mios_download.html">MIOS Download</a></td>
@@ -144,22 +144,22 @@ un secuenciador de 16 pistas de estilo anal&oacute;gico :-) </p></dd></dl>
       <td class="TABCOLOR2">Lista de cambios de la MIDIbox64</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Generador de archivo .syx </strong></font></td></tr><tr><td class="TABCOLOR2"><a href="midibox/mk_syx.zip">mk_syx.zip</a></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Generador de archivo .syx </strong></span></td></tr><tr><td class="TABCOLOR2"><a href="midibox/mk_syx.zip">mk_syx.zip</a></td>
       <td class="TABCOLOR2">11k</td>
       <td class="TABCOLOR2">Crea la descarga de configuraci&oacute;n para la MIDIbox64<br>El archivo tambi&eacute;n incluye algunos ejemplos de configuraci&oacute;n!</td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="midibox/midibox64_sysex_implementation.txt">sysex_implementation.txt</a></td>
       <td class="TABCOLOR2">2k</td>
-      <td class="TABCOLOR2">En relaci&oacute;n con el formato SysEx</td></tr><tr><td colspan="3" class="TABCOLOR1"><font size="3"><strong>Manager de Edici&oacute;n y Descarga</strong></font></td></tr><tr><td class="TABCOLOR2"><a href="http://miostools.midibox.org" target="_blank">miostools.midibox.org</a></td>
+      <td class="TABCOLOR2">En relaci&oacute;n con el formato SysEx</td></tr><tr><td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Manager de Edici&oacute;n y Descarga</strong></span></td></tr><tr><td class="TABCOLOR2"><a href="https://miostools.midibox.org" target="_blank">miostools.midibox.org</a></td>
       <td class="TABCOLOR2">enlace</td>
       <td class="TABCOLOR2">Editor MIDIbox y Manager de descarga por <a href="mailto:serge@programmeert.com">Serge</a></td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Paseos &amp; Tutoriales</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Paseos &amp; Tutoriales</strong></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://www.midibox.org/users/tor_arne/midibox64_walkthrough/index.html" target="_blank">Walkthrough</a></td>
+      <td class="TABCOLOR2"><a href="https://www.midibox.org/users/tor_arne/midibox64_walkthrough/index.html" target="_blank">Walkthrough</a></td>
       <td class="TABCOLOR2">enlace</td>
       <td class="TABCOLOR2"><a href="mailto:torarne@utepils.com">Tor Arne Vestb&oslash;</a> escribi&oacute; una estupenda revisi&oacute;n de la MIDIbox64. &iexcl;Debes leerlo! :-)</td>
     </tr>
@@ -174,21 +174,21 @@ caja extravagante!</td>
     <tr>
       <td class="TABCOLOR2"><a href="midibox64_tutorial.html" target="_blank">Tutorial</a></td>
       <td class="TABCOLOR2">enlace</td>
-      <td class="TABCOLOR2">El tutorial MIDIbox64 </td></tr><tr><td colspan="3" class="TABCOLOR1"><font size="3"><strong>Misc.</strong></font></td>
+      <td class="TABCOLOR2">El tutorial MIDIbox64 </td></tr><tr><td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Misc.</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="http://forum.ucapps.de">Foro MIDIbox&nbsp;</a></td>
       <td class="TABCOLOR2">enlace</td>
-      <td class="TABCOLOR2">Busca soporte en el Foro MIDIbox </td></tr><tr><td class="TABCOLOR2"><a href="http://wiki.midibox.org" target="_blank">Wiki MIDIbox </a></td><td class="TABCOLOR2">enlace</td>
+      <td class="TABCOLOR2">Busca soporte en el Foro MIDIbox </td></tr><tr><td class="TABCOLOR2"><a href="https://wiki.midibox.org" target="_blank">Wiki MIDIbox </a></td><td class="TABCOLOR2">enlace</td>
       <td class="TABCOLOR2">Un mont&oacute;n de informaci&oacute;n adicional sobre MIDIbox y MIOS</td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="midibox/midibox64_controll_surface.dxf" target="_blank">Superficie de Control midibox64.dxf</a></td>
       <td class="TABCOLOR2">45k</td>
-      <td class="TABCOLOR2">Panel frontal para MIDIbox64 en formato AutoCAD por<font size="-1"> <a href="mailto:phatpd@hotmail.com">Peter</a></font></td>
+      <td class="TABCOLOR2">Panel frontal para MIDIbox64 en formato AutoCAD por<span class="fs-smaller"> <a href="mailto:phatpd@hotmail.com">Peter</a></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://www.midibox.org/users/tor_arne/midibox_cubase_setup.xml.zip" target="_blank">midibox_cubase_setup.xml.zip</a></td>
+      <td class="TABCOLOR2"><a href="https://www.midibox.org/users/tor_arne/midibox_cubase_setup.xml.zip" target="_blank">midibox_cubase_setup.xml.zip</a></td>
       <td class="TABCOLOR2">3k</td>
       <td class="TABCOLOR2">Configuraci&oacute;n para Control Remoto Cubase para MIDIbox64 por <a href="mailto:torarne@utepils.com">Tor Arne</a></td>
     </tr>
@@ -205,7 +205,7 @@ caja extravagante!</td>
   </tbody></table></dd>
 </dl>
 
-<center><img src="http://www.midibox.org/midibox_gallery/elektromeier1.jpg" width="575"></center>
+<div><img src="https://www.midibox.org/midibox_gallery/elektromeier1.jpg" width="575"></div>
 
 <span class="MEDIUM"><b>Piensa de manera diferente:</b> la MIDIbox64 de <a href="mailto:elektromeier@swissonline.ch">Patrick</a><br>Puedes encontrar MIDIboxes m&aacute;s ex&oacute;ticas en la <a href="midibox_gallery.html">Galer&iacute;a MIDIbox</a>.</span>
 

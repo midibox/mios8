@@ -31,7 +31,7 @@ The setup and configuration of the core module is easier than known from 8bit co
 The MIDIbox NG application requires a [SD Card](mbhp_sdcard.html) to store configuration files and snapshots.
 
 **MBHP_CORE_LPC17:** the cheapest and preferred solution is the usage of a Micro SD Card adapter, because combined adapter/card packages are available in many super-(or media-) markets - there is no need to buy an expensive SD Card socket from your electronic dealer!\
-It will still be possible to plug the Micro-SD-Card into another adapter, e.g. if you would like to access it from your computer with a <a href="http://www.reichelt.de/Kartenleser-und-Adapter/SWEEX-CR013/3/index.html?;ACTION=3;LA=446;ARTICLE=122269;GROUPID=4825;artnr=SWEEX+CR013;SID=11TVLbZ38AAAIAAG9MIgIec1e46ae3eb4fc2fe4e011f269170227" target="_blank">SD Card Reader</a>.
+It will still be possible to plug the Micro-SD-Card into another adapter, e.g. if you would like to access it from your computer with a <a href="https://www.reichelt.de/Kartenleser-und-Adapter/SWEEX-CR013/3/index.html?;ACTION=3;LA=446;ARTICLE=122269;GROUPID=4825;artnr=SWEEX+CR013;SID=11TVLbZ38AAAIAAG9MIgIec1e46ae3eb4fc2fe4e011f269170227" target="_blank">SD Card Reader</a>.
 
 **MBHP_CORE_STM32F4:** the SD Card socket is already part of the core module
 
@@ -107,7 +107,7 @@ Up to 64 RGB LEDs can be driven by the core. More could be enabled if desired by
 <img src="midibox_ng/rotary_encoder.jpg" width="120" border="0" alt="" align="left">
 
 Rotary encoders (also known as "endless pots") are an attractive choise for MIDI controllers, since they allow to edit values without "parameter jumps", e.g. if they are used to access multiple parameter banks.\
-An encoder has two terminals (called A and B) which generate <a href="http://en.wikipedia.org/wiki/Gray_code" target="_blank">Gray encoded signals</a>, and a common pin connected to ground. A/B are connected to two pins of the [MBHP_DIN module](mbhp_din.html), so that MIDIbox NG can determine the rotation direction.\
+An encoder has two terminals (called A and B) which generate <a href="https://en.wikipedia.org/wiki/Gray_code" target="_blank">Gray encoded signals</a>, and a common pin connected to ground. A/B are connected to two pins of the [MBHP_DIN module](mbhp_din.html), so that MIDIbox NG can determine the rotation direction.\
 Up to 128 rotary encoders can be handled by the MIDIbox NG application, non-detented and various detented types are supported.
 
 ## LED Rings
@@ -115,7 +115,7 @@ Up to 128 rotary encoders can be handled by the MIDIbox NG application, non-dete
 <img src="midibox_ng/lre8x2.jpg" width="120" border="0" alt="" align="left">
 
 The problem with rotary encoders is the missing visual feedback of the selected value. This can be solved by displaying the value on a [LCD](mbhp_lcd.html) - or with LED rings!\
-Especially with <a href="http://www.midibox.org/dokuwiki/doku.php?id=fairlightiii" target="_blank">Fairlightiii's LRE8x2 module</a> it was never so easy (and inexpensive) to realize Encoder/LEDring combos as before! :-)
+Especially with <a href="https://www.midibox.org/dokuwiki/doku.php?id=fairlightiii" target="_blank">Fairlightiii's LRE8x2 module</a> it was never so easy (and inexpensive) to realize Encoder/LEDring combos as before! :-)
 
 ## LED Digits (7-segment displays)
 
@@ -153,7 +153,7 @@ MIDIbox NG allows to access up to 4 [MBHP_MF_NG](mbhp_mf_ng.html) modules, which
 <img src="midibox_sid/mbsidv2_kobol_experiment1.jpg" width="120" border="0" alt="" align="left">
 
 Voltage Controled outputs (CV) are supported as well - they allow to convert MIDI values into analog voltages. Beside of the simple translation of 7bit based CC or 14bit NRPN/PitchBend values, MIDIbox NG even supports Note Stacks and Gate functions (available on [DOUT pins](mbhp_dout.html)) so that analog synthesizers can be played via MIDI.\
-Up to 4 [MBHP_AOUT](mbhp_aout.html) or 4 [MBHP_AOUT_LC](mbhp_aout_lc.html) or 4 <a href="http://www.midibox.org/dokuwiki/aout_ng" target="_blank">MBHP_AOUT_NG</a> modules can be connected, which means that up to 32 CV channels can be controlled.
+Up to 4 [MBHP_AOUT](mbhp_aout.html) or 4 [MBHP_AOUT_LC](mbhp_aout_lc.html) or 4 <a href="https://www.midibox.org/dokuwiki/aout_ng" target="_blank">MBHP_AOUT_NG</a> modules can be connected, which means that up to 32 CV channels can be controlled.
 
 Interconnection diagrams:
 - [Interconnections between core and MBNG_AOUT](midibox_ng/mbng_aout_interconnections.pdf)

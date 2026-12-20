@@ -2,7 +2,7 @@
 
 # Plataforma de Hardware MIDIbox, M&oacute;dulo Analog IN
 
-<center><img src="mbhp/mbhp_ainx4.jpg" height="428" width="500"></center>
+<div><img src="mbhp/mbhp_ainx4.jpg" height="428" width="500"></div>
 
 El M&oacute;dulo AIN viene con los multiplexadores para
 se&ntilde;ales anal&oacute;gicas 4051, cada multiplexador tiene 8
@@ -15,13 +15,13 @@ completo con 64 potes o faders requiere dos de estos m&oacute;dulos.
   <dd>
   </dd><dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
     <tbody><tr>
-      <td colspan="4" class="TABCOLOR1"><font size="3">Los datos PCB se pueden visionar, modificar y convertir con <a href="http://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a></font></td>
+      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">Los datos PCB se pueden visionar, modificar y convertir con <a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>M&oacute;dulo</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Esquema</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Datos de fondo</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Vista r&aacute;pida</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>M&oacute;dulo</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Esquema</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Datos de fondo</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Vista r&aacute;pida</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><i>MBHP_AINX4_V2</i></td>
@@ -32,14 +32,14 @@ completo con 64 potes o faders requiere dos de estos m&oacute;dulos.
   </tbody></table></dd>
   <dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
     <tbody><tr>
-      <td colspan="4" class="TABCOLOR1"><font size="3">Informaci&oacute;n adicional</font></td></tr><tr><td class="TABCOLOR1"><font size="2"><strong>Archivo</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Tama&ntilde;o</strong></font></td>
-      <td class="TABCOLOR1" nowrap="nowrap"><font size="2"><strong>Descripci&oacute;n</strong></font></td>
+      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">Informaci&oacute;n adicional</span></td></tr><tr><td class="TABCOLOR1"><span class="fs-small"><strong>Archivo</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Tama&ntilde;o</strong></span></td>
+      <td class="TABCOLOR1" nowrap="nowrap"><span class="fs-small"><strong>Descripci&oacute;n</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mbhp/mbhp_ainx4_orderlist.txt">mbhp_ainx4_orderlist.txt</a></td>
       <td class="TABCOLOR2">1k</td>
-      <td class="TABCOLOR2"><a href="http://www.reichelt.de/" target="_blank">lista de pedido Reichelt</a>&nbsp;</td>
+      <td class="TABCOLOR2"><a href="https://www.reichelt.de/" target="_blank">lista de pedido Reichelt</a>&nbsp;</td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mbhp/mbhp_ainx4_64pots.pdf">mbhp_ainx4_64pots.pdf</a></td>
@@ -60,9 +60,9 @@ completo con 64 potes o faders requiere dos de estos m&oacute;dulos.
 <p class="DESC">El m&oacute;dulo ainx4 provee las siguientes interfaces:</p>
   </dd><dd><table class="BOX" border="1" cellpadding="0" cellspacing="5" width="100%">
     <tbody><tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Nombre</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>N&ordm;. de pins</strong></font></td>
-      <td class="TABCOLOR1" nowrap="nowrap"><font size="2"><strong>Descripci&oacute;n</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Nombre</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>N&ordm;. de pins</strong></span></td>
+      <td class="TABCOLOR1" nowrap="nowrap"><span class="fs-small"><strong>Descripci&oacute;n</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2">J1, J2, J3, J4</td>
@@ -101,9 +101,9 @@ salida de 4051. Matriz de conexi&oacute;n:<br>AINX4 J5:A -&gt; CORE J6:RC<br>AIN
 
 <dl><h2> Componentes Utilizados </h2>
    <dd>
-<p class="DESC">Aqu&iacute; hay una lista de los componentes utilizados. Puedes encontrar una lista completa de pedido para <a href="http://www.reichelt.de" target="_blank">Reichelt</a>&nbsp; <a href="mbhp/mbhp_ainx4_orderlist.txt">aqu&iacute;</a>, lista de partes Mouser para los US: ver <a href="http://mbhp.coinoptech.com" target="_blank">la p&aacute;gina web de SmashTV's</a>, si tienes una lista de pedido para un distribuidor de tu pa&iacute;s, &iexcl;si&eacute;ntete libre de publicarla en esta web!</p></dd><dd><table class="BOX" border="1" cellpadding="0" cellspacing="5" width="100%"><tbody><tr><td class="TABCOLOR1"><font size="2"><strong>Nombre de&nbsp;Parte</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Valor</strong></font></td>
-      <td class="TABCOLOR1" nowrap="nowrap"><font size="2"><strong>Descripci&oacute;n</strong></font></td>
+<p class="DESC">Aqu&iacute; hay una lista de los componentes utilizados. Puedes encontrar una lista completa de pedido para <a href="https://www.reichelt.de" target="_blank">Reichelt</a>&nbsp; <a href="mbhp/mbhp_ainx4_orderlist.txt">aqu&iacute;</a>, lista de partes Mouser para los US: ver <a href="http://mbhp.coinoptech.com" target="_blank">la p&aacute;gina web de SmashTV's</a>, si tienes una lista de pedido para un distribuidor de tu pa&iacute;s, &iexcl;si&eacute;ntete libre de publicarla en esta web!</p></dd><dd><table class="BOX" border="1" cellpadding="0" cellspacing="5" width="100%"><tbody><tr><td class="TABCOLOR1"><span class="fs-small"><strong>Nombre de&nbsp;Parte</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Valor</strong></span></td>
+      <td class="TABCOLOR1" nowrap="nowrap"><span class="fs-small"><strong>Descripci&oacute;n</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2">IC1, IC2, IC3, IC4</td>
@@ -140,32 +140,32 @@ muy &uacute;tiles.</td>
   <dd>
   </dd><dd><table cellpadding="0" cellspacing="0">
     <tbody><tr>
-      <td><img src="mbhp/mbhp_ain_1.jpg" alt="" border="0" height="123" width="280"></td>
+      <td><img src="mbhp/mbhp_ain_1.jpg" border="0" height="123" width="280" alt="Empieza soldando los 9 puentes que te salvar&aacute;n de crear una placa de dos capas."></td>
       <td class="TABCOLOR2">Empieza
 soldando los 9 puentes que te salvar&aacute;n de crear una placa de dos
 capas. Puedes usar patillas cortadas de capacitadores y resistencias,
 antes de tirarlas cuando hayas acabado todos los m&oacute;dulos :-)</td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_ain_3.jpg" alt="" border="0" height="123" width="280"></td>
+      <td><img src="mbhp/mbhp_ain_3.jpg" border="0" height="123" width="280" alt="Monta los sockets y conectores."></td>
       <td class="TABCOLOR2">Monta los sockets y conectores.<br><b>Nota:</b>
 los expertos en anal&oacute;gico sugieren no usar sockets aqu&iacute;,
 busca las razones en la web. Sin embargo recomiendo encarecidamente su
 uso a los novatos! </td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_ain_4.jpg" alt="" border="0" height="118" width="280"></td>
+      <td><img src="mbhp/mbhp_ain_4.jpg" border="0" height="118" width="280" alt="Hay que conectar 4 puentes adicionales via cables aislados entre las salidas anal&oacute;gicas del 4051 y J5"></td>
       <td class="TABCOLOR2">Hay que conectar 4 puentes adicionales via cables aislados entre las salidas anal&oacute;gicas del 4051 y J5</td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_ain_5.jpg" alt="" border="0" height="272" width="280"></td>
+      <td><img src="mbhp/mbhp_ain_5.jpg" border="0" height="272" width="280" alt="Esta imagen muestra c&oacute;mo conectar dos m&oacute;dulos AINX4 juntos."></td>
       <td class="TABCOLOR2">Esta
 imagen muestra c&oacute;mo conectar dos m&oacute;dulos AINX4 juntos.
 Los enchufes de J6 (pins de direcci&oacute;n) deben ser unidos 1:1, lo
 mismo con los pines de alimentaci&oacute;n de J5</td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_ain_10.jpg" alt="" border="0" height="126" width="280"></td>
+      <td><img src="mbhp/mbhp_ain_10.jpg" border="0" height="126" width="280" alt="A&ntilde;ade tambi&eacute;n cuatro capacitadores de puente entre Vdd y la tierra de cada chip de la parte inferior de la PCB..."></td>
       <td class="TABCOLOR2">A&ntilde;ade
 tambi&eacute;n cuatro capacitadores de puente entre Vdd y la tierra de
 cada chip de la parte inferior de la PCB tan cerca de la entrada de
@@ -177,19 +177,19 @@ Schrumpfschlauch) para aislar la patilla del capacitador que va a
 tierra.</td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_ain_6.jpg" alt="" border="0" height="305" width="280"></td>
+      <td><img src="mbhp/mbhp_ain_6.jpg" border="0" height="305" width="280" alt="Ahora a&ntilde;ade el cable de conexi&oacute;n al m&oacute;dulo core."></td>
       <td class="TABCOLOR2">Ahora a&ntilde;ade el cable de conexi&oacute;n al m&oacute;dulo core. Mira tambi&eacute;n el <a href="mbhp/mbhp_midibox64.gif">Diagrama de M&oacute;dulo MIDIbox64</a> y <a href="mbhp/mbhp_ainx4_64pots.pdf">mbhp_ainx4_64pots.pdf</a> &nbsp;para m&aacute;s detalles.</td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_ain_7.jpg" alt="" border="0" height="254" width="280"></td>
+      <td><img src="mbhp/mbhp_ain_7.jpg" border="0" height="254" width="280" alt="Conexi&oacute;n al m&oacute;dulo core."></td>
       <td class="TABCOLOR2">Conexi&oacute;n al m&oacute;dulo core.</td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_ain_8.jpg" alt="" border="0" height="142" width="280"></td>
+      <td><img src="mbhp/mbhp_ain_8.jpg" border="0" height="142" width="280" alt="Dos m&oacute;dulos AINX4 conectados con&nbsp;64 potes (parte de atr&aacute;s)"></td>
       <td class="TABCOLOR2">Dos m&oacute;dulos AINX4 conectados con&nbsp;64 potes (parte de atr&aacute;s)</td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_ain_9.jpg" alt="" border="0" height="142" width="280"></td>
+      <td><img src="mbhp/mbhp_ain_9.jpg" border="0" height="142" width="280" alt="Dos m&oacute;dulos AINX4 conectados con 64 potes (frontal)."></td>
       <td class="TABCOLOR2">Dos
 m&oacute;dulos AINX4 conectados con 64 potes (frontal). As&iacute; es
 como hay que a&ntilde;adir los m&oacute;dulos al chasis.</td>

@@ -90,7 +90,7 @@ Copiez simplement la premi&egrave;re piste sur la seconde...</td></tr>
 <tbody><tr><td>Au
 cas ou vous n'auriez pas reconnu cet air: c'est le d&eacute;but de la
 m&eacute;lodie du jeu "Miami Vice", compos&eacute; par Martin Galway -
-le "master of the SIDs"! :-)<br>Vous pouvez utilisez le <a href="http://sidplay2.sourceforge.net/" target="_blank">SIDPLAY2</a> pour jouer le fichier .sid.</td></tr>
+le "master of the SIDs"! :-)<br>Vous pouvez utilisez le <a href="https://sidplay2.sourceforge.net/" target="_blank">SIDPLAY2</a> pour jouer le fichier .sid.</td></tr>
 </tbody></table>
 </span></td>
 </tr>

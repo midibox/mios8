@@ -44,43 +44,43 @@ Here an oversight about the advantages/disadvantages in conjunction with code up
 
 <table cellspacing="2" cellpadding="2" width="640">
     <tr>
-      <td><img src="mbhp/mbhp_core_lpc17_program6.jpg" width="280" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_core_lpc17_program6.jpg" width="280" border="0" alt="The original LPCXpresso board consists of a debug interface (left side) and the so called target (right side), which we will..."></td>
       <td class="TABCOLOR2">The original LPCXpresso board consists of a debug interface (left side) and the so called target (right side), which we will attach on the MBHP_CORE_LPC17 module later.<br>
       Before a MIOS32 application can be uploaded via USB-MIDI, it's required to install the MIOS32 Bootloader. This can be done with the freely available LPCXpresso IDE which can be downloaded from the <a href="http://lpcxpresso.code-red-tech.com" target="_blank">Code Red Technologies</a> webpage.
       </td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_core_lpc17_program5.jpg" width="280" border="0" alt=""></td>
-      <td class="TABCOLOR2">Note that a registration is required to get access to the IDE installation package. A version for Windows and Linux is available. Mac Users can run the Windows or Linux version on a virtual machine like <a href="http://www.virtualbox.org" target="_blank">VirtualBox</a> (this is what I did - both variants are working fine!).<br>Once the IDE has been installed, another registration has to be done to enable the LPC-Link interface - ready!
+      <td><img src="mbhp/mbhp_core_lpc17_program5.jpg" width="280" border="0" alt="Note that a registration is required to get access to the IDE installation package."></td>
+      <td class="TABCOLOR2">Note that a registration is required to get access to the IDE installation package. A version for Windows and Linux is available. Mac Users can run the Windows or Linux version on a virtual machine like <a href="https://www.virtualbox.org" target="_blank">VirtualBox</a> (this is what I did - both variants are working fine!).<br>Once the IDE has been installed, another registration has to be done to enable the LPC-Link interface - ready!
       </td>
     </tr>
     <tr>
-      <td><a href="mbhp/mbhp_core_lpc17_program_win2.png"><img src="mbhp/mbhp_core_lpc17_program_win2.png" width="280" border="0" alt=""></a></td>
+      <td><a href="mbhp/mbhp_core_lpc17_program_win2.png"><img src="mbhp/mbhp_core_lpc17_program_win2.png" width="280" border="0" alt="After the LPCxpresso IDE has been opened, create a new &quot;FreeRTOS project&quot; for LPC1700 controllers."></a></td>
       <td class="TABCOLOR2">After the LPCxpresso IDE has been opened, create a new "FreeRTOS project" for LPC1700 controllers.<br>This project is only used as a dummy to enable the flash programmer - you don't need to change something in the code template, it won't run under MIOS32 anyhow!<br>(You will transfer a precompiled binary into the flash)
       </td>
     </tr>
     <tr>
-      <td><a href="mbhp/mbhp_core_lpc17_program_win3.png"><img src="mbhp/mbhp_core_lpc17_program_win3.png" width="280" border="0" alt=""></a></td>
+      <td><a href="mbhp/mbhp_core_lpc17_program_win3.png"><img src="mbhp/mbhp_core_lpc17_program_win3.png" width="280" border="0" alt="Select the LPC1769 target."></a></td>
       <td class="TABCOLOR2">Select the LPC1769 target. It's red marked because it isn't fully supported by the evaluation version of this IDE - but again: for application development you wouldn't use this IDE anyhow!
       </td>
     </tr>
     <tr>
-      <td><a href="mbhp/mbhp_core_lpc17_program_win4.png"><img src="mbhp/mbhp_core_lpc17_program_win4.png" width="280" border="0" alt=""></a></td>
+      <td><a href="mbhp/mbhp_core_lpc17_program_win4.png"><img src="mbhp/mbhp_core_lpc17_program_win4.png" width="280" border="0" alt="Click on the small &quot;Program Flash&quot; icon"></a></td>
       <td class="TABCOLOR2">Click on the small "Program Flash" icon
       </td>
     </tr>
     <tr>
-      <td><a href="mbhp/mbhp_core_lpc17_program_win5.png"><img src="mbhp/mbhp_core_lpc17_program_win5.png" width="280" border="0" alt=""></a></td>
+      <td><a href="mbhp/mbhp_core_lpc17_program_win5.png"><img src="mbhp/mbhp_core_lpc17_program_win5.png" width="280" border="0" alt="Click on the &quot;Browse&quot; button and search for the project.bin binary of the MBHP_CORE_LPC1769 directory which comes..."></a></td>
       <td class="TABCOLOR2">Click on the "Browse" button and search for the project.bin binary of the MBHP_CORE_LPC1769 directory which comes with the <a href="mios32_download.html">MIOS32 Bootloader</a> application. Note that you've to explicitely change the file search mask to "*.bin", since this isn't done by default (-&gt; project.bin file not displayed)
       </td>
     </tr>
     <tr>
-      <td><a href="mbhp/mbhp_core_lpc17_program_win6.png"><img src="mbhp/mbhp_core_lpc17_program_win6.png" width="280" border="0" alt=""></a></td>
+      <td><a href="mbhp/mbhp_core_lpc17_program_win6.png"><img src="mbhp/mbhp_core_lpc17_program_win6.png" width="280" border="0" alt="Click on the &quot;OK&quot; button to program the bootloader into the flash."></a></td>
       <td class="TABCOLOR2">Click on the "OK" button to program the bootloader into the flash.
       </td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_core_lpc17_program7.jpg" width="280" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_core_lpc17_program7.jpg" width="280" border="0" alt="Finally disconnect the USB plug, connect it again."></td>
       <td class="TABCOLOR2"><b>Finally disconnect the USB plug, connect it again.</b><br>
     The red status LED should slowly fade three times (effect via PWM modulation) - the MIOS32 bootloader is up and running!
       </td>
@@ -96,57 +96,57 @@ Here an oversight about the advantages/disadvantages in conjunction with code up
 
 <table cellspacing="2" cellpadding="2" width="640">
     <tr>
-      <td><img src="mbhp/mbhp_core_stm32f4_prog.jpg" width="280" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_core_stm32f4_prog.jpg" width="280" border="0" alt="The STM32F4DISCOVERY board is equipped with an on-board debugger (right side) which is called ST-LINK/V2."></td>
       <td class="TABCOLOR2">The STM32F4DISCOVERY board is equipped with an on-board debugger (right side) which is called ST-LINK/V2. It has to be connected via a Mini-USB cable to your PC, and allows to program the flash of the target device (the STM32F407VE chip).<br>
       We use ST-LINK to install the MIOS32 Bootloader, so that a MIOS32 application can be flashed via USB-MIDI later with the Micro-USB connector at the left side. This approach will allow you to update an application on-the-fly without the need for a second USB port on your MIDIbox, it's even faster than via ST-LINK, and it will work under MacOS and Linux as well by using <a href="mios_studio.html">MIOS Studio</a> instead of the Windows propritary ST-LINK utility.! :-)
       </td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_core_stm32f4_prog_win.png" width="280" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_core_stm32f4_prog_win.png" width="280" border="0" alt="STM provides a Windows tool for ST-LINK/V2 which can be downloaded from this webpage."></td>
       <td class="TABCOLOR2">STM provides a Windows tool for ST-LINK/V2 which can be downloaded from <a href="http://www.st.com/web/catalog/tools/FM146/CL1984/SC724/SS1677/PF251168" target="_blank">this webpage</a>. You should also download the Windows driver, and install it before starting the ST-Link utility.<br>
-Linux and Mac Users could run the ST-LINK utility on a virtual machine like <a href="http://www.virtualbox.org" target="_blank">VirtualBox</a> (this is what I did). Alternatively, they could try alternative debugging tools like <a href="http://openocd.sourceforge.net" target="_blank">OpenOCD</a> or <a href="https://code.google.com/p/qstlink2/" target="_blank">qstlink2</a>. However, using the "official" utility is the most simple solution, especially because it's ready-to-go (no compile orgies, no hunting for missing libraries, etc...).<br>
+Linux and Mac Users could run the ST-LINK utility on a virtual machine like <a href="https://www.virtualbox.org" target="_blank">VirtualBox</a> (this is what I did). Alternatively, they could try alternative debugging tools like <a href="https://openocd.sourceforge.net" target="_blank">OpenOCD</a> or <a href="https://code.google.com/p/qstlink2/" target="_blank">qstlink2</a>. However, using the "official" utility is the most simple solution, especially because it's ready-to-go (no compile orgies, no hunting for missing libraries, etc...).<br>
 You only need to install the MIOS32 bootloader once, thereafter you can continue with the platform independent <a href="mios_studio.html">MIOS Studio</a>!
       </td>
     </tr>
     <tr>
-      <td><a href="mbhp/mbhp_core_stm32f4_prog_win1.png"><img src="mbhp/mbhp_core_stm32f4_prog_win1.png" width="280" border="0" alt=""></a></td>
+      <td><a href="mbhp/mbhp_core_stm32f4_prog_win1.png"><img src="mbhp/mbhp_core_stm32f4_prog_win1.png" width="280" border="0" alt="After the STM32F4DISCOVERY board has been connected to your PC, the driver has been installed, and the ST-LINK utility has..."></a></td>
       <td class="TABCOLOR2">After the STM32F4DISCOVERY board has been connected to your PC, the driver has been installed, and the ST-LINK utility has been opened, try to connect to the ST-LINK by pushing the appr. button.
       </td>
     </tr>
     <tr>
-      <td><a href="mbhp/mbhp_core_stm32f4_prog_win2.png"><img src="mbhp/mbhp_core_stm32f4_prog_win2.png" width="280" border="0" alt=""></a></td>
+      <td><a href="mbhp/mbhp_core_stm32f4_prog_win2.png"><img src="mbhp/mbhp_core_stm32f4_prog_win2.png" width="280" border="0" alt="The target device should be displayed."></a></td>
       <td class="TABCOLOR2">The target device should be displayed.
       </td>
     </tr>
     <tr>
-      <td><a href="mbhp/mbhp_core_stm32f4_prog_win3.png"><img src="mbhp/mbhp_core_stm32f4_prog_win3.png" width="280" border="0" alt=""></a></td>
+      <td><a href="mbhp/mbhp_core_stm32f4_prog_win3.png"><img src="mbhp/mbhp_core_stm32f4_prog_win3.png" width="280" border="0" alt="Click on the small &quot;Program and Verify&quot; icon"></a></td>
       <td class="TABCOLOR2">Click on the small "Program and Verify" icon
       </td>
     </tr>
     <tr>
-      <td><a href="mbhp/mbhp_core_stm32f4_prog_win4.png"><img src="mbhp/mbhp_core_stm32f4_prog_win4.png" width="280" border="0" alt=""></a></td>
+      <td><a href="mbhp/mbhp_core_stm32f4_prog_win4.png"><img src="mbhp/mbhp_core_stm32f4_prog_win4.png" width="280" border="0" alt="Click on the &quot;Browse&quot; button and search for the project.hex binary of the STM32F4DISCOVERY directory which comes..."></a></td>
       <td class="TABCOLOR2">Click on the "Browse" button and search for the project.hex binary of the STM32F4DISCOVERY directory which comes with the <a href="mios32_download.html">MIOS32 Bootloader</a> application.
       </td>
     </tr>
     <tr>
-      <td><a href="mbhp/mbhp_core_lpc17_program_win6.png"><img src="mbhp/mbhp_core_lpc17_program_win6.png" width="280" border="0" alt=""></a></td>
+      <td><a href="mbhp/mbhp_core_lpc17_program_win6.png"><img src="mbhp/mbhp_core_lpc17_program_win6.png" width="280" border="0" alt="Click on the &quot;START&quot; button to program the bootloader into the flash."></a></td>
       <td class="TABCOLOR2">Click on the "START" button to program the bootloader into the flash. The "Verification...OK" message should be displayed -&gt; success! :-)
       </td>
     </tr>
     <tr>
-      <td><a href="mbhp/mbhp_core_stm32f4_prog_led.jpg"><img src="mbhp/mbhp_core_stm32f4_prog_led.jpg" width="280" border="0" alt=""></a></td>
+      <td><a href="mbhp/mbhp_core_stm32f4_prog_led.jpg"><img src="mbhp/mbhp_core_stm32f4_prog_led.jpg" width="280" border="0" alt="Finally press the (black) Reset button on the STM32F4DISCOVERY board."></a></td>
       <td class="TABCOLOR2">Finally press the (black) Reset button on the STM32F4DISCOVERY board. The green status LED should flash two times (effect via PWM modulation) - the MIOS32 bootloader is up and running!
       </td>
     </tr>
     <tr>
-      <td><a href="mbhp/mbhp_core_stm32f4_2usb.jpg"><img src="mbhp/mbhp_core_stm32f4_2usb.jpg" width="280" border="0" alt=""></a></td>
+      <td><a href="mbhp/mbhp_core_stm32f4_2usb.jpg"><img src="mbhp/mbhp_core_stm32f4_2usb.jpg" width="280" border="0" alt="The bootloader doesn't work through the USB port of ST-LINK."></a></td>
       <td class="TABCOLOR2">The bootloader doesn't work through the USB port of ST-LINK. Instead, a second USB cable has to be connected to the Micro-USB socket at the left side of the board!<br>
         After the cable has been plugged in, wait until your operating system has found the interface and installed the legacy USB MIDI driver (typically works immediately under MacOS and Linux, but could take several seconds under Windows).<br>
         <a href="mios32_bootstrap_newbies.html">More informations about the bootloader can be found here</a>.
       </td>
     </tr>
     <tr>
-      <td><a href="mbhp/mbhp_core_stm32f4_prog_miosstudio.png"><img src="mbhp/mbhp_core_stm32f4_prog_miosstudio.png" width="280" border="0" alt=""></a></td>
+      <td><a href="mbhp/mbhp_core_stm32f4_prog_miosstudio.png"><img src="mbhp/mbhp_core_stm32f4_prog_miosstudio.png" width="280" border="0" alt="Now start MIOS Studio, select the correct MIDI IN and OUT ports (called &quot;MIOS32&quot; or &quot;MIOS32 Bootloader&quot;)."></a></td>
       <td class="TABCOLOR2">
         Now start <a href="mios_studio.html">MIOS Studio</a>, select the correct MIDI IN and OUT ports (called "MIOS32" or "MIOS32 Bootloader"). MIOS Studio should be able to query the device parameters as shown at the left picture.
       </td>
@@ -157,17 +157,17 @@ You only need to install the MIOS32 bootloader once, thereafter you can continue
 
 JTAG is a standardized serial interface (IEEE 1149.1) made especially for debugging and testing purposes, and supported by many hardware devices today, especially by microcontrollers.
 
-A premade wiggler typically costs around 30..40 EUR, such as <a href="http://shop.embedded-projects.net/product_info.php?info=p75_OpenOCD-USB-Adapter.html" target="_blank">the OpenOCD USB Adapter</a> (40 EUR) or the <a href="http://www.amontec.com/jtagkey-tiny.shtml" target="_blank">JTAGkey-Tiny</a> (30 EUR). I for myself own the OpenOCD USB Adapter and really like the additional COM port, which allows me to send printf based debug messages to a COM terminal on my Mac by connecting it to a UART output (typically MBHP_CORE_STM32::J11:MO2, configured at 115200 baud). It also works flawless under Windows and Linux, however this can be expected for all FT2232 based JTAG interfaces, such as JTAGkey-Tiny.
+A premade wiggler typically costs around 30..40 EUR, such as <a href="http://shop.embedded-projects.net/product_info.php?info=p75_OpenOCD-USB-Adapter.html" target="_blank">the OpenOCD USB Adapter</a> (40 EUR) or the <a href="https://www.amontec.com/jtagkey-tiny.shtml" target="_blank">JTAGkey-Tiny</a> (30 EUR). I for myself own the OpenOCD USB Adapter and really like the additional COM port, which allows me to send printf based debug messages to a COM terminal on my Mac by connecting it to a UART output (typically MBHP_CORE_STM32::J11:MO2, configured at 115200 baud). It also works flawless under Windows and Linux, however this can be expected for all FT2232 based JTAG interfaces, such as JTAGkey-Tiny.
 
 There are also cheaper, LPT (parallel port) based JTAG interfaces on the market (especially on EBay), but LPT ports are normaly not available on modern computers anymore, and USB Printer adapters won't allow you to access the wiggler.
 
 The 20 pin JTAG cable has to be connected to J3 of the [MBHP_CORE_STM32](mbhp_core_stm32.html) module. This can even be done while an application is running (hot-attach).
 
-With <a href="http://openocd.berlios.de/web/" target="_blank">OpenOCD</a> a platform independent open source tool is available to access the STM32. The scripts in the MIOS32 programming platform are prepared for v0.1.0 and not probably compatible to newer versions, therefore it is recommended to try v0.1.0 first before using a newer version.
+With <a href="https://openocd.berlios.de/web/" target="_blank">OpenOCD</a> a platform independent open source tool is available to access the STM32. The scripts in the MIOS32 programming platform are prepared for v0.1.0 and not probably compatible to newer versions, therefore it is recommended to try v0.1.0 first before using a newer version.
 
 **Installation:**
-- You can download an installation package of OpenOCD v0.1.0 (.msi file for Windows, .rpm for Linux, source code for MacOS) <a href="http://developer.berlios.de/project/showfiles.php?group_id=4148" target="_blank">here</a>\
-  If you prefer to compile the source code by yourself, you might need to install <a href="http://sourceforge.net/project/showfiles.php?group_id=1674&package_id=1632&release_id=398442" target="_blank">usblib</a> before, which gives OpenOCD access to the USB interface.
+- You can download an installation package of OpenOCD v0.1.0 (.msi file for Windows, .rpm for Linux, source code for MacOS) <a href="https://developer.berlios.de/project/showfiles.php?group_id=4148" target="_blank">here</a>\
+  If you prefer to compile the source code by yourself, you might need to install <a href="https://sourceforge.net/project/showfiles.php?group_id=1674&package_id=1632&release_id=398442" target="_blank">usblib</a> before, which gives OpenOCD access to the USB interface.
 
 **Quickstart:** While starting OpenOCD, you need to specify two configuration scripts - one which specifies the JTAG interface, another which specifies the STM32 target. Prepared scripts are located in the MIOS32 repository under <a href="https://github.com/midibox/mios32/tree/master/etc/openocd" target="_blank">$MIOS32_PATH/etc/openocd</a>.
 - **Quickstart DOS:**
@@ -238,7 +238,7 @@ With <a href="http://openocd.berlios.de/web/" target="_blank">OpenOCD</a> a plat
 
 Not part of this quickstart guide: OpenOCD has a gdb interface which allows you to debug code from a IDE like Eclipse, Code Blocks (all operating systems) and XCode (MacOS)
 
-Personally I prefer to edit source code with xemacs, run "make" in the shell to build a new binary, and debugging my code with printf messages or by sending MIDI events. Under special circumstances, I'm using <a href="http://sourceware.org/insight" target="_blank">Insight</a> to debug the application for interactive debugging via gdb. A short installation guide can be found in the <a href="https://github.com/midibox/mios32/blob/master/doc/MEMO" target="_blank">MIOS32 MEMO</a>.
+Personally I prefer to edit source code with xemacs, run "make" in the shell to build a new binary, and debugging my code with printf messages or by sending MIDI events. Under special circumstances, I'm using <a href="https://sourceware.org/insight" target="_blank">Insight</a> to debug the application for interactive debugging via gdb. A short installation guide can be found in the <a href="https://github.com/midibox/mios32/blob/master/doc/MEMO" target="_blank">MIOS32 MEMO</a>.
 
 ## STM32F1: Uploading code via ROM based UART Bootloader
 

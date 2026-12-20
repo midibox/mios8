@@ -4,7 +4,7 @@
 
 ### Date de Cr&eacute;ation: 2003
 
-<center><img src="midibox_sid_cs/sid4fun.jpg" height="450" width="575"></center>
+<div><img src="midibox_sid_cs/sid4fun.jpg" height="450" width="575"></div>
 
 La Control Surface "Step B" pour la MIDIbox SID permet de
 contr&ocirc;ler 3 modules SID suppl&eacute;mentaires depuis
@@ -128,7 +128,7 @@ Vous trouverez le sch&eacute;ma [ici](mbhp/mbhp_4xsid_c64_psu_optimized.pdf).
 
 Vous pouvez &eacute;galement r&eacute;aliser un PCB
 unique pour tout le circuit. R&eacute;f&eacute;rez-vous aux questions
-de&nbsp; Nebula dans [cet article du forum](http://www.midibox.org/forum/index.php?topic=994.15).
+de&nbsp; Nebula dans [cet article du forum](https://www.midibox.org/forum/index.php?topic=994.15).
 
 Les sorties audio des SIDs peuvent au choix &ecirc;tre
 cascad&eacute;es (Audio Out SID1-&gt;Audio In SID2-&gt;Audio Out
@@ -212,7 +212,7 @@ connectez simplement **un seul core** &agrave; votre PC et envoyez les commandes
 
 ## Prise en Main
 
-<center><img src="midibox_sid_cs/sid_csB_panel.gif" height="252" width="575"></center>
+<div><img src="midibox_sid_cs/sid_csB_panel.gif" height="252" width="575"></div>
 
 R&eacute;f&eacute;rez-vous &agrave; l' [Introduction sur l'unit&eacute; de contr&ocirc;le](midibox_sid_cs.html) pour savoir comment naviguer dans les menus. Le tableau suivant liste les fonctions des boutons et LEDs suppl&eacute;mentaires.
 <table class="BOX" align="center" border="1" cellpadding="3" cellspacing="2" width="100%">
@@ -225,7 +225,7 @@ qui vous permet de passer rapidement d'un SID &agrave; l'autre. Il est
 simultan&eacute;ment en maintenant enfonc&eacute; l'un des bouton SID
 pendant que vous s&eacute;lectionnez les suivants - dans ce cas les
 changements affecteront tous les SIDs s&eacute;lectionn&eacute;s.
-Here a <a href="http://www.midibox.org/videos/mbsid_cs_sidbuttons.avi">video</a></span></td>
+Here a <a href="https://www.midibox.org/videos/mbsid_cs_sidbuttons.avi">video</a></span></td>
   </tr>
   <tr>
     <td> <span class="BIG">Link</span></td>

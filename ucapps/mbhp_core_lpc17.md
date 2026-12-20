@@ -2,13 +2,13 @@
 
 # MIDIbox Hardware Platform, CORE_LPC17 Module
 
-<center><img src="mbhp/mbhp_core_lpc17_v1.jpg" width="550" height="283"></center>
+<div><img src="mbhp/mbhp_core_lpc17_v1.jpg" width="550" height="283"></div>
 
 MBHP_CORE_LPC17 is the successor of the [MBHP_CORE_STM32](mbhp_core_stm32.html) module, and an alternative solution to the [MBHP_CORE_STM32F4](mbhp_core_stm32f4.html) module.
 
-Main features of the <a href="http://www.nxp.com" target="_blank">NXP LPC1769</a> based MBHP_CORE_LPC17 module:
+Main features of the <a href="https://www.nxp.com" target="_blank">NXP LPC1769</a> based MBHP_CORE_LPC17 module:
 - 512k Flash and 64k RAM like [MBHP_CORE_STM32](mbhp_core_stm32.html)
-- The prebuilt LPCXPRESSO is available for 20 EUR at <a href="http://www.embeddedartists.com/products/lpcxpresso/lpc1769_xpr.php" target="_blank">Embedded Artists</a> (+ VAT + shipping - in total ca. 30 EUR with "First Class Mail" option). **News:** now also available directly in Germany for 24 EUR + Shipping from <a href="http://www.watterott.com/de/LPC1769-LPCXpresso-Board" target="_blank">Watterott</a>, in France from <a href="http://www.lextronic.fr/P19864-module-lpc1769-lpcxpresso-board.html" target="_blank">Lextronic</a>, and in the USA from <a href="http://www2.mouser.com/ProductDetail/Embedded-Artists/EA-XPR-003/?qs=S92LKl1JvFyxqKp2Q1rskQ%3d%3d" target="_blank">Mouser (#924-EA-XPR-003)</a>!\
+- The prebuilt LPCXPRESSO is available for 20 EUR at <a href="https://www.embeddedartists.com/products/lpcxpresso/lpc1769_xpr.php" target="_blank">Embedded Artists</a> (+ VAT + shipping - in total ca. 30 EUR with "First Class Mail" option). **News:** now also available directly in Germany for 24 EUR + Shipping from <a href="https://www.watterott.com/de/LPC1769-LPCXpresso-Board" target="_blank">Watterott</a>, in France from <a href="https://www.lextronic.fr/P19864-module-lpc1769-lpcxpresso-board.html" target="_blank">Lextronic</a>, and in the USA from <a href="https://www2.mouser.com/ProductDetail/Embedded-Artists/EA-XPR-003/?qs=S92LKl1JvFyxqKp2Q1rskQ%3d%3d" target="_blank">Mouser (#924-EA-XPR-003)</a>!\
   It will just be attached to the MBHP_CORE_LPC17 PCB
 - Easily available for private persons in small quantities and no SMD soldering skills required
 - ARM Cortex-M3 CPU is widely supported by the GNU toolchain, accordingly source code can be compiled under Windows/Linux/MacOS w/o spending money for an expensive ARM compiler
@@ -20,7 +20,7 @@ Main features of the <a href="http://www.nxp.com" target="_blank">NXP LPC1769</a
 - It's easy to interface external components like [SD Card](mbhp_sdcard.html) and I2S Audio DACs
 - LPC17xx is supplied at 3.3V, but 5V tolerant inputs allow to access all existing MBHP modules without additional hardware.
 - Performance boost by using the DMA for background operations, such as scanning DIN/DOUT modules, analog inputs but also I2S transfers (Audio Output) w/o loading the CPU
-- Supported by a free available Realtime Operating System: <a href="http://www.freertos.org" target="_blank">FreeRTOS</a>
+- Supported by a free available Realtime Operating System: <a href="https://www.freertos.org" target="_blank">FreeRTOS</a>
 - no programmer for flash required, LPC-Link is part of the LPCXPRESSO board to program the MIOS32 bootloader into a "virgin" device
 - Fast upload of application code via USB MIDI (ca. 20..40kb/s) - thanks to the [MIOS32 Bootloader](mios32_bootstrap_newbies.html)
 - Due to improved performance, it allowed me to program MIOS32 and some first applications completely in C. This finally makes MIDIbox applications portable, e.g. it is possible to emulate a MIDIbox on a PC/Mac.
@@ -44,7 +44,7 @@ However, although some of these limitations are really annoying, I find the LPC1
   <dd>
   <dd><table cellspacing="2" cellpadding="2" width="640">
     <tr>
-      <td><img src="mbhp/mbhp_core_lpc17_program6.jpg" width="280" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_core_lpc17_program6.jpg" width="280" border="0" alt="The original LPCXpresso board consists of a debug interface (left side) and the so called target (right side), which we will..."></td>
       <td class="TABCOLOR2">The original LPCXpresso board consists of a debug interface (left side) and the so called target (right side), which we will attach on the MBHP_CORE_LPC17 module later.<br>
       Before a MIOS32 application can be uploaded via USB-MIDI, it's required to install the MIOS32 Bootloader. This can be done with the freely available LPCXpresso IDE.
     </td></tr>
@@ -54,37 +54,37 @@ However, although some of these limitations are really annoying, I find the LPC1
       </td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_core_lpc17_program5.jpg" width="280" border="0" alt=""></td>
-      <td class="TABCOLOR2">Note that a registration is required to get access to the IDE installation package. A version for Windows and Linux is available. Mac Users can run the Windows or Linux version on a virtual machine like <a href="http://www.virtualbox.org" target="_blank">VirtualBox</a> (this is what I did - both variants are working fine!).<br>Once the IDE has been installed, another registration has to be done to enable the LPC-Link interface - ready!
+      <td><img src="mbhp/mbhp_core_lpc17_program5.jpg" width="280" border="0" alt="Note that a registration is required to get access to the IDE installation package."></td>
+      <td class="TABCOLOR2">Note that a registration is required to get access to the IDE installation package. A version for Windows and Linux is available. Mac Users can run the Windows or Linux version on a virtual machine like <a href="https://www.virtualbox.org" target="_blank">VirtualBox</a> (this is what I did - both variants are working fine!).<br>Once the IDE has been installed, another registration has to be done to enable the LPC-Link interface - ready!
       </td>
     </tr>
     <tr>
-      <td><a href="mbhp/mbhp_core_lpc17_program_win2.png"><img src="mbhp/mbhp_core_lpc17_program_win2.png" width="280" border="0" alt=""></a></td>
+      <td><a href="mbhp/mbhp_core_lpc17_program_win2.png"><img src="mbhp/mbhp_core_lpc17_program_win2.png" width="280" border="0" alt="After the LPCxpresso IDE has been opened, create a new &quot;FreeRTOS project&quot; for LPC1700 controllers."></a></td>
       <td class="TABCOLOR2">After the LPCxpresso IDE has been opened, create a new "FreeRTOS project" for LPC1700 controllers.<br>This project is only used as a dummy to enable the flash programmer - you don't need to change something in the code template, it won't run under MIOS32 anyhow!<br>(You will transfer a precompiled binary into the flash)
       </td>
     </tr>
     <tr>
-      <td><a href="mbhp/mbhp_core_lpc17_program_win3.png"><img src="mbhp/mbhp_core_lpc17_program_win3.png" width="280" border="0" alt=""></a></td>
+      <td><a href="mbhp/mbhp_core_lpc17_program_win3.png"><img src="mbhp/mbhp_core_lpc17_program_win3.png" width="280" border="0" alt="Select the LPC1769 target."></a></td>
       <td class="TABCOLOR2">Select the LPC1769 target. It's red marked because it isn't fully supported by the evaluation version of this IDE - but again: for application development you wouldn't use this IDE anyhow!
       </td>
     </tr>
     <tr>
-      <td><a href="mbhp/mbhp_core_lpc17_program_win4.png"><img src="mbhp/mbhp_core_lpc17_program_win4.png" width="280" border="0" alt=""></a></td>
+      <td><a href="mbhp/mbhp_core_lpc17_program_win4.png"><img src="mbhp/mbhp_core_lpc17_program_win4.png" width="280" border="0" alt="Click on the small &quot;Program Flash&quot; icon"></a></td>
       <td class="TABCOLOR2">Click on the small "Program Flash" icon
       </td>
     </tr>
     <tr>
-      <td><a href="mbhp/mbhp_core_lpc17_program_win5.png"><img src="mbhp/mbhp_core_lpc17_program_win5.png" width="280" border="0" alt=""></a></td>
+      <td><a href="mbhp/mbhp_core_lpc17_program_win5.png"><img src="mbhp/mbhp_core_lpc17_program_win5.png" width="280" border="0" alt="Click on the &quot;Browse&quot; button and search for the project.bin binary of the MBHP_CORE_LPC1769 directory which comes..."></a></td>
       <td class="TABCOLOR2">Click on the "Browse" button and search for the project.bin binary of the MBHP_CORE_LPC1769 directory which comes with the <a href="mios32_download.html">MIOS32 Bootloader</a> application. Note that you've to explicitely change the file search mask to "*.bin", since this isn't done by default (-&gt; project.bin file not displayed)
       </td>
     </tr>
     <tr>
-      <td><a href="mbhp/mbhp_core_lpc17_program_win6.png"><img src="mbhp/mbhp_core_lpc17_program_win6.png" width="280" border="0" alt=""></a></td>
+      <td><a href="mbhp/mbhp_core_lpc17_program_win6.png"><img src="mbhp/mbhp_core_lpc17_program_win6.png" width="280" border="0" alt="Click on the &quot;OK&quot; button to program the bootloader into the flash."></a></td>
       <td class="TABCOLOR2">Click on the "OK" button to program the bootloader into the flash.
       </td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_core_lpc17_program7.jpg" width="280" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_core_lpc17_program7.jpg" width="280" border="0" alt="Finally disconnect the USB plug, connect it again."></td>
       <td class="TABCOLOR2"><b>Finally disconnect the USB plug, connect it again.</b><br>
     The red status LED should slowly fade three times (effect via PWM modulation) - the MIOS32 bootloader is up and running!
       </td>
@@ -109,37 +109,37 @@ However, although some of these limitations are really annoying, I find the LPC1
       </td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_core_lpc17_prepare1.jpg" width="280" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_core_lpc17_prepare1.jpg" width="280" border="0" alt="Several methods can be found on the web, here I propose an alternative solution."></td>
       <td class="TABCOLOR2">Several methods can be found on the web, here I propose an alternative solution. You need a veroboard, a 1-row SIL header with 8 pins, and a so called Stanley knife (carpet knife, german "Teppichmesser").
       </td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_core_lpc17_prepare2.jpg" width="280" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_core_lpc17_prepare2.jpg" width="280" border="0" alt="Stick the SIL header at the border of the vero board; no soldering required (because you want to re-use the SIL header later..."></td>
       <td class="TABCOLOR2">Stick the SIL header at the border of the vero board; no soldering required (because you want to re-use the SIL header later for other purposes).
       </td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_core_lpc17_prepare3.jpg" width="280" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_core_lpc17_prepare3.jpg" width="280" border="0" alt="Now stick the other side of the SIL header into J4 of the target board - again: no soldering required!"></td>
       <td class="TABCOLOR2">Now stick the other side of the SIL header into J4 of the target board - again: no soldering required!
       </td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_core_lpc17_prepare4.jpg" width="280" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_core_lpc17_prepare4.jpg" width="280" border="0" alt="Now you have to cut a deep groove between the two PCB halves."></td>
       <td class="TABCOLOR2">Now you have to cut a deep groove between the two PCB halves. The veroboard will perfectly guide the knife. The PCB material is quite robust, so that it will require multiple (and especially strong!) cuts. The first time it took me more than 10 minutes to get a sufficient groove, the next time (with some practice and less patience) maybe two minutes.
       </td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_core_lpc17_prepare5.jpg" width="280" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_core_lpc17_prepare5.jpg" width="280" border="0" alt="Now you can gently try to separate the boards."></td>
       <td class="TABCOLOR2">Now you can gently try to separate the boards. Continue with the previous step if it doesn't work - period!
       </td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_core_lpc17_prepare6.jpg" width="280" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_core_lpc17_prepare6.jpg" width="280" border="0" alt="Finally separated."></td>
       <td class="TABCOLOR2">Finally separated. The sharp ends could be beveled with a file!
       </td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_core_lpc17_prepare7.jpg" width="280" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_core_lpc17_prepare7.jpg" width="280" border="0" alt="Now add male headers at the bottom of the target board."></td>
       <td class="TABCOLOR2">Now add male headers at the bottom of the target board. You will need:
         <ul class="CL">
           <li>two 27-pin SIL headers for the upper/lower side
@@ -149,13 +149,13 @@ However, although some of these limitations are really annoying, I find the LPC1
       </td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_core_lpc17_prepare8.jpg" width="280" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_core_lpc17_prepare8.jpg" width="280" border="0" alt="A 8-pin SIL header should be soldered at he bottom of the left side if a standard JTAG debugger will be connected via J3 of..."></td>
       <td class="TABCOLOR2">A 8-pin SIL header should be soldered at he bottom of the left side if a standard JTAG debugger will be connected via J3 of the MBHP_CORE_LPC17 module.<br>
 If you are planning to use the LPC-Link instead, the 8-pin SIL header should be mounted at the top...
       </td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_core_lpc17_prepare9.jpg" width="280" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_core_lpc17_prepare9.jpg" width="280" border="0" alt="...so that it can be attached via a SIL female header like shown in this picture."></td>
       <td class="TABCOLOR2">...so that it can be attached via a SIL female header like shown in this picture.
       </td>
     </tr>
@@ -174,7 +174,7 @@ If you are planning to use the LPC-Link instead, the 8-pin SIL header should be 
       </td>
     </tr>
     <tr>
-      <td><a href="mbhp/mbhp_core_lpc17_prepare_withlink.jpg"><img src="mbhp/mbhp_core_lpc17_prepare_withlink.jpg" width="280" border="0" alt=""></a></td>
+      <td><a href="mbhp/mbhp_core_lpc17_prepare_withlink.jpg"><img src="mbhp/mbhp_core_lpc17_prepare_withlink.jpg" width="280" border="0" alt="You could use a knife or a screwdriver to do this."></a></td>
       <td class="TABCOLOR2">You could use a knife or a screwdriver to do this. Note that the 8-pin SIL header and the JTAG socket don't have to be stuffed as well if the LPC-Link is available. On the other hand you don't need to remove them to get the core module working!<br>
       (click on picture to enlarge)
       </td>
@@ -195,10 +195,10 @@ If you are planning to use the LPC-Link instead, the 8-pin SIL header should be 
    <dd>
    <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Module</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Schematic</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Layout Data</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Quick-view</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Module</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Schematic</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Layout Data</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Quick-view</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><i>MBHP_CORE_LPC17_V1</i></td>
@@ -209,17 +209,17 @@ If you are planning to use the LPC-Link instead, the 8-pin SIL header should be 
   </table></dd>
   <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
     <tr>
-      <td colspan="4" class="TABCOLOR1"><font size="3">Additional informations</font></td>
+      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">Additional informations</span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>File</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Size</strong></font></td>
-      <td nowrap class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>File</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Size</strong></span></td>
+      <td nowrap class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mbhp/mbhp_core_lpc17_orderlist.txt">mbhp_core_lpc17_orderlist.txt</a></td>
       <td class="TABCOLOR2">1k</td>
-      <td class="TABCOLOR2"><a href="http://www.reichelt.de/" target="_blank">Reichelt</a> orderlist</td>
+      <td class="TABCOLOR2"><a href="https://www.reichelt.de/" target="_blank">Reichelt</a> orderlist</td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mbhp/mbhp_core_lpc17_midi3_midi4_extension.pdf">mbhp_core_lpc17_midi3_midi4_extension.pdf</a></td>
@@ -241,9 +241,9 @@ If you are planning to use the LPC-Link instead, the 8-pin SIL header should be 
 <p class="DESC">Following interfaces are provided by the core module:
   <dd></dd></p><table class="BOX" width="100%" border="1" cellspacing="5" cellpadding="0">
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Name</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>No. of pins</strong></font></td>
-      <td nowrap class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Name</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>No. of pins</strong></span></td>
+      <td nowrap class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2">J1</td>
@@ -255,7 +255,7 @@ If you are planning to use the LPC-Link instead, the 8-pin SIL header should be 
       <td class="TABCOLOR2">J22</td>
       <td class="TABCOLOR2">4</td>
       <td class="TABCOLOR2">Alternatively the core module can be supplied via USB (prefered solution).<br>
-Once multiple LEDs and/or backlit LCDs are connected to the core module, it's recommended to use a "selfpowered" USB Hub like <a href="http://www.reichelt.de/USB-Hubs/MAXXTRO-MX-UAP/index.html?;ACTION=3;LA=444;GROUP=EU3;GROUPID=4831;ARTICLE=99781;START=0;SORT=artnr;OFFSET=16;SID=11TVLbZ38AAAIAAG9MIgIec1e46ae3eb4fc2fe4e011f269170227" target="_blank">this one from Reichelt</a>. Advantage: it has a power-switch!<br>
+Once multiple LEDs and/or backlit LCDs are connected to the core module, it's recommended to use a "selfpowered" USB Hub like <a href="https://www.reichelt.de/USB-Hubs/MAXXTRO-MX-UAP/index.html?;ACTION=3;LA=444;GROUP=EU3;GROUPID=4831;ARTICLE=99781;START=0;SORT=artnr;OFFSET=16;SID=11TVLbZ38AAAIAAG9MIgIec1e46ae3eb4fc2fe4e011f269170227" target="_blank">this one from Reichelt</a>. Advantage: it has a power-switch!<br>
 Using a hub has another advantage: it can be used to power multiple core modules even when no PC is available - this saves you from buying dedicated PSUs (therefore powering via J1 is obsolete).<br>
 The USB port provides the "MIDI USB" protocol by default, which works more than 50..100 times faster than a common MIDI IN/OUT connection. Also protocols like "Mass Storage Device" (MSD) to access a SD Card directly from a computer are provided by most MIOS32 based firmwares.<br>
 Applications can be updated quickly via USB port as <a href="mios32_bootstrap_newbies.html">explained here</a>.</td>
@@ -398,7 +398,7 @@ This port can also be used for measuring frequencies as demonstrated in <a href=
   <dd>
   <dd><table cellspacing="2" cellpadding="2">
     <tr>
-      <td><img src="mbhp/mbhp_core_lpc17_2.jpg" width="280" height="238" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_core_lpc17_2.jpg" width="280" height="238" border="0" alt="It's always a good idea to start with the smallest components to simplify mounting."></td>
       <td class="TABCOLOR2">It's always a good idea to start with the smallest components to simplify mounting.<br>
 So, start with the resistors and diodes:
 <ul class="CL">
@@ -413,7 +413,7 @@ So, start with the resistors and diodes:
       </td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_core_lpc17_3.jpg" width="280" height="239" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_core_lpc17_3.jpg" width="280" height="239" border="0" alt="Continue with the resistor arrays."></td>
       <td class="TABCOLOR2">Continue with the resistor arrays.<br>
 Take care that they are "polarised"! The dot marks the common pin which has to be soldered into the appr. square pad of the PCB:
 <ul class="CL">
@@ -423,7 +423,7 @@ Take care that they are "polarised"! The dot marks the common pin which has to b
       </td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_core_lpc17_4.jpg" width="280" height="235" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_core_lpc17_4.jpg" width="280" height="235" border="0" alt="Now solder the caps."></td>
       <td class="TABCOLOR2">Now solder the caps.<br>
 Pay attention for the polarity of the El.Caps! The positive leg of an El.Cap is longer than the negative leg. The negative leg is also marked on the cap case. Put the positive into the pad which is marked with "+".
 <ul class="CL">
@@ -436,7 +436,7 @@ Pay attention for the polarity of the El.Caps! The positive leg of an El.Cap is 
       </td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_core_lpc17_5.jpg" width="280" height="231" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_core_lpc17_5.jpg" width="280" height="231" border="0" alt="Solder the special components: T1 = BC337 (polarity!) P1, P2 = 10k Pots IC6 = 7805 (polarity! see picture) IC7 = LF33..."></td>
       <td class="TABCOLOR2">Solder the special components:
 <ul class="CL">
 <li>T1 = BC337 (polarity!)
@@ -448,7 +448,7 @@ Pay attention for the polarity of the El.Caps! The positive leg of an El.Cap is 
       </td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_core_lpc17_6.jpg" width="280" height="231" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_core_lpc17_6.jpg" width="280" height="231" border="0" alt="And add IC sockets and jumpers: IC1, IC2, IC4, IC5 sockets J17, J15_S, J27 jumpers J1, J2, J4A, J4B, J18 sockets USB socket"></td>
       <td class="TABCOLOR2">And add IC sockets and jumpers:
 <ul class="CL">
 <li>IC1, IC2, IC4, IC5 sockets
@@ -459,13 +459,13 @@ Pay attention for the polarity of the El.Caps! The positive leg of an El.Cap is 
       </td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_core_lpc17_7.jpg" width="280" height="223" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_core_lpc17_7.jpg" width="280" height="223" border="0" alt="Optional step: before continuing, it makes sense to do a basic voltage check: plug in the USB cable, and mount the &quot;USB..."></td>
       <td class="TABCOLOR2">Optional step: before continuing, it makes sense to do a basic voltage check: plug in the USB cable, and mount the "USB Power" jumper on J17. Thereafter you should measure ca. 3.3V between GND (lower left corner in this picture) and the 3v3 (lower right corner) supply pins to the LPCXPRESSO module.<br>
 Note that USB Power Jumper J17 <b>has to be removed</b> when the core is supplied externally via J1!
       </td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_core_lpc17_8.jpg" width="280" height="247" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_core_lpc17_8.jpg" width="280" height="247" border="0" alt="Add the remaining sockets: 2x5 pin sockets J5A, J5B, J19, J8/9, J16, J10 2x8 pin sockets J15A and J15B 2x10 pin socket J3..."></td>
       <td class="TABCOLOR2">Add the remaining sockets:
 <ul class="CL">
 <li>2x5 pin sockets J5A, J5B, J19, J8/9, J16, J10
@@ -476,12 +476,12 @@ Note that USB Power Jumper J17 <b>has to be removed</b> when the core is supplie
       </td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_core_lpc17_8_sockets.jpg" width="280" height="249" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_core_lpc17_8_sockets.jpg" width="280" height="249" border="0" alt="And the optional female (or male) sockets for the LPCXPRESSO module if you want (see also the &quot;making the LPCXPRESSO..."></td>
       <td class="TABCOLOR2">And the optional female (or male) sockets for the LPCXPRESSO module if you want (see also the "making the LPCXPRESSO module removable" topic below).
       </td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_core_lpc17_9.jpg" width="280" height="244" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_core_lpc17_9.jpg" width="280" height="244" border="0" alt="Plug the LPCXPRESSO into the board and solder all pins."></td>
       <td class="TABCOLOR2">Plug the LPCXPRESSO into the board and solder all pins.<br>
 Finally plug the ICs into the sockets:
 <ul class="CL">
@@ -497,7 +497,7 @@ Note: 74HCT595 not available at Reichelt - take 74HC595 instead, it will work pr
       </td>
     </tr>
     <tr>
-      <td><a href="mbhp/mbhp_core_lpc17_prepare_withlink.jpg"><img src="mbhp/mbhp_core_lpc17_prepare_withlink.jpg" width="280" border="0" alt=""></a></td>
+      <td><a href="mbhp/mbhp_core_lpc17_prepare_withlink.jpg"><img src="mbhp/mbhp_core_lpc17_prepare_withlink.jpg" width="280" border="0" alt="If you decided not to separate the LPC-Link from the LPCXpresso module, it's mandatory to cut the 3.3V line from the two..."></a></td>
       <td class="TABCOLOR2">
         If you decided not to separate the LPC-Link from the LPCXpresso module, it's mandatory to cut the 3.3V line from the two parts!<br>
         <b>As long as the 3.3V is connected to the LPCXpresso, the core module won't boot!!!</b><br>
@@ -506,7 +506,7 @@ Note: 74HCT595 not available at Reichelt - take 74HC595 instead, it will work pr
       </td>
     </tr>
     <tr>
-      <td><a href="mbhp/mbhp_core_lpc17_10.jpg" target="_blank"><img src="mbhp/mbhp_core_lpc17_10.jpg" width="280" border="0" alt=""></a></td>
+      <td><a href="mbhp/mbhp_core_lpc17_10.jpg" target="_blank"><img src="mbhp/mbhp_core_lpc17_10.jpg" width="280" border="0" alt="Since the LPCXPRESSO module doesn't provide dedicated pins for the two Ethernet Socket LEDs, you have to solder them..."></a></td>
       <td class="TABCOLOR2">Since the LPCXPRESSO module doesn't provide dedicated pins for the two Ethernet Socket LEDs, you have to solder them directly from the appr. on-board SMD LEDs to J26 of the core module with two wires (click on picture to enlarge).<br>
                 <br>
                 DONE! :-)
@@ -519,7 +519,7 @@ Note: 74HCT595 not available at Reichelt - take 74HC595 instead, it will work pr
 <dl>
   <dt><h2>  Hint: making the LPCXPRESSO module removable</h2>
   <dd>
-  <p class="INFO">Ilmenator demonstrates in <a href="http://midibox.org/forums/topic/15892-lpc17xx-socket-connection-to-mbhp32-core-board" target="_blank">this forum posting</a> how you can make the LPCXPRESSO module removable by using female sockets. Unfortunately it's hard to get perfectly matching female sockets with at least 27 pins, and the 20-pin sockets available at Reichelt are slightly too long. Therefore some file work is required to combine multiple sockets.</p>
+  <p class="INFO">Ilmenator demonstrates in <a href="https://midibox.org/forums/topic/15892-lpc17xx-socket-connection-to-mbhp32-core-board" target="_blank">this forum posting</a> how you can make the LPCXPRESSO module removable by using female sockets. Unfortunately it's hard to get perfectly matching female sockets with at least 27 pins, and the 20-pin sockets available at Reichelt are slightly too long. Therefore some file work is required to combine multiple sockets.</p>
   <p class="INFO">Using sockets for the LPCXPRESSO module is recommended, but not required if you are sure what you are doing.</p>
   <p class="INFO">It's also up to you if you prefer to use these female sockets for the LPCXPRESSO module, or for the MBHP_CORE_LPC17 module. Since female sockets are more expensive, you have to consider if you would like to use the LPCXPRESSO module on multiple boards, or if you want to get the possibility to replace the LPCXPRESSO module by another (pin compatible) one in future.
   </p></dd>
@@ -532,15 +532,15 @@ Note: 74HCT595 not available at Reichelt - take 74HC595 instead, it will work pr
 Note also that in difference to the MBHP_CORE_STM32 module, the J15 ports have been rotated by 180 degrees! But the polarity is the same, which means that you can re-use the LCD cables which you made for the MBHP_CORE_STM32 module.<br>
 J15 Pin 1 (labeled with Vs) goes to Pin 1 of the LCD (normaly named "Vss").<br>
 Following pictures illustrate the orientation of the IDC connectors:
-</p><p></p><center><img src="mbhp/mbhp_core_lpc17_lcd1.jpg" width="550" height="403"></center>
-<p></p><center><img src="mbhp/mbhp_core_lpc17_lcd2.jpg" width="550" height="403"></center>
+</p><p></p><div><img src="mbhp/mbhp_core_lpc17_lcd1.jpg" width="550" height="403"></div>
+<p></p><div><img src="mbhp/mbhp_core_lpc17_lcd2.jpg" width="550" height="403"></div>
 <p class="DESC">See also <a href="mbhp/mbhp_lcd_2x20_mios32.pdf">this schematic</a>.
   </p></dd>
 </dl>
 
 <dl>
   <dt><h2>  Credits </h2></dt>
-  <dd><p class="DESC">A big thank-you goes to <a href="http://www.exodusamps.com" target="_blank">Sebastian Kulik</a>, who pushed me to evaluate a new microcontroller and who created the layout. He used <a href="http://www.altium.com/" target="_blank">Altium Designer</a> for this task and wants to thank the company for the very friendly support.</p><p>
+  <dd><p class="DESC">A big thank-you goes to <a href="http://www.exodusamps.com" target="_blank">Sebastian Kulik</a>, who pushed me to evaluate a new microcontroller and who created the layout. He used <a href="https://www.altium.com/" target="_blank">Altium Designer</a> for this task and wants to thank the company for the very friendly support.</p><p>
   </p></dd>
 </dl>
 

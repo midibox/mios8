@@ -33,18 +33,18 @@ But there are also disadvantages, which are mainly based on the construction of 
 ## Root Menu
 
 This is the root menu of the multi engine. In difference to the [Lead Engine](midibox_sid_manual_l.html), you will miss the MOD (Modulation Matrix) and TRG (Trigger Matrix) entries.
-<center><img class="lcd" src="midibox_sid/cs2/m_root1.gif" width="578" height="38" alt="Root"></center>
+<div><img class="lcd" src="midibox_sid/cs2/m_root1.gif" width="578" height="38" alt="Root"></div>
 
 The root menu gives you quick access the submenus, which are described below.
 
 ## "Shift" Menu
 
 To initialise a Multi Patch, press the SHIFT (formerly LINK) button, and press the second select button below the LCD to change to the Ml (Multi) engine:
-<center><img src="midibox_sid/cs2/m_shift1.gif" width="242" height="38" alt="Shift"></center>
+<div><img src="midibox_sid/cs2/m_shift1.gif" width="242" height="38" alt="Shift"></div>
 
 ## OSCillator menu
 
-<center><img class="lcd" src="midibox_sid/cs2/m_osc1.gif" width="722" height="38" alt="Oscillator"></center>
+<div><img class="lcd" src="midibox_sid/cs2/m_osc1.gif" width="722" height="38" alt="Oscillator"></div>
 
 All parameters have the same purpose like described for the [Lead engine](midibox_sid_manual_l.html). Instead of the OSC (oscillator), the **Ins**trument has to be selected (1-6).
 
@@ -54,19 +54,19 @@ The variable oscillator phase has only a simple replacement (Phs flag) which res
 
 ## FILter menu
 
-<center><img src="midibox_sid/cs2/m_fil1.gif" width="338" height="38" alt="Filter"></center>
+<div><img src="midibox_sid/cs2/m_fil1.gif" width="338" height="38" alt="Filter"></div>
 
 As mentioned above, the filter channels are not automatically routed to avoid loud switching sounds while voices are re-assigned. Therefore filtered sounds require a static voice assignment (-> CFG menu) which matches with the enabled filter channel. Alternatively it can be used for a single polyphonic instrument - in this case, all filter channels should be enabled.
 
 ## LFO menu
 
-<center><img src="midibox_sid/cs2/m_lfo1.gif" width="578" height="38" alt="LFO"></center>
+<div><img src="midibox_sid/cs2/m_lfo1.gif" width="578" height="38" alt="LFO"></div>
 
 Each instrument features two LFOs with fixed modulation routing to Pitch, Pulsewidth and Filter. The modulation depth for these targets can be changed individually (**D.P** (Depth Pitch), **DPW** (Depth Pulsewidth), **D.F** (Depth Filter).
 
 ## ENVelope menu
 
-<center><img src="midibox_sid/cs2/m_env1.gif" width="434" height="38" alt="Envelope"></center>
+<div><img src="midibox_sid/cs2/m_env1.gif" width="434" height="38" alt="Envelope"></div>
 
 Each instrument provides one envelope with fixed modulation routing to Pitch, Pulsewidth and Filter. The modulation depth for these targets can be changed individually (**D.P** (Depth Pitch), **DPW** (Depth Pulsewidth), **D.F** (Depth Filter).
 
@@ -74,7 +74,7 @@ In difference to the [Lead Engine](midibox_sid_manual_l.html), only Attack, Deca
 
 ## ConFiGuration menu
 
-<center><img src="midibox_sid/cs2/m_cfg1.gif" width="482" height="38" alt="Configuration"></center>
+<div><img src="midibox_sid/cs2/m_cfg1.gif" width="482" height="38" alt="Configuration"></div>
 
 In difference to the [Lead Engine](midibox_sid_manual_l.html), this page has a new **VAs** (Voice Assignments) parameter which provides following selections:
 - **LR (Left/Right):** instrument is either played on the left, or right SID audio channel (6 voices available).
@@ -92,21 +92,21 @@ The configuration menu has a small inconsistency: the Volume is handled globally
 
 ## ARPeggiator menu
 
-<center><img src="midibox_sid/cs2/m_arp1.gif" width="578" height="38" alt="Arpeggiator"></center>
+<div><img src="midibox_sid/cs2/m_arp1.gif" width="578" height="38" alt="Arpeggiator"></div>
 
 The arpeggiator works exactly like for the [Lead Engine](midibox_sid_manual_l.html). Polyphonic arpeggios are not supported (the Poly flag in the CFG menu has no effect) - it always plays on a single voice.
 
 ## WaveTable Configuration and Editor menu
 
-<center><img src="midibox_sid/cs2/m_wtc1.gif" width="434" height="38" alt="WT Configuration"></center>
+<div><img src="midibox_sid/cs2/m_wtc1.gif" width="434" height="38" alt="WT Configuration"></div>
 
-<center><img src="midibox_sid/cs2/m_wte1.gif" width="434" height="38" alt="WT Edit"></center>
+<div><img src="midibox_sid/cs2/m_wte1.gif" width="434" height="38" alt="WT Edit"></div>
 
 The wavetable sequencer works similar to the [Lead Engine](midibox_sid_manual_l.html), but instead of 4, up to 6 wavetables can be played in parallel! Each instrument has its individual wavetable. The parameter set is different (see [MIDIbox SID V2 parameter chart](https://github.com/midibox/mios8/blob/master/apps/synthesizers/midibox_sid_v2/doc/mbsidv2_parameter_chart.txt)).
 
 ## KNoBs menu
 
-<center><img src="midibox_sid/cs2/m_knb1.gif" width="626" height="38" alt="Knobs"></center>
+<div><img src="midibox_sid/cs2/m_knb1.gif" width="626" height="38" alt="Knobs"></div>
 
 Knob assignments are available as well. They are working independent from the instrument layer and can control all instruments of a patch. The special coding of the parameter table (see [MIDIbox SID V2 parameter chart](https://github.com/midibox/mios8/blob/master/apps/synthesizers/midibox_sid_v2/doc/mbsidv2_parameter_chart.txt)) allows to control sound parameters individually for a specific instrument, or for all instruments.
 
@@ -114,7 +114,7 @@ Note that each instrument has an additional, dedicated velocity and pitchbender 
 
 ## EXTernal menu
 
-<center><img class="lcd" src="midibox_sid/cs2/m_ext1.gif" width="770" height="38" alt="External"></center>
+<div><img class="lcd" src="midibox_sid/cs2/m_ext1.gif" width="770" height="38" alt="External"></div>
 
 In difference to the [Lead Engine](midibox_sid_manual_l.html), CV outputs are not available as modulation target. The static voltage levels and switch states can be changed here.
 
@@ -123,13 +123,13 @@ The only way to modulate analog outputs within multi patches is the use of the F
 ## SAVe menu
 
 ...is available as well of course! :)
-<center><img src="midibox_sid/cs2/m_sav1.gif" width="242" height="38" alt="Save"></center>
+<div><img src="midibox_sid/cs2/m_sav1.gif" width="242" height="38" alt="Save"></div>
 
-<center><img src="midibox_sid/cs2/m_sav2.gif" width="242" height="38" alt="Save"></center>
+<div><img src="midibox_sid/cs2/m_sav2.gif" width="242" height="38" alt="Save"></div>
 
 ## RaNDom Generator menu
 
-<center><img src="midibox_sid/cs2/m_rnd1.gif" width="434" height="38" alt="Random"></center>
+<div><img src="midibox_sid/cs2/m_rnd1.gif" width="434" height="38" alt="Random"></div>
 
 Note, that in Multi mode you can try the random function by controlling a single instrument over a dedicated channel, or by controlling all instruments over a single channel.
 

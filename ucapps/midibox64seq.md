@@ -4,7 +4,7 @@
 
 ### Created 2001-2003
 
-<center><img src="midibox/midibox64_foto.jpg" width="575"></center>
+<div><img src="midibox/midibox64_foto.jpg" width="575"></div>
 
 # **Important:** this page describes the old PIC16F based sequencer which was very limited compared to the redesigned "MIDIbox SEQ". If you are planning to build a new sequencer, then please [follow this link](midibox_seq.html)
 
@@ -391,12 +391,12 @@
   <dt><h2>  Download </h2></dt>
   <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Schematics &amp; PCBs</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Schematics &amp; PCBs</strong></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>File</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Size</strong></font></td>
-      <td nowrap class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>File</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Size</strong></span></td>
+      <td nowrap class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mbhp.html">MBHP</a></td>
@@ -414,7 +414,7 @@
       <td class="TABCOLOR2">LED pin assignments</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Firmware</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Firmware</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="pic16f_firmwares.html">PIC16F Firmwares</a></td>
@@ -422,7 +422,7 @@
       <td class="TABCOLOR2">Firmware for PIC16F877 (expired, don't use it for new MIDIboxes!)</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Walkthroughs &amp; Tutorials</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Walkthroughs &amp; Tutorials</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="http://monopole.ph.qmw.ac.uk/~thomas/synthdiy/TBbox1.htm" target="_blank">Report</a></td>
@@ -435,7 +435,7 @@
       <td class="TABCOLOR2">The MIDIbox64 tutorial</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Misc.</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Misc.</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="http://forum.ucapps.de">MIDIbox Forum</a></td>
@@ -443,7 +443,7 @@
       <td class="TABCOLOR2">Support at the MIDIbox Forum</td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://wiki.midibox.org" target="_blank">MIDIbox Wiki</a></td>
+      <td class="TABCOLOR2"><a href="https://wiki.midibox.org" target="_blank">MIDIbox Wiki</a></td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">A lot of additional informations on MIDIbox</td>
     </tr>
@@ -497,14 +497,14 @@ At the beginning, the gate time of pot #1 is gained, thereafter the gate time of
     <i>(Seq Mode Arpeggiator, Loop Mode ----, Play Mode ----, Loop Length 4)</i></span></td>
   </tr>                                                             
   <tr>
-    <td> <a href="http://mp3.de/frequencies" target="_blank">LINK</a></td>
+    <td> <a href="https://mp3.de/frequencies" target="_blank">LINK</a></td>
     <td> <span class="NORM">Find the Songs 'Floating Sequences' and 'Get Sequenced' at this page. It especially demonstrates the different play modes of the sequencer.</span>
     </td>
   </tr>                                                             
   </table></dl>
 </dl>
 
-<center><img src="images/workbench.jpg" width="575"></center>
+<div><img src="images/workbench.jpg" width="575"></div>
 
 <span class="MEDIUM">TK in the DIY corner.</span>
 

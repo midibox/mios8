@@ -4,7 +4,7 @@
 
 MIDIbox64E is built, the power supply is switched on, the MIDI cable is connected - and now? This lesson shows you, how to operate with the Box.
 
-For a first test you should get a MIDI monitor with MIDI Thru function for the PC to look for the incoming MIDI signals. Most MIDI monitors provide the possibility to forward MIDI data to another MIDI device like your soundcard or software synthesizer. I recommend the <a href="http://www.midiox.com" target="_blank">MIDI-OX</a> tool from Jamie O'Connell and Jerry Jorgenrud which is really great!
+For a first test you should get a MIDI monitor with MIDI Thru function for the PC to look for the incoming MIDI signals. Most MIDI monitors provide the possibility to forward MIDI data to another MIDI device like your soundcard or software synthesizer. I recommend the <a href="https://www.midiox.com" target="_blank">MIDI-OX</a> tool from Jamie O'Connell and Jerry Jorgenrud which is really great!
 
 <img src="midibox64e/midibox64e_intro_pic.jpg" alt="MIDIbox64E" width="720" height="423">
 <table class="BOX" width="100%" align="CENTER" border cellspacing="2" cellpadding="3">
@@ -231,7 +231,7 @@ The menu handling is quite simple. The menu page is selected by the Menu-Left/Ri
   </tr>
   <tr>   
      <td><img src="midibox64e_tutor/cs48.gif" width="194" height="38" alt="EncMode"></td>
-     <td><p class="DESC">00 +/- speed can be handled by <a href="http://www.steinberg.de" target="_blank">Steinberg</a> products.</p></td>
+     <td><p class="DESC">00 +/- speed can be handled by <a href="https://www.steinberg.de" target="_blank">Steinberg</a> products.</p></td>
   </tr>
   <tr>   
      <td><img src="midibox64e_tutor/cs49.gif" width="194" height="38" alt="EncMode"></td>
@@ -243,7 +243,7 @@ The menu handling is quite simple. The menu page is selected by the Menu-Left/Ri
   </tr>
   <tr>   
      <td><img src="midibox64e_tutor/cs50_1.gif" width="194" height="38" alt="EncMode"></td>
-     <td><p class="DESC">A special relative mode which sends increment/decrement events like described in the <a href="http://www.midi.org" target="_blank">MIDI specification</a>: Bn 60 xx for incrementing and Bn 61 xx for decrementing (n = channel number, xx = parameter number).</p></td>
+     <td><p class="DESC">A special relative mode which sends increment/decrement events like described in the <a href="https://www.midi.org" target="_blank">MIDI specification</a>: Bn 60 xx for incrementing and Bn 61 xx for decrementing (n = channel number, xx = parameter number).</p></td>
   </tr>
   </table>
   </td>
@@ -350,7 +350,7 @@ The menu handling is quite simple. The menu page is selected by the Menu-Left/Ri
   <td>
     <p class="DESC">In this submenu the device ID can be selected, and a SysEx dump can be triggered manually by using the Snapshot button.<br>
       <img src="midibox64e_tutor/cs60.gif" width="194" height="38" alt="SysEx menu"><br>
-      See also the <a href="howtosysex.html">SysEx HowTo</a> for further informations.
+      See also the <a href="howto_tools_mbsyx.html">SysEx HowTo</a> for further informations.
     </p>
   </td>
 </tr>
@@ -411,7 +411,7 @@ Following example demonstrates, how to work with the parameter selection mode - 
 
 ## Configuration via SysEx Dump
 
-See the [SysEx HowTo](howtosysex.html) for further informations. Note that some features like Min/Max values for the encoders, or patterns for the LEDs, ... can only be configured via SysEx.
+See the [SysEx HowTo](howto_tools_mbsyx.html) for further informations. Note that some features like Min/Max values for the encoders, or patterns for the LEDs, ... can only be configured via SysEx.
 
 ## Configuration example for Reaktor (or any other software synthesizer by <a href="http://www.nativeinstruments.com" target="_blank">NI</a>)
 
@@ -423,6 +423,6 @@ MIDI In/Out should be connected to the MIDI Out/In of your computer. Now you hav
 
 ## FAQ, Tips & Tricks
 
-Please find the collected knowledge in the [MIDIbox Wiki](http://wiki.midibox.org) and at the [MIDIbox Forum](http://forum.ucapps.de)
+Please find the collected knowledge in the [MIDIbox Wiki](https://wiki.midibox.org) and at the [MIDIbox Forum](http://forum.ucapps.de)
 
 <!-- FOOTER -->

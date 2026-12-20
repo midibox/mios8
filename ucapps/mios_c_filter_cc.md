@@ -1,4 +1,4 @@
-<!-- HEADER 3 MIOS C Example -->
+<!-- HEADER 3 MIOS C Example: Filter out every MIDI Event except Bn 07 xx (Volume Controllers) -->
 
 ### Filter out every MIDI Event except Bn 07 xx (Volume Controllers)
 
@@ -14,7 +14,7 @@ void MPROC_NotifyReceivedEvnt(
 {
   // check for CC at any Channel, and forward event on CC#07 (volume)
   // for understanding the MIDI coding, please refer to the MIDI spec 
-  // (-> http://www.borg.com/~jglatt/tech/midispec.htm)
+  // (-> https://www.borg.com/~jglatt/tech/midispec.htm)
 <!---->
   if( (evnt0 &amp; 0xf0) == 0xb0 &amp;&amp; evnt1 == 0x07 ) {
     // both values are matching, forward complete MIDI event to MIDI Out
