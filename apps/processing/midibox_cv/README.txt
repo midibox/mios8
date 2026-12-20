@@ -13,7 +13,7 @@ The MIDIbox CV project is introduced at this webpage:
 http://www.ucapps.de/midibox_cv.html
 
 
-Please read also CHANGELOG.txt for the last changes.
+Please read also CHANGELOG.md for the last changes.
 
 
 A precompiled setup is part of this package:

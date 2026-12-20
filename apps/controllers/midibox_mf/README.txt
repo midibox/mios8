@@ -10,7 +10,7 @@ All other rights reserved.
 The MIDIbox MF project is introduced at this webpage:
 http://www.ucapps.de/midibox_mf.html
 
-Please read also CHANGELOG.txt for the last changes.
+Please read also CHANGELOG.md for the last changes.
 
 
 Some precompiled setup_*.hex files are part of this package

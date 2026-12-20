@@ -15,7 +15,7 @@ rotary encoders (in such a case, no additional buttons can be connected,
 as 64 encoders allocate 128 input pins - the maximum number of DINs)
 
 
-Please read also CHANGELOG.txt for the last changes.
+Please read also CHANGELOG.md for the last changes.
 
 
 Some precompiled setup_*.hex files are part of this package

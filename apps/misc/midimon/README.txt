@@ -11,7 +11,7 @@ The MIDImon project is introduced at this webpage:
 http://www.ucapps.de/midimon.html
 
 
-Please read also CHANGELOG.txt for the last changes.
+Please read also CHANGELOG.md for the last changes.
 
 
 A precompiled setup_*.hex file is part of this package
