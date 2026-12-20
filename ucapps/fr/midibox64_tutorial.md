@@ -1,11 +1,14 @@
-HEADER 3 MIDIbox64 V2.x Tutorial
-<p></p><h1>Guide d'utilisation MIDIbox64 V2.x&nbsp;</h1>
-<p class="INFO">Votre
+<!-- HEADER 3 MIDIbox64 V2.x Tutorial -->
+
+# Guide d'utilisation MIDIbox64 V2.x&nbsp;
+
+Votre
 MIDIbox64 est termin&eacute;e, vous venez de la mettre sous
 tension, votre c&acirc;ble MIDI est branch&eacute; - et
 maintenant...? Ce tutoriel vous aidera &agrave; prendre en main
-votre MIDIbox.</p>
-<p class="INFO">Pour les
+votre MIDIbox.
+
+Pour les
 premiers tests, vous aurez besoin sur votre PC d'un moniteur MIDI avec une fonction MIDI Thru, afin de pouvoir
 v&eacute;rifier quels &eacute;v&egrave;nements MIDI
 "sortent" de votre MIDIBOX. La plupart des moniteurs MIDI vous
@@ -15,8 +18,9 @@ Je vous recommande <a href="http://www.midiox.com" target="_blank">MIDI-OX</a>
 de Jamie O'Connell et Jerry Jorgenrud qui est tr&eacute;s complet,
 et bien s&ucirc;r MIOS Studio qui dispose aussi d'une
 fen&ecirc;tre de monitoring MIDI et de possibilit&eacute; de
-mappage des ports!</p>
-<p><img src="midibox/midibox64_intro_pic.jpg" alt="MIDIbox64" height="521" width="723"></p>
+mappage des ports!
+
+<img src="midibox/midibox64_intro_pic.jpg" alt="MIDIbox64" height="521" width="723">
 <table class="BOX" align="center" border="1" cellpadding="3" cellspacing="2" width="100%">
 <tbody><tr>
 <td> <p class="INFO">(1,2,3)</p> </td>
@@ -105,13 +109,17 @@ appropri&eacute;. L'affichage peut &ecirc;tre adapt&eacute;
 en &eacute;ditant le fichier cs_m_display.inc</p>
 </td>
 </tr> </tbody></table>
-<p class="DESC">Apr&eacute;s avoir mis votre MIDIbox sous tension, le moniteur MIDI devrait afficher le message de contr&ocirc;leur: <i>bC 1P XX</i>
+
+Apr&eacute;s avoir mis votre MIDIbox sous tension, le moniteur MIDI devrait afficher le message de contr&ocirc;leur: *bC 1P XX*
 (C=canal P=potar 0-7, XX=valeur). Si ce n'es pas le cas:
 v&eacute;rifiez le circuit, le c&acirc;ble, votre
 installation Wintendo&nbsp;. Si &ccedil;a ne vous aide pas,
-maudissez Wintendo et votre carte son!<br><b>Un guide pour la r&eacute;solution des probl&egrave;mes est disponible <a href="http://www.ucapps.de/howto_debug_midi_fr.html">ici</a>.</b></p>
-<h2>Gestion des MENUS</h2>
-<p class="DESC">La
+maudissez Wintendo et votre carte son!\
+**Un guide pour la r&eacute;solution des probl&egrave;mes est disponible [ici](http://www.ucapps.de/howto_debug_midi_fr.html).**
+
+## Gestion des MENUS
+
+La
 navigation dans les Menus de la MIDIbox est tr&eacute;s simple.
 Vous passez d'un menu &agrave; l'autre avec les touches
 Menu-Left/Right, ou la datawheel si vous en avez install&eacute;
@@ -119,7 +127,7 @@ une &agrave; la place des boutons de navigation, et vous entrez
 dans les sous-menus en pressant la touche Menu-Exec, et vous revenez
 ensuite &agrave; la page de s&eacute;lection des Menus en
 appuyant &agrave; nouveau sur cette touche. Voici une
-pr&eacute;sentation de ce vous trouverez dans les sous-menus:</p>
+pr&eacute;sentation de ce vous trouverez dans les sous-menus:
 <table class="BOX" align="center" border="1" cellpadding="3" cellspacing="2" width="100%">
 <tbody><tr>
 <td><p><img src="midibox64_tutor/cs04.gif" alt="Displaymenu" height="38" width="194"></p><p class="INFO">Display Submenu</p>
@@ -373,7 +381,7 @@ intro, avec par exemple des &eacute;l&egrave;ments compl&egrave;tement
 Sauvez votre banque. Revenez ensuite au mixage "normal" de votre
 morceau, &agrave; la mise en place "statique" des
 &eacute;l&egrave;ments. Sauvez la banque. Et "morphez"....<br>
- <table align="center" cellpadding="3" cellspacing="2">
+ </p><table align="center" cellpadding="3" cellspacing="2">
 <tbody><tr> <td><img src="midibox64_tutor/cs41.gif" alt="Morhping" height="38" width="194"></td>
 <td><p class="DESC">Pour
 cette fonction, vous devez d'abord d&eacute;clarer au moins un
@@ -413,7 +421,6 @@ aux positions/ valeurs sauv&eacute;es dans la Banque correspondante
 progressivement .</p></td>
 </tr>
 </tbody></table>
-                  </p>
 </td>
 </tr><tr>
 </tr><tr>
@@ -491,8 +498,6 @@ actuelle du param&egrave;tre et son maximum est faible, le potar
 incr&eacute;mentera la valeur lentement.</p>
 </td>
 </tr>
-
-
 </tbody></table>
 </td>
 </tr><tr>
@@ -595,22 +600,31 @@ pressant sur la touche Snapshot.<br>
 </td>
 </tr>
 </tbody></table>
-<h2>Connection de la MIDIbox&nbsp;</h2>
-<p class="DESC">Voici quelques exemples typiques de connection. Le MIDI
+
+## Connection de la MIDIbox&nbsp;
+
+Voici quelques exemples typiques de connection. Le MIDI
 In de la MIDIbox doit &ecirc;tre connect&eacute; au MIDI out de votre
 ordinateur si vous voulez utiliser les modes Snap/Relative/Parallax (ou
 des Faders Motoris&eacute;s), la fonction MIDI
 Learn ou la configuration via SysEx. Si l'option MIDI Thru est
 activ&eacute;e dans votre s&eacute;quenceur (c'est le r&eacute;glage
 par d&eacute;faut dans Cubase!), d&eacute;sactivez le MIDI merger
-int&eacute;gr&eacute; de la MIDIbox&nbsp;pour &eacute;viter de cr&eacute;er une boucle MIDI !</p>
-<p><img src="midibox64_tutor/merging0.gif" alt="merging example 1" height="362" width="742"></p>
-<p><img src="midibox64_tutor/merging1.gif" alt="merging example 2" height="362" width="742"></p>
-<p><img src="midibox64_tutor/merging2.gif" alt="merging example 3" height="362" width="742"></p>
-<p><img src="midibox64_tutor/merging3.gif" alt="merging example 4" height="362" width="742"></p>
-<h2>FAQ, Tips &amp; Tricks</h2>
-<p class="DESC">Vous trouverez r&eacute;unies sur le <a href="http://wiki.midibox.org">MIDIbox Wiki</a> et le <a href="http://forum.ucapps.de/">Forum</a><a href="http://forum.ucapps.de"> MIDIbox</a>
+int&eacute;gr&eacute; de la MIDIbox&nbsp;pour &eacute;viter de cr&eacute;er une boucle MIDI !
+
+<img src="midibox64_tutor/merging0.gif" alt="merging example 1" height="362" width="742">
+
+<img src="midibox64_tutor/merging1.gif" alt="merging example 2" height="362" width="742">
+
+<img src="midibox64_tutor/merging2.gif" alt="merging example 3" height="362" width="742">
+
+<img src="midibox64_tutor/merging3.gif" alt="merging example 4" height="362" width="742">
+
+## FAQ, Tips & Tricks
+
+Vous trouverez r&eacute;unies sur le [MIDIbox Wiki](http://wiki.midibox.org) et le [Forum](http://forum.ucapps.de/) [MIDIbox](http://forum.ucapps.de)
 toutes les informations et exp&eacute;riences accumul&eacute;es par les
 utilisateurs des MIDIbox, et n'oubliez pas de jeter un oeil sur le
-superbe <a href="http://midibox64.mystifistisk.net/" target="_blank">Pas-&agrave;-pas</a> de Tor Arne&nbsp;</p>
-FOOTER
+superbe <a href="http://midibox64.mystifistisk.net/" target="_blank">Pas-&agrave;-pas</a> de Tor Arne&nbsp;
+
+<!-- FOOTER -->

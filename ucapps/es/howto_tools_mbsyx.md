@@ -1,34 +1,38 @@
-HEADER 3 MIDIbox .syx configuration
+<!-- HEADER 3 MIDIbox .syx configuration -->
 
-<p class="INFO"><i>Esta p&aacute;gina se ha
-escrito para firmwares PIC18F452 basados en </i><i>&nbsp;<a href="mios.html">MIOS</a>.&nbsp;</i><i>Para
-proyectos con el viejo PIC16F ver</i><i> <a href="howto_tools_mbsyx_pic16f.html">esta p&aacute;gina</a></i></p><h1>Configuraci&oacute;n
-MIDIbox .syx&nbsp;</h1>
-<p class="INFO">Algunas aplicaciones MIOS como&nbsp;<a href="midibox64.html">MIDIbox64</a>, <a href="midibox64e.html">MIDIbox64E</a>, <a href="midibox_mf.html">MIDIbox MF</a> y <a href="midio128.html">MIDIO128</a>&nbsp;nos dan
+*Esta p&aacute;gina se ha
+escrito para firmwares PIC18F452 basados en* *&nbsp;[MIOS](mios.html).&nbsp;Para
+proyectos con el viejo PIC16F ver* *[esta p&aacute;gina](howto_tools_mbsyx_pic16f.html)*
+
+# Configuraci&oacute;n MIDIbox .syx&nbsp;
+
+Algunas aplicaciones MIOS como&nbsp;[MIDIbox64](midibox64.html), [MIDIbox64E](midibox64e.html), [MIDIbox MF](midibox_mf.html) y [MIDIO128](midio128.html)&nbsp;nos dan
 opciones de configuraci&oacute;n adicional que son parte de un
 "Banco". A diferencia del c&oacute;digo de programa, estos bloques
 de
 memoria pueden ser cargados al vuelo durante el tiempo de
 funcionamiento y algunas de las aplicaciones tambi&eacute;n
 permiten el
-almacenaje de estos bloques en un&nbsp;<a href="../mbhp_bankstick.html">BankStick</a>,
+almacenaje de estos bloques en un&nbsp;[BankStick](../mbhp_bankstick.html),
 para que puedas cambiar entre diferentes configuraciones muy
-r&aacute;pido.</p><p>
-</p><p class="INFO">Hay dos maneras de editar el
-contenido del banco. Puedes usar el script <a href="../midibox/mk_syx.zip">mk_syx</a>
-o el <a href="../midio128/mk_midio128_syx.zip">mk_midio128_syx</a>
+r&aacute;pido.
+
+Hay dos maneras de editar el
+contenido del banco. Puedes usar el script [mk_syx](../midibox/mk_syx.zip)
+o el [mk_midio128_syx](../midio128/mk_midio128_syx.zip)
 para una configuraci&oacute;n basada en texto (que es la forma
 m&aacute;s r&aacute;pida de personalizar un gran
 n&uacute;mero de
 configuraciones), o puedes usar los editores Serge's vmidibox que se
-describen&nbsp; <a href="../howto_tools_syxedit.html">aqu&iacute;</a>
-(configuraci&oacute;n basada en GUI).</p>
-<p class="INFO"><b>&iexcl; El editor de Serge
+describen&nbsp; [aqu&iacute;](../howto_tools_syxedit.html)
+(configuraci&oacute;n basada en GUI).
+
+**&iexcl; El editor de Serge
 todav&iacute;a no soporta
 las nuevas caracter&iacute;sticas de los firmwares&nbsp;PIC18F,
 as&iacute; que el m&eacute;todo descrito aqu&iacute; es la
 &uacute;nica
-manera de tener acceso a todas las posibilidades!</b></p>
+manera de tener acceso a todas las posibilidades!**
 <table style="width: 837px; height: 2178px;" align="center" cellpadding="0" cellspacing="20"> <tbody><tr>
 <td><a href="http://www.midiox.com" target="_blank"><img src="images/moxtitle.gif" alt="Link to the MIDI-OX site" width="160"></a></td> <td><img src="images/1x1dot.gif" alt="" width="10"></td>
 <td><span class="NORM"> Descarga MIDI-OX desde <a href="http://www.midiox.com/" target="_blank">este
@@ -82,12 +86,15 @@ Carga el archivo .syx&nbsp;</span></td> </tr> <tr>
 <td><a href="howto_tools/mbsyx4_pic18f.gif"><img src="howto_tools/mbsyx4_pic18f.gif" width="160"></a></td>
 <td><img src="images/1x1dot.gif" alt="" width="10"></td> <td><span class="NORM">
 Env&iacute;alo al&nbsp;MIDIbox/MIDIO.</span></td> </tr>
-</tbody></table><h1>Carga de .syx en un Mac</h1>
-<p class="INFO">La&nbsp;<a href="http://www.snoize.com/SysExLibrarian/">Librer&iacute;a
-SysEx</a>, hecha por <a href="http://www.snoize.com/">Snoize</a>,
-permite la carga de archivos .syx bajo MacOS X.
-<br>Normen, gracias por este truco! &Eacute;l usa la
-siguiente configuraci&oacute;n:</p><p>
-</p><p></p><center><a href="http://www.snoize.com/SysExLibrarian/"><img src="howto_tools/macos_syx_librarian.jpg" height="361" width="431"></a></center><p></p>
+</tbody></table>
 
-FOOTER
+# Carga de .syx en un Mac
+
+La&nbsp;[Librer&iacute;a
+SysEx](http://www.snoize.com/SysExLibrarian/), hecha por [Snoize](http://www.snoize.com/),
+permite la carga de archivos .syx bajo MacOS X.\
+Normen, gracias por este truco! &Eacute;l usa la
+siguiente configuraci&oacute;n:
+<center><a href="http://www.snoize.com/SysExLibrarian/"><img src="howto_tools/macos_syx_librarian.jpg" height="361" width="431"></a></center>
+
+<!-- FOOTER -->

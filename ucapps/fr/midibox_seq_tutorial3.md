@@ -1,14 +1,15 @@
-HEADER 3 MIDIbox SEQ Tutorial #3
+<!-- HEADER 3 MIDIbox SEQ Tutorial #3 -->
 
-<h1>MIDIbox SEQ</h1>
-<h1>Tutoriel #3</h1>
+# MIDIbox SEQ
 
-<p class="INFO">Cette troisi&egrave;me le&ccedil;on est
+# Tutoriel #3
+
+Cette troisi&egrave;me le&ccedil;on est
 consacr&eacute;e au mode "DRUM", vous allez d&eacute;couvrir comment
 r&eacute;aliser des triolets et autres divisions binaire et ternaire,
-et comment cr&eacute;er une simple s&eacute;quence "SONG".</p>
+et comment cr&eacute;er une simple s&eacute;quence "SONG".
 
-<p class="DESC">Tout d'abord, quelques mots sur le mode&nbsp;DRUM: dans
+Tout d'abord, quelques mots sur le mode&nbsp;DRUM: dans
 ce mode, les trois "Layers" A, B et C ne contr&ocirc;lent
 plus&nbsp;respectivement les Note/V&eacute;locit&eacute;/Gatelength,
 mais trois "lignes" avec chacune un num&eacute;ro de note et une
@@ -18,48 +19,46 @@ disponible (normal et accent). Le type d'&eacute;v&egrave;nement MIDI
 (MIDI event) et le canal MIDI sera le m&ecirc;me pour les trois lignes
 (les trois layers, donc). Les r&eacute;glages tels que
 Direction/Length/Groove/etc. seront &eacute;galement commun aux trois
-lignes.</p>
-            <p class="DESC">Gr&acirc;ce &agrave; ce mode, vous pouvez
+lignes.
+
+Gr&acirc;ce &agrave; ce mode, vous pouvez
 r&eacute;unir trois &eacute;l&egrave;ments rythmiques sur une seule
 piste, ou encore jouer des accords sans avoir &agrave; assigner
-plusieurs pistes au m&ecirc;me instrument!</p>
+plusieurs pistes au m&ecirc;me instrument!
 
-
-<p class="DESC">Les 16 encodeurs rotatifs agissent diff&eacute;rement
+Les 16 encodeurs rotatifs agissent diff&eacute;rement
 lorsque qu'une piste est en mode DRUM (puisque le num&eacute;ro de note
 par exemple est commun &agrave; tous les pas, il ne peuvent plus
-&ecirc;tre utilis&eacute;s comme en mode normal)):</p>
-<ul class="CL">
-   <li>Encodeur #9: r&egrave;gle le num&eacute;ro de note (par exemple l'&eacute;l&egrave;ment de votre "drum kit")</li>
-   <li>Encodeur
-#10: R&egrave;gle la gatelength (tenue d'&eacute;v&egrave;nement). Le
-r&eacute;glage du Layer A affecte aussi les&nbsp; Layer B et C!</li>
-   <li>Encodeur #11: r&egrave;gle la valeur de la v&eacute;locit&eacute; "normal"</li>
-   <li>Encodeur #12: r&egrave;gle la valeur de la v&eacute;locit&eacute; "accent"</li>
-   <li>Encodeur
-#1-4: activent/d&eacute;sactivent les pas "d'une mani&egrave;re
-bizarre" - Chaque encodeur "active/d&eacute;sactive" 4 pas d'un coup,
-mais pas forc&eacute;ment ceux auquels on s'attend&nbsp;. Il peut
-sembler que cela se fait d'une fa&ccedil;on "al&eacute;atoire", ce n'est pas un bug (comptage binaire),
-et vous d&eacute;couvrirez que cette fonction permet d'introduire
-tr&eacute;s rapidement des varations ponctuelles dans vos drums et de
-leur donner un peu plus de vie. Les pas peuvent bien s&ucirc;r
-&ecirc;tre activ&eacute;s/d&eacute;sactiv&eacute;s de la mani&egrave;re
-classique en utilisant les 16 boutons <span style="font-style: italic; color: rgb(102, 0, 0);">GP</span>.</li>
-   <li>Encodeur #5-8: contr&ocirc;lent les accents (voir plus haut).</li>
-</ul>
+&ecirc;tre utilis&eacute;s comme en mode normal)):
+- Encodeur #9: r&egrave;gle le num&eacute;ro de note (par exemple l'&eacute;l&egrave;ment de votre "drum kit")
+- Encodeur
+  \#10: R&egrave;gle la gatelength (tenue d'&eacute;v&egrave;nement). Le
+  r&eacute;glage du Layer A affecte aussi les&nbsp; Layer B et C!
+- Encodeur #11: r&egrave;gle la valeur de la v&eacute;locit&eacute; "normal"
+- Encodeur #12: r&egrave;gle la valeur de la v&eacute;locit&eacute; "accent"
+- Encodeur
+  \#1-4: activent/d&eacute;sactivent les pas "d'une mani&egrave;re
+  bizarre" - Chaque encodeur "active/d&eacute;sactive" 4 pas d'un coup,
+  mais pas forc&eacute;ment ceux auquels on s'attend&nbsp;. Il peut
+  sembler que cela se fait d'une fa&ccedil;on "al&eacute;atoire", ce n'est pas un bug (comptage binaire),
+  et vous d&eacute;couvrirez que cette fonction permet d'introduire
+  tr&eacute;s rapidement des varations ponctuelles dans vos drums et de
+  leur donner un peu plus de vie. Les pas peuvent bien s&ucirc;r
+  &ecirc;tre activ&eacute;s/d&eacute;sactiv&eacute;s de la mani&egrave;re
+  classique en utilisant les 16 boutons <span style="font-style: italic; color: rgb(102, 0, 0);">GP</span>.
+- Encodeur #5-8: contr&ocirc;lent les accents (voir plus haut).
 
-<p class="DESC">Les pas peuvent &ecirc;tre
+Les pas peuvent &ecirc;tre
 activ&eacute;s/d&eacute;sactiv&eacute;s &agrave; l'aide des boutons GP.
 Pour assigner la v&eacute;locit&eacute; "accent" &agrave; un pas, il
-vous faut activer le mode "Fast"(touche <span style="color: rgb(102, 0, 0); font-style: italic;">FAST</span>) et ensuite activer le(s) pas.</p>
+vous faut activer le mode "Fast"(touche <span style="color: rgb(102, 0, 0); font-style: italic;">FAST</span>) et ensuite activer le(s) pas.
 
-<p class="DESC">Note: si les 16 encodeurs ne sont pas install&eacute;s,
+Note: si les 16 encodeurs ne sont pas install&eacute;s,
 les param&egrave;tres peuvent &ecirc;tre &eacute;dit&eacute;s en
 appuyant deux fois sur le bouton <span style="font-style: italic; color: rgb(102, 0, 0);">GP</span> correspondant. modifier ensuite la valeur avec la datawheel
-(cela signifie que vous pouvez construire une boite &agrave; rythmes bas&eacute;es sur le MB Seq sans encodeurs!!)</p>
+(cela signifie que vous pouvez construire une boite &agrave; rythmes bas&eacute;es sur le MB Seq sans encodeurs!!)
 
-<p class="DESC">Note(2): la premi&egrave;re fois que vous activez le
+Note(2): la premi&egrave;re fois que vous activez le
 mode DRUM, vous serez s&ucirc;rement surpris de voir votre piste
 contenir d&eacute;j&agrave; des valeurs de mutes, accents,
 note/gatelength/velocity "al&eacute;atoires". Cela est d&ucirc; au fait
@@ -70,12 +69,10 @@ r&eacute;ajuster les param&egrave;tres manuellement, ou charger le
 pattern patterns/drums_init.syx dans votre MIDIbox.
 Ce fichier est inclus dans l'archive MIDIbox SEQ. Sauvegardez-le dans
 un emplacement du BankStick et utilisez le comme preset chaque fois que
-vous d&eacute;sirez utiliser le mode DRUM.</p>
+vous d&eacute;sirez utiliser le mode DRUM.
 
-<p class="INFO">Ok, c'est parti - voici l'assignement de mes canaux MIDI (adaptez-le &agrave; votre &eacute;quipement):
-</p><ul class="CL">
-   <li><b>Channel #10:</b> GM Drums ("Analog Kit")</li>
-</ul>
+Ok, c'est parti - voici l'assignement de mes canaux MIDI (adaptez-le &agrave; votre &eacute;quipement):
+- **Channel #10:** GM Drums ("Analog Kit")
 
 <table class="BOX" align="center" border="1" cellpadding="3" cellspacing="2" width="100%">
   <tbody><tr>
@@ -95,9 +92,6 @@ vous d&eacute;sirez utiliser le mode DRUM.</p>
       </tbody></table>
     </span></td>
   </tr>
-
-
-
   <tr>
     <td> <span class="BIG"><a href="http://www.ucapps.de/mp3/midibox_seq/mbseq_tutorial3_2.mp3">MP3</a></span></td>
     <td><span class="NORM">
@@ -108,9 +102,6 @@ vous d&eacute;sirez utiliser le mode DRUM.</p>
       </tbody></table>
     </span></td>
   </tr>
-
-
-
   <tr>
     <td> <span class="BIG"><a href="http://www.ucapps.de/mp3/midibox_seq/mbseq_tutorial3_3.mp3">MP3</a></span></td>
     <td><span class="NORM">
@@ -121,8 +112,6 @@ vous d&eacute;sirez utiliser le mode DRUM.</p>
       </tbody></table>
     </span></td>
   </tr>
-
-
   <tr>
     <td> <span class="BIG"><a href="http://www.ucapps.de/mp3/midibox_seq/mbseq_tutorial3_4.mp3">MP3</a></span></td>
     <td><span class="NORM">
@@ -138,9 +127,6 @@ simplement cette piste comme une piste "normale" (mode "Normal")</td></tr>
       </tbody></table>
     </span></td>
   </tr>
-
-
-
   <tr>
     <td> <span class="BIG"><a href="http://www.ucapps.de/mp3/midibox_seq/mbseq_tutorial3_5.mp3">MP3</a></span></td>
     <td><span class="NORM">
@@ -195,9 +181,6 @@ claire, ou encore pour programmer des syncopes et des "swings" .</td></tr>
       </tbody></table>
     </span></td>
   </tr>
-
-
-
   <tr>
     <td> <span class="BIG"><a href="http://www.ucapps.de/mp3/midibox_seq/mbseq_tutorial3_6.mp3">MP3</a></span></td>
     <td><span class="NORM">
@@ -210,9 +193,6 @@ le d&eacute;sirez.</td></tr>
       </tbody></table>
     </span></td>
   </tr>
-
-
-
   <tr>
     <td> <span class="BIG"><a href="http://www.ucapps.de/mp3/midibox_seq/mbseq_tutorial3_7.mp3">MP3</a></span></td>
     <td><span class="NORM">
@@ -228,20 +208,16 @@ et assignez le Pattern B2 &agrave; cette "part" de la song</td></tr>
       </tbody></table>
     </span></td>
   </tr>
-
 </tbody></table>
 
-<p class="INFO">Vous trouverez les patterns pour le MIDIbox SEQ ici: <a href="midibox_seq/tutorial3/mbseq_tutorial3_B1.syx">B1 Drumloop</a>, <a href="midibox_seq/tutorial3/mbseq_tutorial3_B2.syx">B2 Drumloop</a></p>
+Vous trouverez les patterns pour le MIDIbox SEQ ici: [B1 Drumloop](midibox_seq/tutorial3/mbseq_tutorial3_B1.syx), [B2 Drumloop](midibox_seq/tutorial3/mbseq_tutorial3_B2.syx)
 
-            <p class="INFO">Notez que les patterns SEQ sont charg&eacute;s par d&eacute;faut
+Notez que les patterns SEQ sont charg&eacute;s par d&eacute;faut
 dans l'emplacement A1,&nbsp; ceci afin
 d'&eacute;viter tout rique d'&eacute;craser vos propres
 cr&eacute;ations. Copiez simplement ces patterns vers des emplacements
 libres du BankStick avant de les utiliser. Vous pouvez aussi changer
 directement le num&eacute;ro de pattern en modifiant directement
-le 8th byte dans le fichier SysEx.</p>
+le 8th byte dans le fichier SysEx.
 
-<p class="INFO"></p>
-
-
-FOOTER
+<!-- FOOTER -->

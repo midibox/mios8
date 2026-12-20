@@ -1,28 +1,28 @@
-HEADER 3 MIDIbox SEQ V2 Tutorial #2
+<!-- HEADER 3 MIDIbox SEQ V2 Tutorial #2 -->
 
-<H1>MIDIbox SEQ V2</H1>
-<H1>Tutorial #2</H1>
+# MIDIbox SEQ V2
 
-<P CLASS=INFO><I>This Tutorial has been written for the old <A HREF="midibox_seq_v2.html">MIDIbox SEQ V2</A> firmware. <A HREF="midibox_seq.html">MIDIbox SEQ V3</A> provides the same features (and much more...), but the menu pages look different!</I></P>
+# Tutorial #2
 
+*This Tutorial has been written for the old [MIDIbox SEQ V2](midibox_seq_v2.html) firmware. [MIDIbox SEQ V3](midibox_seq.html) provides the same features (and much more...), but the menu pages look different!*
 
-<P CLASS=INFO>In the second lesson you will learn how to use the powerful morphing features of <A HREF="midibox_seq.html">MIDIbox SEQ</A>.</P>
+In the second lesson you will learn how to use the powerful morphing features of [MIDIbox SEQ](midibox_seq.html).
 
-<P CLASS=INFO>*zirp* ---- this tutorial hasn't been finished yet. However, here are the MP3's:</P>
+\*zirp\* ---- this tutorial hasn't been finished yet. However, here are the MP3's:
 
-<P CLASS=INFO>Threshold Morphing between two Drum lines:<BR>
-<A HREF="http://www.ucapps.de/mp3/midibox_seq/mbseq_tutorial2_1_1.mp3">mbseq_tutorial2_1_1.mp3</A> (Pattern c1/c2)<BR>
-<A HREF="http://www.ucapps.de/mp3/midibox_seq/mbseq_tutorial2_1_2.mp3">mbseq_tutorial2_1_2.mp3</A> (Pattern c3/c4)<BR>
-<A HREF="http://www.ucapps.de/mp3/midibox_seq/mbseq_tutorial2_1_3.mp3">mbseq_tutorial2_1_3.mp3</A> Manually morphed between c1/c2 and c3/c4 with a modulation wheel -- live!</P>
+Threshold Morphing between two Drum lines:\
+[mbseq_tutorial2_1_1.mp3](http://www.ucapps.de/mp3/midibox_seq/mbseq_tutorial2_1_1.mp3) (Pattern c1/c2)\
+[mbseq_tutorial2_1_2.mp3](http://www.ucapps.de/mp3/midibox_seq/mbseq_tutorial2_1_2.mp3) (Pattern c3/c4)\
+[mbseq_tutorial2_1_3.mp3](http://www.ucapps.de/mp3/midibox_seq/mbseq_tutorial2_1_3.mp3) Manually morphed between c1/c2 and c3/c4 with a modulation wheel -- live!
 
-<P CLASS=INFO>Smooth Morphing between two simple Arpeggiator lines (some delay Fxs have been added, in the third example a preset drumpattern is played additionally by a RM1x, this groovebox  is synchronized via MIDI clock to MIDIbox SEQ):<BR>
-<A HREF="http://www.ucapps.de/mp3/midibox_seq/mbseq_tutorial2_2_1.mp3">mbseq_tutorial2_2_1.mp3</A> (Pattern c5)<BR>
-<A HREF="http://www.ucapps.de/mp3/midibox_seq/mbseq_tutorial2_2_2.mp3">mbseq_tutorial2_2_2.mp3</A> (Pattern c6)<BR>
-<A HREF="http://www.ucapps.de/mp3/midibox_seq/mbseq_tutorial2_2_3.mp3">mbseq_tutorial2_2_3.mp3</A> Manually morphed between c5 and c6 - in the whole example a single track is played, the cord hasn't been changed during this time, the different notes are controlled by the arpeggiator and by the morphing engine. I'm fading between the two patterns smoothly with a modulation wheel -- live!<BR>
-For the case you are interested - here are the recorded modulation wheel movements: <A HREF="http://www.ucapps.de/mp3/midibox_seq/mbseq_tutorial2_2.gif">mbseq_tutorial2_2.gif</A></P>
+Smooth Morphing between two simple Arpeggiator lines (some delay Fxs have been added, in the third example a preset drumpattern is played additionally by a RM1x, this groovebox is synchronized via MIDI clock to MIDIbox SEQ):\
+[mbseq_tutorial2_2_1.mp3](http://www.ucapps.de/mp3/midibox_seq/mbseq_tutorial2_2_1.mp3) (Pattern c5)\
+[mbseq_tutorial2_2_2.mp3](http://www.ucapps.de/mp3/midibox_seq/mbseq_tutorial2_2_2.mp3) (Pattern c6)\
+[mbseq_tutorial2_2_3.mp3](http://www.ucapps.de/mp3/midibox_seq/mbseq_tutorial2_2_3.mp3) Manually morphed between c5 and c6 - in the whole example a single track is played, the cord hasn't been changed during this time, the different notes are controlled by the arpeggiator and by the morphing engine. I'm fading between the two patterns smoothly with a modulation wheel -- live!\
+For the case you are interested - here are the recorded modulation wheel movements: [mbseq_tutorial2_2.gif](http://www.ucapps.de/mp3/midibox_seq/mbseq_tutorial2_2.gif)
 
-<H2>shit happens...</H2>
+## shit happens...
 
-<P CLASS=INFO>I've unfortunately deleted the demo patterns for this tutorial and have to create new ones :-/</P>
+I've unfortunately deleted the demo patterns for this tutorial and have to create new ones :-/
 
-FOOTER
+<!-- FOOTER -->

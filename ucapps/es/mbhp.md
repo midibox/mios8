@@ -1,13 +1,15 @@
+<!-- HEADER 3 MIDIbox Hardware Platform -->
 
-HEADER 3 MIDIbox Hardware Platform
+# La plataforma de hardware MIDIbox
 
-<h1>La plataforma de hardware MIDIbox</h1>
+<center><img src="mbhp/mbhp.jpg" alt="" height="300" width="499"></center>
 
-<p></p><center><img src="mbhp/mbhp.jpg" alt="" height="300" width="499"></center><p></p><p class="INFO">La Plataforma de Hardware&nbsp;MIDIbox es la
+La Plataforma de Hardware&nbsp;MIDIbox es la
 consecuente continuaci&oacute;n de mi trabajo&nbsp;de los
 &uacute;ltimos a&ntilde;os sobre los controladores
-MIDI&nbsp;.&nbsp;<br>Proporciona a todos los dise&ntilde;os un medio
-estandarizado con m&oacute;dulos reutilizables e intercambiables.<br>
+MIDI&nbsp;.&nbsp;\
+Proporciona a todos los dise&ntilde;os un medio
+estandarizado con m&oacute;dulos reutilizables e intercambiables.\
 Bueno, este m&eacute;todo no es nada nuevo, &iquest;Has visto alguna
 vez los interiores de una televisi&oacute;n vieja, o un sistema de Alta
 Fidelidad, o un ordenador o -por supuesto- un sistema modular de
@@ -15,17 +17,24 @@ sintetizador? Todos ellos consisten en piezas m&aacute;s grandes o
 m&aacute;s peque&ntilde;as, que interaccionan sobre interfaces
 dedicadas. Esta forma de pensar, que simplifica el entendimiento de
 aplicaciones t&eacute;cnicas complejas, tambi&eacute;n es promovido por
-MBHP.</p>
+MBHP.
 
-<p class="INFO">El objetivo de la plataforma:
-  </p><ul class="CL"><li>m&oacute;dulos bien definidos y documentados</li><li> circuitos peque&ntilde;os, poco complicados</li><li> realizable en PCBs (una-capa) y boards prototipo</li><li> PCBs dise&ntilde;ados con un programa freeware CAD</li><li>diferentes aplicaciones para diferentes configuraciones</li><li>abrirse para futuras extensiones de otros aficionados</li><li>programaci&oacute;n de ejemplos en la secci&oacute;n Descargas MIOS</li><li> <b>NO-COMERCIAL!</b> </li></ul>
-<p></p>
- 
+El objetivo de la plataforma:
+- m&oacute;dulos bien definidos y documentados
+- circuitos peque&ntilde;os, poco complicados
+- realizable en PCBs (una-capa) y boards prototipo
+- PCBs dise&ntilde;ados con un programa freeware CAD
+- diferentes aplicaciones para diferentes configuraciones
+- abrirse para futuras extensiones de otros aficionados
+- programaci&oacute;n de ejemplos en la secci&oacute;n Descargas MIOS
+- **NO-COMERCIAL!**
+
 Aqu&iacute; hay diferentes diagramas de aplicaciones
 MIDI que pueden ser hechas con MBHP - Recuerda que todos los ejemplos
 est&aacute;n basados en los dise&ntilde;os del antiguo PIC16F,
 por favor, comprueba tambi&eacute;nla p&aacute;gina de
-Introducci&oacute;n <a href="../mios.html">MIOS</a>!<dl>
+Introducci&oacute;n [MIOS](../mios.html)!
+<dl>
    <dd><table style="width: 592px; height: 452px;" border="0" cellpadding="0" cellspacing="5">
     <tbody><tr>
       <td class="TABCOLOR1"><font size="2"><strong>Project</strong></font></td>
@@ -95,22 +104,18 @@ Introducci&oacute;n <a href="../mios.html">MIOS</a>!<dl>
   </tbody></table></dd>
 </dl>
 
+## Available MBHP Modules
 
-<H2> <IMG SRC="images/bullet.gif" ALT=""> Available MBHP Modules </H2>
+Please use the navigation bar at the left side to display the informations about the official MBHP modules.
 
-<P CLASS=INFO>Please use the navigation bar at the left side to display the informations about the official MBHP modules.</P>
+## PCBs and Kits
 
+Schematics and PCB layouts are published on the MBHP pages for people who want to etch the boards at home, or customize the layouts for their own purposes.
 
-<H2> <IMG SRC="images/bullet.gif" ALT=""> PCBs and Kits </H2>
+Alternatively, premade PCBs and even complete Kits can be ordered at:
+- <a href="http://www.avishowtech.com/mbhp/buy.html" target="_blank">SmashTV's MIDIbox Store</a>: located in USA (ships worldwide) - PCBs, Kits, preburned PICs and STM32, Encoders, Potentiometers, LEDs, and other MIDIbox parts.
+- <a href="http://www.mikes-elektronikseite.de" target="_blank">Mikes Elektronikseite</a>: located in Germany (ships worldwide too) - PCBs, Kits, preburned PIC18F452, Parts
 
-<P CLASS=INFO>Schematics and PCB layouts are published on the MBHP pages for people who want to etch the boards at home, or customize the layouts for their own purposes.</P>
+**Compare prices and service before ordering!**
 
-<P CLASS=INFO>Alternatively, premade PCBs and even complete Kits can be ordered at:
-<UL CLASS=CL>
-  <LI><A HREF="http://www.avishowtech.com/mbhp/buy.html" TARGET="_blank">SmashTV's MIDIbox Store</A>: located in USA (ships worldwide) - PCBs, Kits, preburned PICs and STM32, Encoders, Potentiometers, LEDs, and other MIDIbox parts.
-  <LI><A HREF="http://www.mikes-elektronikseite.de" TARGET="_blank">Mikes Elektronikseite</A>: located in Germany (ships worldwide too) - PCBs, Kits, preburned PIC18F452, Parts
-</UL>
-
-<P CLASS=DESC><B>Compare prices and service before ordering!</P>
-
-FOOTER
+<!-- FOOTER -->

@@ -1,14 +1,17 @@
-HEADER 3 MBHP AOUT Module
-<h1>MIDIbox Hardware Platform, Le Module AOUT</h1>
-<p></p><center><img src="mbhp/mbhp_aout_main.jpg" height="390" width="600"></center><p></p>
-<p class="INFO">Le module
+<!-- HEADER 3 MBHP AOUT Module -->
+
+# MIDIbox Hardware Platform, Le Module AOUT
+
+<center><img src="mbhp/mbhp_aout_main.jpg" height="390" width="600"></center>
+
+Le module
 AOUT fournit 8 sorties "Control Voltage" (CV) d'une
 r&eacute;solution de 12 bit et 2 sorties "Gate". Le
 module vous permet de contr&ocirc;ler avec votre MIDIbox des
 synth&eacute;tiseurs analogiques et/ou des p&eacute;riph&eacute;riques
-d'effets disposant d'entr&eacute;es gate et/ou CV. </p>
+d'effets disposant d'entr&eacute;es gate et/ou CV.
 <dl>
-<dt></dt><h2> <img src="images/bullet.gif" alt=""> T&eacute;l&eacute;chargements </h2>
+<dt></dt><h2>  T&eacute;l&eacute;chargements </h2>
 <dd>
 </dd><dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
 <tbody><tr>
@@ -42,11 +45,10 @@ d'effets disposant d'entr&eacute;es gate et/ou CV. </p>
 <td class="TABCOLOR2">liste de commande chez <a href="http://www.reichelt.de/" target="_blank">Reichelt</a>&nbsp;</td>
 </tr>
 <tr>
-      <TD CLASS=TABCOLOR2><A HREF="http://www.midibox.org/dokuwiki/doku.php?id=bipolar_12v_psu">bipolar_12v_psu</A></TD>
-      <TD CLASS=TABCOLOR2>Wiki</TD>
-      <TD CLASS=TABCOLOR2>Wiki article about bipolar PSUs (required to get a +/- 12V voltage)</TD>
+      <td class="TABCOLOR2"><a href="http://www.midibox.org/dokuwiki/doku.php?id=bipolar_12v_psu">bipolar_12v_psu</a></td>
+      <td class="TABCOLOR2">Wiki</td>
+      <td class="TABCOLOR2">Wiki article about bipolar PSUs (required to get a +/- 12V voltage)</td>
     </tr>
-
     <tr>
       <td class="TABCOLOR2"><a href="mbhp/mbhp_aout_balanced_cv.pdf">mbhp_aout_balanced_cv.pdf</a></td>
       <td class="TABCOLOR2">2k</td>
@@ -54,8 +56,9 @@ d'effets disposant d'entr&eacute;es gate et/ou CV. </p>
     </tr>
 </tbody></table></dd>
 </dl>
+
 <dl>
-<dt></dt><h2> <img src="images/bullet.gif" alt=""> Connections avec module CORE </h2>
+<dt></dt><h2>  Connections avec module CORE </h2>
 <dd>
 </dd><dd><p class="INFO">Les projets suivants supportent le module
 MBHP_AOUT&nbsp; - en g&eacute;n&eacute;ral le MAX525 doit &ecirc;tre
@@ -66,7 +69,6 @@ avec d'autres modules:<br>
 <dd></dd></dl><table border="0" cellpadding="0" cellspacing="5" width="100%">
 </table><table border="0" cellpadding="0" cellspacing="5" width="100%">
 <tbody>
-
      <tr>
        <td class="TABCOLOR1"><font size="2"><strong>Schematic</strong></font></td>
        <td class="TABCOLOR1"><font size="2"><strong>AOUT:J1:CS</strong></font></td>
@@ -113,11 +115,11 @@ avec d'autres modules:<br>
        <td class="TABCOLOR2"><a href="midibox16e.html">MIDIbox64E</a></td>
        <td class="TABCOLOR2" colspan="3"><font size="2">planned</font></td>
      </tr>
-
 </tbody></table><p class="INFO">(*) la MIDIbox64 prend aussi en charge le module <a href="mbhp_shx8.html">MBHP_SHX8</a> pour avoir jusqu'&agrave; 64 sorties CV.
 </p></dd></dl>
+
 <dl>
-<dt></dt><h2> <img src="images/bullet.gif" alt=""> Guide de soudage </h2>
+<dt></dt><h2>  Guide de soudage </h2>
 <dd>
 </dd><dd><table cellpadding="0" cellspacing="0">
 <tbody><tr>
@@ -144,4 +146,5 @@ commencer avec l'application <a href="midibox_cv.html">MIDIbox CV</a> pour teste
 </tr>
 </tbody></table></dd>
 </dl>
-FOOTER
+
+<!-- FOOTER -->

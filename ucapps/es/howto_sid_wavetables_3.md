@@ -1,15 +1,13 @@
-HEADER 3 Wavetable Sounds Tutorial #3
+<!-- HEADER 3 Wavetable Sounds Tutorial #3 -->
 
-<h1>Tutorial de Sonidos Wavetable #3</h1>
+# Tutorial de Sonidos Wavetable #3
 
-<p class="INFO">Esta sesi&oacute;n del tutorial se centra en las texturas de arpegiador hechas con el secuenciador de <a href="midibox_sid.html">MIDIbox SID</a>.
+Esta sesi&oacute;n del tutorial se centra en las texturas de arpegiador hechas con el secuenciador de [MIDIbox SID](midibox_sid.html).
 Tambi&eacute;n se puede acceder a todos los parches que se discuten
 abajo a trav&eacute;s del editor basado en JSynthLib, de desde la
 Superficie de Control.. Los parches pre-fabricados se pueden descargar
-de <a href="midibox_sid/tutor3_patches_v1.zip" target="_blank">este sitio</a>.</p>
-
+de <a href="midibox_sid/tutor3_patches_v1.zip" target="_blank">este sitio</a>.
 <table class="BOX" align="center" border="1" cellpadding="3" cellspacing="2" width="100%">
-
   <tbody><tr><td>
     **MP3**"http://www.ucapps.de/mp3/midibox_sid/mbsid_tutor_short_arp.mp3"#dddddd**<br>
     <span class="NORM"><b>Short Arpeggios (Arpegios Cortos)</b><br>En
@@ -47,7 +45,6 @@ Puedes preparar muchos Wavetables en diferentes ranuras de parche, y
 pasar de uno a otro mientras se reproduce sin cambiar a un nuevo parche.</li>
 </ul>
   </span></td></tr>
-
   <tr><td>
     **MP3**"http://www.ucapps.de/mp3/midibox_sid/mbsid_tutor_arp_notes.mp3"#dddddd**<br>
     <span class="NORM"><b>Notas Arp&nbsp;</b><br>
@@ -74,7 +71,6 @@ Seq Only" - ahora las notas se est&aacute;n reproduciendo bajo el control direct
   <li>solo tienes que tocar acordes diferentes en el teclado y p&aacute;salo bien&nbsp; :)</li>
 </ul>
   </span></td></tr>
-
   <tr><td>
     **MP3**"http://www.ucapps.de/mp3/midibox_sid/mbsid_tutor_arp_notes2.mp3"#dddddd**<br>
     <span class="NORM"><b>Notas Arp #2</b><br>En
@@ -107,7 +103,6 @@ dos notas en el teclado, o env&iacute;alas desde el secuenciador.</li>
   </ul>
 </li></ul>
   </span></td></tr>
-
   <tr><td>
     **MP3**"http://www.ucapps.de/mp3/midibox_sid/mbsid_tutor_poly_arp.mp3"#dddddd**<br>
     <span class="NORM"><b>Arpegios Polif&oacute;nicos</b><br>Con
@@ -127,16 +122,12 @@ Wavetable: 123, habilita la sincronizaci&oacute;n de reloj MIDI
   <li>Para
 m&aacute;s inspiraciones, echa un vistazo a las configuraciones de
 parche A064-A076 de la librer&iacute;a pre-instalada de MIDIbox SID.</li>
-
   </span></td></tr>
-
 </tbody></table>
 
+## Enlaces Relacionados
 
-<h2>Enlaces Relacionados</h2>
+- [tutor3_patches_v1.zip](midibox_sid/tutor3_patches_v1.zip)
+- [MIDIbox SID Page](midibox_sid.html) - localizaci&oacute;n oficial de la librer&iacute;a
 
-<ul class="CL">
-  <li><a href="midibox_sid/tutor3_patches_v1.zip">tutor3_patches_v1.zip</a></li>
-  <li><a href="midibox_sid.html">MIDIbox SID Page</a> - localizaci&oacute;n oficial de la librer&iacute;a</li></ul>
-
-FOOTER
+<!-- FOOTER -->

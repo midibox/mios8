@@ -1,6 +1,5 @@
+<!-- HEADER 3 How to create PCB's -->
 
-HEADER 3 How to create PCB's
+This page has been transfered to the <a href="http://wiki.midibox.org" target="_blank">MIDIbox Wiki</a>
 
-This page has been transfered to the <A HREF="http://wiki.midibox.org" TARGET="_blank">MIDIbox Wiki</A>
-
-FOOTER_NOCOPYRIGHT
+<!-- FOOTER_NOCOPYRIGHT -->

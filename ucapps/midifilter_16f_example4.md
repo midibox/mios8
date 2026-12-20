@@ -1,9 +1,10 @@
-HEADER 3 MIDIfilter/Processor Example 4
+<!-- HEADER 3 MIDIfilter/Processor Example 4 -->
 
-<H1>MIDIfilter/Processor Example 4</H1>
-<H3>Output Note Number on PortB</H3>
+# MIDIfilter/Processor Example 4
 
-<PRE>
+### Output Note Number on PortB
+
+```
 ;
 ; MIDI Processor
 ;
@@ -109,6 +110,6 @@ PROC_ReceivedEn
 PROC_ReceivedFx
         ;; nothing to do
         return
-</PRE>
+```
 
-FOOTER
+<!-- FOOTER -->

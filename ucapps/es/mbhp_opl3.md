@@ -1,10 +1,12 @@
-HEADER 3 MBHP OPL3 Module
+<!-- HEADER 3 MBHP OPL3 Module -->
 
-<h1>Plataforma de Hardware MIDIbox, M&oacute;dulo OPL3</h1><center><img src="mbhp/mbhp_opl3.jpg" height="449" width="600"></center><p></p>
+# Plataforma de Hardware MIDIbox, M&oacute;dulo OPL3
 
-<p class="INFO">Esta p&aacute;gina describe los detalles t&eacute;cnicos del m&oacute;dulo MBHP_OPL3, que se usa en el proyecto <a href="midibox_fm.html">MIDIbox FM</a>&nbsp;.</p>
+<center><img src="mbhp/mbhp_opl3.jpg" height="449" width="600"></center>
 
-<p class="DESC">La s&iacute;ntesis FM se hizo muy popular en los 80
+Esta p&aacute;gina describe los detalles t&eacute;cnicos del m&oacute;dulo MBHP_OPL3, que se usa en el proyecto [MIDIbox FM](midibox_fm.html)&nbsp;.
+
+La s&iacute;ntesis FM se hizo muy popular en los 80
 despu&eacute;s de que Yamaha sacase el GS1, y dos a&ntilde;os
 m&aacute;s tarde el DX7, que fue como una revoluci&oacute;n en aquellos
 d&iacute;as porque la mayor&iacute;a de los sintetizadores estaban
@@ -24,23 +26,19 @@ tarjetas de sonido Sound Blaster) y finalmente el YMF262 (usado en
 Sound Blaster Pro 2.0 y tarjetas posteriores hasta que el OPL3 fue
 reemplazado por los chips wavetable synth a finales de los 90s) - Los
 vendedores de ordenador prefirieron estos chips FM porque eran baratos
-y cubr&iacute;an un amplio rango de instrumentos .</p>
+y cubr&iacute;an un amplio rango de instrumentos .
 
-<p class="DESC">Puedes encontrar informaci&oacute;n m&aacute;s exhaustiva sobre FM y el OPL3 aqu&iacute;:
-  </p><ul class="CL">
-    <li><a href="http://www.angelfire.com/music/creon/bgfm.htm" target="_blank">Gu&iacute;a para principiantes de s&iacute;ntesis FM&nbsp;</a></li>
-    <li><a href="http://www.soundonsound.com/sos/may00/articles/synth.htm" target="_blank">Art&iacute;culo de Sonido-Sobre-Sonido sobre s&iacute;ntesis FM&nbsp;</a></li>
-    <li><a href="http://news.harmony-central.com/Newp/1998/PLG100DX.html" target="_blank">Un bonito abstracto sobre la historia de la s&iacute;ntesis FM de Yamaha</a></li>
-    <li><a href="http://www.vorc.org/text/column/hally/ymxxxx.html" target="_blank">Vortexiones en chips de sonido</a></li>
-    <li><a href="http://www.fit.vutbr.cz/%7Earnost/opl/opl3.html" target="_blank">Gu&iacute;a de programaci&oacute;n para Yamaha YMF 262/OPL3 sintetizador Musical FM</a></li>
-    <li><a href="http://www.fit.vutbr.cz/%7Earnost/opl/lost+found/ymf262.pdf" target="_blank">YMF262 datasheet</a></li>
-    <li><a href="http://www.jaero.sk/elektro/yac512-m.pdf" target="_blank">YAC512 datasheet</a></li>
-  </ul>
-<p></p>
-
+Puedes encontrar informaci&oacute;n m&aacute;s exhaustiva sobre FM y el OPL3 aqu&iacute;:
+- <a href="http://www.angelfire.com/music/creon/bgfm.htm" target="_blank">Gu&iacute;a para principiantes de s&iacute;ntesis FM&nbsp;</a>
+- <a href="http://www.soundonsound.com/sos/may00/articles/synth.htm" target="_blank">Art&iacute;culo de Sonido-Sobre-Sonido sobre s&iacute;ntesis FM&nbsp;</a>
+- <a href="http://news.harmony-central.com/Newp/1998/PLG100DX.html" target="_blank">Un bonito abstracto sobre la historia de la s&iacute;ntesis FM de Yamaha</a>
+- <a href="http://www.vorc.org/text/column/hally/ymxxxx.html" target="_blank">Vortexiones en chips de sonido</a>
+- <a href="http://www.fit.vutbr.cz/%7Earnost/opl/opl3.html" target="_blank">Gu&iacute;a de programaci&oacute;n para Yamaha YMF 262/OPL3 sintetizador Musical FM</a>
+- <a href="http://www.fit.vutbr.cz/%7Earnost/opl/lost+found/ymf262.pdf" target="_blank">YMF262 datasheet</a>
+- <a href="http://www.jaero.sk/elektro/yac512-m.pdf" target="_blank">YAC512 datasheet</a>
 
 <dl>
-  <dt></dt><h2> <img src="images/bullet.gif" alt=""> Detalles t&eacute;cnicos </h2>
+  <dt></dt><h2>  Detalles t&eacute;cnicos </h2>
   <dd>
     <p class="DESC">El
 chip de sonido YMF262 se vendi&oacute; en su mayor&iacute;a en un
@@ -65,11 +63,10 @@ paso, antes de que la se&ntilde;al vaya a los jacks de audio.</p>
 que los amps OP se alimentan desde una fuente de voltaje balanceada
 (+/- 12V). Especifiqu&eacute; este amplio rango de voltaje dado que
 permite coger el mismo PSU que el m&oacute;dulo <a href="mbhp_aout.html">MBHP_AOUT</a>&nbsp;. Los TL074s pueden ser alimentados alternativamente desde &nbsp;+/-5V hasta +/-18V.
-  
 </p></dd></dl>
 
 <dl>
-  <dt></dt><h2> <img src="images/bullet.gif" alt=""> Disponibilidad </h2>
+  <dt></dt><h2>  Disponibilidad </h2>
   <dd>
     <p class="DESC">No
 es tan f&aacute;cil encontrar un distribuidor que a&uacute;n tenga los
@@ -127,7 +124,7 @@ tarjetas que s&iacute; tienen OPL3:<br>
 </dl>
 
 <dl>
-  <dt></dt><h2> <img src="images/bullet.gif" alt=""> Descarga </h2>
+  <dt></dt><h2>  Descarga </h2>
   <dd>
   </dd><dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
     <tbody><tr>
@@ -146,7 +143,6 @@ tarjetas que s&iacute; tienen OPL3:<br>
       <td class="TABCOLOR2"><a href="mbhp/mbhp_opl3_v1.gif">mbhp_opl3_v1.gif</a></td>
     </tr>
   </tbody></table></dd>
-
   <dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
     <tbody><tr>
       <td colspan="4" class="TABCOLOR1"><font size="3">Informaci&oacute;n adicional</font></td>
@@ -166,11 +162,10 @@ tarjetas que s&iacute; tienen OPL3:<br>
       <td class="TABCOLOR2">Art&iacute;culo del Wiki sobre PSUs bipolares (tienen que obtener un voltaje de&nbsp; +/- 12V&nbsp;)</td>
     </tr>
   </tbody></table></dd>
-  
 </dl>
 
 <dl>
-  <dt></dt><h2> <img src="images/bullet.gif" alt=""> Gu&iacute;a de Desoldadura </h2>
+  <dt></dt><h2>  Gu&iacute;a de Desoldadura </h2>
   <dd>
   </dd><dd><table cellpadding="0" cellspacing="0">
     <tbody><tr>
@@ -201,9 +196,10 @@ da&ntilde;o.!</td>
       <td class="TABCOLOR2"></td>
     </tr>
   </tbody></table></dd>
-  
-</dl><dl>
-  <dt></dt><h2> <img src="images/bullet.gif" alt=""> Gu&iacute;a de soldadura </h2>
+</dl>
+
+<dl>
+  <dt></dt><h2>  Gu&iacute;a de soldadura </h2>
   <dd>
   </dd><dd><table cellpadding="0" cellspacing="0">
     <tbody><tr>
@@ -247,5 +243,4 @@ Tambi&eacute;n hay una aplicaci&oacute;n de prueba de tono, que
 env&iacute;a un tono de 1kHz por los 4 canales.</td>
     </tr></tbody></table></dd></dl>
 
-
-FOOTER
+<!-- FOOTER -->

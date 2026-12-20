@@ -1,9 +1,10 @@
-HEADER 3 MIDIfilter/Processor Example 2
+<!-- HEADER 3 MIDIfilter/Processor Example 2 -->
 
-<H1>MIDIfilter/Processor Example 2</H1>
-<H3>Filter out all MIDI events which are not sent on Channel 0</H3>
+# MIDIfilter/Processor Example 2
 
-<PRE>
+### Filter out all MIDI events which are not sent on Channel 0
+
+```
 ;
 ; MIDI Processor
 ;
@@ -189,7 +190,6 @@ PROC_ReceivedFx_SendByte
         movf    MIDI_LASTEVENT1, W
         call    MIDI_SendByte
         return
+```
 
-</PRE>
-
-FOOTER
+<!-- FOOTER -->

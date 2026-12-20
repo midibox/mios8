@@ -1,45 +1,45 @@
-HEADER 3 MBHP LTC Module
+<!-- HEADER 3 MBHP LTC Module -->
 
-<h1>Plataforma de Hardware MIDIbox, M&oacute;dulo LED/Thru/COM</h1>
+# Plataforma de Hardware MIDIbox, M&oacute;dulo LED/Thru/COM
 
-<p></p><center><img src="mbhp/mbhp_ltc.jpg" height="361" width="500"></center><p></p>
+<center><img src="mbhp/mbhp_ltc.jpg" height="361" width="500"></center>
 
-<p class="INFO">El m&oacute;dulo LTC (LED/Thru/COM) es una placa multi-prop&oacute;sito que provee:
-  </p><ul class="CL">
-    <li>un controlador MIDI IN LED&nbsp;</li>
-    <li> un controlador MIDI OUT LED</li>
-    <li>un controlador de puerto MIDI THRU</li>
-    <li>un segundo controlador de puerto MIDI OUT</li>
-    <li>un puerto MIDIbox-to-COM (ver <a href="midibox_to_com.html">p&aacute;gina MIDIbox-to-COM</a>)</li>
-  </ul>
-<p></p>
-<p class="INFO">La mayor parte de las veces no hay que montar todos los chips. Son &uacute;tiles las siguientes dos configuraciones:</p>
-<p class="DESC">1) Quieres monitorizar la actividad MIDI In/Out con los
+El m&oacute;dulo LTC (LED/Thru/COM) es una placa multi-prop&oacute;sito que provee:
+- un controlador MIDI IN LED&nbsp;
+- un controlador MIDI OUT LED
+- un controlador de puerto MIDI THRU
+- un segundo controlador de puerto MIDI OUT
+- un puerto MIDIbox-to-COM (ver [p&aacute;gina MIDIbox-to-COM](midibox_to_com.html))
+
+La mayor parte de las veces no hay que montar todos los chips. Son &uacute;tiles las siguientes dos configuraciones:
+
+1\) Quieres monitorizar la actividad MIDI In/Out con los
 LEDs y necesitas un segundo MIDI Out y/o un MIDI Thru para un
 dispositivo MIDI en particular (por ej. para un segundo PC) - en este caso
-el m&oacute;dulo LTC act&uacute;a como m&oacute;dulo MIDI pasivo con una <b>Entrada Tx</b> y una <b>Entrada Rx</b>.
+el m&oacute;dulo LTC act&uacute;a como m&oacute;dulo MIDI pasivo con una **Entrada Tx** y una **Entrada Rx**.
 Tienes que complementar los dos 74HC00 que manejen los LEDs y los
-puertos MIDI adicionales (al lado de las resistencias y capacitadores)<br>
-</p><center><img src="mbhp/mbhp_ltc_passive.gif" height="534" width="454"></center><p></p>
-<p class="DESC">2) Quieres monitorizar la actividad MIDI In/Out con lso
+puertos MIDI adicionales (al lado de las resistencias y capacitadores)
+<center><img src="mbhp/mbhp_ltc_passive.gif" height="534" width="454"></center>
+
+2\) Quieres monitorizar la actividad MIDI In/Out con lso
 LEDs y quieres conectar tu m&oacute;dulo core al puerto RS232 de un
 PC/Mac - en ete caso, el m&oacute;dulo LTC act&uacute;a como un
-m&oacute;dulo MIDI <b>activo</b> con una <b>Entrada Tx</b> y una <b>Salida Rx</b>
+m&oacute;dulo MIDI **activo** con una **Entrada Tx** y una **Salida Rx**
 que suplementa la Entrada Rx del PIC. Tienes que montar un 74HC00 para
 los LEDs y el MAX232 (al lado de las resistencias y capacitadores), y
 tienes que quitar el optoacoplador del m&oacute;dulo Core para evitar
 cortocircuitos (solo se permite un controlador para la Entrada Rx del
 PIC, ya sea el 6N138, o el MAX232, o un segundo m&oacute;dulo Core)
-</p><center><img src="mbhp/mbhp_ltc_active.gif" height="534" width="454"></center><p></p>
+<center><img src="mbhp/mbhp_ltc_active.gif" height="534" width="454"></center>
 
-<p class="INFO">Aqu&iacute; un ejemplo adicional para que entiendas c&oacute;mo hay que hacer un <a href="midibox_link.html">Enlace MIDIbox&nbsp;</a> serial entre dos o m&aacute;s m&oacute;dulos Core cuando se usa la opci&oacute;n To-COM&nbsp; (MAX232) :<br>
-</p><center><img src="mbhp/mbhp_ltc_active_mblink.gif" height="310" width="450"></center><p></p><p></p>
+Aqu&iacute; un ejemplo adicional para que entiendas c&oacute;mo hay que hacer un [Enlace MIDIbox&nbsp;](midibox_link.html) serial entre dos o m&aacute;s m&oacute;dulos Core cuando se usa la opci&oacute;n To-COM&nbsp; (MAX232) :
+<center><img src="mbhp/mbhp_ltc_active_mblink.gif" height="310" width="450"></center>
 
-<p class="INFO">Y aqu&iacute; un ejemplo del funcionamiento de la opci&oacute;n To-COM con m&oacute;dulo(s) MIDIbox SID Master/Slave:<br>
-</p><center><img src="mbhp/mbhp_ltc_active_mbsid.gif" height="306" width="449"></center><p></p><p></p>
+Y aqu&iacute; un ejemplo del funcionamiento de la opci&oacute;n To-COM con m&oacute;dulo(s) MIDIbox SID Master/Slave:
+<center><img src="mbhp/mbhp_ltc_active_mbsid.gif" height="306" width="449"></center>
 
 <dl>
-  <dt></dt><h2> <img src="images/bullet.gif" alt=""> Descarga </h2>
+  <dt></dt><h2>  Descarga </h2>
   <dd>
   </dd><dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
     <tbody><tr>
@@ -58,7 +58,6 @@ PIC, ya sea el 6N138, o el MAX232, o un segundo m&oacute;dulo Core)
       <td class="TABCOLOR2"><a href="mbhp/mbhp_ltc.gif">mbhp_ltc.gif</a></td>
     </tr>
   </tbody></table></dd>
-
   <dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
     <tbody><tr>
       <td colspan="4" class="TABCOLOR1"><font size="3">Informaci&oacute;n adicional</font></td>
@@ -79,15 +78,13 @@ PIC, ya sea el 6N138, o el MAX232, o un segundo m&oacute;dulo Core)
       <td class="TABCOLOR2">La interfaz MIDIbox-to-COM</td>
     </tr>
   </tbody></table></dd>
-  
 </dl>
 
 <dl>
-   <dt></dt><h2> <img src="images/bullet.gif" alt=""> Puertos Disponibles </h2>
+   <dt></dt><h2>  Puertos Disponibles </h2>
    <dd>
 <p class="DESC">El m&oacute;dulo LTC provee las siguientes interfaces:</p>
   </dd><dd><table class="BOX" border="1" cellpadding="0" cellspacing="5" width="100%">
-
     <tbody><tr>
       <td class="TABCOLOR1"><font size="2"><strong>Nombre</strong></font></td>
       <td class="TABCOLOR1"><font size="2"><strong>N&ordm; de pins</strong></font></td>
@@ -98,57 +95,46 @@ PIC, ya sea el 6N138, o el MAX232, o un segundo m&oacute;dulo Core)
       <td class="TABCOLOR2">5</td>
       <td class="TABCOLOR2">Interfaz para CORE:J11 - entrada de energ&iacute;a (0/+5V) y se&ntilde;ales Rx/Tx.</td>
     </tr>
-
     <tr>
       <td class="TABCOLOR2">J2</td>
       <td class="TABCOLOR2">2</td>
       <td class="TABCOLOR2">+/- conexi&oacute;n al LED MIDI-IN&nbsp;.</td>
     </tr>
-
     <tr>
       <td class="TABCOLOR2">J3</td>
       <td class="TABCOLOR2">2</td>
       <td class="TABCOLOR2">+/- conexi&oacute;n al LED MIDI-OUT.</td>
     </tr>
-
     <tr>
       <td class="TABCOLOR2">J4</td>
       <td class="TABCOLOR2">3</td>
       <td class="TABCOLOR2">Puerto MIDI THRU. Ver esquema de c&oacute;mo conectar un socket MIDI en este puerto</td>
     </tr>
-
     <tr>
       <td class="TABCOLOR2">J5</td>
       <td class="TABCOLOR2">3</td>
       <td class="TABCOLOR2">Un segundo puerto MIDI OUT. Ver esquema de c&oacute;mo conectar un socket MIDI a este puerto.</td>
     </tr>
-
     <tr>
       <td class="TABCOLOR2">J6</td>
       <td class="TABCOLOR2">9</td>
       <td class="TABCOLOR2">Esta es la interfaz para el puerto COM de tu PC. hay que usar un socket 9-pole sub-d (hembra)&nbsp;.</td>
     </tr>
-
   </tbody></table></dd>
-  
 </dl>
 
-
 <dl>
-   <dt></dt><h2> <img src="images/bullet.gif" alt=""> Componentes Utilizados </h2>
+   <dt></dt><h2>  Componentes Utilizados </h2>
    <dd>
 <p class="DESC">Aqu&iacute; hay una lista de los componentes utilizados. Puedes encontrar la lista de pedido completa para <a href="http://www.reichelt.de" target="_blank">Reichelt</a> siguiendo <a href="mbhp/mbhp_ltc_orderlist.txt">este enlace</a>, Lista de partes Mouser para US: ver la&nbsp; <a href="http://mbhp.coinoptech.com" target="_blank">Web de SmashTV</a>,
 si tienes una lista de pedido para un distribuidor de tu pa&iacute;s,
 si&eacute;ntete libre de publicarla en esta p&aacute;gina!</p>
-
   </dd><dd><table class="BOX" border="1" cellpadding="0" cellspacing="5" width="100%">
-
     <tbody><tr>
       <td class="TABCOLOR1"><font size="2"><strong>Nombre de Parte</strong></font></td>
       <td class="TABCOLOR1"><font size="2"><strong>Valor</strong></font></td>
       <td class="TABCOLOR1" nowrap="nowrap"><font size="2"><strong>Descripci&oacute;n</strong></font></td>
     </tr>
-
     <tr>
       <td class="TABCOLOR2">IC1, IC2</td>
       <td class="TABCOLOR2">74HC00</td>
@@ -158,19 +144,16 @@ si&eacute;ntete libre de publicarla en esta p&aacute;gina!</p>
 controlador de puerto RS232 que convierta 5V en +/- 12 V --- solo
 necesario si debe usarse la opci&oacute;n MIDIbox-to-COM&nbsp;.</td>
     </tr>
-
     <tr>
       <td class="TABCOLOR2">R1, R2</td>
       <td class="TABCOLOR2">470</td>
       <td class="TABCOLOR2">resistencias en serie para los LEDs. &iexcl;Sin &eacute;stas el LED se romper&iacute;a!</td>
     </tr>
-
     <tr>
       <td class="TABCOLOR2">C5, C6</td>
       <td class="TABCOLOR2">10uF</td>
       <td class="TABCOLOR2">capacitadores de carga para el circuito monoflop. Si prefieres parpadeo r&aacute;pido, baja los valores a 1uF</td>
     </tr>
-
     <tr>
       <td class="TABCOLOR2">C7, C8</td>
       <td class="TABCOLOR2">100nF</td>
@@ -179,13 +162,11 @@ que colocar los capacitadores bypass adicionales en la parte inferior
 de la PCB, tan cerca como sea posible de la entrada de
 alimentaci&oacute;n de +5V del 74HC00.</td>
     </tr>
-
     <tr>
       <td class="TABCOLOR2">R3, R4</td>
       <td class="TABCOLOR2">100k</td>
       <td class="TABCOLOR2">resistencias de descarga para el circuito monoflop, no se debe cambiar el valor para evitar corrientes de descarga altas.</td>
     </tr>
-
     <tr>
       <td class="TABCOLOR2">R5, R6, R7, R8</td>
       <td class="TABCOLOR2">220</td>
@@ -193,19 +174,16 @@ alimentaci&oacute;n de +5V del 74HC00.</td>
 de protecci&oacute;n para los puertos MIDI, los l&iacute;mites de
 corriente de los puertos MIDI son reducidos por defecto.</td>
     </tr>
-
     <tr>
       <td class="TABCOLOR2">C1, C2, C3, C4</td>
       <td class="TABCOLOR2">100 nF</td>
       <td class="TABCOLOR2">capacitadores para las bombas de carga del MAX232. No es necesario si no debes usar la opci&oacute;n to-COM del LTC.</td>
     </tr>
   </tbody></table></dd>
-  
 </dl>
 
-
 <dl>
-  <dt></dt><h2> <img src="images/bullet.gif" alt=""> Gu&iacute;a de Soldadura </h2>
+  <dt></dt><h2>  Gu&iacute;a de Soldadura </h2>
   <dd>
   </dd><dd><table cellpadding="0" cellspacing="0">
     <tbody><tr>
@@ -249,7 +227,6 @@ IC3:Vdd(16) - IC3:Vss(15) = 5V</td>
       <td class="TABCOLOR2">Coloca el MAX232 si quieres usar el m&oacute;dulo LTC como se describe arriba en la opci&oacute;n 2)</td>
     </tr>
   </tbody></table></dd>
-  
 </dl>
 
-FOOTER
+<!-- FOOTER -->

@@ -1,19 +1,17 @@
+<!-- HEADER 3 MBHP AIN Module -->
 
-HEADER 3 MBHP AIN Module
+# Plataforma de Hardware MIDIbox, M&oacute;dulo Analog IN
 
-<h1>Plataforma de Hardware MIDIbox, M&oacute;dulo Analog IN</h1>
+<center><img src="mbhp/mbhp_ainx4.jpg" height="428" width="500"></center>
 
-<p></p><center><img src="mbhp/mbhp_ainx4.jpg" height="428" width="500"></center><p></p>
-
-<p class="INFO">El M&oacute;dulo AIN viene con los multiplexadores para
+El M&oacute;dulo AIN viene con los multiplexadores para
 se&ntilde;ales anal&oacute;gicas 4051, cada multiplexador tiene 8
 entradas. Actualmente solo se puede encontrar aqu&iacute; la base para
 un m&oacute;dulo ainx4 con 4 multiplexadores (=32 entradas),
 A&ntilde;adir&eacute; algunas variaciones en el futuro. Un MIDIbox64
-completo con 64 potes o faders requiere dos de estos m&oacute;dulos.</p>
-
+completo con 64 potes o faders requiere dos de estos m&oacute;dulos.
 <dl>
-  <dt></dt><h2> <img src="images/bullet.gif" alt=""> Descarga </h2>
+  <dt></dt><h2>  Descarga </h2>
   <dd>
   </dd><dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
     <tbody><tr>
@@ -32,7 +30,6 @@ completo con 64 potes o faders requiere dos de estos m&oacute;dulos.</p>
       <td class="TABCOLOR2"><a href="mbhp/mbhp_ainx4.gif">mbhp_ainx4.gif</a></td>
     </tr>
   </tbody></table></dd>
-
   <dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
     <tbody><tr>
       <td colspan="4" class="TABCOLOR1"><font size="3">Informaci&oacute;n adicional</font></td></tr><tr><td class="TABCOLOR1"><font size="2"><strong>Archivo</strong></font></td>
@@ -55,15 +52,13 @@ completo con 64 potes o faders requiere dos de estos m&oacute;dulos.</p>
       <td class="TABCOLOR2">&iexcl;Recordatorio Importante!</td>
     </tr>
   </tbody></table></dd>
-  
 </dl>
 
 <dl>
-   <dt></dt><h2> <img src="images/bullet.gif" alt=""> Puertos disponibles </h2>
+   <dt></dt><h2>  Puertos disponibles </h2>
    <dd>
 <p class="DESC">El m&oacute;dulo ainx4 provee las siguientes interfaces:</p>
   </dd><dd><table class="BOX" border="1" cellpadding="0" cellspacing="5" width="100%">
-
     <tbody><tr>
       <td class="TABCOLOR1"><font size="2"><strong>Nombre</strong></font></td>
       <td class="TABCOLOR1"><font size="2"><strong>N&ordm;. de pins</strong></font></td>
@@ -80,7 +75,6 @@ Todas las entradas an&aacute;logas no utilizadas deben ser fijadas a
 tierra(Vss),&iexcl;si no, tu&nbsp;MIDIbox enviar&aacute; un
 mont&oacute;n de eventos MIDI al azar!</td>
     </tr>
-
     <tr>
       <td class="TABCOLOR2">J5</td>
       <td class="TABCOLOR2">6</td>
@@ -91,7 +85,6 @@ multiplexadores.<br>Si dejas fuera un 4051, fija las entradas
 anal&oacute;gicas apropiadas (J5:A0, ... J5:A3) a tierra para evitar
 eventos MIDI al azar.</td>
     </tr>
-
     <tr>
       <td class="TABCOLOR2">J6</td>
       <td class="TABCOLOR2">3</td>
@@ -101,23 +94,22 @@ los multiplexadores que permiten a la Midibox seleccionar una de las
 ocho entradas, la se&ntilde;al apropiada ser&aacute; enrutada a la
 salida de 4051. Matriz de conexi&oacute;n:<br>AINX4 J5:A -&gt; CORE J6:RC<br>AINX4 J5:B -&gt; CORE J6:SC<br>AINX4 J5:C -&gt; CORE J6:SI<br>Los otros dos pines de J6 del m&oacute;dulo core (J6:Vd y J6:Vs) no tienen que ser conectados al m&oacute;dulo AINX4&nbsp;.</td>
     </tr>
-
     <tr>
       <td class="TABCOLOR2">J7</td>
       <td class="TABCOLOR2">2</td>
-      <td class="TABCOLOR2">Pines de alimentaci&oacute;n de los potes/faders</td></tr></tbody></table></dd></dl><dl><h2> Componentes Utilizados </h2>
+      <td class="TABCOLOR2">Pines de alimentaci&oacute;n de los potes/faders</td></tr></tbody></table></dd></dl>
+
+<dl><h2> Componentes Utilizados </h2>
    <dd>
 <p class="DESC">Aqu&iacute; hay una lista de los componentes utilizados. Puedes encontrar una lista completa de pedido para <a href="http://www.reichelt.de" target="_blank">Reichelt</a>&nbsp; <a href="mbhp/mbhp_ainx4_orderlist.txt">aqu&iacute;</a>, lista de partes Mouser para los US: ver <a href="http://mbhp.coinoptech.com" target="_blank">la p&aacute;gina web de SmashTV's</a>, si tienes una lista de pedido para un distribuidor de tu pa&iacute;s, &iexcl;si&eacute;ntete libre de publicarla en esta web!</p></dd><dd><table class="BOX" border="1" cellpadding="0" cellspacing="5" width="100%"><tbody><tr><td class="TABCOLOR1"><font size="2"><strong>Nombre de&nbsp;Parte</strong></font></td>
       <td class="TABCOLOR1"><font size="2"><strong>Valor</strong></font></td>
       <td class="TABCOLOR1" nowrap="nowrap"><font size="2"><strong>Descripci&oacute;n</strong></font></td>
     </tr>
-
     <tr>
       <td class="TABCOLOR2">IC1, IC2, IC3, IC4</td>
       <td class="TABCOLOR2">4051</td>
       <td class="TABCOLOR2">Multiplexadores anal&oacute;gicos</td>
     </tr>
-
     <tr>
       <td class="TABCOLOR2">C1-C4</td>
       <td class="TABCOLOR2">100nF</td>
@@ -126,7 +118,6 @@ capacitadores Bypass adicionales han de ser colocados en la parte
 inferior del PCB, tan cerca de la entrada de corriente +5V del 4051
 como sea posible.</td>
     </tr>
-
     <tr>
       <td class="TABCOLOR2">J*</td>
       <td class="TABCOLOR2">*</td>
@@ -136,19 +127,16 @@ soldados directamente a la placa. Si no , sugiero SIL headers
 (conectores header), conocidos de las placas madre de PC. Son baratos y
 muy &uacute;tiles.</td>
     </tr>
-
     <tr>
       <td class="TABCOLOR2">DIL</td>
       <td class="TABCOLOR2">SOCKETS</td>
       <td class="TABCOLOR2">No olvides comprar sockets para los multiplexadores 4051 multiplexers. Se necesitan 4 * 16 pin sockets DIL&nbsp;.</td>
     </tr>
   </tbody></table></dd>
-  
 </dl>
 
-
 <dl>
-  <dt></dt><h2> <img src="images/bullet.gif" alt=""> Gu&iacute;a de Soldadura </h2>
+  <dt></dt><h2>  Gu&iacute;a de Soldadura </h2>
   <dd>
   </dd><dd><table cellpadding="0" cellspacing="0">
     <tbody><tr>
@@ -209,4 +197,4 @@ como hay que a&ntilde;adir los m&oacute;dulos al chasis.</td>
   </tbody></table></dd>
   </dl>
 
-FOOTER
+<!-- FOOTER -->

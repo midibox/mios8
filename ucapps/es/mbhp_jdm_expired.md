@@ -1,8 +1,12 @@
-HEADER 3 MBHP JDM Module
+<!-- HEADER 3 MBHP JDM Module -->
 
-<h1>Plataforma de Hardware MIDIbox, M&oacute;dulo programador JDM </h1><h2>NOTA: ESTE M&Oacute;DULO SE HA REEMPLAZADO POR EL <a href="mbhp_burner.html">MBHP_BURNER</a>!</h2>
-<p></p><center><img src="mbhp/mbhp_jdm.jpg" height="620" width="500"></center><p></p>
-<p class="INFO">El programador JDM es una soluci&oacute;n de bajo coste
+# Plataforma de Hardware MIDIbox, M&oacute;dulo programador JDM
+
+## NOTA: ESTE M&Oacute;DULO SE HA REEMPLAZADO POR EL [MBHP_BURNER](mbhp_burner.html)!
+
+<center><img src="mbhp/mbhp_jdm.jpg" height="620" width="500"></center>
+
+El programador JDM es una soluci&oacute;n de bajo coste
 para la introducci&oacute;n de un programa en la memoria flash interna
 del PIC. Adem&aacute;s de los planes originales de Jens Dyekj&aelig;r
 Madsen, que puedes encontrar en esta <a href="http://www.jdm.homepage.dk/newpic.htm" target="_blank">web</a>,
@@ -14,131 +18,104 @@ no utiliza y debe ser deshabilitada con la resistencia pulldown en el
 pin RB3) y un valor ligeramente incrementado para el diodo Z para
 cumplir las especificaciones de programaci&oacute;n del&nbsp; PIC16F87x
 y PIC18F452 (Nota: si no puedes encontrar un zener de 8,7V, coge uno de
-8,2V, funcionar&aacute; en la mayor&iacute;a de los casos).</p>
+8,2V, funcionar&aacute; en la mayor&iacute;a de los casos).
 
-<p class="DESC">IC-Prog por <a href="mailto:bgijzen@ic-prog.com">Bonny Gijzen</a>
+IC-Prog por [Bonny Gijzen](mailto:bgijzen@ic-prog.com)
 parece ser el software de quemado m&aacute;s flexible, ya que no solo
 soporta el JDM, sino muchos otros programadores. Se puede descargar
 aqu&iacute;: <a href="http://www.ic-prog.com" target="_blank">http://www.ic-prog.com</a>.
 Configura IC-Prog como se describe en el archivo de ayuda y carga el
 archivo .hex de MIDIbox. Este archivo incluye el volcado de memoria del
-firmware y todas las configuraciones necesarias:</p>
+firmware y todas las configuraciones necesarias:
 <center><a href="howtoprog/icprog_conf2.gif"><img src="howtoprog/icprog_conf2.gif" width="575"></a></center>
-<br><a href="howtoprog/icprog_conf.gif">Pulsa aqu&iacute; para verlo en
-tama&ntilde;o completo - Recuerda que los datos y&nbsp; checksum
-dependen del firmware (archivo .hex&nbsp;)que hayas cargado</a>
 
-<p class="DESC">Antes de empezar a programar el chip, por favor, revisa
+[Pulsa aqu&iacute; para verlo en
+tama&ntilde;o completo - Recuerda que los datos y&nbsp; checksum
+dependen del firmware (archivo .hex&nbsp;)que hayas cargado](howtoprog/icprog_conf.gif)
+
+Antes de empezar a programar el chip, por favor, revisa
 tu circuito de programaci&oacute;n en el men&uacute; Hardware
-Check&nbsp;.<br><b>Importante:</b> no midas los voltajes con un
+Check&nbsp;.\
+**Importante:** no midas los voltajes con un
 osciloscopio o instrumentos similares que est&eacute;n conectados a
 tierra como tu PC, ya que esto falsificar&iacute;a los resultados de la
 medici&oacute;n: (el JDM usa al conexi&oacute;n de tierra para Vdd).
-Usa un mult&iacute;metro con bater&iacute;a. Sigue estas instrucciones:</p>
+Usa un mult&iacute;metro con bater&iacute;a. Sigue estas instrucciones:
+- Ve a Settings-&gt;Hardware menu, ponlo en "JDM Programmer",
+  selecciona el Puerto (COM1, COM2, ...?), Selecciona Interface Direct
+  I/O (bueno para Windows 9x) o API (Windows ME/NT/2000/XP). Comienza
+  con&nbsp;I/O Delay 0, No inviertas ninguna se&ntilde;al:
+  <center><img src="howtoprog/icprog_conf3.gif" height="304" width="363"></center>
+- Ahora selecciona el dispositivo correcto:: Settings-&gt;Device-&gt;Microchip PIC-&gt;**PIC18F452** (o **PIC16F874** o **PIC16F877** para MIDIboxes PIC16F&nbsp;)
+- Start Settings-&gt;Options, ve al sub-men&uacute; "Programming"&nbsp;
+- Habilita "Verfiy after programming" y "Verify during programming".
+  La &uacute;ltima opci&oacute;n asegura que se te notifiquen
+  inmediatamente los errores de programaci&oacute;n. La primera
+  opci&oacute;n es especialmente necesaria para los derivados de
+  PIC16F87xA, ya que&nbsp;IC-Prog no verifica estos chips durante la
+  programaci&oacute;n.
+  <center><img src="howtoprog/icprog_conf5.gif" height="319" width="383"></center>
+- Ve al submen&uacute; "Misc", habilita "Vcc control for JDM" y selecciona "Realtime" en Process Priority
+  <center><img src="howtoprog/icprog_conf6.gif" height="319" width="383"></center>
+- Ve a&nbsp;Settings-&gt;men&uacute; Hardware Check
+- Prepara tu mult&iacute;metro y revisa los voltajes de tu programador.\
+  **Nota:** cuando se deshabilita una se&ntilde;al, el voltaje cae
+  hasta 0V muy, muy despacio, ya que los capacitadores no se descargan
+  con una carga. As&iacute; que no est&eacute;s pendiente de los valores
+  de se&ntilde;ales desactivadas, solo revisa las se&ntilde;ales
+  habilitadas.\
+  **Nota2:** los voltajes cambiar&aacute;n a los valores correctos y
+  especificados cuando haya un PIC en el socket. El prop&oacute;sito de
+  la revisi&oacute;n de hardware no es ver los voltajes correctos, sino
+  asegurarse de que las se&ntilde;ales puedan ser controladas (switched
+  on/off) por tu PC. Si te quieres asegurar de que el voltaje no sea
+  demasiado alto en la carga para verificar que el circuito est&eacute;
+  correctamente cableado, conecta temporalmente una resistencia de 1k
+  entre Vss y el "pin en pruebas".
+- &iexcl;&iexcl;&iexcl;Aseg&uacute;rate de que **no haya PIC** en el socket de programaci&oacute;n!!!
+- Pulsa sobre "Enable Data Out": La caja de&nbsp;Data In debe ser
+  autom&aacute;ticamente seleccionada para soporte de hardware (Data
+  Out-&gt;Data In). Desconecta "Data out" de nuevo. No te preocupes si
+  Data In se acciona en los siguientes tests, este es el comportamiento
+  normal.
+- Pulsa sobre "Enable MCLR", mide el voltaje entre Vss (Pin 12/31) y MCLR# (Pin 1) : ca. 14 V
+- Deshabilita todas las se&ntilde;ales
+- Pulsa sobre "Enable Vcc", mide el voltaje entre Vss (Pin 12/31) y Vdd (Pin 11/32): ca. 5 V
+- Si esta prueba falla, aseg&uacute;rate de que la opci&oacute;n "Vcc
+  control for JDM" est&eacute; activada en el submen&uacute;&nbsp;
+  "Misc"(Settings-&gt;Options)
+- Deshabilita todas las se&ntilde;ales
+- Pulsa sobre "Enable clock", mide el voltaje entre Vss (Pin 12/31) y RB6 (Pin 39): ca. 5 V +/- 1 V
+- Deshabilita todas las se&ntilde;ales
+- Pulsa sobre&nbsp;"Enable Data Out", mide el voltaje entre Vss (Pin 12/31) y RB7 (Pin 40): ca 5 V +/- 0.5 V
+- Ahroa enchufa el PIC en el socket de programaci&oacute;n.
+- Start Command-&gt;Read All
+- Durante la lectura:\
+  Mide el voltaje entreVss (Pin 12/31) y MCLR# (Pin 1) : ca. 13.7 V\
+  Mide el voltaje entre Vss (Pin 12/31) y Vdd (Pin 11/32): ca. 5.1 V\
+  No tiene sentido medir los voltajes de los otros pines, ya que se accionan muy r&aacute;pido.\
+  **Nota:** El programador JDM no funcionar&aacute; cuando pruebes estos pines con un osciloscopio (GND-&gt;Earth problem)
+- Si no mides&nbsp;13.7V entre Vss y MCLR cuando el PIC est&eacute;
+  enchufado, puedes incrementar/decrecer el voltaje con el I/O Delay en
+  el men&uacute; Hardware. Retrasos m&aacute;s bajos incrementan el
+  voltaje, retrasos m&aacute;s altos decrecer&aacute;n el voltaje! Me di
+  cuenta de que no se pueden alcanzar 13.7V cuando se accede al JDM a
+  trav&eacute;s de las funciones API de Windows
+- Start File-&gt;Open File: carga el firmware (archivo .hex&nbsp;) en IC-Prog
+- Start Command-&gt;Program All
+- Ahora pasar&aacute;n unos 3 min. hasta que el PIC est&eacute;
+  programado. Si la escritura no funciona, IC-Prog lo notificar&aacute;
+  como "Verify failed" cuando esten marcadas "Verfiy after programming" y
+  "Verify during programming" en Settings-&gt;Options-&gt;submen&uacute;
+  Programming&nbsp;\
+  <b>Nota:</b>Parece que con algunos PCs, el proceso de
+  programaci&oacute;n solo pasa cuando el pin 5 (GND) del enchufe
+  SubD-Plug est&aacute; conectado con el ch&aacute;sis de metal(tierra)
+  del conector.
 
-<ul class="CL">
-
-<li>Ve a Settings-&gt;Hardware menu, ponlo en "JDM Programmer",
-selecciona el Puerto (COM1, COM2, ...?), Selecciona Interface Direct
-I/O (bueno para Windows 9x) o API (Windows ME/NT/2000/XP). Comienza
-con&nbsp;I/O Delay 0, No inviertas ninguna se&ntilde;al:<br>
-<center><img src="howtoprog/icprog_conf3.gif" height="304" width="363"></center></li>
-
-<li>Ahora selecciona el dispositivo correcto:: Settings-&gt;Device-&gt;Microchip PIC-&gt;<b>PIC18F452</b> (o <b>PIC16F874</b> o <b>PIC16F877</b> para MIDIboxes PIC16F&nbsp;)</li>
-
-<li>Start Settings-&gt;Options, ve al sub-men&uacute; "Programming"&nbsp;</li>
-
-<li>Habilita "Verfiy after programming" y "Verify during programming".
-La &uacute;ltima opci&oacute;n asegura que se te notifiquen
-inmediatamente los errores de programaci&oacute;n. La primera
-opci&oacute;n es especialmente necesaria para los derivados de
-PIC16F87xA, ya que&nbsp;IC-Prog no verifica estos chips durante la
-programaci&oacute;n.
-<center><img src="howtoprog/icprog_conf5.gif" height="319" width="383"></center></li>
-
-<li>Ve al submen&uacute; "Misc", habilita "Vcc control for JDM" y selecciona "Realtime" en Process Priority
-<center><img src="howtoprog/icprog_conf6.gif" height="319" width="383"></center></li>
-
-<li>Ve a&nbsp;Settings-&gt;men&uacute; Hardware Check</li>
-
-<li>Prepara tu mult&iacute;metro y revisa los voltajes de tu programador.<br>
-<b>Nota:</b> cuando se deshabilita una se&ntilde;al, el voltaje cae
-hasta 0V muy, muy despacio, ya que los capacitadores no se descargan
-con una carga. As&iacute; que no est&eacute;s pendiente de los valores
-de se&ntilde;ales desactivadas, solo revisa las se&ntilde;ales
-habilitadas.<br>
-<b>Nota2:</b> los voltajes cambiar&aacute;n a los valores correctos y
-especificados cuando haya un PIC en el socket. El prop&oacute;sito de
-la revisi&oacute;n de hardware no es ver los voltajes correctos, sino
-asegurarse de que las se&ntilde;ales puedan ser controladas (switched
-on/off) por tu PC. Si te quieres asegurar de que el voltaje no sea
-demasiado alto en la carga para verificar que el circuito est&eacute;
-correctamente cableado, conecta temporalmente una resistencia de 1k
-entre Vss y el "pin en pruebas".</li>
-
-<li>&iexcl;&iexcl;&iexcl;Aseg&uacute;rate de que <b>no haya PIC </b>en el socket de programaci&oacute;n!!!</li>
-
-<li>Pulsa sobre "Enable Data Out": La caja de&nbsp;Data In debe ser
-autom&aacute;ticamente seleccionada para soporte de hardware (Data
-Out-&gt;Data In). Desconecta "Data out" de nuevo. No te preocupes si
-Data In se acciona en los siguientes tests, este es el comportamiento
-normal.</li>
-
-<li>Pulsa sobre "Enable MCLR", mide el voltaje entre Vss (Pin 12/31) y MCLR# (Pin 1) : ca. 14 V</li>
-
-<li>Deshabilita todas las se&ntilde;ales</li>
-
-<li>Pulsa sobre "Enable Vcc", mide el voltaje entre Vss (Pin 12/31) y Vdd (Pin 11/32): ca. 5 V </li>
-
-<li>Si esta prueba falla, aseg&uacute;rate de que la opci&oacute;n "Vcc
-control for JDM" est&eacute; activada en el submen&uacute;&nbsp;
-"Misc"(Settings-&gt;Options)</li>
-
-<li>Deshabilita todas las se&ntilde;ales</li>
-
-<li>Pulsa sobre "Enable clock", mide el voltaje entre Vss (Pin 12/31) y RB6 (Pin 39): ca. 5 V +/- 1 V</li>
-
-<li>Deshabilita todas las se&ntilde;ales</li>
-
-<li>Pulsa sobre&nbsp;"Enable Data Out", mide el voltaje entre Vss (Pin 12/31) y RB7 (Pin 40): ca 5 V +/- 0.5 V</li>
-
-<li>Ahroa enchufa el PIC en el socket de programaci&oacute;n.</li>
-
-<li>Start Command-&gt;Read All</li>
-
-<li>Durante la lectura:<br>
-Mide el voltaje entreVss (Pin 12/31) y MCLR# (Pin 1) : ca. 13.7 V<br>
-Mide el voltaje entre Vss (Pin 12/31) y Vdd (Pin 11/32): ca. 5.1 V<br>
-No tiene sentido medir los voltajes de los otros pines, ya que se accionan muy r&aacute;pido.<br>
-<b>Nota:</b> El programador JDM no funcionar&aacute; cuando pruebes estos pines con un osciloscopio (GND-&gt;Earth problem)</li>
-
-<li>Si no mides&nbsp;13.7V entre Vss y MCLR cuando el PIC est&eacute;
-enchufado, puedes incrementar/decrecer el voltaje con el I/O Delay en
-el men&uacute; Hardware. Retrasos m&aacute;s bajos incrementan el
-voltaje, retrasos m&aacute;s altos decrecer&aacute;n el voltaje! Me di
-cuenta de que no se pueden alcanzar 13.7V cuando se accede al JDM a
-trav&eacute;s de las funciones API de Windows</li>
-
-<li>Start File-&gt;Open File: carga el firmware (archivo .hex&nbsp;) en IC-Prog</li>
-
-<li>Start Command-&gt;Program All</li>
-
-<li>Ahora pasar&aacute;n unos 3 min. hasta que el PIC est&eacute;
-programado. Si la escritura no funciona, IC-Prog lo notificar&aacute;
-como "Verify failed" cuando esten marcadas "Verfiy after programming" y
-"Verify during programming" en Settings-&gt;Options-&gt;submen&uacute;
-Programming&nbsp;<br>
-<b>Nota:</b>Parece que con algunos PCs, el proceso de
-programaci&oacute;n solo pasa cuando el pin 5 (GND) del enchufe
-SubD-Plug est&aacute; conectado con el ch&aacute;sis de metal(tierra)
-del conector.</li>
-
-</ul>
-
-<p class="DESC">Despu&eacute;s de que la programaci&oacute;n est&eacute; hecha, tu PIC estar&aacute; preparado&nbsp; :)</p>
-
+Despu&eacute;s de que la programaci&oacute;n est&eacute; hecha, tu PIC estar&aacute; preparado&nbsp; :)
 <dl>
-   <dt></dt><h2> <img src="images/bullet.gif" alt=""> Descarga </h2>
+   <dt></dt><h2>  Descarga </h2>
    <dd>
    </dd><dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
     <tbody><tr>
@@ -157,7 +134,6 @@ del conector.</li>
       <td class="TABCOLOR2"><a href="mbhp/mbhp_jdm_v2.gif">mbhp_jdm_v2.gif</a></td>
     </tr>
   </tbody></table></dd>
-
   <dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
     <tbody><tr>
       <td colspan="4" class="TABCOLOR1"><font size="3">Informaci&oacute;n adicional</font></td>
@@ -169,20 +145,18 @@ del conector.</li>
       <td class="TABCOLOR2"><a href="http://www.reichelt.de/" target="_blank">Lista de pedido para Reichelt</a></td>
     </tr>
   </tbody></table></dd>
-  
 </dl>
 
 <dl>
-   <dt></dt><h2> <img src="images/bullet.gif" alt=""> Compatibilidad </h2>
+   <dt></dt><h2>  Compatibilidad </h2>
    <dd><p class="DESC">Ver la <a href="http://www.jdm.homepage.dk/newpic.htm" target="_blank">p&aacute;gina original</a> de Jens Dyekj&aelig;r Madsen</p></dd>
 </dl>
 
 <dl>
-   <dt></dt><h2> <img src="images/bullet.gif" alt=""> Puertos Disponibles </h2>
+   <dt></dt><h2>  Puertos Disponibles </h2>
    <dd>
 <p class="DESC">El m&oacute;dulo JDM proporciona las siguientes interfaces:</p>
   </dd><dd><table class="BOX" border="1" cellpadding="0" cellspacing="5" width="100%">
-
     <tbody><tr>
       <td class="TABCOLOR1"><font size="2"><strong>Nombre</strong></font></td>
       <td class="TABCOLOR1"><font size="2"><strong>N&ordm;. de pins</strong></font></td>
@@ -193,19 +167,16 @@ del conector.</li>
       <td class="TABCOLOR2">9</td>
       <td class="TABCOLOR2">Esta es la interfaz para el puerto COM de tu PC. Hay que usar un socket 9-pole sub-d (hembra).</td>
     </tr>
-
     <tr>
       <td class="TABCOLOR2">J2</td>
       <td class="TABCOLOR2">10</td>
       <td class="TABCOLOR2">Esto es la interfaz de programaci&oacute;n en-circuito para&nbsp;J3 del m&oacute;dulo MBHP.</td>
     </tr>
   </tbody></table></dd>
-  
 </dl>
 
-
 <dl>
-   <dt></dt><h2> <img src="images/bullet.gif" alt=""> Componentes Utilizados </h2>
+   <dt></dt><h2>  Componentes Utilizados </h2>
    <dd>
 <p class="DESC"><a href="mbhp/mbhp_jdm_orderlist.txt">Aqu&iacute;</a> hay una lista de los componentes utilizados. Puedes encontrar una lista de pedido completa para <a href="http://www.reichelt.de" target="_blank">Reichelt</a> y <a href="http://www.mouser.com" target="_blank">Mouser</a> en <a href="mbhp/mbhp_jdm_orderlist.txt">este sitio</a>, la lista de partes Mouser para US: ver <a href="http://mbhp.coinoptech.com" target="_blank">Web de SmashTV</a>,
 si tienes una lista de pedido para un distribuidor de tu pa&iacute;s,
@@ -213,9 +184,8 @@ si&eacute;ntete libre de publicarlo en esta p&aacute;gina!</p>
   </dd>
 </dl>
 
-
 <dl>
-  <dt></dt><h2> <img src="images/bullet.gif" alt=""> Gu&iacute;a de Soldadura </h2>
+  <dt></dt><h2>  Gu&iacute;a de Soldadura </h2>
   <dd>
   </dd><dd><table cellpadding="0" cellspacing="0" width="100%">
     <tbody><tr>
@@ -225,53 +195,43 @@ soldando los dos puentes que te evitar&aacute;n tener que hacer una
 placa de dos capas. Puedes usar las patillas cortadas de capacitadores
 y resistencias antes de tirarlas! :-)</td>
     </tr>
-
     <tr>
       <td><img src="mbhp/mbhp_jdm_2.jpg" alt="" border="0" height="142" width="280"></td>
       <td class="TABCOLOR2">Coloca los componentes: socket-IC, Resistencias, Capacitadores, Diodos, Transistores, Conectores...</td>
     </tr>
-
     <tr>
       <td><img src="mbhp/mbhp_jdm_3.jpg" alt="" border="0" height="116" width="280"></td>
       <td class="TABCOLOR2">Esta imagen muestra los dos puentes adicionales en el conector de programaci&oacute;n en-circuito , hecho con cables aislados.</td>
     </tr>
-
     <tr>
       <td><img src="mbhp/mbhp_jdm_4.jpg" alt="" border="0" height="267" width="280"></td>
       <td class="TABCOLOR2">Conecta el programador a tu PC y mide los voltajes como se describe arriba.</td>
     </tr>
-
     <tr>
       <td><img src="mbhp/mbhp_jdm_5.jpg" alt="" border="0" height="295" width="280"></td>
       <td class="TABCOLOR2">Despu&eacute;s, enchufa el PIC en el socket e intenta programar el chip.</td>
     </tr>
-
     <tr>
       <td><img src="mbhp/mbhp_jdm_6.jpg" alt="" border="0" height="193" width="280"></td>
       <td class="TABCOLOR2">Tambi&eacute;n puedes programar el PIC con un Adaptador de Programaci&oacute;n En- Circuito.</td>
     </tr>
-
     <tr>
       <td><img src="mbhp/mbhp_jdm_7.jpg" alt="" border="0" height="206" width="280"></td>
       <td class="TABCOLOR2">Esto es un conector PCB 1:1 2-filas de fabricaci&oacute;n propia , como los componentes de PC.</td>
     </tr>
-
     <tr>
       <td><img src="mbhp/mbhp_jdm_8.jpg" alt="" border="0" height="98" width="280"></td>
       <td class="TABCOLOR2">Otra vista del conector casero. Mira la p&aacute;gina <a href="mbhp_lcd.html">LCD</a>, para ver c&oacute;mo se hace este conector.</td>
     </tr>
-
     <tr>
       <td><img src="mbhp/mbhp_jdm_9.jpg" alt="" border="0" height="76" width="280"></td>
       <td class="TABCOLOR2">El mismo circuito en una placa de vectores.</td>
     </tr>
   </tbody></table></dd>
-  
 </dl>
 
-
 <dl>
-  <dt></dt><h2> <img src="images/bullet.gif" alt=""> Soluci&oacute;n de problemas </h2>
+  <dt></dt><h2>  Soluci&oacute;n de problemas </h2>
   <dd>
     <ul class="CL">
       <li>Compara
@@ -315,5 +275,4 @@ nuevos como el PIC18F4620.<br>MTE ha escrito alguna informaci&oacute;n en el <a 
   </dd>
 </dl>
 
-
-FOOTER
+<!-- FOOTER -->

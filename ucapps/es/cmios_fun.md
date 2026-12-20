@@ -1,279 +1,207 @@
-HEADER 3 MIOS Functions Reference (C Version)
+<!-- HEADER 3 MIOS Functions Reference (C Version) -->
 
-<P CLASS=DESC><B>Please note:</B> in difference to the <A HREF="cmios_fun.html">original page</A>, this translation is not automatically extracted from the source code, and therefore not always up-to-date!</P>
+**Please note:** in difference to the [original page](cmios_fun.html), this translation is not automatically extracted from the source code, and therefore not always up-to-date!
 
-<a name="top">
-</a><center><h1><a name="top">Referencia de Funciones MIOS (Version C)</a></h1></center>
+<a name="top"> </a>
+
+# <a name="top">Referencia de Funciones MIOS (Version C)</a>
+
 <a name="top"><img src="images/1x1dot.gif" alt="" height="20"><br>
-</a><p class="DESC"><a href="mios_fun.html">Click aqu&iacute; para versi&oacute;n ASM&nbsp;</a>
-<img src="images/1x1dot.gif" alt="" height="20"><br>
-</p><ul class="CL">
-  <li>Clase: <b>MIOS_MIDI</b>
-    <ul>
-      <li><a name="back_MIOS_MIDI_BeginStream"></a><a href="#MIOS_MIDI_BeginStream">MIOS_MIDI_BeginStream</a></li>
-      <li><a name="back_MIOS_MIDI_DeviceIDAutoSet"></a><a href="#MIOS_MIDI_DeviceIDAutoSet">MIOS_MIDI_DeviceIDAutoSet</a></li>
-      <li><a name="back_MIOS_MIDI_DeviceIDGet"></a><a href="#MIOS_MIDI_DeviceIDGet">MIOS_MIDI_DeviceIDGet</a></li>
-      <li><a name="back_MIOS_MIDI_DeviceIDSet"></a><a href="#MIOS_MIDI_DeviceIDSet">MIOS_MIDI_DeviceIDSet</a></li>
-      <li><a name="back_MIOS_MIDI_EndStream"></a><a href="#MIOS_MIDI_EndStream">MIOS_MIDI_EndStream</a></li>
-      <li><a name="back_MIOS_MIDI_Init"></a><a href="#MIOS_MIDI_Init">MIOS_MIDI_Init</a></li>
-      <li><a name="back_MIOS_MIDI_InterfaceAutoSet"></a><a href="#MIOS_MIDI_InterfaceAutoSet">MIOS_MIDI_InterfaceAutoSet</a></li>
-      <li><a name="back_MIOS_MIDI_InterfaceGet"></a><a href="#MIOS_MIDI_InterfaceGet">MIOS_MIDI_InterfaceGet</a></li>
-      <li><a name="back_MIOS_MIDI_InterfaceSet"></a><a href="#MIOS_MIDI_InterfaceSet">MIOS_MIDI_InterfaceSet</a></li>
-      <li><a name="back_MIOS_MIDI_MergerGet"></a><a href="#MIOS_MIDI_MergerGet">MIOS_MIDI_MergerGet</a></li>
-      <li><a name="back_MIOS_MIDI_MergerSet"></a><a href="#MIOS_MIDI_MergerSet">MIOS_MIDI_MergerSet</a></li>
-      <li><a name="back_MIOS_MIDI_RxBufferFree"></a><a href="#MIOS_MIDI_RxBufferFree">MIOS_MIDI_RxBufferFree</a></li>
-      <li><a name="back_MIOS_MIDI_RxBufferGet"></a><a href="#MIOS_MIDI_RxBufferGet">MIOS_MIDI_RxBufferGet</a></li>
-      <li><a name="back_MIOS_MIDI_RxBufferPut"></a><a href="#MIOS_MIDI_RxBufferPut">MIOS_MIDI_RxBufferPut</a></li>
-      <li><a name="back_MIOS_MIDI_RxBufferUsed"></a><a href="#MIOS_MIDI_RxBufferUsed">MIOS_MIDI_RxBufferUsed</a></li>
-      <li><a name="back_MIOS_MIDI_TxBufferFlush"></a><a href="#MIOS_MIDI_TxBufferFlush">MIOS_MIDI_TxBufferFlush</a></li>
-      <li><a name="back_MIOS_MIDI_TxBufferFree"></a><a href="#MIOS_MIDI_TxBufferFree">MIOS_MIDI_TxBufferFree</a></li>
-      <li><a name="back_MIOS_MIDI_TxBufferGet"></a><a href="#MIOS_MIDI_TxBufferGet">MIOS_MIDI_TxBufferGet</a></li>
-      <li><a name="back_MIOS_MIDI_TxBufferPut"></a><a href="#MIOS_MIDI_TxBufferPut">MIOS_MIDI_TxBufferPut</a></li>
-      <li><a name="back_MIOS_MIDI_TxBufferUsed"></a><a href="#MIOS_MIDI_TxBufferUsed">MIOS_MIDI_TxBufferUsed</a></li>
-    </ul>
-  </li>
-  <img src="images/1x1dot.gif" alt="" height="20"><br>
-  <li>Clase: <b>MIOS_MPROC</b>
-    <ul>
-      <li><a name="back_MIOS_MPROC_MergerDisable"></a><a href="#MIOS_MPROC_MergerDisable">MIOS_MPROC_MergerDisable</a></li>
-      <li><a name="back_MIOS_MPROC_MergerEnable"></a><a href="#MIOS_MPROC_MergerEnable">MIOS_MPROC_MergerEnable</a></li>
-      <li><a name="back_MIOS_MPROC_MergerGet"></a><a href="#MIOS_MPROC_MergerGet">MIOS_MPROC_MergerGet</a></li>
-    </ul>
-  </li>
-  <img src="images/1x1dot.gif" alt="" height="20"><br>
-  <li>Clase: <b>MIOS_AIN</b>
-    <ul>
-      <li><a name="back_MIOS_AIN_DeadbandGet"></a><a href="#MIOS_AIN_DeadbandGet">MIOS_AIN_DeadbandGet</a></li>
-      <li><a name="back_MIOS_AIN_DeadbandSet"></a><a href="#MIOS_AIN_DeadbandSet">MIOS_AIN_DeadbandSet</a></li>
-      <li><a name="back_MIOS_AIN_DynamicPrioGet"></a><a href="#MIOS_AIN_DynamicPrioGet">MIOS_AIN_DynamicPrioGet</a></li>
-      <li><a name="back_MIOS_AIN_DynamicPrioSet"></a><a href="#MIOS_AIN_DynamicPrioSet">MIOS_AIN_DynamicPrioSet</a></li>
-      <li><a name="back_MIOS_AIN_LastPinsGet"></a><a href="#MIOS_AIN_LastPinsGet">MIOS_AIN_LastPinsGet</a></li>
-      <li><a name="back_MIOS_AIN_Muxed"></a><a href="#MIOS_AIN_Muxed">MIOS_AIN_Muxed</a></li>
-      <li><a name="back_MIOS_AIN_NumberGet"></a><a href="#MIOS_AIN_NumberGet">MIOS_AIN_NumberGet</a></li>
-      <li><a name="back_MIOS_AIN_NumberSet"></a><a href="#MIOS_AIN_NumberSet">MIOS_AIN_NumberSet</a></li>
-      <li><a name="back_MIOS_AIN_Pin7bitGet"></a><a href="#MIOS_AIN_Pin7bitGet">MIOS_AIN_Pin7bitGet</a></li>
-      <li><a name="back_MIOS_AIN_PinGet"></a><a href="#MIOS_AIN_PinGet">MIOS_AIN_PinGet</a></li>
-      <li><a name="back_MIOS_AIN_PinLSBGet"></a><a href="#MIOS_AIN_PinLSBGet">MIOS_AIN_PinLSBGet</a></li>
-      <li><a name="back_MIOS_AIN_PinMSBGet"></a><a href="#MIOS_AIN_PinMSBGet">MIOS_AIN_PinMSBGet</a></li>
-      <li><a name="back_MIOS_AIN_UnMuxed"></a><a href="#MIOS_AIN_UnMuxed">MIOS_AIN_UnMuxed</a></li>
-    </ul>
-  </li>
-  <img src="images/1x1dot.gif" alt="" height="20"><br>
-  <li>Clase: <b>MIOS_MF</b>
-    <ul>
-      <li><a name="back_MIOS_MF_DeadbandGet"></a><a href="#MIOS_MF_DeadbandGet">MIOS_MF_DeadbandGet</a></li>
-      <li><a name="back_MIOS_MF_DeadbandSet"></a><a href="#MIOS_MF_DeadbandSet">MIOS_MF_DeadbandSet</a></li>
-      <li><a name="back_MIOS_MF_Disable"></a><a href="#MIOS_MF_Disable">MIOS_MF_Disable</a></li>
-      <li><a name="back_MIOS_MF_Enable"></a><a href="#MIOS_MF_Enable">MIOS_MF_Enable</a></li>
-      <li><a name="back_MIOS_MF_FaderMove"></a><a href="#MIOS_MF_FaderMove">MIOS_MF_FaderMove</a></li>
-      <li><a name="back_MIOS_MF_PWM_DutyCycleDownGet"></a><a href="#MIOS_MF_PWM_DutyCycleDownGet">MIOS_MF_PWM_DutyCycleDownGet</a></li>
-      <li><a name="back_MIOS_MF_PWM_DutyCycleDownSet"></a><a href="#MIOS_MF_PWM_DutyCycleDownSet">MIOS_MF_PWM_DutyCycleDownSet</a></li>
-      <li><a name="back_MIOS_MF_PWM_DutyCycleUpGet"></a><a href="#MIOS_MF_PWM_DutyCycleUpGet">MIOS_MF_PWM_DutyCycleUpGet</a></li>
-      <li><a name="back_MIOS_MF_PWM_DutyCycleUpSet"></a><a href="#MIOS_MF_PWM_DutyCycleUpSet">MIOS_MF_PWM_DutyCycleUpSet</a></li>
-      <li><a name="back_MIOS_MF_PWM_PeriodGet"></a><a href="#MIOS_MF_PWM_PeriodGet">MIOS_MF_PWM_PeriodGet</a></li>
-      <li><a name="back_MIOS_MF_PWM_PeriodSet"></a><a href="#MIOS_MF_PWM_PeriodSet">MIOS_MF_PWM_PeriodSet</a></li>
-      <li><a name="back_MIOS_MF_SuspendDisable"></a><a href="#MIOS_MF_SuspendDisable">MIOS_MF_SuspendDisable</a></li>
-      <li><a name="back_MIOS_MF_SuspendEnable"></a><a href="#MIOS_MF_SuspendEnable">MIOS_MF_SuspendEnable</a></li>
-      <li><a name="back_MIOS_MF_SuspendGet"></a><a href="#MIOS_MF_SuspendGet">MIOS_MF_SuspendGet</a></li>
-      <li><a name="back_MIOS_MF_TouchDetectionReset"></a><a href="#MIOS_MF_TouchDetectionReset">MIOS_MF_TouchDetectionReset</a></li>
-    </ul>
-  </li>
-  <img src="images/1x1dot.gif" alt="" height="20"><br>
-  <li>Clase: <b>MIOS_DIN</b>
-    <ul>
-      <li><a name="back_MIOS_DIN_PinAutoRepeatDisable"></a><a href="#MIOS_DIN_PinAutoRepeatDisable">MIOS_DIN_PinAutoRepeatDisable</a></li>
-      <li><a name="back_MIOS_DIN_PinAutoRepeatEnable"></a><a href="#MIOS_DIN_PinAutoRepeatEnable">MIOS_DIN_PinAutoRepeatEnable</a></li>
-      <li><a name="back_MIOS_DIN_PinAutoRepeatGet"></a><a href="#MIOS_DIN_PinAutoRepeatGet">MIOS_DIN_PinAutoRepeatGet</a></li>
-      <li><a name="back_MIOS_DIN_PinGet"></a><a href="#MIOS_DIN_PinGet">MIOS_DIN_PinGet</a></li>
-      <li><a name="back_MIOS_DIN_SRGet"></a><a href="#MIOS_DIN_SRGet">MIOS_DIN_SRGet</a></li>
-    </ul>
-  </li>
-  <img src="images/1x1dot.gif" alt="" height="20"><br>
-  <li>Clase: <b>MIOS_DOUT</b>
-    <ul>
-      <li><a name="back_MIOS_DOUT_PinGet"></a><a href="#MIOS_DOUT_PinGet">MIOS_DOUT_PinGet</a></li>
-      <li><a name="back_MIOS_DOUT_PinSet"></a><a href="#MIOS_DOUT_PinSet">MIOS_DOUT_PinSet</a></li>
-      <li><a name="back_MIOS_DOUT_PinSet0"></a><a href="#MIOS_DOUT_PinSet0">MIOS_DOUT_PinSet0</a></li>
-      <li><a name="back_MIOS_DOUT_PinSet1"></a><a href="#MIOS_DOUT_PinSet1">MIOS_DOUT_PinSet1</a></li>
-      <li><a name="back_MIOS_DOUT_SRGet"></a><a href="#MIOS_DOUT_SRGet">MIOS_DOUT_SRGet</a></li>
-      <li><a name="back_MIOS_DOUT_SRSet"></a><a href="#MIOS_DOUT_SRSet">MIOS_DOUT_SRSet</a></li>
-    </ul>
-  </li>
-  <img src="images/1x1dot.gif" alt="" height="20"><br>
-  <li>Clase: <b>MIOS_ENC</b>
-    <ul>
-      <li><a name="back_MIOS_ENC_Abs7bitAdd"></a><a href="#MIOS_ENC_Abs7bitAdd">MIOS_ENC_Abs7bitAdd</a></li>
-      <li><a name="back_MIOS_ENC_Abs7bitGet"></a><a href="#MIOS_ENC_Abs7bitGet">MIOS_ENC_Abs7bitGet</a></li>
-      <li><a name="back_MIOS_ENC_Abs7bitSet"></a><a href="#MIOS_ENC_Abs7bitSet">MIOS_ENC_Abs7bitSet</a></li>
-      <li><a name="back_MIOS_ENC_NumberGet"></a><a href="#MIOS_ENC_NumberGet">MIOS_ENC_NumberGet</a></li>
-      <li><a name="back_MIOS_ENC_SpeedGet"></a><a href="#MIOS_ENC_SpeedGet">MIOS_ENC_SpeedGet</a></li>
-      <li><a name="back_MIOS_ENC_SpeedSet"></a><a href="#MIOS_ENC_SpeedSet">MIOS_ENC_SpeedSet</a></li>
-    </ul>
-  </li>
-  <img src="images/1x1dot.gif" alt="" height="20"><br>
-  <li>Clase: <b>MIOS_SRIO</b>
-    <ul>
-      <li><a name="back_MIOS_SRIO_DebounceGet"></a><a href="#MIOS_SRIO_DebounceGet">MIOS_SRIO_DebounceGet</a></li>
-      <li><a name="back_MIOS_SRIO_DebounceSet"></a><a href="#MIOS_SRIO_DebounceSet">MIOS_SRIO_DebounceSet</a></li>
-      <li><a name="back_MIOS_SRIO_NumberGet"></a><a href="#MIOS_SRIO_NumberGet">MIOS_SRIO_NumberGet</a></li>
-      <li><a name="back_MIOS_SRIO_NumberSet"></a><a href="#MIOS_SRIO_NumberSet">MIOS_SRIO_NumberSet</a></li>
-      <li><a name="back_MIOS_SRIO_TS_SensitivityGet"></a><a href="#MIOS_SRIO_TS_SensitivityGet">MIOS_SRIO_TS_SensitivityGet</a></li>
-      <li><a name="back_MIOS_SRIO_TS_SensitivitySet"></a><a href="#MIOS_SRIO_TS_SensitivitySet">MIOS_SRIO_TS_SensitivitySet</a></li>
-      <li><a name="back_MIOS_SRIO_UpdateFrqGet"></a><a href="#MIOS_SRIO_UpdateFrqGet">MIOS_SRIO_UpdateFrqGet</a></li>
-      <li><a name="back_MIOS_SRIO_UpdateFrqSet"></a><a href="#MIOS_SRIO_UpdateFrqSet">MIOS_SRIO_UpdateFrqSet</a></li>
-    </ul>
-  </li>
-  <img src="images/1x1dot.gif" alt="" height="20"><br>
-  <li>Clase: <b>MIOS_LCD</b>
-    <ul>
-      <li><a name="back_MIOS_LCD_Clear"></a><a href="#MIOS_LCD_Clear">MIOS_LCD_Clear</a></li>
-      <li><a name="back_MIOS_LCD_Cmd"></a><a href="#MIOS_LCD_Cmd">MIOS_LCD_Cmd</a></li>
-      <li><a name="back_MIOS_LCD_CursorGet"></a><a href="#MIOS_LCD_CursorGet">MIOS_LCD_CursorGet</a></li>
-      <li><a name="back_MIOS_LCD_CursorSet"></a><a href="#MIOS_LCD_CursorSet">MIOS_LCD_CursorSet</a></li>
-      <li><a name="back_MIOS_LCD_Data"></a><a href="#MIOS_LCD_Data">MIOS_LCD_Data</a></li>
-      <li><a name="back_MIOS_LCD_Init"></a><a href="#MIOS_LCD_Init">MIOS_LCD_Init</a></li>
-      <li><a name="back_MIOS_LCD_MessageStart"></a><a href="#MIOS_LCD_MessageStart">MIOS_LCD_MessageStart</a></li>
-      <li><a name="back_MIOS_LCD_MessageStop"></a><a href="#MIOS_LCD_MessageStop">MIOS_LCD_MessageStop</a></li>
-      <li><a name="back_MIOS_LCD_PrintBCD1"></a><a href="#MIOS_LCD_PrintBCD1">MIOS_LCD_PrintBCD1</a></li>
-      <li><a name="back_MIOS_LCD_PrintBCD2"></a><a href="#MIOS_LCD_PrintBCD2">MIOS_LCD_PrintBCD2</a></li>
-      <li><a name="back_MIOS_LCD_PrintBCD3"></a><a href="#MIOS_LCD_PrintBCD3">MIOS_LCD_PrintBCD3</a></li>
-      <li><a name="back_MIOS_LCD_PrintBCD4"></a><a href="#MIOS_LCD_PrintBCD4">MIOS_LCD_PrintBCD4</a></li>
-      <li><a name="back_MIOS_LCD_PrintBCD5"></a><a href="#MIOS_LCD_PrintBCD5">MIOS_LCD_PrintBCD5</a></li>
-      <li><a name="back_MIOS_LCD_PrintCString"></a><a href="#MIOS_LCD_PrintCString">MIOS_LCD_PrintCString</a></li>
-      <li><a name="back_MIOS_LCD_PrintChar"></a><a href="#MIOS_LCD_PrintChar">MIOS_LCD_PrintChar</a></li>
-      <li><a name="back_MIOS_LCD_PrintHex1"></a><a href="#MIOS_LCD_PrintHex1">MIOS_LCD_PrintHex1</a></li>
-      <li><a name="back_MIOS_LCD_PrintHex2"></a><a href="#MIOS_LCD_PrintHex2">MIOS_LCD_PrintHex2</a></li>
-      <li><a name="back_MIOS_LCD_PrintMessage"></a><a href="#MIOS_LCD_PrintMessage">MIOS_LCD_PrintMessage</a></li>
-      <li><a name="back_MIOS_LCD_PrintPreconfString"></a><a href="#MIOS_LCD_PrintPreconfString">MIOS_LCD_PrintPreconfString</a></li>
-      <li><a name="back_MIOS_LCD_PrintString"></a><a href="#MIOS_LCD_PrintString">MIOS_LCD_PrintString</a></li>
-      <li><a name="back_MIOS_LCD_TypeAutoSet"></a><a href="#MIOS_LCD_TypeAutoSet">MIOS_LCD_TypeAutoSet</a></li>
-      <li><a name="back_MIOS_LCD_TypeGet"></a><a href="#MIOS_LCD_TypeGet">MIOS_LCD_TypeGet</a></li>
-      <li><a name="back_MIOS_LCD_TypeSet"></a><a href="#MIOS_LCD_TypeSet">MIOS_LCD_TypeSet</a></li>
-      <li><a name="back_MIOS_LCD_YAddressGet"></a><a href="#MIOS_LCD_YAddressGet">MIOS_LCD_YAddressGet</a></li>
-      <li><a name="back_MIOS_LCD_YAddressSet"></a><a href="#MIOS_LCD_YAddressSet">MIOS_LCD_YAddressSet</a></li>
-    </ul>
-  </li>
-  <img src="images/1x1dot.gif" alt="" height="20"><br>
-  <li>Clase: <b>MIOS_CLCD</b>
-    <ul>
-      <li><a name="back_MIOS_CLCD_SpecialCharInit"></a><a href="#MIOS_CLCD_SpecialCharInit">MIOS_CLCD_SpecialCharInit</a></li>
-      <li><a name="back_MIOS_CLCD_SpecialCharsInit"></a><a href="#MIOS_CLCD_SpecialCharsInit">MIOS_CLCD_SpecialCharsInit</a></li>
-    </ul>
-  </li>
-  <img src="images/1x1dot.gif" alt="" height="20"><br>
-  <li>Clase: <b>MIOS_GLCD</b>
-    <ul>
-      <li><a name="back_MIOS_GLCD_FontInit"></a><a href="#MIOS_GLCD_FontInit">MIOS_GLCD_FontInit</a></li>
-      <li><a name="back_MIOS_GLCD_GCursorGet"></a><a href="#MIOS_GLCD_GCursorGet">MIOS_GLCD_GCursorGet</a></li>
-      <li><a name="back_MIOS_GLCD_GCursorSet"></a><a href="#MIOS_GLCD_GCursorSet">MIOS_GLCD_GCursorSet</a></li>
-    </ul>
-  </li>
-  <img src="images/1x1dot.gif" alt="" height="20"><br>
-  <li>Clase: <b>MIOS_EEPROM</b>
-    <ul>
-      <li><a name="back_MIOS_EEPROM_Read"></a><a href="#MIOS_EEPROM_Read">MIOS_EEPROM_Read</a></li>
-      <li><a name="back_MIOS_EEPROM_ReadPage"></a><a href="#MIOS_EEPROM_ReadPage">MIOS_EEPROM_ReadPage</a></li>
-      <li><a name="back_MIOS_EEPROM_Write"></a><a href="#MIOS_EEPROM_Write">MIOS_EEPROM_Write</a></li>
-      <li><a name="back_MIOS_EEPROM_WritePage"></a><a href="#MIOS_EEPROM_WritePage">MIOS_EEPROM_WritePage</a></li>
-    </ul>
-  </li>
-  <img src="images/1x1dot.gif" alt="" height="20"><br>
-  <li>Clase: <b>MIOS_FLASH</b>
-    <ul>
-      <li><a name="back_MIOS_FLASH_Read"></a><a href="#MIOS_FLASH_Read">MIOS_FLASH_Read</a></li>
-      <li><a name="back_MIOS_FLASH_Write"></a><a href="#MIOS_FLASH_Write">MIOS_FLASH_Write</a></li>
-    </ul>
-  </li>
-  <img src="images/1x1dot.gif" alt="" height="20"><br>
-  <li>Clase: <b>MIOS_BANKSTICK</b>
-    <ul>
-      <li><a name="back_MIOS_BANKSTICK_CtrlGet"></a><a href="#MIOS_BANKSTICK_CtrlGet">MIOS_BANKSTICK_CtrlGet</a></li>
-      <li><a name="back_MIOS_BANKSTICK_CtrlSet"></a><a href="#MIOS_BANKSTICK_CtrlSet">MIOS_BANKSTICK_CtrlSet</a></li>
-      <li><a name="back_MIOS_BANKSTICK_Read"></a><a href="#MIOS_BANKSTICK_Read">MIOS_BANKSTICK_Read</a></li>
-      <li><a name="back_MIOS_BANKSTICK_ReadPage"></a><a href="#MIOS_BANKSTICK_ReadPage">MIOS_BANKSTICK_ReadPage</a></li>
-      <li><a name="back_MIOS_BANKSTICK_Write"></a><a href="#MIOS_BANKSTICK_Write">MIOS_BANKSTICK_Write</a></li>
-      <li><a name="back_MIOS_BANKSTICK_WritePage"></a><a href="#MIOS_BANKSTICK_WritePage">MIOS_BANKSTICK_WritePage</a></li>
-    </ul>
-  </li>
-  <img src="images/1x1dot.gif" alt="" height="20"><br>
-  <li>Clase: <b>MIOS_IIC</b>
-    <ul>
-      <li><a name="back_MIOS_IIC_AckSend"></a><a href="#MIOS_IIC_AckSend">MIOS_IIC_AckSend</a></li>
-      <li><a name="back_MIOS_IIC_ByteReceive"></a><a href="#MIOS_IIC_ByteReceive">MIOS_IIC_ByteReceive</a></li>
-      <li><a name="back_MIOS_IIC_ByteSend"></a><a href="#MIOS_IIC_ByteSend">MIOS_IIC_ByteSend</a></li>
-      <li><a name="back_MIOS_IIC_CtrlGet"></a><a href="#MIOS_IIC_CtrlGet">MIOS_IIC_CtrlGet</a></li>
-      <li><a name="back_MIOS_IIC_CtrlSet"></a><a href="#MIOS_IIC_CtrlSet">MIOS_IIC_CtrlSet</a></li>
-      <li><a name="back_MIOS_IIC_NakSend"></a><a href="#MIOS_IIC_NakSend">MIOS_IIC_NakSend</a></li>
-      <li><a name="back_MIOS_IIC_Start"></a><a href="#MIOS_IIC_Start">MIOS_IIC_Start</a></li>
-      <li><a name="back_MIOS_IIC_Stop"></a><a href="#MIOS_IIC_Stop">MIOS_IIC_Stop</a></li>
-    </ul>
-  </li>
-  <img src="images/1x1dot.gif" alt="" height="20"><br>
-  <li>Clase: <b>MIOS_TIMER</b>
-    <ul>
-      <li><a name="back_MIOS_TIMER_Init"></a><a href="#MIOS_TIMER_Init">MIOS_TIMER_Init</a></li>
-      <li><a name="back_MIOS_TIMER_ReInit"></a><a href="#MIOS_TIMER_ReInit">MIOS_TIMER_ReInit</a></li>
-      <li><a name="back_MIOS_TIMER_Start"></a><a href="#MIOS_TIMER_Start">MIOS_TIMER_Start</a></li>
-      <li><a name="back_MIOS_TIMER_Stop"></a><a href="#MIOS_TIMER_Stop">MIOS_TIMER_Stop</a></li>
-    </ul>
-  </li>
-  <img src="images/1x1dot.gif" alt="" height="20"><br>
-  <li>Clase: <b>MIOS_HLP</b>
-    <ul>
-      <li><a name="back_MIOS_HLP_16bitAddSaturate"></a><a href="#MIOS_HLP_16bitAddSaturate">MIOS_HLP_16bitAddSaturate</a></li>
-      <li><a name="back_MIOS_HLP_AddressFromTable"></a><a href="#MIOS_HLP_AddressFromTable">MIOS_HLP_AddressFromTable</a></li>
-      <li><a name="back_MIOS_HLP_Dec2BCD"></a><a href="#MIOS_HLP_Dec2BCD">MIOS_HLP_Dec2BCD</a></li>
-      <li><a name="back_MIOS_HLP_GetBitANDMask"></a><a href="#MIOS_HLP_GetBitANDMask">MIOS_HLP_GetBitANDMask</a></li>
-      <li><a name="back_MIOS_HLP_GetBitORMask"></a><a href="#MIOS_HLP_GetBitORMask">MIOS_HLP_GetBitORMask</a></li>
-      <li><a name="back_MIOS_HLP_GetIndex_2bytes"></a><a href="#MIOS_HLP_GetIndex_2bytes">MIOS_HLP_GetIndex_2bytes</a></li>
-      <li><a name="back_MIOS_HLP_GetIndex_4bytes"></a><a href="#MIOS_HLP_GetIndex_4bytes">MIOS_HLP_GetIndex_4bytes</a></li>
-      <li><a name="back_MIOS_HLP_IndirectJump"></a><a href="#MIOS_HLP_IndirectJump">MIOS_HLP_IndirectJump</a></li>
-    </ul>
-  </li>
-  <img src="images/1x1dot.gif" alt="" height="20"><br>
-  <li>Clase: <b>MIOS</b>
-    <ul>
-      <li><a name="back_MIOS_Delay"></a><a href="#MIOS_Delay">MIOS_Delay</a></li>
-      <li><a name="back_MIOS_GPCounterGet"></a><a href="#MIOS_GPCounterGet">MIOS_GPCounterGet</a></li>
-      <li><a name="back_MIOS_Reset"></a><a href="#MIOS_Reset">MIOS_Reset</a></li>
-      <li><a name="back_MIOS_SystemResume"></a><a href="#MIOS_SystemResume">MIOS_SystemResume</a></li>
-      <li><a name="back_MIOS_SystemSuspend"></a><a href="#MIOS_SystemSuspend">MIOS_SystemSuspend</a></li>
-      <li><a name="back_MIOS_UserResume"></a><a href="#MIOS_UserResume">MIOS_UserResume</a></li>
-      <li><a name="back_MIOS_UserSuspend"></a><a href="#MIOS_UserSuspend">MIOS_UserSuspend</a></li>
-    </ul>
-  </li>
-  <img src="images/1x1dot.gif" alt="" height="20"><br>
-  <li>Clase: <b>USER</b>
-    <ul>
-      <li><a name="back_USER_AIN_NotifyChange"></a><a href="#USER_AIN_NotifyChange">USER_AIN_NotifyChange</a></li>
-      <li><a name="back_USER_DIN_NotifyToggle"></a><a href="#USER_DIN_NotifyToggle">USER_DIN_NotifyToggle</a></li>
-      <li><a name="back_USER_DISPLAY_Init"></a><a href="#USER_DISPLAY_Init">USER_DISPLAY_Init</a></li>
-      <li><a name="back_USER_DISPLAY_Tick"></a><a href="#USER_DISPLAY_Tick">USER_DISPLAY_Tick</a></li>
-      <li><a name="back_USER_ENC_NotifyChange"></a><a href="#USER_ENC_NotifyChange">USER_ENC_NotifyChange</a></li>
-      <li><a name="back_USER_Init"></a><a href="#USER_Init">USER_Init</a></li>
-      <li><a name="back_USER_LCD_Clear"></a><a href="#USER_LCD_Clear">USER_LCD_Clear</a></li>
-      <li><a name="back_USER_LCD_Cmd"></a><a href="#USER_LCD_Cmd">USER_LCD_Cmd</a></li>
-      <li><a name="back_USER_LCD_CursorSet"></a><a href="#USER_LCD_CursorSet">USER_LCD_CursorSet</a></li>
-      <li><a name="back_USER_LCD_Data"></a><a href="#USER_LCD_Data">USER_LCD_Data</a></li>
-      <li><a name="back_USER_LCD_Init"></a><a href="#USER_LCD_Init">USER_LCD_Init</a></li>
-      <li><a name="back_USER_LCD_PrintChar"></a><a href="#USER_LCD_PrintChar">USER_LCD_PrintChar</a></li>
-      <li><a name="back_USER_LCD_SpecialCharInit"></a><a href="#USER_LCD_SpecialCharInit">USER_LCD_SpecialCharInit</a></li>
-      <li><a name="back_USER_MIDI_NotifyRx"></a><a href="#USER_MIDI_NotifyRx">USER_MIDI_NotifyRx</a></li>
-      <li><a name="back_USER_MIDI_NotifyTx"></a><a href="#USER_MIDI_NotifyTx">USER_MIDI_NotifyTx</a></li>
-      <li><a name="back_USER_MPROC_DebugTrigger"></a><a href="#USER_MPROC_DebugTrigger">USER_MPROC_DebugTrigger</a></li>
-      <li><a name="back_USER_MPROC_NotifyFoundEvent"></a><a href="#USER_MPROC_NotifyFoundEvent">USER_MPROC_NotifyFoundEvent</a></li>
-      <li><a name="back_USER_MPROC_NotifyReceivedByte"></a><a href="#USER_MPROC_NotifyReceivedByte">USER_MPROC_NotifyReceivedByte</a></li>
-      <li><a name="back_USER_MPROC_NotifyReceivedEvent"></a><a href="#USER_MPROC_NotifyReceivedEvent">USER_MPROC_NotifyReceivedEvent</a></li>
-      <li><a name="back_USER_MPROC_NotifyTimeout"></a><a href="#USER_MPROC_NotifyTimeout">USER_MPROC_NotifyTimeout</a></li>
-      <li><a name="back_USER_SR_Service_Finish"></a><a href="#USER_SR_Service_Finish">USER_SR_Service_Finish</a></li>
-      <li><a name="back_USER_SR_Service_Prepare"></a><a href="#USER_SR_Service_Prepare">USER_SR_Service_Prepare</a></li>
-      <li><a name="back_USER_Tick"></a><a href="#USER_Tick">USER_Tick</a></li>
-      <li><a name="back_USER_Timer"></a><a href="#USER_Timer">USER_Timer</a></li>
-    </ul>
-  </li>
-  <img src="images/1x1dot.gif" alt="" height="20"><br>
-</ul>
-<hr><a name="MIOS_MIDI_BeginStream"></a>
+</a>
+
+[Click aqu&iacute; para versi&oacute;n ASM&nbsp;](mios_fun.html)
+- Clase: **MIOS_MIDI**
+  - <a name="back_MIOS_MIDI_BeginStream"></a>[MIOS_MIDI_BeginStream](#MIOS_MIDI_BeginStream)
+  - <a name="back_MIOS_MIDI_DeviceIDAutoSet"></a>[MIOS_MIDI_DeviceIDAutoSet](#MIOS_MIDI_DeviceIDAutoSet)
+  - <a name="back_MIOS_MIDI_DeviceIDGet"></a>[MIOS_MIDI_DeviceIDGet](#MIOS_MIDI_DeviceIDGet)
+  - <a name="back_MIOS_MIDI_DeviceIDSet"></a>[MIOS_MIDI_DeviceIDSet](#MIOS_MIDI_DeviceIDSet)
+  - <a name="back_MIOS_MIDI_EndStream"></a>[MIOS_MIDI_EndStream](#MIOS_MIDI_EndStream)
+  - <a name="back_MIOS_MIDI_Init"></a>[MIOS_MIDI_Init](#MIOS_MIDI_Init)
+  - <a name="back_MIOS_MIDI_InterfaceAutoSet"></a>[MIOS_MIDI_InterfaceAutoSet](#MIOS_MIDI_InterfaceAutoSet)
+  - <a name="back_MIOS_MIDI_InterfaceGet"></a>[MIOS_MIDI_InterfaceGet](#MIOS_MIDI_InterfaceGet)
+  - <a name="back_MIOS_MIDI_InterfaceSet"></a>[MIOS_MIDI_InterfaceSet](#MIOS_MIDI_InterfaceSet)
+  - <a name="back_MIOS_MIDI_MergerGet"></a>[MIOS_MIDI_MergerGet](#MIOS_MIDI_MergerGet)
+  - <a name="back_MIOS_MIDI_MergerSet"></a>[MIOS_MIDI_MergerSet](#MIOS_MIDI_MergerSet)
+  - <a name="back_MIOS_MIDI_RxBufferFree"></a>[MIOS_MIDI_RxBufferFree](#MIOS_MIDI_RxBufferFree)
+  - <a name="back_MIOS_MIDI_RxBufferGet"></a>[MIOS_MIDI_RxBufferGet](#MIOS_MIDI_RxBufferGet)
+  - <a name="back_MIOS_MIDI_RxBufferPut"></a>[MIOS_MIDI_RxBufferPut](#MIOS_MIDI_RxBufferPut)
+  - <a name="back_MIOS_MIDI_RxBufferUsed"></a>[MIOS_MIDI_RxBufferUsed](#MIOS_MIDI_RxBufferUsed)
+  - <a name="back_MIOS_MIDI_TxBufferFlush"></a>[MIOS_MIDI_TxBufferFlush](#MIOS_MIDI_TxBufferFlush)
+  - <a name="back_MIOS_MIDI_TxBufferFree"></a>[MIOS_MIDI_TxBufferFree](#MIOS_MIDI_TxBufferFree)
+  - <a name="back_MIOS_MIDI_TxBufferGet"></a>[MIOS_MIDI_TxBufferGet](#MIOS_MIDI_TxBufferGet)
+  - <a name="back_MIOS_MIDI_TxBufferPut"></a>[MIOS_MIDI_TxBufferPut](#MIOS_MIDI_TxBufferPut)
+  - <a name="back_MIOS_MIDI_TxBufferUsed"></a>[MIOS_MIDI_TxBufferUsed](#MIOS_MIDI_TxBufferUsed)
+- Clase: **MIOS_MPROC**
+  - <a name="back_MIOS_MPROC_MergerDisable"></a>[MIOS_MPROC_MergerDisable](#MIOS_MPROC_MergerDisable)
+  - <a name="back_MIOS_MPROC_MergerEnable"></a>[MIOS_MPROC_MergerEnable](#MIOS_MPROC_MergerEnable)
+  - <a name="back_MIOS_MPROC_MergerGet"></a>[MIOS_MPROC_MergerGet](#MIOS_MPROC_MergerGet)
+- Clase: **MIOS_AIN**
+  - <a name="back_MIOS_AIN_DeadbandGet"></a>[MIOS_AIN_DeadbandGet](#MIOS_AIN_DeadbandGet)
+  - <a name="back_MIOS_AIN_DeadbandSet"></a>[MIOS_AIN_DeadbandSet](#MIOS_AIN_DeadbandSet)
+  - <a name="back_MIOS_AIN_DynamicPrioGet"></a>[MIOS_AIN_DynamicPrioGet](#MIOS_AIN_DynamicPrioGet)
+  - <a name="back_MIOS_AIN_DynamicPrioSet"></a>[MIOS_AIN_DynamicPrioSet](#MIOS_AIN_DynamicPrioSet)
+  - <a name="back_MIOS_AIN_LastPinsGet"></a>[MIOS_AIN_LastPinsGet](#MIOS_AIN_LastPinsGet)
+  - <a name="back_MIOS_AIN_Muxed"></a>[MIOS_AIN_Muxed](#MIOS_AIN_Muxed)
+  - <a name="back_MIOS_AIN_NumberGet"></a>[MIOS_AIN_NumberGet](#MIOS_AIN_NumberGet)
+  - <a name="back_MIOS_AIN_NumberSet"></a>[MIOS_AIN_NumberSet](#MIOS_AIN_NumberSet)
+  - <a name="back_MIOS_AIN_Pin7bitGet"></a>[MIOS_AIN_Pin7bitGet](#MIOS_AIN_Pin7bitGet)
+  - <a name="back_MIOS_AIN_PinGet"></a>[MIOS_AIN_PinGet](#MIOS_AIN_PinGet)
+  - <a name="back_MIOS_AIN_PinLSBGet"></a>[MIOS_AIN_PinLSBGet](#MIOS_AIN_PinLSBGet)
+  - <a name="back_MIOS_AIN_PinMSBGet"></a>[MIOS_AIN_PinMSBGet](#MIOS_AIN_PinMSBGet)
+  - <a name="back_MIOS_AIN_UnMuxed"></a>[MIOS_AIN_UnMuxed](#MIOS_AIN_UnMuxed)
+- Clase: **MIOS_MF**
+  - <a name="back_MIOS_MF_DeadbandGet"></a>[MIOS_MF_DeadbandGet](#MIOS_MF_DeadbandGet)
+  - <a name="back_MIOS_MF_DeadbandSet"></a>[MIOS_MF_DeadbandSet](#MIOS_MF_DeadbandSet)
+  - <a name="back_MIOS_MF_Disable"></a>[MIOS_MF_Disable](#MIOS_MF_Disable)
+  - <a name="back_MIOS_MF_Enable"></a>[MIOS_MF_Enable](#MIOS_MF_Enable)
+  - <a name="back_MIOS_MF_FaderMove"></a>[MIOS_MF_FaderMove](#MIOS_MF_FaderMove)
+  - <a name="back_MIOS_MF_PWM_DutyCycleDownGet"></a>[MIOS_MF_PWM_DutyCycleDownGet](#MIOS_MF_PWM_DutyCycleDownGet)
+  - <a name="back_MIOS_MF_PWM_DutyCycleDownSet"></a>[MIOS_MF_PWM_DutyCycleDownSet](#MIOS_MF_PWM_DutyCycleDownSet)
+  - <a name="back_MIOS_MF_PWM_DutyCycleUpGet"></a>[MIOS_MF_PWM_DutyCycleUpGet](#MIOS_MF_PWM_DutyCycleUpGet)
+  - <a name="back_MIOS_MF_PWM_DutyCycleUpSet"></a>[MIOS_MF_PWM_DutyCycleUpSet](#MIOS_MF_PWM_DutyCycleUpSet)
+  - <a name="back_MIOS_MF_PWM_PeriodGet"></a>[MIOS_MF_PWM_PeriodGet](#MIOS_MF_PWM_PeriodGet)
+  - <a name="back_MIOS_MF_PWM_PeriodSet"></a>[MIOS_MF_PWM_PeriodSet](#MIOS_MF_PWM_PeriodSet)
+  - <a name="back_MIOS_MF_SuspendDisable"></a>[MIOS_MF_SuspendDisable](#MIOS_MF_SuspendDisable)
+  - <a name="back_MIOS_MF_SuspendEnable"></a>[MIOS_MF_SuspendEnable](#MIOS_MF_SuspendEnable)
+  - <a name="back_MIOS_MF_SuspendGet"></a>[MIOS_MF_SuspendGet](#MIOS_MF_SuspendGet)
+  - <a name="back_MIOS_MF_TouchDetectionReset"></a>[MIOS_MF_TouchDetectionReset](#MIOS_MF_TouchDetectionReset)
+- Clase: **MIOS_DIN**
+  - <a name="back_MIOS_DIN_PinAutoRepeatDisable"></a>[MIOS_DIN_PinAutoRepeatDisable](#MIOS_DIN_PinAutoRepeatDisable)
+  - <a name="back_MIOS_DIN_PinAutoRepeatEnable"></a>[MIOS_DIN_PinAutoRepeatEnable](#MIOS_DIN_PinAutoRepeatEnable)
+  - <a name="back_MIOS_DIN_PinAutoRepeatGet"></a>[MIOS_DIN_PinAutoRepeatGet](#MIOS_DIN_PinAutoRepeatGet)
+  - <a name="back_MIOS_DIN_PinGet"></a>[MIOS_DIN_PinGet](#MIOS_DIN_PinGet)
+  - <a name="back_MIOS_DIN_SRGet"></a>[MIOS_DIN_SRGet](#MIOS_DIN_SRGet)
+- Clase: **MIOS_DOUT**
+  - <a name="back_MIOS_DOUT_PinGet"></a>[MIOS_DOUT_PinGet](#MIOS_DOUT_PinGet)
+  - <a name="back_MIOS_DOUT_PinSet"></a>[MIOS_DOUT_PinSet](#MIOS_DOUT_PinSet)
+  - <a name="back_MIOS_DOUT_PinSet0"></a>[MIOS_DOUT_PinSet0](#MIOS_DOUT_PinSet0)
+  - <a name="back_MIOS_DOUT_PinSet1"></a>[MIOS_DOUT_PinSet1](#MIOS_DOUT_PinSet1)
+  - <a name="back_MIOS_DOUT_SRGet"></a>[MIOS_DOUT_SRGet](#MIOS_DOUT_SRGet)
+  - <a name="back_MIOS_DOUT_SRSet"></a>[MIOS_DOUT_SRSet](#MIOS_DOUT_SRSet)
+- Clase: **MIOS_ENC**
+  - <a name="back_MIOS_ENC_Abs7bitAdd"></a>[MIOS_ENC_Abs7bitAdd](#MIOS_ENC_Abs7bitAdd)
+  - <a name="back_MIOS_ENC_Abs7bitGet"></a>[MIOS_ENC_Abs7bitGet](#MIOS_ENC_Abs7bitGet)
+  - <a name="back_MIOS_ENC_Abs7bitSet"></a>[MIOS_ENC_Abs7bitSet](#MIOS_ENC_Abs7bitSet)
+  - <a name="back_MIOS_ENC_NumberGet"></a>[MIOS_ENC_NumberGet](#MIOS_ENC_NumberGet)
+  - <a name="back_MIOS_ENC_SpeedGet"></a>[MIOS_ENC_SpeedGet](#MIOS_ENC_SpeedGet)
+  - <a name="back_MIOS_ENC_SpeedSet"></a>[MIOS_ENC_SpeedSet](#MIOS_ENC_SpeedSet)
+- Clase: **MIOS_SRIO**
+  - <a name="back_MIOS_SRIO_DebounceGet"></a>[MIOS_SRIO_DebounceGet](#MIOS_SRIO_DebounceGet)
+  - <a name="back_MIOS_SRIO_DebounceSet"></a>[MIOS_SRIO_DebounceSet](#MIOS_SRIO_DebounceSet)
+  - <a name="back_MIOS_SRIO_NumberGet"></a>[MIOS_SRIO_NumberGet](#MIOS_SRIO_NumberGet)
+  - <a name="back_MIOS_SRIO_NumberSet"></a>[MIOS_SRIO_NumberSet](#MIOS_SRIO_NumberSet)
+  - <a name="back_MIOS_SRIO_TS_SensitivityGet"></a>[MIOS_SRIO_TS_SensitivityGet](#MIOS_SRIO_TS_SensitivityGet)
+  - <a name="back_MIOS_SRIO_TS_SensitivitySet"></a>[MIOS_SRIO_TS_SensitivitySet](#MIOS_SRIO_TS_SensitivitySet)
+  - <a name="back_MIOS_SRIO_UpdateFrqGet"></a>[MIOS_SRIO_UpdateFrqGet](#MIOS_SRIO_UpdateFrqGet)
+  - <a name="back_MIOS_SRIO_UpdateFrqSet"></a>[MIOS_SRIO_UpdateFrqSet](#MIOS_SRIO_UpdateFrqSet)
+- Clase: **MIOS_LCD**
+  - <a name="back_MIOS_LCD_Clear"></a>[MIOS_LCD_Clear](#MIOS_LCD_Clear)
+  - <a name="back_MIOS_LCD_Cmd"></a>[MIOS_LCD_Cmd](#MIOS_LCD_Cmd)
+  - <a name="back_MIOS_LCD_CursorGet"></a>[MIOS_LCD_CursorGet](#MIOS_LCD_CursorGet)
+  - <a name="back_MIOS_LCD_CursorSet"></a>[MIOS_LCD_CursorSet](#MIOS_LCD_CursorSet)
+  - <a name="back_MIOS_LCD_Data"></a>[MIOS_LCD_Data](#MIOS_LCD_Data)
+  - <a name="back_MIOS_LCD_Init"></a>[MIOS_LCD_Init](#MIOS_LCD_Init)
+  - <a name="back_MIOS_LCD_MessageStart"></a>[MIOS_LCD_MessageStart](#MIOS_LCD_MessageStart)
+  - <a name="back_MIOS_LCD_MessageStop"></a>[MIOS_LCD_MessageStop](#MIOS_LCD_MessageStop)
+  - <a name="back_MIOS_LCD_PrintBCD1"></a>[MIOS_LCD_PrintBCD1](#MIOS_LCD_PrintBCD1)
+  - <a name="back_MIOS_LCD_PrintBCD2"></a>[MIOS_LCD_PrintBCD2](#MIOS_LCD_PrintBCD2)
+  - <a name="back_MIOS_LCD_PrintBCD3"></a>[MIOS_LCD_PrintBCD3](#MIOS_LCD_PrintBCD3)
+  - <a name="back_MIOS_LCD_PrintBCD4"></a>[MIOS_LCD_PrintBCD4](#MIOS_LCD_PrintBCD4)
+  - <a name="back_MIOS_LCD_PrintBCD5"></a>[MIOS_LCD_PrintBCD5](#MIOS_LCD_PrintBCD5)
+  - <a name="back_MIOS_LCD_PrintCString"></a>[MIOS_LCD_PrintCString](#MIOS_LCD_PrintCString)
+  - <a name="back_MIOS_LCD_PrintChar"></a>[MIOS_LCD_PrintChar](#MIOS_LCD_PrintChar)
+  - <a name="back_MIOS_LCD_PrintHex1"></a>[MIOS_LCD_PrintHex1](#MIOS_LCD_PrintHex1)
+  - <a name="back_MIOS_LCD_PrintHex2"></a>[MIOS_LCD_PrintHex2](#MIOS_LCD_PrintHex2)
+  - <a name="back_MIOS_LCD_PrintMessage"></a>[MIOS_LCD_PrintMessage](#MIOS_LCD_PrintMessage)
+  - <a name="back_MIOS_LCD_PrintPreconfString"></a>[MIOS_LCD_PrintPreconfString](#MIOS_LCD_PrintPreconfString)
+  - <a name="back_MIOS_LCD_PrintString"></a>[MIOS_LCD_PrintString](#MIOS_LCD_PrintString)
+  - <a name="back_MIOS_LCD_TypeAutoSet"></a>[MIOS_LCD_TypeAutoSet](#MIOS_LCD_TypeAutoSet)
+  - <a name="back_MIOS_LCD_TypeGet"></a>[MIOS_LCD_TypeGet](#MIOS_LCD_TypeGet)
+  - <a name="back_MIOS_LCD_TypeSet"></a>[MIOS_LCD_TypeSet](#MIOS_LCD_TypeSet)
+  - <a name="back_MIOS_LCD_YAddressGet"></a>[MIOS_LCD_YAddressGet](#MIOS_LCD_YAddressGet)
+  - <a name="back_MIOS_LCD_YAddressSet"></a>[MIOS_LCD_YAddressSet](#MIOS_LCD_YAddressSet)
+- Clase: **MIOS_CLCD**
+  - <a name="back_MIOS_CLCD_SpecialCharInit"></a>[MIOS_CLCD_SpecialCharInit](#MIOS_CLCD_SpecialCharInit)
+  - <a name="back_MIOS_CLCD_SpecialCharsInit"></a>[MIOS_CLCD_SpecialCharsInit](#MIOS_CLCD_SpecialCharsInit)
+- Clase: **MIOS_GLCD**
+  - <a name="back_MIOS_GLCD_FontInit"></a>[MIOS_GLCD_FontInit](#MIOS_GLCD_FontInit)
+  - <a name="back_MIOS_GLCD_GCursorGet"></a>[MIOS_GLCD_GCursorGet](#MIOS_GLCD_GCursorGet)
+  - <a name="back_MIOS_GLCD_GCursorSet"></a>[MIOS_GLCD_GCursorSet](#MIOS_GLCD_GCursorSet)
+- Clase: **MIOS_EEPROM**
+  - <a name="back_MIOS_EEPROM_Read"></a>[MIOS_EEPROM_Read](#MIOS_EEPROM_Read)
+  - <a name="back_MIOS_EEPROM_ReadPage"></a>[MIOS_EEPROM_ReadPage](#MIOS_EEPROM_ReadPage)
+  - <a name="back_MIOS_EEPROM_Write"></a>[MIOS_EEPROM_Write](#MIOS_EEPROM_Write)
+  - <a name="back_MIOS_EEPROM_WritePage"></a>[MIOS_EEPROM_WritePage](#MIOS_EEPROM_WritePage)
+- Clase: **MIOS_FLASH**
+  - <a name="back_MIOS_FLASH_Read"></a>[MIOS_FLASH_Read](#MIOS_FLASH_Read)
+  - <a name="back_MIOS_FLASH_Write"></a>[MIOS_FLASH_Write](#MIOS_FLASH_Write)
+- Clase: **MIOS_BANKSTICK**
+  - <a name="back_MIOS_BANKSTICK_CtrlGet"></a>[MIOS_BANKSTICK_CtrlGet](#MIOS_BANKSTICK_CtrlGet)
+  - <a name="back_MIOS_BANKSTICK_CtrlSet"></a>[MIOS_BANKSTICK_CtrlSet](#MIOS_BANKSTICK_CtrlSet)
+  - <a name="back_MIOS_BANKSTICK_Read"></a>[MIOS_BANKSTICK_Read](#MIOS_BANKSTICK_Read)
+  - <a name="back_MIOS_BANKSTICK_ReadPage"></a>[MIOS_BANKSTICK_ReadPage](#MIOS_BANKSTICK_ReadPage)
+  - <a name="back_MIOS_BANKSTICK_Write"></a>[MIOS_BANKSTICK_Write](#MIOS_BANKSTICK_Write)
+  - <a name="back_MIOS_BANKSTICK_WritePage"></a>[MIOS_BANKSTICK_WritePage](#MIOS_BANKSTICK_WritePage)
+- Clase: **MIOS_IIC**
+  - <a name="back_MIOS_IIC_AckSend"></a>[MIOS_IIC_AckSend](#MIOS_IIC_AckSend)
+  - <a name="back_MIOS_IIC_ByteReceive"></a>[MIOS_IIC_ByteReceive](#MIOS_IIC_ByteReceive)
+  - <a name="back_MIOS_IIC_ByteSend"></a>[MIOS_IIC_ByteSend](#MIOS_IIC_ByteSend)
+  - <a name="back_MIOS_IIC_CtrlGet"></a>[MIOS_IIC_CtrlGet](#MIOS_IIC_CtrlGet)
+  - <a name="back_MIOS_IIC_CtrlSet"></a>[MIOS_IIC_CtrlSet](#MIOS_IIC_CtrlSet)
+  - <a name="back_MIOS_IIC_NakSend"></a>[MIOS_IIC_NakSend](#MIOS_IIC_NakSend)
+  - <a name="back_MIOS_IIC_Start"></a>[MIOS_IIC_Start](#MIOS_IIC_Start)
+  - <a name="back_MIOS_IIC_Stop"></a>[MIOS_IIC_Stop](#MIOS_IIC_Stop)
+- Clase: **MIOS_TIMER**
+  - <a name="back_MIOS_TIMER_Init"></a>[MIOS_TIMER_Init](#MIOS_TIMER_Init)
+  - <a name="back_MIOS_TIMER_ReInit"></a>[MIOS_TIMER_ReInit](#MIOS_TIMER_ReInit)
+  - <a name="back_MIOS_TIMER_Start"></a>[MIOS_TIMER_Start](#MIOS_TIMER_Start)
+  - <a name="back_MIOS_TIMER_Stop"></a>[MIOS_TIMER_Stop](#MIOS_TIMER_Stop)
+- Clase: **MIOS_HLP**
+  - <a name="back_MIOS_HLP_16bitAddSaturate"></a>[MIOS_HLP_16bitAddSaturate](#MIOS_HLP_16bitAddSaturate)
+  - <a name="back_MIOS_HLP_AddressFromTable"></a>[MIOS_HLP_AddressFromTable](#MIOS_HLP_AddressFromTable)
+  - <a name="back_MIOS_HLP_Dec2BCD"></a>[MIOS_HLP_Dec2BCD](#MIOS_HLP_Dec2BCD)
+  - <a name="back_MIOS_HLP_GetBitANDMask"></a>[MIOS_HLP_GetBitANDMask](#MIOS_HLP_GetBitANDMask)
+  - <a name="back_MIOS_HLP_GetBitORMask"></a>[MIOS_HLP_GetBitORMask](#MIOS_HLP_GetBitORMask)
+  - <a name="back_MIOS_HLP_GetIndex_2bytes"></a>[MIOS_HLP_GetIndex_2bytes](#MIOS_HLP_GetIndex_2bytes)
+  - <a name="back_MIOS_HLP_GetIndex_4bytes"></a>[MIOS_HLP_GetIndex_4bytes](#MIOS_HLP_GetIndex_4bytes)
+  - <a name="back_MIOS_HLP_IndirectJump"></a>[MIOS_HLP_IndirectJump](#MIOS_HLP_IndirectJump)
+- Clase: **MIOS**
+  - <a name="back_MIOS_Delay"></a>[MIOS_Delay](#MIOS_Delay)
+  - <a name="back_MIOS_GPCounterGet"></a>[MIOS_GPCounterGet](#MIOS_GPCounterGet)
+  - <a name="back_MIOS_Reset"></a>[MIOS_Reset](#MIOS_Reset)
+  - <a name="back_MIOS_SystemResume"></a>[MIOS_SystemResume](#MIOS_SystemResume)
+  - <a name="back_MIOS_SystemSuspend"></a>[MIOS_SystemSuspend](#MIOS_SystemSuspend)
+  - <a name="back_MIOS_UserResume"></a>[MIOS_UserResume](#MIOS_UserResume)
+  - <a name="back_MIOS_UserSuspend"></a>[MIOS_UserSuspend](#MIOS_UserSuspend)
+- Clase: **USER**
+  - <a name="back_USER_AIN_NotifyChange"></a>[USER_AIN_NotifyChange](#USER_AIN_NotifyChange)
+  - <a name="back_USER_DIN_NotifyToggle"></a>[USER_DIN_NotifyToggle](#USER_DIN_NotifyToggle)
+  - <a name="back_USER_DISPLAY_Init"></a>[USER_DISPLAY_Init](#USER_DISPLAY_Init)
+  - <a name="back_USER_DISPLAY_Tick"></a>[USER_DISPLAY_Tick](#USER_DISPLAY_Tick)
+  - <a name="back_USER_ENC_NotifyChange"></a>[USER_ENC_NotifyChange](#USER_ENC_NotifyChange)
+  - <a name="back_USER_Init"></a>[USER_Init](#USER_Init)
+  - <a name="back_USER_LCD_Clear"></a>[USER_LCD_Clear](#USER_LCD_Clear)
+  - <a name="back_USER_LCD_Cmd"></a>[USER_LCD_Cmd](#USER_LCD_Cmd)
+  - <a name="back_USER_LCD_CursorSet"></a>[USER_LCD_CursorSet](#USER_LCD_CursorSet)
+  - <a name="back_USER_LCD_Data"></a>[USER_LCD_Data](#USER_LCD_Data)
+  - <a name="back_USER_LCD_Init"></a>[USER_LCD_Init](#USER_LCD_Init)
+  - <a name="back_USER_LCD_PrintChar"></a>[USER_LCD_PrintChar](#USER_LCD_PrintChar)
+  - <a name="back_USER_LCD_SpecialCharInit"></a>[USER_LCD_SpecialCharInit](#USER_LCD_SpecialCharInit)
+  - <a name="back_USER_MIDI_NotifyRx"></a>[USER_MIDI_NotifyRx](#USER_MIDI_NotifyRx)
+  - <a name="back_USER_MIDI_NotifyTx"></a>[USER_MIDI_NotifyTx](#USER_MIDI_NotifyTx)
+  - <a name="back_USER_MPROC_DebugTrigger"></a>[USER_MPROC_DebugTrigger](#USER_MPROC_DebugTrigger)
+  - <a name="back_USER_MPROC_NotifyFoundEvent"></a>[USER_MPROC_NotifyFoundEvent](#USER_MPROC_NotifyFoundEvent)
+  - <a name="back_USER_MPROC_NotifyReceivedByte"></a>[USER_MPROC_NotifyReceivedByte](#USER_MPROC_NotifyReceivedByte)
+  - <a name="back_USER_MPROC_NotifyReceivedEvent"></a>[USER_MPROC_NotifyReceivedEvent](#USER_MPROC_NotifyReceivedEvent)
+  - <a name="back_USER_MPROC_NotifyTimeout"></a>[USER_MPROC_NotifyTimeout](#USER_MPROC_NotifyTimeout)
+  - <a name="back_USER_SR_Service_Finish"></a>[USER_SR_Service_Finish](#USER_SR_Service_Finish)
+  - <a name="back_USER_SR_Service_Prepare"></a>[USER_SR_Service_Prepare](#USER_SR_Service_Prepare)
+  - <a name="back_USER_Tick"></a>[USER_Tick](#USER_Tick)
+  - <a name="back_USER_Timer"></a>[USER_Timer](#USER_Timer)
+
+---
+
+<a name="MIOS_MIDI_BeginStream"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_MIDI_BeginStream</strong></font></td>
@@ -302,7 +230,10 @@ HEADER 3 MIOS Functions Reference (C Version)
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_MIDI_BeginStream">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_MIDI_DeviceIDAutoSet"></a>
+
+---
+
+<a name="MIOS_MIDI_DeviceIDAutoSet"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_MIDI_DeviceIDAutoSet</strong></font></td>
@@ -331,7 +262,10 @@ HEADER 3 MIOS Functions Reference (C Version)
     <td colspan="2" class="TABCOLOR2" width="150"><span style="text-decoration: underline;">Volver</span></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_MIDI_DeviceIDGet"></a>
+
+---
+
+<a name="MIOS_MIDI_DeviceIDGet"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_MIDI_DeviceIDGet</strong></font></td>
@@ -357,7 +291,10 @@ HEADER 3 MIOS Functions Reference (C Version)
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_MIDI_DeviceIDGet">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_MIDI_DeviceIDSet"></a>
+
+---
+
+<a name="MIOS_MIDI_DeviceIDSet"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_MIDI_DeviceIDSet</strong></font></td>
@@ -386,7 +323,10 @@ HEADER 3 MIOS Functions Reference (C Version)
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_MIDI_DeviceIDSet">Volver&nbsp;</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_MIDI_EndStream"></a>
+
+---
+
+<a name="MIOS_MIDI_EndStream"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_MIDI_EndStream</strong></font></td>
@@ -412,7 +352,10 @@ HEADER 3 MIOS Functions Reference (C Version)
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_MIDI_EndStream">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_MIDI_Init"></a>
+
+---
+
+<a name="MIOS_MIDI_Init"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_MIDI_Init</strong></font></td>
@@ -440,7 +383,10 @@ ser&aacute;n vaciados</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_MIDI_Init">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_MIDI_InterfaceAutoSet"></a>
+
+---
+
+<a name="MIOS_MIDI_InterfaceAutoSet"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_MIDI_InterfaceAutoSet</strong></font></td>
@@ -471,7 +417,10 @@ tomado por MIOS como valor por defecto para salida de MIDI (Out)</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_MIDI_InterfaceAutoSet">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_MIDI_InterfaceGet"></a>
+
+---
+
+<a name="MIOS_MIDI_InterfaceGet"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_MIDI_InterfaceGet</strong></font></td>
@@ -500,7 +449,10 @@ tomado por MIOS como valor por defecto para salida de MIDI (Out)</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_MIDI_InterfaceGet">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_MIDI_InterfaceSet"></a>
+
+---
+
+<a name="MIOS_MIDI_InterfaceSet"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_MIDI_InterfaceSet</strong></font></td>
@@ -539,7 +491,10 @@ ID del PIC!<br></td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_MIDI_InterfaceSet">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_MIDI_MergerGet"></a>
+
+---
+
+<a name="MIOS_MIDI_MergerGet"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_MIDI_MergerGet</strong></font></td>
@@ -570,7 +525,10 @@ MIOS_MIDI_MERGER_DISABLED (fusi&oacute;n deshabilitada)<br>      0x01: MIOS_MIDI
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_MIDI_MergerGet">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_MIDI_MergerSet"></a>
+
+---
+
+<a name="MIOS_MIDI_MergerSet"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_MIDI_MergerSet</strong></font></td>
@@ -595,7 +553,10 @@ MIOS_MIDI_MERGER_DISABLED (fusi&oacute;n deshabilitada)<br>      0x01: MIOS_MIDI
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_MIDI_MergerSet">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_MIDI_RxBufferFree"></a>
+
+---
+
+<a name="MIOS_MIDI_RxBufferFree"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_MIDI_RxBufferFree</strong></font></td>
@@ -628,7 +589,10 @@ MIOS_MIDI_MERGER_DISABLED (fusi&oacute;n deshabilitada)<br>      0x01: MIOS_MIDI
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_MIDI_RxBufferFree">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_MIDI_RxBufferGet"></a>
+
+---
+
+<a name="MIOS_MIDI_RxBufferGet"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_MIDI_RxBufferGet</strong></font></td>
@@ -661,7 +625,10 @@ MIOS_MIDI_MERGER_DISABLED (fusi&oacute;n deshabilitada)<br>      0x01: MIOS_MIDI
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_MIDI_RxBufferGet">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_MIDI_RxBufferPut"></a>
+
+---
+
+<a name="MIOS_MIDI_RxBufferPut"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_MIDI_RxBufferPut</strong></font></td>
@@ -694,7 +661,10 @@ MIOS_MIDI_MERGER_DISABLED (fusi&oacute;n deshabilitada)<br>      0x01: MIOS_MIDI
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_MIDI_RxBufferPut">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_MIDI_RxBufferUsed"></a>
+
+---
+
+<a name="MIOS_MIDI_RxBufferUsed"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_MIDI_RxBufferUsed</strong></font></td>
@@ -724,7 +694,10 @@ MIOS_MIDI_MERGER_DISABLED (fusi&oacute;n deshabilitada)<br>      0x01: MIOS_MIDI
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_MIDI_RxBufferUsed">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_MIDI_TxBufferFlush"></a>
+
+---
+
+<a name="MIOS_MIDI_TxBufferFlush"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_MIDI_TxBufferFlush</strong></font></td>
@@ -753,7 +726,10 @@ MIOS_MIDI_MERGER_DISABLED (fusi&oacute;n deshabilitada)<br>      0x01: MIOS_MIDI
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_MIDI_TxBufferFlush">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_MIDI_TxBufferFree"></a>
+
+---
+
+<a name="MIOS_MIDI_TxBufferFree"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_MIDI_TxBufferFree</strong></font></td>
@@ -786,7 +762,10 @@ MIOS_MIDI_MERGER_DISABLED (fusi&oacute;n deshabilitada)<br>      0x01: MIOS_MIDI
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_MIDI_TxBufferFree">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_MIDI_TxBufferGet"></a>
+
+---
+
+<a name="MIOS_MIDI_TxBufferGet"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_MIDI_TxBufferGet</strong></font></td>
@@ -819,7 +798,10 @@ MIOS_MIDI_MERGER_DISABLED (fusi&oacute;n deshabilitada)<br>      0x01: MIOS_MIDI
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_MIDI_TxBufferGet">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_MIDI_TxBufferPut"></a>
+
+---
+
+<a name="MIOS_MIDI_TxBufferPut"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_MIDI_TxBufferPut</strong></font></td>
@@ -854,7 +836,10 @@ function</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_MIDI_TxBufferPut">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_MIDI_TxBufferUsed"></a>
+
+---
+
+<a name="MIOS_MIDI_TxBufferUsed"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_MIDI_TxBufferUsed</strong></font></td>
@@ -887,7 +872,10 @@ function</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_MIDI_TxBufferUsed">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_MPROC_MergerDisable"></a>
+
+---
+
+<a name="MIOS_MPROC_MergerDisable"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_MPROC_MergerDisable</strong></font></td>
@@ -919,7 +907,10 @@ un evento MIDI completo!</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_MPROC_MergerDisable">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_MPROC_MergerEnable"></a>
+
+---
+
+<a name="MIOS_MPROC_MergerEnable"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_MPROC_MergerEnable</strong></font></td>
@@ -944,7 +935,10 @@ un evento MIDI completo!</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_MPROC_MergerEnable">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_MPROC_MergerGet"></a>
+
+---
+
+<a name="MIOS_MPROC_MergerGet"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_MPROC_MergerGet</strong></font></td>
@@ -969,7 +963,10 @@ un evento MIDI completo!</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_MPROC_MergerGet">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_AIN_DeadbandGet"></a>
+
+---
+
+<a name="MIOS_AIN_DeadbandGet"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_AIN_DeadbandGet</strong></font></td>
@@ -997,7 +994,10 @@ ser archivado&nbsp;para disparar la funci&oacute;n&nbsp;"NotifyChange"
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_AIN_DeadbandGet">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_AIN_DeadbandSet"></a>
+
+---
+
+<a name="MIOS_AIN_DeadbandSet"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_AIN_DeadbandSet</strong></font></td>
@@ -1025,7 +1025,10 @@ cambio)</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_AIN_DeadbandSet">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_AIN_DynamicPrioGet"></a>
+
+---
+
+<a name="MIOS_AIN_DynamicPrioGet"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_AIN_DynamicPrioGet</strong></font></td>
@@ -1056,7 +1059,10 @@ incrementada para mayor exactitud.</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_AIN_DynamicPrioGet">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_AIN_DynamicPrioSet"></a>
+
+---
+
+<a name="MIOS_AIN_DynamicPrioSet"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_AIN_DynamicPrioSet</strong></font></td>
@@ -1088,7 +1094,10 @@ incrementada para mayor exactitud.</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_AIN_DynamicPrioSet">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_AIN_LastPinsGet"></a>
+
+---
+
+<a name="MIOS_AIN_LastPinsGet"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_AIN_LastPinsGet</strong></font></td>
@@ -1113,7 +1122,10 @@ incrementada para mayor exactitud.</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_AIN_LastPinsGet">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_AIN_Muxed"></a>
+
+---
+
+<a name="MIOS_AIN_Muxed"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_AIN_Muxed</strong></font></td>
@@ -1138,7 +1150,10 @@ incrementada para mayor exactitud.</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_AIN_Muxed">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_AIN_NumberGet"></a>
+
+---
+
+<a name="MIOS_AIN_NumberGet"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_AIN_NumberGet</strong></font></td>
@@ -1163,7 +1178,10 @@ incrementada para mayor exactitud.</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_AIN_NumberGet">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_AIN_NumberSet"></a>
+
+---
+
+<a name="MIOS_AIN_NumberSet"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_AIN_NumberSet</strong></font></td>
@@ -1188,7 +1206,10 @@ incrementada para mayor exactitud.</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_AIN_NumberSet">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_AIN_Pin7bitGet"></a>
+
+---
+
+<a name="MIOS_AIN_Pin7bitGet"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_AIN_Pin7bitGet</strong></font></td>
@@ -1210,7 +1231,10 @@ incrementada para mayor exactitud.</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_AIN_Pin7bitGet">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_AIN_PinGet"></a>
+
+---
+
+<a name="MIOS_AIN_PinGet"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_AIN_PinGet</strong></font></td>
@@ -1235,7 +1259,10 @@ incrementada para mayor exactitud.</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_AIN_PinGet">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_AIN_PinLSBGet"></a>
+
+---
+
+<a name="MIOS_AIN_PinLSBGet"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_AIN_PinLSBGet</strong></font></td>
@@ -1260,7 +1287,10 @@ incrementada para mayor exactitud.</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_AIN_PinLSBGet">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_AIN_PinMSBGet"></a>
+
+---
+
+<a name="MIOS_AIN_PinMSBGet"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_AIN_PinMSBGet</strong></font></td>
@@ -1285,7 +1315,10 @@ incrementada para mayor exactitud.</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_AIN_PinMSBGet">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_AIN_UnMuxed"></a>
+
+---
+
+<a name="MIOS_AIN_UnMuxed"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_AIN_UnMuxed</strong></font></td>
@@ -1310,7 +1343,10 @@ incrementada para mayor exactitud.</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_AIN_UnMuxed">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_MF_DeadbandGet"></a>
+
+---
+
+<a name="MIOS_MF_DeadbandGet"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_MF_DeadbandGet</strong></font></td>
@@ -1335,7 +1371,10 @@ incrementada para mayor exactitud.</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_MF_DeadbandGet">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_MF_DeadbandSet"></a>
+
+---
+
+<a name="MIOS_MF_DeadbandSet"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_MF_DeadbandSet</strong></font></td>
@@ -1364,7 +1403,10 @@ incrementada para mayor exactitud.</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_MF_DeadbandSet">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_MF_Disable"></a>
+
+---
+
+<a name="MIOS_MF_Disable"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_MF_Disable</strong></font></td>
@@ -1389,7 +1431,10 @@ incrementada para mayor exactitud.</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_MF_Disable">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_MF_Enable"></a>
+
+---
+
+<a name="MIOS_MF_Enable"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_MF_Enable</strong></font></td>
@@ -1422,7 +1467,10 @@ con el controlador motor ha sido habilitado.</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_MF_Enable">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_MF_FaderMove"></a>
+
+---
+
+<a name="MIOS_MF_FaderMove"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_MF_FaderMove</strong></font></td>
@@ -1451,7 +1499,10 @@ con el controlador motor ha sido habilitado.</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_MF_FaderMove">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_MF_PWM_DutyCycleDownGet"></a>
+
+---
+
+<a name="MIOS_MF_PWM_DutyCycleDownGet"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_MF_PWM_DutyCycleDownGet</strong></font></td>
@@ -1479,7 +1530,10 @@ acerca de este valor.</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_MF_PWM_DutyCycleDownGet">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_MF_PWM_DutyCycleDownSet"></a>
+
+---
+
+<a name="MIOS_MF_PWM_DutyCycleDownSet"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_MF_PWM_DutyCycleDownSet</strong></font></td>
@@ -1507,7 +1561,10 @@ sobre este valor.</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_MF_PWM_DutyCycleDownSet">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_MF_PWM_DutyCycleUpGet"></a>
+
+---
+
+<a name="MIOS_MF_PWM_DutyCycleUpGet"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_MF_PWM_DutyCycleUpGet</strong></font></td>
@@ -1535,7 +1592,10 @@ sobre este valor.</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_MF_PWM_DutyCycleUpGet">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_MF_PWM_DutyCycleUpSet"></a>
+
+---
+
+<a name="MIOS_MF_PWM_DutyCycleUpSet"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_MF_PWM_DutyCycleUpSet</strong></font></td>
@@ -1563,7 +1623,10 @@ sobre este valor,</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_MF_PWM_DutyCycleUpSet">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_MF_PWM_PeriodGet"></a>
+
+---
+
+<a name="MIOS_MF_PWM_PeriodGet"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_MF_PWM_PeriodGet</strong></font></td>
@@ -1588,7 +1651,10 @@ sobre este valor,</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_MF_PWM_PeriodGet">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_MF_PWM_PeriodSet"></a>
+
+---
+
+<a name="MIOS_MF_PWM_PeriodSet"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_MF_PWM_PeriodSet</strong></font></td>
@@ -1615,7 +1681,10 @@ para informaci&oacute;n detallada acerca de este valor.</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_MF_PWM_PeriodSet">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_MF_SuspendDisable"></a>
+
+---
+
+<a name="MIOS_MF_SuspendDisable"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_MF_SuspendDisable</strong></font></td>
@@ -1640,7 +1709,10 @@ para informaci&oacute;n detallada acerca de este valor.</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_MF_SuspendDisable">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_MF_SuspendEnable"></a>
+
+---
+
+<a name="MIOS_MF_SuspendEnable"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_MF_SuspendEnable</strong></font></td>
@@ -1665,7 +1737,10 @@ para informaci&oacute;n detallada acerca de este valor.</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_MF_SuspendEnable">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_MF_SuspendGet"></a>
+
+---
+
+<a name="MIOS_MF_SuspendGet"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_MF_SuspendGet</strong></font></td>
@@ -1690,7 +1765,10 @@ para informaci&oacute;n detallada acerca de este valor.</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_MF_SuspendGet">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_MF_TouchDetectionReset"></a>
+
+---
+
+<a name="MIOS_MF_TouchDetectionReset"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_MF_TouchDetectionReset</strong></font></td>
@@ -1718,7 +1796,10 @@ no</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_MF_TouchDetectionReset">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_DIN_PinAutoRepeatDisable"></a>
+
+---
+
+<a name="MIOS_DIN_PinAutoRepeatDisable"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_DIN_PinAutoRepeatDisable</strong></font></td>
@@ -1743,7 +1824,10 @@ no</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_DIN_PinAutoRepeatDisable">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_DIN_PinAutoRepeatEnable"></a>
+
+---
+
+<a name="MIOS_DIN_PinAutoRepeatEnable"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_DIN_PinAutoRepeatEnable</strong></font></td>
@@ -1768,7 +1852,10 @@ no</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_DIN_PinAutoRepeatEnable">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_DIN_PinAutoRepeatGet"></a>
+
+---
+
+<a name="MIOS_DIN_PinAutoRepeatGet"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_DIN_PinAutoRepeatGet</strong></font></td>
@@ -1793,7 +1880,10 @@ no</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_DIN_PinAutoRepeatGet">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_DIN_PinGet"></a>
+
+---
+
+<a name="MIOS_DIN_PinGet"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_DIN_PinGet</strong></font></td>
@@ -1818,7 +1908,10 @@ no</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_DIN_PinGet">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_DIN_SRGet"></a>
+
+---
+
+<a name="MIOS_DIN_SRGet"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_DIN_SRGet</strong></font></td>
@@ -1843,7 +1936,10 @@ no</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_DIN_SRGet">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_DOUT_PinGet"></a>
+
+---
+
+<a name="MIOS_DOUT_PinGet"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_DOUT_PinGet</strong></font></td>
@@ -1868,7 +1964,10 @@ no</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_DOUT_PinGet">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_DOUT_PinSet"></a>
+
+---
+
+<a name="MIOS_DOUT_PinSet"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_DOUT_PinSet</strong></font></td>
@@ -1889,7 +1988,10 @@ no</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_DOUT_PinSet">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_DOUT_PinSet0"></a>
+
+---
+
+<a name="MIOS_DOUT_PinSet0"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_DOUT_PinSet0</strong></font></td>
@@ -1910,7 +2012,10 @@ no</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_DOUT_PinSet0">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_DOUT_PinSet1"></a>
+
+---
+
+<a name="MIOS_DOUT_PinSet1"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_DOUT_PinSet1</strong></font></td>
@@ -1931,7 +2036,10 @@ no</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_DOUT_PinSet1">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_DOUT_SRGet"></a>
+
+---
+
+<a name="MIOS_DOUT_SRGet"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_DOUT_SRGet</strong></font></td>
@@ -1956,7 +2064,10 @@ no</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_DOUT_SRGet">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_DOUT_SRSet"></a>
+
+---
+
+<a name="MIOS_DOUT_SRSet"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_DOUT_SRSet</strong></font></td>
@@ -1981,7 +2092,10 @@ no</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_DOUT_SRSet">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_ENC_Abs7bitAdd"></a>
+
+---
+
+<a name="MIOS_ENC_Abs7bitAdd"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_ENC_Abs7bitAdd</strong></font></td>
@@ -2023,7 +2137,10 @@ valores absolutos&nbsp; (ver aplicaciones en enc_example*&nbsp;)</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_ENC_Abs7bitAdd">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_ENC_Abs7bitGet"></a>
+
+---
+
+<a name="MIOS_ENC_Abs7bitGet"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_ENC_Abs7bitGet</strong></font></td>
@@ -2061,7 +2178,10 @@ absolutos&nbsp; (ver aplicaciones en enc_example*&nbsp;)</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_ENC_Abs7bitGet">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_ENC_Abs7bitSet"></a>
+
+---
+
+<a name="MIOS_ENC_Abs7bitSet"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_ENC_Abs7bitSet</strong></font></td>
@@ -2095,7 +2215,10 @@ absolutos&nbsp; (ver aplicaciones en enc_example*&nbsp;)</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_ENC_Abs7bitSet">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_ENC_NumberGet"></a>
+
+---
+
+<a name="MIOS_ENC_NumberGet"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_ENC_NumberGet</strong></font></td>
@@ -2120,7 +2243,10 @@ absolutos&nbsp; (ver aplicaciones en enc_example*&nbsp;)</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_ENC_NumberGet">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_ENC_SpeedGet"></a>
+
+---
+
+<a name="MIOS_ENC_SpeedGet"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_ENC_SpeedGet</strong></font></td>
@@ -2149,7 +2275,10 @@ absolutos&nbsp; (ver aplicaciones en enc_example*&nbsp;)</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_ENC_SpeedGet">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_ENC_SpeedSet"></a>
+
+---
+
+<a name="MIOS_ENC_SpeedSet"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_ENC_SpeedSet</strong></font></td>
@@ -2184,7 +2313,10 @@ aplicaciones enc_example*&nbsp;)</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_ENC_SpeedSet">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_SRIO_DebounceGet"></a>
+
+---
+
+<a name="MIOS_SRIO_DebounceGet"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_SRIO_DebounceGet</strong></font></td>
@@ -2209,7 +2341,10 @@ aplicaciones enc_example*&nbsp;)</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_SRIO_DebounceGet">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_SRIO_DebounceSet"></a>
+
+---
+
+<a name="MIOS_SRIO_DebounceSet"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_SRIO_DebounceSet</strong></font></td>
@@ -2260,7 +2395,10 @@ activando muy r&aacute;pido, el antirrebote debe ser omitido. </td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_SRIO_DebounceSet">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_SRIO_NumberGet"></a>
+
+---
+
+<a name="MIOS_SRIO_NumberGet"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_SRIO_NumberGet</strong></font></td>
@@ -2285,7 +2423,10 @@ activando muy r&aacute;pido, el antirrebote debe ser omitido. </td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_SRIO_NumberGet">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_SRIO_NumberSet"></a>
+
+---
+
+<a name="MIOS_SRIO_NumberSet"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_SRIO_NumberSet</strong></font></td>
@@ -2310,7 +2451,10 @@ activando muy r&aacute;pido, el antirrebote debe ser omitido. </td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_SRIO_NumberSet">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_SRIO_TS_SensitivityGet"></a>
+
+---
+
+<a name="MIOS_SRIO_TS_SensitivityGet"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_SRIO_TS_SensitivityGet</strong></font></td>
@@ -2335,7 +2479,10 @@ activando muy r&aacute;pido, el antirrebote debe ser omitido. </td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="cmios_fun_es.html#back_MIOS_SRIO_NumberSet">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_SRIO_TS_SensitivitySet"></a>
+
+---
+
+<a name="MIOS_SRIO_TS_SensitivitySet"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_SRIO_TS_SensitivitySet</strong></font></td>
@@ -2363,7 +2510,10 @@ para otros prop&oacute;sitos</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="cmios_fun_es.html#back_MIOS_SRIO_NumberSet">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_SRIO_UpdateFrqGet"></a>
+
+---
+
+<a name="MIOS_SRIO_UpdateFrqGet"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_SRIO_UpdateFrqGet</strong></font></td>
@@ -2388,7 +2538,10 @@ para otros prop&oacute;sitos</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="cmios_fun_es.html#back_MIOS_SRIO_NumberSet">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_SRIO_UpdateFrqSet"></a>
+
+---
+
+<a name="MIOS_SRIO_UpdateFrqSet"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_SRIO_UpdateFrqSet</strong></font></td>
@@ -2413,7 +2566,10 @@ para otros prop&oacute;sitos</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="cmios_fun_es.html#back_MIOS_SRIO_NumberSet">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_LCD_Clear"></a>
+
+---
+
+<a name="MIOS_LCD_Clear"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_LCD_Clear</strong></font></td>
@@ -2442,7 +2598,10 @@ para otros prop&oacute;sitos</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="cmios_fun_es.html#back_MIOS_SRIO_NumberSet">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_LCD_Cmd"></a>
+
+---
+
+<a name="MIOS_LCD_Cmd"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_LCD_Cmd</strong></font></td>
@@ -2467,7 +2626,10 @@ para otros prop&oacute;sitos</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="cmios_fun_es.html#back_MIOS_SRIO_NumberSet">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_LCD_CursorGet"></a>
+
+---
+
+<a name="MIOS_LCD_CursorGet"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_LCD_CursorGet</strong></font></td>
@@ -2492,7 +2654,10 @@ para otros prop&oacute;sitos</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="cmios_fun_es.html#back_MIOS_SRIO_NumberSet">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_LCD_CursorSet"></a>
+
+---
+
+<a name="MIOS_LCD_CursorSet"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_LCD_CursorSet</strong></font></td>
@@ -2521,7 +2686,10 @@ para otros prop&oacute;sitos</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="cmios_fun_es.html#back_MIOS_SRIO_NumberSet">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_LCD_Data"></a>
+
+---
+
+<a name="MIOS_LCD_Data"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_LCD_Data</strong></font></td>
@@ -2546,7 +2714,10 @@ para otros prop&oacute;sitos</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="cmios_fun_es.html#back_MIOS_SRIO_NumberSet">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_LCD_Init"></a>
+
+---
+
+<a name="MIOS_LCD_Init"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_LCD_Init</strong></font></td>
@@ -2571,7 +2742,10 @@ para otros prop&oacute;sitos</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="cmios_fun_es.html#back_MIOS_SRIO_NumberSet">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_LCD_MessageStart"></a>
+
+---
+
+<a name="MIOS_LCD_MessageStart"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_LCD_MessageStart</strong></font></td>
@@ -2600,7 +2774,10 @@ para otros prop&oacute;sitos</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="cmios_fun_es.html#back_MIOS_SRIO_NumberSet">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_LCD_MessageStop"></a>
+
+---
+
+<a name="MIOS_LCD_MessageStop"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_LCD_MessageStop</strong></font></td>
@@ -2629,7 +2806,10 @@ para otros prop&oacute;sitos</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="cmios_fun_es.html#back_MIOS_SRIO_NumberSet">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_LCD_PrintBCD1"></a>
+
+---
+
+<a name="MIOS_LCD_PrintBCD1"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_LCD_PrintBCD1</strong></font></td>
@@ -2650,7 +2830,10 @@ para otros prop&oacute;sitos</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="cmios_fun_es.html#back_MIOS_SRIO_NumberSet">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_LCD_PrintBCD2"></a>
+
+---
+
+<a name="MIOS_LCD_PrintBCD2"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_LCD_PrintBCD2</strong></font></td>
@@ -2679,7 +2862,10 @@ para otros prop&oacute;sitos</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="cmios_fun_es.html#back_MIOS_SRIO_NumberSet">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_LCD_PrintBCD3"></a>
+
+---
+
+<a name="MIOS_LCD_PrintBCD3"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_LCD_PrintBCD3</strong></font></td>
@@ -2708,7 +2894,10 @@ para otros prop&oacute;sitos</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_LCD_PrintBCD3">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_LCD_PrintBCD4"></a>
+
+---
+
+<a name="MIOS_LCD_PrintBCD4"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_LCD_PrintBCD4</strong></font></td>
@@ -2733,7 +2922,10 @@ para otros prop&oacute;sitos</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_LCD_PrintBCD4">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_LCD_PrintBCD5"></a>
+
+---
+
+<a name="MIOS_LCD_PrintBCD5"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_LCD_PrintBCD5</strong></font></td>
@@ -2758,7 +2950,10 @@ para otros prop&oacute;sitos</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_LCD_PrintBCD5">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_LCD_PrintCString"></a>
+
+---
+
+<a name="MIOS_LCD_PrintCString"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_LCD_PrintCString</strong></font></td>
@@ -2783,7 +2978,10 @@ para otros prop&oacute;sitos</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_LCD_PrintCString">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_LCD_PrintChar"></a>
+
+---
+
+<a name="MIOS_LCD_PrintChar"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_LCD_PrintChar</strong></font></td>
@@ -2812,7 +3010,10 @@ para otros prop&oacute;sitos</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_LCD_PrintChar">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_LCD_PrintHex1"></a>
+
+---
+
+<a name="MIOS_LCD_PrintHex1"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_LCD_PrintHex1</strong></font></td>
@@ -2841,7 +3042,10 @@ para otros prop&oacute;sitos</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="cmios_fun_es.html#back_MIOS_LCD_PrintChar">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_LCD_PrintHex2"></a>
+
+---
+
+<a name="MIOS_LCD_PrintHex2"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_LCD_PrintHex2</strong></font></td>
@@ -2866,7 +3070,10 @@ para otros prop&oacute;sitos</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="cmios_fun_es.html#back_MIOS_LCD_PrintChar">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_LCD_PrintMessage"></a>
+
+---
+
+<a name="MIOS_LCD_PrintMessage"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_LCD_PrintMessage</strong></font></td>
@@ -2899,7 +3106,10 @@ invocar&aacute; &nbsp;"DISPLAY_Init" antes del siguiente "DISPLAY_Tick"</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="cmios_fun_es.html#back_MIOS_LCD_PrintChar">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_LCD_PrintPreconfString"></a>
+
+---
+
+<a name="MIOS_LCD_PrintPreconfString"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_LCD_PrintPreconfString</strong></font></td>
@@ -2924,7 +3134,10 @@ invocar&aacute; &nbsp;"DISPLAY_Init" antes del siguiente "DISPLAY_Tick"</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="cmios_fun_es.html#back_MIOS_LCD_PrintChar">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_LCD_PrintString"></a>
+
+---
+
+<a name="MIOS_LCD_PrintString"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_LCD_PrintString</strong></font></td>
@@ -2949,7 +3162,10 @@ invocar&aacute; &nbsp;"DISPLAY_Init" antes del siguiente "DISPLAY_Tick"</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="cmios_fun_es.html#back_MIOS_LCD_PrintChar">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_LCD_TypeAutoSet"></a>
+
+---
+
+<a name="MIOS_LCD_TypeAutoSet"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_LCD_TypeAutoSet</strong></font></td>
@@ -2978,7 +3194,10 @@ invocar&aacute; &nbsp;"DISPLAY_Init" antes del siguiente "DISPLAY_Tick"</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="cmios_fun_es.html#back_MIOS_LCD_PrintChar">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_LCD_TypeGet"></a>
+
+---
+
+<a name="MIOS_LCD_TypeGet"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_LCD_TypeGet</strong></font></td>
@@ -3007,7 +3226,10 @@ invocar&aacute; &nbsp;"DISPLAY_Init" antes del siguiente "DISPLAY_Tick"</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="cmios_fun_es.html#back_MIOS_LCD_PrintChar">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_LCD_TypeSet"></a>
+
+---
+
+<a name="MIOS_LCD_TypeSet"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_LCD_TypeSet</strong></font></td>
@@ -3037,7 +3259,10 @@ LCD que sean distintas a los valores por defecto.</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_LCD_TypeSet">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_LCD_YAddressGet"></a>
+
+---
+
+<a name="MIOS_LCD_YAddressGet"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_LCD_YAddressGet</strong></font></td>
@@ -3062,7 +3287,10 @@ LCD que sean distintas a los valores por defecto.</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="cmios_fun_es.html#back_MIOS_LCD_TypeSet">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_LCD_YAddressSet"></a>
+
+---
+
+<a name="MIOS_LCD_YAddressSet"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_LCD_YAddressSet</strong></font></td>
@@ -3090,7 +3318,10 @@ m&aacute;s grande. Ejemplo para una pantalla de&nbsp;2x20:<br>      Line0 -&gt; 
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_LCD_YAddressSet">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_CLCD_SpecialCharInit"></a>
+
+---
+
+<a name="MIOS_CLCD_SpecialCharInit"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_CLCD_SpecialCharInit</strong></font></td>
@@ -3121,7 +3352,10 @@ consistir en 8 entradas para cada l&iacute;nea de caracteres)</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_CLCD_SpecialCharInit">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_CLCD_SpecialCharsInit"></a>
+
+---
+
+<a name="MIOS_CLCD_SpecialCharsInit"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_CLCD_SpecialCharsInit</strong></font></td>
@@ -3150,7 +3384,10 @@ consistir en 8 entradas para cada l&iacute;nea de caracteres)</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_CLCD_SpecialCharsInit">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_GLCD_FontInit"></a>
+
+---
+
+<a name="MIOS_GLCD_FontInit"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_GLCD_FontInit</strong></font></td>
@@ -3175,7 +3412,10 @@ consistir en 8 entradas para cada l&iacute;nea de caracteres)</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_GLCD_FontInit">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_GLCD_GCursorGet"></a>
+
+---
+
+<a name="MIOS_GLCD_GCursorGet"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_GLCD_GCursorGet</strong></font></td>
@@ -3200,7 +3440,10 @@ consistir en 8 entradas para cada l&iacute;nea de caracteres)</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_GLCD_GCursorGet">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_GLCD_GCursorSet"></a>
+
+---
+
+<a name="MIOS_GLCD_GCursorSet"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_GLCD_GCursorSet</strong></font></td>
@@ -3225,7 +3468,10 @@ consistir en 8 entradas para cada l&iacute;nea de caracteres)</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_GLCD_GCursorSet">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_EEPROM_Read"></a>
+
+---
+
+<a name="MIOS_EEPROM_Read"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_EEPROM_Read</strong></font></td>
@@ -3254,7 +3500,10 @@ consistir en 8 entradas para cada l&iacute;nea de caracteres)</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_EEPROM_Read">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_EEPROM_ReadPage"></a>
+
+---
+
+<a name="MIOS_EEPROM_ReadPage"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_EEPROM_ReadPage</strong></font></td>
@@ -3286,7 +3535,10 @@ MIOS_EEPROM_Read.</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_EEPROM_ReadPage">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_EEPROM_Write"></a>
+
+---
+
+<a name="MIOS_EEPROM_Write"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_EEPROM_Write</strong></font></td>
@@ -3315,7 +3567,10 @@ MIOS_EEPROM_Read.</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_EEPROM_Write">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_EEPROM_WritePage"></a>
+
+---
+
+<a name="MIOS_EEPROM_WritePage"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_EEPROM_WritePage</strong></font></td>
@@ -3347,7 +3602,10 @@ MIOS_EEPROM_Write 64 veces.<br>   Devuelto Estado de Error:<br>      0x00: no ha
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_EEPROM_WritePage">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_FLASH_Read"></a>
+
+---
+
+<a name="MIOS_FLASH_Read"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_FLASH_Read</strong></font></td>
@@ -3376,7 +3634,10 @@ MIOS_EEPROM_Write 64 veces.<br>   Devuelto Estado de Error:<br>      0x00: no ha
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_FLASH_Read">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_FLASH_Write"></a>
+
+---
+
+<a name="MIOS_FLASH_Write"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_FLASH_Write</strong></font></td>
@@ -3408,7 +3669,10 @@ programa MIOS.<br>PIC18F452:  0x0000-0x2fff no escribible   PIC18F4620:	0x0000-0
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_FLASH_Write">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_BANKSTICK_CtrlGet"></a>
+
+---
+
+<a name="MIOS_BANKSTICK_CtrlGet"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_BANKSTICK_CtrlGet</strong></font></td>
@@ -3433,7 +3697,10 @@ programa MIOS.<br>PIC18F452:  0x0000-0x2fff no escribible   PIC18F4620:	0x0000-0
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_BANKSTICK_CtrlGet">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_BANKSTICK_CtrlSet"></a>
+
+---
+
+<a name="MIOS_BANKSTICK_CtrlSet"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_BANKSTICK_CtrlSet</strong></font></td>
@@ -3458,7 +3725,10 @@ programa MIOS.<br>PIC18F452:  0x0000-0x2fff no escribible   PIC18F4620:	0x0000-0
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_BANKSTICK_CtrlSet">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_BANKSTICK_Read"></a>
+
+---
+
+<a name="MIOS_BANKSTICK_Read"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_BANKSTICK_Read</strong></font></td>
@@ -3487,7 +3757,10 @@ programa MIOS.<br>PIC18F452:  0x0000-0x2fff no escribible   PIC18F4620:	0x0000-0
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_BANKSTICK_Read">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_BANKSTICK_ReadPage"></a>
+
+---
+
+<a name="MIOS_BANKSTICK_ReadPage"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_BANKSTICK_ReadPage</strong></font></td>
@@ -3516,7 +3789,10 @@ programa MIOS.<br>PIC18F452:  0x0000-0x2fff no escribible   PIC18F4620:	0x0000-0
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_BANKSTICK_ReadPage">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_BANKSTICK_Write"></a>
+
+---
+
+<a name="MIOS_BANKSTICK_Write"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_BANKSTICK_Write</strong></font></td>
@@ -3545,7 +3821,10 @@ el contenido es igual al byte que debe ser escrito.<br>   Devuelto Estado de Err
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_BANKSTICK_Write">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_BANKSTICK_WritePage"></a>
+
+---
+
+<a name="MIOS_BANKSTICK_WritePage"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_BANKSTICK_WritePage</strong></font></td>
@@ -3578,7 +3857,10 @@ BankStick no disponible</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_BANKSTICK_WritePage">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_IIC_AckSend"></a>
+
+---
+
+<a name="MIOS_IIC_AckSend"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_IIC_AckSend</strong></font></td>
@@ -3607,7 +3889,10 @@ BankStick no disponible</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_IIC_AckSend">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_IIC_ByteReceive"></a>
+
+---
+
+<a name="MIOS_IIC_ByteReceive"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_IIC_ByteReceive</strong></font></td>
@@ -3636,7 +3921,10 @@ BankStick no disponible</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_IIC_ByteReceive">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_IIC_ByteSend"></a>
+
+---
+
+<a name="MIOS_IIC_ByteSend"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_IIC_ByteSend</strong></font></td>
@@ -3665,7 +3953,10 @@ BankStick no disponible</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_IIC_ByteSend">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_IIC_CtrlGet"></a>
+
+---
+
+<a name="MIOS_IIC_CtrlGet"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_IIC_CtrlGet</strong></font></td>
@@ -3690,7 +3981,10 @@ BankStick no disponible</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_IIC_CtrlGet">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_IIC_CtrlSet"></a>
+
+---
+
+<a name="MIOS_IIC_CtrlSet"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_IIC_CtrlSet</strong></font></td>
@@ -3724,7 +4018,10 @@ petici&oacute;n.</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_IIC_CtrlSet">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_IIC_NakSend"></a>
+
+---
+
+<a name="MIOS_IIC_NakSend"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_IIC_NakSend</strong></font></td>
@@ -3750,7 +4047,10 @@ petici&oacute;n.</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_IIC_NakSend">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_IIC_Start"></a>
+
+---
+
+<a name="MIOS_IIC_Start"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_IIC_Start</strong></font></td>
@@ -3779,7 +4079,10 @@ petici&oacute;n.</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_IIC_Start">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_IIC_Stop"></a>
+
+---
+
+<a name="MIOS_IIC_Stop"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_IIC_Stop</strong></font></td>
@@ -3808,7 +4111,10 @@ petici&oacute;n.</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_IIC_Stop">Volverp</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_TIMER_Init"></a>
+
+---
+
+<a name="MIOS_TIMER_Init"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_TIMER_Init</strong></font></td>
@@ -3842,7 +4148,10 @@ relojes) se especifica como un valor de 16 bits</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_TIMER_Init">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_TIMER_ReInit"></a>
+
+---
+
+<a name="MIOS_TIMER_ReInit"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_TIMER_ReInit</strong></font></td>
@@ -3867,7 +4176,10 @@ relojes) se especifica como un valor de 16 bits</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_TIMER_ReInit">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_TIMER_Start"></a>
+
+---
+
+<a name="MIOS_TIMER_Start"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_TIMER_Start</strong></font></td>
@@ -3884,7 +4196,10 @@ relojes) se especifica como un valor de 16 bits</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_TIMER_Start">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_TIMER_Stop"></a>
+
+---
+
+<a name="MIOS_TIMER_Stop"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_TIMER_Stop</strong></font></td>
@@ -3901,7 +4216,10 @@ relojes) se especifica como un valor de 16 bits</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_TIMER_Stop">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_HLP_16bitAddSaturate"></a>
+
+---
+
+<a name="MIOS_HLP_16bitAddSaturate"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_HLP_16bitAddSaturate</strong></font></td>
@@ -3935,7 +4253,10 @@ saturar&aacute; a 0.<br> Importante: el valor de 16-bit debe ser alineado con un
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_HLP_16bitAddSaturate">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_HLP_AddressFromTable"></a>
+
+---
+
+<a name="MIOS_HLP_AddressFromTable"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_HLP_AddressFromTable</strong></font></td>
@@ -3955,7 +4276,10 @@ TBLPTR. De esta manera, las listas enlazadas se pueden realizar.</td></tr><tr><t
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_HLP_AddressFromTable">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_HLP_Dec2BCD"></a>
+
+---
+
+<a name="MIOS_HLP_Dec2BCD"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_HLP_Dec2BCD</strong></font></td>
@@ -3984,7 +4308,10 @@ TBLPTR. De esta manera, las listas enlazadas se pueden realizar.</td></tr><tr><t
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_HLP_Dec2BCD">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_HLP_GetBitANDMask"></a>
+
+---
+
+<a name="MIOS_HLP_GetBitANDMask"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_HLP_GetBitANDMask</strong></font></td>
@@ -4009,7 +4336,10 @@ TBLPTR. De esta manera, las listas enlazadas se pueden realizar.</td></tr><tr><t
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_HLP_GetBitANDMask">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_HLP_GetBitORMask"></a>
+
+---
+
+<a name="MIOS_HLP_GetBitORMask"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_HLP_GetBitORMask</strong></font></td>
@@ -4034,7 +4364,10 @@ TBLPTR. De esta manera, las listas enlazadas se pueden realizar.</td></tr><tr><t
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_HLP_GetBitORMask">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_HLP_GetIndex_2bytes"></a>
+
+---
+
+<a name="MIOS_HLP_GetIndex_2bytes"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_HLP_GetIndex_2bytes</strong></font></td>
@@ -4058,7 +4391,10 @@ entradas</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_HLP_GetIndex_2bytes">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_HLP_GetIndex_4bytes"></a>
+
+---
+
+<a name="MIOS_HLP_GetIndex_4bytes"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_HLP_GetIndex_4bytes</strong></font></td>
@@ -4081,7 +4417,10 @@ c&oacute;digo tras la tabla sea ejecutado si el n&uacute;mero
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_HLP_GetIndex_4bytes">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_HLP_IndirectJump"></a>
+
+---
+
+<a name="MIOS_HLP_IndirectJump"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_HLP_IndirectJump</strong></font></td>
@@ -4104,7 +4443,10 @@ deben estar localizadas en un segmento de 64k&nbsp;!</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_HLP_IndirectJump">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_Delay"></a>
+
+---
+
+<a name="MIOS_Delay"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_Delay</strong></font></td>
@@ -4133,7 +4475,10 @@ deben estar localizadas en un segmento de 64k&nbsp;!</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_Delay">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_GPCounterGet"></a>
+
+---
+
+<a name="MIOS_GPCounterGet"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_GPCounterGet</strong></font></td>
@@ -4158,7 +4503,10 @@ deben estar localizadas en un segmento de 64k&nbsp;!</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_GPCounterGet">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_Reset"></a>
+
+---
+
+<a name="MIOS_Reset"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_Reset</strong></font></td>
@@ -4183,7 +4531,10 @@ deben estar localizadas en un segmento de 64k&nbsp;!</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_Reset">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_SystemResume"></a>
+
+---
+
+<a name="MIOS_SystemResume"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_SystemResume</strong></font></td>
@@ -4208,7 +4559,10 @@ deben estar localizadas en un segmento de 64k&nbsp;!</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_SystemResume">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_SystemSuspend"></a>
+
+---
+
+<a name="MIOS_SystemSuspend"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_SystemSuspend</strong></font></td>
@@ -4233,7 +4587,10 @@ deben estar localizadas en un segmento de 64k&nbsp;!</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_SystemSuspend">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_UserResume"></a>
+
+---
+
+<a name="MIOS_UserResume"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_UserResume</strong></font></td>
@@ -4258,7 +4615,10 @@ deben estar localizadas en un segmento de 64k&nbsp;!</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_UserResume">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="MIOS_UserSuspend"></a>
+
+---
+
+<a name="MIOS_UserSuspend"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>MIOS_UserSuspend</strong></font></td>
@@ -4283,7 +4643,10 @@ deben estar localizadas en un segmento de 64k&nbsp;!</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_UserSuspend">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="USER_AIN_NotifyChange"></a>
+
+---
+
+<a name="USER_AIN_NotifyChange"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>USER_AIN_NotifyChange</strong></font></td>
@@ -4308,7 +4671,10 @@ deben estar localizadas en un segmento de 64k&nbsp;!</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_USER_AIN_NotifyChange">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="USER_DIN_NotifyToggle"></a>
+
+---
+
+<a name="USER_DIN_NotifyToggle"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>USER_DIN_NotifyToggle</strong></font></td>
@@ -4333,7 +4699,10 @@ deben estar localizadas en un segmento de 64k&nbsp;!</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_USER_DIN_NotifyToggle">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="USER_DISPLAY_Init"></a>
+
+---
+
+<a name="USER_DISPLAY_Init"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>USER_DISPLAY_Init</strong></font></td>
@@ -4366,7 +4735,10 @@ temporal</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_USER_DISPLAY_Init">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="USER_DISPLAY_Tick"></a>
+
+---
+
+<a name="USER_DISPLAY_Tick"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>USER_DISPLAY_Tick</strong></font></td>
@@ -4397,7 +4769,10 @@ cuando no se muestra en la pantalla ning&uacute;n mensaje temporal.</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_USER_DISPLAY_Tick">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="USER_ENC_NotifyChange"></a>
+
+---
+
+<a name="USER_ENC_NotifyChange"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>USER_ENC_NotifyChange</strong></font></td>
@@ -4422,7 +4797,10 @@ cuando no se muestra en la pantalla ning&uacute;n mensaje temporal.</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_USER_ENC_NotifyChange">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="USER_Init"></a>
+
+---
+
+<a name="USER_Init"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>USER_Init</strong></font></td>
@@ -4451,7 +4829,10 @@ cuando no se muestra en la pantalla ning&uacute;n mensaje temporal.</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_USER_Init">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="USER_LCD_Clear"></a>
+
+---
+
+<a name="USER_LCD_Clear"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>USER_LCD_Clear</strong></font></td>
@@ -4472,7 +4853,10 @@ cuando no se muestra en la pantalla ning&uacute;n mensaje temporal.</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_USER_LCD_Clear">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="USER_LCD_Cmd"></a>
+
+---
+
+<a name="USER_LCD_Cmd"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>USER_LCD_Cmd</strong></font></td>
@@ -4493,7 +4877,10 @@ cuando no se muestra en la pantalla ning&uacute;n mensaje temporal.</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_USER_LCD_Cmd">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="USER_LCD_CursorSet"></a>
+
+---
+
+<a name="USER_LCD_CursorSet"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>USER_LCD_CursorSet</strong></font></td>
@@ -4514,7 +4901,10 @@ cuando no se muestra en la pantalla ning&uacute;n mensaje temporal.</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_USER_LCD_CursorSet">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="USER_LCD_Data"></a>
+
+---
+
+<a name="USER_LCD_Data"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>USER_LCD_Data</strong></font></td>
@@ -4535,7 +4925,10 @@ cuando no se muestra en la pantalla ning&uacute;n mensaje temporal.</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_USER_LCD_Data">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="USER_LCD_Init"></a>
+
+---
+
+<a name="USER_LCD_Init"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>USER_LCD_Init</strong></font></td>
@@ -4556,7 +4949,10 @@ cuando no se muestra en la pantalla ning&uacute;n mensaje temporal.</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_USER_LCD_Init">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="USER_LCD_PrintChar"></a>
+
+---
+
+<a name="USER_LCD_PrintChar"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>USER_LCD_PrintChar</strong></font></td>
@@ -4577,7 +4973,10 @@ cuando no se muestra en la pantalla ning&uacute;n mensaje temporal.</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_USER_LCD_PrintChar">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="USER_LCD_SpecialCharInit"></a>
+
+---
+
+<a name="USER_LCD_SpecialCharInit"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>USER_LCD_SpecialCharInit</strong></font></td>
@@ -4598,7 +4997,10 @@ cuando no se muestra en la pantalla ning&uacute;n mensaje temporal.</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_USER_LCD_SpecialCharInit">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="USER_MIDI_NotifyRx"></a>
+
+---
+
+<a name="USER_MIDI_NotifyRx"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>USER_MIDI_NotifyRx</strong></font></td>
@@ -4625,7 +5027,10 @@ r&aacute;pido posible!</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_USER_MIDI_NotifyRx">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="USER_MIDI_NotifyTx"></a>
+
+---
+
+<a name="USER_MIDI_NotifyTx"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>USER_MIDI_NotifyTx</strong></font></td>
@@ -4653,7 +5058,10 @@ m&aacute;s r&aacute;pido posible!</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_USER_MIDI_NotifyTx">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="USER_MPROC_DebugTrigger"></a>
+
+---
+
+<a name="USER_MPROC_DebugTrigger"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>USER_MPROC_DebugTrigger</strong></font></td>
@@ -4676,7 +5084,10 @@ depuraci&oacute;n de errores (debug) se ha recibido v&iacute;a SysEx</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_USER_MPROC_DebugTrigger">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="USER_MPROC_NotifyFoundEvent"></a>
+
+---
+
+<a name="USER_MPROC_NotifyFoundEvent"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>USER_MPROC_NotifyFoundEvent</strong></font></td>
@@ -4705,7 +5116,10 @@ depuraci&oacute;n de errores (debug) se ha recibido v&iacute;a SysEx</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_USER_MPROC_NotifyFoundEvent">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="USER_MPROC_NotifyReceivedByte"></a>
+
+---
+
+<a name="USER_MPROC_NotifyReceivedByte"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>USER_MPROC_NotifyReceivedByte</strong></font></td>
@@ -4734,7 +5148,10 @@ depuraci&oacute;n de errores (debug) se ha recibido v&iacute;a SysEx</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_USER_MPROC_NotifyReceivedByte">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="USER_MPROC_NotifyReceivedEvent"></a>
+
+---
+
+<a name="USER_MPROC_NotifyReceivedEvent"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>USER_MPROC_NotifyReceivedEvent</strong></font></td>
@@ -4763,7 +5180,10 @@ depuraci&oacute;n de errores (debug) se ha recibido v&iacute;a SysEx</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_USER_MPROC_NotifyReceivedEvent">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="USER_MPROC_NotifyTimeout"></a>
+
+---
+
+<a name="USER_MPROC_NotifyTimeout"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>USER_MPROC_NotifyTimeout</strong></font></td>
@@ -4792,7 +5212,10 @@ depuraci&oacute;n de errores (debug) se ha recibido v&iacute;a SysEx</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_USER_MPROC_NotifyTimeout">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="USER_SR_Service_Finish"></a>
+
+---
+
+<a name="USER_SR_Service_Finish"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>USER_SR_Service_Finish</strong></font></td>
@@ -4824,7 +5247,10 @@ m&aacute;s r&aacute;pido posible!</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_USER_SR_Service_Finish">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="USER_SR_Service_Prepare"></a>
+
+---
+
+<a name="USER_SR_Service_Prepare"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>USER_SR_Service_Prepare</strong></font></td>
@@ -4855,7 +5281,10 @@ r&aacute;pido posible!</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_USER_SR_Service_Prepare">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="USER_Tick"></a>
+
+---
+
+<a name="USER_Tick"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>USER_Tick</strong></font></td>
@@ -4884,7 +5313,10 @@ r&aacute;pido posible!</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_USER_Tick">Volver</a></td>
   </tr>
 </tbody></table>
-<hr><a name="USER_Timer"></a>
+
+---
+
+<a name="USER_Timer"></a>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
   <tbody><tr>
     <td colspan="2" class="TABCOLOR1"><font size="3"><strong>USER_Timer</strong></font></td>
@@ -4915,4 +5347,5 @@ r&aacute;pido posible!</td>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_USER_Timer">Volver</a></td>
   </tr>
 </tbody></table>
-FOOTER
+
+<!-- FOOTER -->

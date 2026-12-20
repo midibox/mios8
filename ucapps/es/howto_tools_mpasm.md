@@ -1,19 +1,21 @@
-HEADER 3 Short MPASM Guide
+<!-- HEADER 3 Short MPASM Guide -->
 
-<h1>Gu&iacute;a corta de MPASM</h1>
+# Gu&iacute;a corta de MPASM
 
-<HR>
-<P CLASS=INFO><B>Note:</B> The usage of MPASM is expired, all MIOS applications have to be compiled with <A HREF="howto_tools_gpasm.html">GPASM</A> now!</P>
-<HR>
+---
 
-<p class="INFO">MPASM es parte de MPLAB IDE, una herramienta encadenadora gratu&iacute;ta provista por&nbsp;<a href="http://www.microchip.com/" target="_blank">Microchip</a>,
+**Note:** The usage of MPASM is expired, all MIOS applications have to be compiled with [GPASM](howto_tools_gpasm.html) now!
+
+---
+
+MPASM es parte de MPLAB IDE, una herramienta encadenadora gratu&iacute;ta provista por&nbsp;<a href="http://www.microchip.com/" target="_blank">Microchip</a>,
 el fabricante del microcontrolador PIC. Cada vez que cambias el
 c&oacute;digo fuente de una aplicaci&oacute;n MIOS, debe ser
 reensamblado y convertido en un archivo .syx - A continuaci&oacute;n,
-una gu&iacute;a paso por paso::</p><p>
+una gu&iacute;a paso por paso::
 <table align="center" cellpadding="0" cellspacing="20">
 <tbody><tr>
-    <td><a href="http://www.microchip.com/stellent/idcplg?IdcService=SS_GET_PAGE&amp;nodeId=1406&amp;dDocName=en019469&amp;part=SW007002" target="_blank"><img src="images/microchip.gif" alt="Link to the microchip.com" height="60" width="160"></a></td>
+    <td><a href="http://www.microchip.com/stellent/idcplg?IdcService=SS_GET_PAGE&nodeId=1406&dDocName=en019469&part=SW007002" target="_blank"><img src="images/microchip.gif" alt="Link to the microchip.com" height="60" width="160"></a></td>
     <td><img src="images/1x1dot.gif" alt="" width="10"></td>
     <td><span class="NORM">Descarga el medio de desarrollo MPLAB IDE si no lo tienes ya instalado en tu computadora.</span></td>
   </tr><tr>
@@ -62,8 +64,10 @@ Si el ensamblador no ha notificado ningun error, el nuevo archivo .hex
 puede ser cargado usando MIOS Studio (ver tambi&eacute;n&nbsp;<a href="mailto:../mios_bootstrap_newbies.html">esta p&aacute;gina</a>).</span></td>
   </tr></tbody></table>
 
-<HR>
-<P CLASS=INFO><B>Note:</B> The usage of MPASM is expired, all MIOS applications have to be compiled with <A HREF="howto_tools_gpasm.html">GPASM</A> now!</P>
-<HR>
+---
 
-FOOTER
+**Note:** The usage of MPASM is expired, all MIOS applications have to be compiled with [GPASM](howto_tools_gpasm.html) now!
+
+---
+
+<!-- FOOTER -->

@@ -1,32 +1,31 @@
-HEADER 3 MIDIbox SID
+<!-- HEADER 3 MIDIbox SID -->
 
-<h1>MIDIbox SID "Control Surface Step B"</h1>
-<h3>Date de Cr&eacute;ation: 2003</h3>
+# MIDIbox SID "Control Surface Step B"
 
-<p></p><center><img src="midibox_sid_cs/sid4fun.jpg" height="450" width="575"></center><p></p>
+### Date de Cr&eacute;ation: 2003
 
-<p class="INFO">La Control Surface "Step B" pour la MIDIbox SID permet de
+<center><img src="midibox_sid_cs/sid4fun.jpg" height="450" width="575"></center>
+
+La Control Surface "Step B" pour la MIDIbox SID permet de
 contr&ocirc;ler 3 modules SID suppl&eacute;mentaires depuis
 l'unit&eacute; de contr&ocirc;le. Chaque module SID requiert un module
 CORE d&eacute;di&eacute;, mais cette solution pr&eacute;sente quelques
-avantages compar&eacute;e au <a href="midibox_sid/mbsid_stereo.jpg">cablage MIDI en parall&egrave;le</a>&nbsp;:</p>
-<ul class="CL">
-   <li>tous les param&egrave;tres sont acc&eacute;ssibles sans avoir besoin de passer par un ordinateur</li>
-   <li>tous les modules SIDs esclaves peuvent partager le m&ecirc;me <a href="mbhp_bankstick.html">BankStick</a> avec le SID ma&icirc;tre (jusqu'&agrave; 8 BankSticks)</li>
-   <li>les
-changements de param&egrave;tres peuvent &ecirc;tre rout&eacute;s en
-temps r&eacute;el simultan&eacute;ment sur plusieurs SIDs&nbsp; - une
-fonction essentielle pour cr&eacute;er des effets st&eacute;r&eacute;o
-ou de gros sons mono.</li>
-   <li>des mode de jeu
-suppl&eacute;mentaires&nbsp;Super-Poly,&nbsp;Super-Arpeggiator, Split,
-Layer, Unisono deviennent possibles et seront impl&eacute;ment&eacute;s
-dans les prochaines mises &agrave; jours.</li>
-</ul>
+avantages compar&eacute;e au [cablage MIDI en parall&egrave;le](midibox_sid/mbsid_stereo.jpg)&nbsp;:
+- tous les param&egrave;tres sont acc&eacute;ssibles sans avoir besoin de passer par un ordinateur
+- tous les modules SIDs esclaves peuvent partager le m&ecirc;me [BankStick](mbhp_bankstick.html) avec le SID ma&icirc;tre (jusqu'&agrave; 8 BankSticks)
+- les
+  changements de param&egrave;tres peuvent &ecirc;tre rout&eacute;s en
+  temps r&eacute;el simultan&eacute;ment sur plusieurs SIDs&nbsp; - une
+  fonction essentielle pour cr&eacute;er des effets st&eacute;r&eacute;o
+  ou de gros sons mono.
+- des mode de jeu
+  suppl&eacute;mentaires&nbsp;Super-Poly,&nbsp;Super-Arpeggiator, Split,
+  Layer, Unisono deviennent possibles et seront impl&eacute;ment&eacute;s
+  dans les prochaines mises &agrave; jours.
 
-<h2>R&eacute;alisation</h2>
+## R&eacute;alisation
 
-<p class="DESC">Avant de parler de la partie mat&eacute;rielle, voici
+Avant de parler de la partie mat&eacute;rielle, voici
 quelques informations sur le principe du SID Step B: les messages vers
 les modules SIDs esclaves transitent par l'interface MIDI classique du
 module CORE. Chaque module esclave requiert une Device ID
@@ -39,18 +38,19 @@ est s&eacute;lectionn&eacute; pour tous les SIDs, diff&eacute;rents
 sons - jou&eacute; depuis le m&ecirc;me clavier - peuvent &ecirc;tre
 r&eacute;partis dans l'image st&eacute;r&eacute;o. Si chaque SID
 utilise son propre canal, des timbres plus complexes peuvent
-r&eacute;alis&eacute;s (<i>Note: l'impl&eacute;mentation PIC18F de la
+r&eacute;alis&eacute;s (*Note: l'impl&eacute;mentation PIC18F de la
 MIDIbox SID permet de r&eacute;partir les voix sur plusieurs zones du
 clavier (split), ainsi jusqu'&agrave; 12 voix peuvent &ecirc;tre
-superpos&eacute;es&nbsp;ou jou&eacute;es ind&eacute;pendamment</i>).</p>
+superpos&eacute;es&nbsp;ou jou&eacute;es ind&eacute;pendamment*).
 
-<p class="DESC">Comme mentionn&eacute; plus haut, le ma&icirc;tre
+Comme mentionn&eacute; plus haut, le ma&icirc;tre
 partage le Patch stock&eacute; dans le BankStick avec les modules
 esclaves. Cela permet de r&eacute;duire le co&ucirc;t et d'utiliser un
 m&ecirc;me setup pour plusieur SIDs sans avoir &agrave; copier les Patchs
-d'un BanckStick vers l'autre.<br>Aucun BanckStick ne doit &ecirc;tre install&eacute; sur les modules esclaves.</p>
+d'un BanckStick vers l'autre.\
+Aucun BanckStick ne doit &ecirc;tre install&eacute; sur les modules esclaves.
 
-<p class="DESC">Les &eacute;v&egrave;nements MIDI entrants comme les
+Les &eacute;v&egrave;nements MIDI entrants comme les
 Notes ou les CC sont renvoy&eacute;s par le MIDI merger
 int&eacute;gr&eacute; vers les modules esclaves lorsque le mode "Link"
 est actif. Seuls des transferts uni-directionnels sont
@@ -76,7 +76,8 @@ simultan&eacute;ment avec la Surface de Contr&ocirc;le et depuis un
 ordinateur ou un autre contr&ocirc;leur MIDI. Ce probl&egrave;me ne
 concerne pas les messages destin&eacute;s au module ma&icirc;tre. Trouver
 une solution &agrave; ce probl&egrave;me demanderait trop d'efforts et
-de complications, mais ce n'est finalement pas si g&ecirc;nant!<br>La
+de complications, mais ce n'est finalement pas si g&ecirc;nant!\
+La
 troisi&egrave;me limitation concernent votre config MIDI&nbsp;: vu que
 le MIDI
 merger du module CORE renvoie&nbsp; chaque &eacute;v&egrave;nement MIDI
@@ -85,25 +86,25 @@ recevra ces donn&eacute;es (boucle). Vous devez donc vous assurer que
 votre s&eacute;quenceur ne renvoie pas de nouveau ces
 &eacute;v&egrave;nements (fonction MIDI thru). Notez que ce
 probl&egrave;me n'apparait pas lorsque le mode "LINK" est
-d&eacute;sactiv&eacute;.</p>
+d&eacute;sactiv&eacute;.
 
-<h2>Hardware</h2>
+## Hardware
 
-<p class="DESC">Il est possible d'utiliser l'interface stepB sans aucun
+Il est possible d'utiliser l'interface stepB sans aucun
 module SID esclave, ou bien avec un, deux ou trois SID esclaves...
-Trois &eacute;tant le nombre maximal de SID esclaves possible.</p>
+Trois &eacute;tant le nombre maximal de SID esclaves possible.
 
-<p class="DESC">Le module CORE ma&icirc;tre doit &ecirc;tre
+Le module CORE ma&icirc;tre doit &ecirc;tre
 mont&eacute; avec un PIC18F452, le firmware appropri&eacute; est
-disponible &agrave; la page <a href="mios_download.html">MIOS download</a>&nbsp;. Les modules CORE esclaves peuvent eux&nbsp;&ecirc;tre &eacute;quip&eacute;s aussi bien d'un PIC18F452 que d'un
-PIC16F877 - donc, s'il vous reste quelques vieux PIC16F, voici une bonne occasion de les recycler!</p>
+disponible &agrave; la page [MIOS download](mios_download.html)&nbsp;. Les modules CORE esclaves peuvent eux&nbsp;&ecirc;tre &eacute;quip&eacute;s aussi bien d'un PIC18F452 que d'un
+PIC16F877 - donc, s'il vous reste quelques vieux PIC16F, voici une bonne occasion de les recycler!
 
-<p class="DESC">L'interfacage MIDI des modules ma&icirc;tre et esclaves se fait via le port J11 des modules CORE.
+L'interfacage MIDI des modules ma&icirc;tre et esclaves se fait via le port J11 des modules CORE.
 Avec cette connection digitale directe, il n'est plus n&eacute;cessaire
-d'utiliser un optocoupleur c&ocirc;t&eacute; esclave (-&gt; <b>Seul le port MIDI In du module CORE ma&icirc;tre requiert un optocoupleur</b>).<br>
-<a href="midibox_sid_cs/sid_csB_connections.gif">Ce diagramme</a> montre les inter-connections MIDI n&eacute;cessaires.</p>
+d'utiliser un optocoupleur c&ocirc;t&eacute; esclave (-&gt; **Seul le port MIDI In du module CORE ma&icirc;tre requiert un optocoupleur**).\
+[Ce diagramme](midibox_sid_cs/sid_csB_connections.gif) montre les inter-connections MIDI n&eacute;cessaires.
 
-<p class="DESC">Une alimentation unique peut &ecirc;tre partag&eacute;e
+Une alimentation unique peut &ecirc;tre partag&eacute;e
 par tous les modules. Le syst&egrave;me entier
 (4 modules COREs et 4 modules SIDs) dra&icirc;ne aux alentours de 600
 mA. Notez que le 7805 du module CORE ma&icirc;tre peut devenir
@@ -118,18 +119,20 @@ mesure o&ugrave; les 78xx n&eacute;cessite d'&ecirc;tre
 aliment&eacute;s en DC, il est recommand&eacute; de connecter ce
 r&eacute;gulateur de tension entre C9 (le condensateur 2200uF
 derri&egrave;re le pont-rectifieur) du module SID ET C5 du module CORE,
-comme expliqu&eacute; <a href="mbhp/mbhp_core_power_fix.pdf">ici</a>.</p>
-<p class="DESC">La meilleure solution consiste &agrave;
+comme expliqu&eacute; [ici](mbhp/mbhp_core_power_fix.pdf).
+
+La meilleure solution consiste &agrave;
 r&eacute;cup&eacute;rer l'alimentation d'origine du C64, car celle-ci
 d&eacute;livre et du 5V DC pour le CORE et du 9V pour le module SID -
-Vous trouverez le sch&eacute;ma <a href="mbhp/mbhp_4xsid_c64_psu_optimized.pdf">ici</a>.</p>
-<p class="INFO">Vous pouvez &eacute;galement r&eacute;aliser un PCB
-unique pour tout le circuit. R&eacute;f&eacute;rez-vous aux questions
-de&nbsp; Nebula dans <a href="http://www.midibox.org/forum/index.php?topic=994.15">cet article du forum</a>.</p>
+Vous trouverez le sch&eacute;ma [ici](mbhp/mbhp_4xsid_c64_psu_optimized.pdf).
 
-<p class="DESC">Les sorties audio des SIDs peuvent au choix &ecirc;tre
+Vous pouvez &eacute;galement r&eacute;aliser un PCB
+unique pour tout le circuit. R&eacute;f&eacute;rez-vous aux questions
+de&nbsp; Nebula dans [cet article du forum](http://www.midibox.org/forum/index.php?topic=994.15).
+
+Les sorties audio des SIDs peuvent au choix &ecirc;tre
 cascad&eacute;es (Audio Out SID1-&gt;Audio In SID2-&gt;Audio Out
-SID2-&gt;...) ou <a href="midibox_sid_cs/mbhp_sid_joined_audio.gif">connect&eacute;es en parall&egrave;le</a>
+SID2-&gt;...) ou [connect&eacute;es en parall&egrave;le](midibox_sid_cs/mbhp_sid_joined_audio.gif)
 via des r&eacute;sistances de 10k , afin d'obtenir deux canaux mixant
 les quatres signaux des quatres SIDs&nbsp;. Notez qu'aucune de ces deux
 solutions n'est la meilleure. Un mixer actif, r&eacute;alis&eacute;
@@ -139,81 +142,79 @@ meilleure solution, la plus flexible, consiste &agrave; utiliser 4
 canaux distincts sur une table de mix ou une carte son, un pour chaque
 SID, car ceci vous laisse la possibilit&eacute; de jouer avec les
 panoramiques et de router ind&eacute;pendamment les 4 sorties dans des
-effets s&eacute;par&eacute;s.</p>
+effets s&eacute;par&eacute;s.
 
-<p class="DESC">La configuration multi-SID requiert au minimum la surface de contr&ocirc;le minimum d&eacute;crite <a href="midibox_sid_cs.html">ici</a>.
+La configuration multi-SID requiert au minimum la surface de contr&ocirc;le minimum d&eacute;crite [ici](midibox_sid_cs.html).
 7 boutons suppl&eacute;mentaires et quelques LEDs sont
 n&eacute;cessaires pour une parfaite interaction avec les SIDs, un
-exemple de configuration est disponible ici: <a href="midibox_sid_cs/2x20_enc_multi.pdf">2x20_enc_multi.pdf</a>.
+exemple de configuration est disponible ici: [2x20_enc_multi.pdf](midibox_sid_cs/2x20_enc_multi.pdf).
 Notez que l'assignation des pins DIN et DOUT peuvent &ecirc;tre
 modifi&eacute;e dans l'application MIOS (voir fichier d'en-t&ecirc;te
 "main.asm") - Si vous souhaiter &eacute;conomiser un module DOUTX1, il
 est possible d'utiliser les pins libres du port J5 (sur le CORE) pour
-piloter les LEDs, voir <a href="midibox_sid_cs/2x20_enc_multi_w_j5.pdf">ce sch&eacute;ma</a>. Dans ce cas le param&egrave;tre SR ID doit &ecirc;tre chang&eacute; de 1 vers 0 dans le fichier "cs_menu_io_tables.inc".</p>
+piloter les LEDs, voir [ce sch&eacute;ma](midibox_sid_cs/2x20_enc_multi_w_j5.pdf). Dans ce cas le param&egrave;tre SR ID doit &ecirc;tre chang&eacute; de 1 vers 0 dans le fichier "cs_menu_io_tables.inc".
 
-<h2>Pr&eacute;paration des modules COREs PIC18F cores</h2>
+## Pr&eacute;paration des modules COREs PIC18F cores
 
-<p class="DESC">Step by step:
-</p><ul class="CL">
-   
-   <li>Nous partons du principe qu'&agrave;
-ce stade le bootstrap loader est charg&eacute; dans le PIC18F, et que
-le module ma&icirc;tre &agrave; l'ID MIOS: 0x00, et les esclaves l'ID
-MIOS: 0x01, 0x02 et 0x03 - si vous avez oubli&eacute; de d&eacute;finir
-l'ID correcte ID, utilisez l'application "change_id", disponible sur la
-page <a href="mios_download.html">MIOS download</a>, pour modifier
-l'en-t&ecirc;te ID. Dans ce cas vous devez vous assurer qu'un seul
-module esclave est connect&eacute; directement &agrave; votre PC, dans
-le cas contraire, tous les CORE charg&eacute;s avec cette application
-se retrouverait avec la m&ecirc;me ID!</li><li>Uploader le MIOS V1.7 ou sup&eacute;rieur dans le module ma&icirc;tre en suivant les instructions de la page <a href="mios_bootstrap.html">MIOS bootstrap</a>.Utilisez toujours la derni&egrave;re version disponible du MIOS!</li>
+Step by step:
+- Nous partons du principe qu'&agrave;
+  ce stade le bootstrap loader est charg&eacute; dans le PIC18F, et que
+  le module ma&icirc;tre &agrave; l'ID MIOS: 0x00, et les esclaves l'ID
+  MIOS: 0x01, 0x02 et 0x03 - si vous avez oubli&eacute; de d&eacute;finir
+  l'ID correcte ID, utilisez l'application "change_id", disponible sur la
+  page [MIOS download](mios_download.html), pour modifier
+  l'en-t&ecirc;te ID. Dans ce cas vous devez vous assurer qu'un seul
+  module esclave est connect&eacute; directement &agrave; votre PC, dans
+  le cas contraire, tous les CORE charg&eacute;s avec cette application
+  se retrouverait avec la m&ecirc;me ID!
+- Uploader le MIOS V1.7 ou sup&eacute;rieur dans le module ma&icirc;tre en suivant les instructions de la page [MIOS bootstrap](mios_bootstrap.html).Utilisez toujours la derni&egrave;re version disponible du MIOS!
+- Uploader l'application SID dans le module ma&icirc;tre. Vous trouverez dans l'archive SID diff&eacute;rents fichiers
+  .syx, utilisez soit le fichier "setup_6581_with_cs.syx" ou
+  "setup_8580_with_cs.syx", en fonction du type de chip SID install&eacute; dans vos modules.
+- Testez
+  le ma&icirc;tre avant d'aller plus loin! Vous pouvez vouys servir du
+  clavier virtuel de MIDI-Ox pour jouer quelques notes.
+  Notez que le canal MIDI #1 est s&eacute;lectionn&eacute; par
+  d&eacute;faut, mais si un BankStick est connect&eacute;, le canal peut
+  &ecirc;tre diff&eacute;rent en fonction du dernier Setup
+  sauvegard&eacute;. Le canal MIDI est affich&eacute; sur l'&eacute;cran
+  LCD, v&eacute;rifiez donc!
+- Appuyez
+  maintenant sur la touche LINK pour ouvrir la connection vers les
+  modules esclaves. si vous ne disposez pas (encore) de ce boutons,
+  envoyez *F0 00 00 7E 40 00 0D 01 00 58 28 00 01 00 00 00 00 00 00 F7* au module ma&icirc;tre - cette commande SysEx active le MIDI merger int&eacute;gr&eacute;.
+- Pr&eacute;parez
+  le MIOS pour votre premier module esclave avec l'ID MIOS 0x01 - vous
+  devez recompiler le fichier mios_v1_x.hex file (remplacez v1_x par la
+  version actuelle, le fichier est situ&eacute; dans le r&eacute;pertoire
+  hex/ de l'archive MIOS) avec "perl hex2syx.pl mios_v1_x.hex -os_upload
+  -device_id 0x01"
+- Uploadez le fichier g&eacute;n&eacute;r&eacute; mios_v1_x.syx .
+- Uploader
+  l'application SID dans le module esclave. L'archive SID contient des
+  fichiers .syx pr&eacute;par&eacute;s pour chaque ID esclave.
+- Recommencez l'op&eacute;ration pour les autres modules esclaves (ID 0x02 et 0x03)
+- Testez les modules esclaves.&nbsp;Notez que le canal MIDI #1 est s&eacute;lectionn&eacute; par d&eacute;faut, mais si un
+  BankStick est connect&eacute;, le canal peut &ecirc;tre diff&eacute;rent en fonction du
+  dernier Setup sauvegard&eacute;.
 
-   <li>Uploader l'application SID dans le module ma&icirc;tre. Vous trouverez dans l'archive SID diff&eacute;rents fichiers
-.syx, utilisez soit le fichier "setup_6581_with_cs.syx" ou
-"setup_8580_with_cs.syx", en fonction du type de chip SID install&eacute; dans vos modules.</li>
-   <li>Testez
-le ma&icirc;tre avant d'aller plus loin! Vous pouvez vouys servir du
-clavier virtuel de MIDI-Ox pour jouer quelques notes.
-Notez que le canal MIDI #1 est s&eacute;lectionn&eacute; par
-d&eacute;faut, mais si un BankStick est connect&eacute;, le canal peut
-&ecirc;tre diff&eacute;rent en fonction du dernier Setup
-sauvegard&eacute;. Le canal MIDI est affich&eacute; sur l'&eacute;cran
-LCD, v&eacute;rifiez donc!</li>
-   <li>Appuyez
-maintenant sur la touche LINK pour ouvrir la connection vers les
-modules esclaves. si vous ne disposez pas (encore) de ce boutons,
-envoyez <i>F0 00 00 7E 40 00 0D 01 00 58 28 00 01 00 00 00 00 00 00 F7</i> au module ma&icirc;tre - cette commande SysEx active le MIDI merger int&eacute;gr&eacute;.
-   </li><li>Pr&eacute;parez
-le MIOS pour votre premier module esclave avec l'ID MIOS 0x01 - vous
-devez recompiler le fichier mios_v1_x.hex file (remplacez v1_x par la
-version actuelle, le fichier est situ&eacute; dans le r&eacute;pertoire
-hex/ de l'archive MIOS) avec "perl hex2syx.pl mios_v1_x.hex -os_upload
--device_id 0x01"</li>
-   <li>Uploadez le fichier g&eacute;n&eacute;r&eacute; mios_v1_x.syx .</li>
-   <li>Uploader
-l'application SID dans le module esclave. L'archive SID contient des
-fichiers .syx pr&eacute;par&eacute;s pour chaque ID esclave.</li>
-   <li>Recommencez l'op&eacute;ration pour les autres modules esclaves (ID 0x02 et 0x03)</li>
-   <li>Testez les modules esclaves.&nbsp;Notez que le canal MIDI #1 est s&eacute;lectionn&eacute; par d&eacute;faut, mais si un
-BankStick est connect&eacute;, le canal peut &ecirc;tre diff&eacute;rent en fonction du
-dernier Setup sauvegard&eacute;.</li>
-</ul>
+## Pr&eacute;paration des modules esclaves PIC16F
 
-<h2>Pr&eacute;paration des modules esclaves PIC16F</h2>Si des modules
+Si des modules
 esclaves &eacute;quip&eacute;s de PIC16F sont connect&eacute;s, vous
 devez changer leur ID mat&eacute;rielle manuellement. Le premier
 esclaves requiert l'ID 1, le second esclave l'ID 2, le troisi&egrave;me
 l'ID 3. Cette op&eacute;ration peut &ecirc;tre faite avec MIDI-Ox,
-connectez simplement <b>un seul core</b> &agrave; votre PC et envoyez les commandes SysEx suivantes&nbsp;: <i>F0 00 00 7E 46 [old device-number] 0D 03 00 [new device-number] F7</i>.<br>
-<b>Slave 1: </b> F0 00 00 7E 46 00 0D 03 00 01 F7<br>
-<b>Slave 2: </b> F0 00 00 7E 46 00 0D 03 00 02 F7<br>
-<b>Slave 3: </b> F0 00 00 7E 46 00 0D 03 00 03 F7<p></p>
+connectez simplement **un seul core** &agrave; votre PC et envoyez les commandes SysEx suivantes&nbsp;: *F0 00 00 7E 46 \[old device-number\] 0D 03 00 \[new device-number\] F7*.\
+**Slave 1:**  F0 00 00 7E 46 00 0D 03 00 01 F7\
+**Slave 2:**  F0 00 00 7E 46 00 0D 03 00 02 F7\
+**Slave 3:**  F0 00 00 7E 46 00 0D 03 00 03 F7
 
-<h2>Prise en Main</h2>
+## Prise en Main
 
-<p></p><center><img src="midibox_sid_cs/sid_csB_panel.gif" height="252" width="575"></center><p></p>
+<center><img src="midibox_sid_cs/sid_csB_panel.gif" height="252" width="575"></center>
 
-<p class="DESC">R&eacute;f&eacute;rez-vous &agrave; l' <a href="midibox_sid_cs.html">Introduction sur l'unit&eacute; de contr&ocirc;le</a> pour savoir comment naviguer dans les menus. Le tableau suivant liste les fonctions des boutons et LEDs suppl&eacute;mentaires.</p>
-
+R&eacute;f&eacute;rez-vous &agrave; l' [Introduction sur l'unit&eacute; de contr&ocirc;le](midibox_sid_cs.html) pour savoir comment naviguer dans les menus. Le tableau suivant liste les fonctions des boutons et LEDs suppl&eacute;mentaires.
 <table class="BOX" align="center" border="1" cellpadding="3" cellspacing="2" width="100%">
   <tbody><tr>
     <td> <span class="BIG">SID1-4</span></td>
@@ -224,9 +225,8 @@ qui vous permet de passer rapidement d'un SID &agrave; l'autre. Il est
 simultan&eacute;ment en maintenant enfonc&eacute; l'un des bouton SID
 pendant que vous s&eacute;lectionnez les suivants - dans ce cas les
 changements affecteront tous les SIDs s&eacute;lectionn&eacute;s.
-Here a <A HREF="http://www.midibox.org/videos/mbsid_cs_sidbuttons.avi">video</A></SPAN></TD>
+Here a <a href="http://www.midibox.org/videos/mbsid_cs_sidbuttons.avi">video</a></span></td>
   </tr>
-
   <tr>
     <td> <span class="BIG">Link</span></td>
     <td> <span class="NORM">Ce
@@ -235,7 +235,6 @@ vers les modules esclaves. Notez que cette fonction est
 d&eacute;sactiv&eacute;e au d&eacute;marrage. Vous pouvez
 invers&eacute; ce comportement en mettant sur 1 l'entr&eacute;e &lt; <i>#define CS_MENU_DEFAULT_LINK</i> dans le fichier main.asm du firmware.</span></td>
   </tr>
-
   <tr>
     <td> <span class="BIG">CC</span></td>
     <td> <span class="NORM">Cette
@@ -246,7 +245,6 @@ Out. Si vous avez connect&eacute; ce port au MIDI In de votre
 ordinateur, vous pouvez enregistrez vos mouvements et variations (par
 exemple les mouvements de filtre ou les slides du portamento)</span></td>
   </tr>
-
   <tr>
     <td> <span class="BIG">Edit</span></td>
     <td> <span class="NORM">Lorsque
@@ -259,6 +257,8 @@ chose &agrave; sauvegarder).</span></td>
   </tr>
 </tbody></table>
 
-<h2>Cela ne vous suffit toujours pas?!</h2>
-<p class="INFO"><a href="midibox_sid_csC.html">...alors, allons un peu plus loin, par ici...</a></p>
-FOOTER
+## Cela ne vous suffit toujours pas?!
+
+[...alors, allons un peu plus loin, par ici...](midibox_sid_csC.html)
+
+<!-- FOOTER -->

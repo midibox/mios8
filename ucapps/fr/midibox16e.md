@@ -1,16 +1,16 @@
-HEADER 3 MIDIbox64E
+<!-- HEADER 3 MIDIbox64E -->
 
-<h1>MIDIbox64E</h1>
-<h3>Cr&eacute;&eacute; en Mai 2002, re-design&eacute; &agrave; partir du projet inachev&eacute; <a href="midibox/midibox_2_foto.jpg">MIDIbox2</a> de 1999</h3>
+# MIDIbox64E
 
-<p></p><center><img src="midibox16e/midibox16e.jpg" width="575"></center><p></p>
+### Cr&eacute;&eacute; en Mai 2002, re-design&eacute; &agrave; partir du projet inachev&eacute; [MIDIbox2](midibox/midibox_2_foto.jpg) de 1999
 
-<h1>La longue Liste des Fonctionnalit&eacute;s en Bas de Page :-) </h1>
+<center><img src="midibox16e/midibox16e.jpg" width="575"></center>
+
+# La longue Liste des Fonctionnalit&eacute;s en Bas de Page :-)
 
 <dl>
-  <dt></dt><h2> <img src="images/bullet.gif" alt=""> T&eacute;l&eacute;chargement </h2>
+  <dt></dt><h2>  T&eacute;l&eacute;chargement </h2>
   <dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
-
     <tbody><tr>
       <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Sch&eacute;ma &amp; PCBs</strong></font></td>
     </tr>
@@ -24,7 +24,6 @@ HEADER 3 MIDIbox64E
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">voir MIDIbox Hardware Platform</td>
     </tr>
-
     <tr>
       <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Firmware</strong></font></td>
     </tr>
@@ -50,7 +49,6 @@ aux boutons en plus des &eacute;v&egrave;nement MIDI et Meta&nbsp;</td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">ChangeLog de la MIDIbox64E&nbsp;</td>
     </tr>
-
     <tr>
       <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Panel Layout</strong></font></td>
     </tr>
@@ -62,7 +60,6 @@ Je leur ai mailer le fichier projet et ils m'ont renvoy&eacute; ma
 fa&ccedil;ade dans les 9 jours! :-) Cette fa&ccedil;ade est
 mont&eacute;e sur un chassis TEKO364, que vous pouvez commander chez <a href="http://www.reichelt.de" target="_blank">Reichelt</a>. Utilisez ce projet comme base pour votre propre design.</td>
     </tr>
-
     <tr>
       <td colspan="3" class="TABCOLOR1"><font size="3"><strong>.syx File Generator</strong></font></td>
     </tr>
@@ -85,7 +82,6 @@ L'archive contient &eacute;galement quelques exemples de configuration!</td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">Editeur pour les MIDIbox 64E et gestionnaire d'upload par&nbsp;<a href="mailto:serge@programmeert.com">Serge</a></td>
     </tr>
-
     <tr>
       <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Tutorial</strong></font></td>
     </tr>
@@ -99,15 +95,14 @@ L'archive contient &eacute;galement quelques exemples de configuration!</td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">Le tutoriel MIDIbox64E&nbsp;</td>
     </tr>
-
     <tr>
       <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Misc.</strong></font></td>
     </tr>
-    <TR>
-      <TD CLASS=TABCOLOR2><A HREF="http://www.suckow.de/ralf/ledmatrix4x20/">LINK</A></TD>
-      <TD CLASS=TABCOLOR2>LINK</TD>
-      <TD CLASS=TABCOLOR2>4x20 LED matrix extension for RGB LEDs by Ralf Suckow</TD>
-    </TR>
+    <tr>
+      <td class="TABCOLOR2"><a href="http://www.suckow.de/ralf/ledmatrix4x20/">LINK</a></td>
+      <td class="TABCOLOR2">LINK</td>
+      <td class="TABCOLOR2">4x20 LED matrix extension for RGB LEDs by Ralf Suckow</td>
+    </tr>
     <tr>
       <td class="TABCOLOR2"><a href="http://forum.ucapps.de">MIDIbox Forum</a></td>
       <td class="TABCOLOR2">LINK</td>
@@ -133,13 +128,11 @@ L'archive contient &eacute;galement quelques exemples de configuration!</td>
       <td class="TABCOLOR2">18k</td>
       <td class="TABCOLOR2">Exemple d'environnement pour Logic Audio&nbsp;V4 et sup&eacute;rieur.</td>
     </tr>
-
   </tbody></table></dd>
 </dl>
 
 <dl>
-  <dt></dt><h2> <img src="images/bullet.gif" alt=""> Combien d'Encodeurs Rotatifs? </h2>
-
+  <dt></dt><h2>  Combien d'Encodeurs Rotatifs? </h2>
   <dd><p class="DESC">En
 principe 128 entr&eacute;es digitales sont disponibles, chaque bouton
 alloue une entr&eacute;e, chaque encodeur rotatif deux entr&eacute;es.
@@ -182,15 +175,13 @@ pr&eacute;voyez pour cela un encodeur rotatif suppl&eacute;mentaire.</p>
 </dl>
 
 <dl>
-  <dt></dt><h2> <img src="images/bullet.gif" alt=""> Combien de Boutons? </h2>
-
+  <dt></dt><h2>  Combien de Boutons? </h2>
   <dd><p class="DESC">Au minimum 8 boutons pour la navigation et 4 pour les "Special Functions" les plus utilis&eacute;es (voir le <a href="midibox64e_tutorial.html">Tutoriel</a><a href="midibox64e_tutorial.html"> MIDIbox64E </a>)</p>
   </dd>
 </dl>
 
 <dl>
-  <dt></dt><h2> <img src="images/bullet.gif" alt=""> Combien de LEDs? </h2>
-
+  <dt></dt><h2>  Combien de LEDs? </h2>
   <dd><p class="DESC">Il faut tout d'abord distinguer les LEDs assign&eacute;es aux boutons des LEDrings assign&eacute;s aux encodeurs.</p>
    <p class="DESC">Les
 LEDrings sont un plus pour l'ergonomie g&eacute;n&eacute;rale, mais il
@@ -212,8 +203,7 @@ contr&ocirc;l&eacute;es via MIDI (-&gt;&nbsp;support du "MIDI remote" natif ). V
 </dl>
 
 <dl>
-  <dt></dt><h2> <img src="images/bullet.gif" alt=""> Disponibilit&eacute; des Encodeurs Rotatifs </h2>
-
+  <dt></dt><h2>  Disponibilit&eacute; des Encodeurs Rotatifs </h2>
   <dd><p class="DESC"><b>Conseil:</b> il es recommand&eacute; d'utiliser des encodeurs rotatifs sans d&eacute;tente m&eacute;canique (en allemand: <i>"ohne mechanische Rasterung"</i>, en anglais:<i>"non-detented"</i>&nbsp;)
 pour la MIDIbox64e, dans le cas contraire vous ne pourriez profiter de
 la r&eacute;solution "quadrupl&eacute;e" propos&eacute;e par le
@@ -232,7 +222,7 @@ d&eacute;tente.</p>
 
 <a name="Configuration"></a>
 <dl>
-   <dt></dt><h2> <img src="images/bullet.gif" alt=""> Configuration </h2>
+   <dt></dt><h2>  Configuration </h2>
    <dd>
 <p class="DESC">Si votre MIDIbox est &eacute;quip&eacute;e d'un
 &eacute;cran, vous pouvez configurer la plupart des param&egrave;tres
@@ -253,11 +243,64 @@ Macintosh, Be-OS, Linux, ...<br>
    </dd>
 </dl>
 
-
 <dl>
-  <dt></dt><h2> <img src="images/bullet.gif" alt=""> D&eacute;veloppement </h2>
+  <dt></dt><h2>  D&eacute;veloppement </h2>
 </dl>
-<pre>   || Implement&eacute;:<br>   ||<br>  0%|   o 128 "virtual pots" qui peuvent &ecirc;tre contr&ocirc;l&eacute;s par <br>   ||     64 encodeurs rotatifs<br>   ||   o Gestion des encodeurs rotatifs avec interpolation (r&eacute;solution quadrupl&eacute;e)<br>   ||     Exemple: un encodeur STEC16B envoie normalement 24 impulsion par tour, mais<br>   ||     le pilote du MIOS r&eacute;agit &agrave; chaque front ascendant et descendant, ce qui donne<br>   ||     finalement 96 pas par rotation!<br>   ||   o jusqu'&agrave; 64 boutons, 64 LEDs (comme la MIDIbox64)<br>   ||   o s&eacute;lection ind&eacute;pendante des param&egrave;tres (parmis 128) "&agrave; la vol&eacute;e"<br>   ||   o prise en charge des BankStick (+4*8=32 banques par BankStick)<br>   ||   o prise en charge des &eacute;crans 2*16<br>   ||   o prise en charge (optionnelle)des LED-Ring avec jusqu'&agrave; 16*16 LEDs<br>   ||   o 4 mod&egrave;les de LED-Ring librement &eacute;ditables par Banque<br>   ||   o Navigation dans les Menus gr&acirc;ce &agrave; 2 boutons curseurs et un touche Exec<br>   ||   o Plusieurs modes d'affichage<br>   ||   o Edition du nom des &eacute;v&egrave;nements (avec l'option BankStick)<br>   ||   o Bouton Snapshot avec fonction alternative Save/Recall <br>   ||   o Mode MIDI Learn pour chaque encodeur<br>   ||   o Mode MIDI Learn "Single encoder", "automatic row channel", <br>   ||     "automatic row add" (par encodeur, par canal, par num&eacute;ro. Voir tutoriel)<br>   ||   o Des "Meta Events" permettent d'envoyer des requ&ecirc;tes SysEx et autre)<br>   ||   o Merger MIDI <br>   ||   o Changement de setup via SysEx<br>   ||   o valeurs min/max pour les encoders<br>   ||   o Envoi de valeurs absolues: xx xx [from min to max]<br>   ||   o Envoi de valeurs relatives: xx xx 40 +/- speed<br>   ||   o Envoi de valeurs relatives: xx xx 00 +/- speed<br>   ||   o Envoi de valeurs relatives: xx xx 40 +/- 1<br>   ||   o Envoi de valeurs relatives: xx xx 00 +/- 1<br>   ||   o Envoi de valeurs CC relatives: CC Inc/Dec xx<br>   ||   o Mode progressif pour les encodeurs (vitesse d'inc/dec relative &agrave; la vitesse de rotation)<br>   ||   o Bouton "Fast" pour activer le Mode Progressif<br>   ||   o Bouton "Slow"<br>   ||   o Plusieur comportements pour les boutons, comme sur la MIDIbox Plus<br>   ||   o Filtrage d'&eacute;v&egrave;nement MIDI optionnel pour le Merger<br>   ||<br>   || Fonctions suppl&eacute;mentaires propos&eacute;es avec la version MIOS:<br>   ||   o Tourne sur un PIC18F452<br>   ||   o Edition &agrave; l'&eacute;cran des &eacute;v&egrave;nements MIDI<br>   ||   o Edition &agrave; l'&eacute;cran des noms de pots<br>   ||   o Edition &agrave; l'&eacute;cran des noms de Banques<br>   ||   o Jusqu'&agrave; 8 BankSticks peuvent &ecirc;tre connect&eacute;s (-&gt; jusqu'&agrave; 64 Banques)<br>   ||   o "Remote Control" via SysEx<br>   ||   o copie d'une Banque vers une autres<br>   ||   o Canal MIDI Global optionnel<br>   ||   o Fonction "Morphing" pour passer progressivement d'une sc&egrave;ne &agrave; l'autre<br>   ||   o Jusqu'&agrave; 64 potars ou jusqu'&agrave; 8 faders motoris&eacute;s peuvent &ecirc;tres connect&eacute;s<br>   ||     en plus des encodeurs rotatifs<br>   ||<br>100%|<br>   ||<br>   \/<br></pre>
 
+```
+   || Implementé:
+   ||
+  0%|   o 128 "virtual pots" qui peuvent être contrôlés par 
+   ||     64 encodeurs rotatifs
+   ||   o Gestion des encodeurs rotatifs avec interpolation (résolution quadruplée)
+   ||     Exemple: un encodeur STEC16B envoie normalement 24 impulsion par tour, mais
+   ||     le pilote du MIOS réagit à chaque front ascendant et descendant, ce qui donne
+   ||     finalement 96 pas par rotation!
+   ||   o jusqu'à 64 boutons, 64 LEDs (comme la MIDIbox64)
+   ||   o sélection indépendante des paramètres (parmis 128) "à la volée"
+   ||   o prise en charge des BankStick (+4*8=32 banques par BankStick)
+   ||   o prise en charge des écrans 2*16
+   ||   o prise en charge (optionnelle)des LED-Ring avec jusqu'à 16*16 LEDs
+   ||   o 4 modèles de LED-Ring librement éditables par Banque
+   ||   o Navigation dans les Menus grâce à 2 boutons curseurs et un touche Exec
+   ||   o Plusieurs modes d'affichage
+   ||   o Edition du nom des évènements (avec l'option BankStick)
+   ||   o Bouton Snapshot avec fonction alternative Save/Recall 
+   ||   o Mode MIDI Learn pour chaque encodeur
+   ||   o Mode MIDI Learn "Single encoder", "automatic row channel", 
+   ||     "automatic row add" (par encodeur, par canal, par numéro. Voir tutoriel)
+   ||   o Des "Meta Events" permettent d'envoyer des requêtes SysEx et autre)
+   ||   o Merger MIDI 
+   ||   o Changement de setup via SysEx
+   ||   o valeurs min/max pour les encoders
+   ||   o Envoi de valeurs absolues: xx xx [from min to max]
+   ||   o Envoi de valeurs relatives: xx xx 40 +/- speed
+   ||   o Envoi de valeurs relatives: xx xx 00 +/- speed
+   ||   o Envoi de valeurs relatives: xx xx 40 +/- 1
+   ||   o Envoi de valeurs relatives: xx xx 00 +/- 1
+   ||   o Envoi de valeurs CC relatives: CC Inc/Dec xx
+   ||   o Mode progressif pour les encodeurs (vitesse d'inc/dec relative à la vitesse de rotation)
+   ||   o Bouton "Fast" pour activer le Mode Progressif
+   ||   o Bouton "Slow"
+   ||   o Plusieur comportements pour les boutons, comme sur la MIDIbox Plus
+   ||   o Filtrage d'évènement MIDI optionnel pour le Merger
+   ||
+   || Fonctions supplémentaires proposées avec la version MIOS:
+   ||   o Tourne sur un PIC18F452
+   ||   o Edition à l'écran des évènements MIDI
+   ||   o Edition à l'écran des noms de pots
+   ||   o Edition à l'écran des noms de Banques
+   ||   o Jusqu'à 8 BankSticks peuvent être connectés (-> jusqu'à 64 Banques)
+   ||   o "Remote Control" via SysEx
+   ||   o copie d'une Banque vers une autres
+   ||   o Canal MIDI Global optionnel
+   ||   o Fonction "Morphing" pour passer progressivement d'une scène à l'autre
+   ||   o Jusqu'à 64 potars ou jusqu'à 8 faders motorisés peuvent êtres connectés
+   ||     en plus des encodeurs rotatifs
+   ||
+100%|
+   ||
+   \/
+```
 
-FOOTER
+<!-- FOOTER -->

@@ -1,26 +1,28 @@
-HEADER 3 MBHP IIC SpeakJet Module
+<!-- HEADER 3 MBHP IIC SpeakJet Module -->
 
-<h1>Plataforma de Hardware MIDIbox&nbsp;, M&oacute;dulo SpeakJet IIC</h1>
-<h2> &iexcl;&iexcl;&iexcl; Esta p&aacute;gina est&aacute; en construcci&oacute;n !!! </h2>
-<p class="INFO">Comentarios cortos sobre las caracter&iacute;sticas de este m&oacute;dulo:<br>
-</p><ul class="CL">
-  <li>SpeakJet accessible v&iacute;a IIC, ID de dispositivo 0x20, 0x22, 0x24 o 0x26 (seleccionable con dos jumpers en J2)</li>
-  <li>Adicionalmente,
-el SpeakJet se puede controlar desde un puerto COM. Las dos corrientes
-seriales son fusionadas dentro del PIC16F88</li>
-  <li>Para correcci&oacute;n de errores, el dato IIC recibido tambi&eacute;n se redirige a&nbsp;COM Rx</li>
-  <li>La tasa de baudios de SpeakJet est&aacute; configurada en 19200 baudios durante el arranque</li>
-  <li>Circuito de Audio Amp a&uacute;n no es parte del esquema -en el esquema final se incluir&aacute; una buena soluci&oacute;n</li>
-</ul>
-<p></p>
+# Plataforma de Hardware MIDIbox&nbsp;, M&oacute;dulo SpeakJet IIC
+
+## &iexcl;&iexcl;&iexcl; Esta p&aacute;gina est&aacute; en construcci&oacute;n !!!
+
+Comentarios cortos sobre las caracter&iacute;sticas de este m&oacute;dulo:
+- SpeakJet accessible v&iacute;a IIC, ID de dispositivo 0x20, 0x22, 0x24 o 0x26 (seleccionable con dos jumpers en J2)
+- Adicionalmente,
+  el SpeakJet se puede controlar desde un puerto COM. Las dos corrientes
+  seriales son fusionadas dentro del PIC16F88
+- Para correcci&oacute;n de errores, el dato IIC recibido tambi&eacute;n se redirige a&nbsp;COM Rx
+- La tasa de baudios de SpeakJet est&aacute; configurada en 19200 baudios durante el arranque
+- Circuito de Audio Amp a&uacute;n no es parte del esquema -en el esquema final se incluir&aacute; una buena soluci&oacute;n
+
 <dl>
-  <dt></dt><h2> <img src="images/bullet.gif" alt=""> Aplicaci&oacute;n SpeakJet MIDIbox&nbsp;</h2></dl><dl>
+  <dt></dt><h2>  Aplicaci&oacute;n SpeakJet MIDIbox&nbsp;</h2></dl>
+
+<dl>
   <dd>
     <p class="INFO">Audiocommander
 ha desarrollado una aplicaci&oacute;n para este m&oacute;dulo! Puedes
 encontrar los detalles, firmware y un circuito mejorado en el <a href="http://www.midibox.org/dokuwiki/doku.php?id=midibox_speakjet">Wiki MIDIbox</a>.</p>
   </dd>
-<dt></dt><h2> <img src="images/bullet.gif" alt=""> Para Programadores: algoritmo de acceso MBHP_IIC_SPEAKJET&nbsp; </h2>
+<dt></dt><h2>  Para Programadores: algoritmo de acceso MBHP_IIC_SPEAKJET&nbsp; </h2>
   <dd>
     <p class="DESC">Con
 MIOS V1.9 y superiores, se puede acceder al m&oacute;dulo
@@ -29,7 +31,7 @@ MBHP_IIC_SPEAKJET con las siguientes funciones de transmisi&oacute;n:</p>
 <p class="DESC">Ejemplo que solo redirige los Eventos de Nota entrantes hacia el SpeakJet:</p>
 <tt><pre>/////////////////////////////////////////////////////////////////////////////<br>// MIOS llama a esta funci&oacute;n despu&eacute;s del arranque para inicializar la aplicaci&oacute;n<br>/////////////////////////////////////////////////////////////////////////////<br>void Init(void) __wparam<br>{<br>  // init interface to MBHP_IIC_SPEAKJET<br>  IIC_SPEAKJET_Init();<br>}<br><br>/////////////////////////////////////////////////////////////////////////////<br>// MIOS llama a esta funci&oacute;n cuando se ha recibido un evento MIDI completo<br>/////////////////////////////////////////////////////////////////////////////<br>void MPROC_NotifyReceivedEvnt(<br>  unsigned char evnt0, unsigned char evnt1, unsigned char evnt2) __wparam<br>{<br>  if( evnt0 == 0x90 ) {<br>    IIC_SPEAKJET_TransmitStart(0);<br>    IIC_SPEAKJET_TransmitByte(evnt1 | 0x80);<br>    IIC_SPEAKJET_TransmitStop();<br>  }<br>}<br></pre></tt><p></p>
 <dl>
-   <dt></dt><h2> <img src="images/bullet.gif" alt=""> Descarga </h2>
+   <dt></dt><h2>  Descarga </h2>
    <dd>
    </dd><dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
     <tbody><tr>
@@ -47,7 +49,6 @@ MBHP_IIC_SPEAKJET con las siguientes funciones de transmisi&oacute;n:</p>
       <td class="TABCOLOR2">-</td>
     </tr>
   </tbody></table></dd>
-
   <dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
     <tbody><tr>
       <td colspan="4" class="TABCOLOR1"><font size="3">Firmware</font></td>
@@ -70,6 +71,6 @@ disponible en el m&oacute;dulo core (CORE::R2).<br>
 Los usuarios de MBHP_CORE_V3 se dr&aacute;n cuenta de que ambas
 resistencias pull-up ya est&aacute;n puestas- &iexcl;No hace falta
 a&ntilde;adir ninguna resistencia adicional!</p>
+</dd></dl>
 
-
-FOOTER
+<!-- FOOTER -->

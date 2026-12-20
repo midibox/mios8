@@ -1,17 +1,19 @@
-HEADER 3 MBHP SHX8 Module
+<!-- HEADER 3 MBHP SHX8 Module -->
 
-<h1>Plataforma de Hardware MIDIbox, M&oacute;dulo SHX8</h1><center><img src="mbhp/mbhp_shx8.jpg" height="377" width="600"></center><p></p>
+# Plataforma de Hardware MIDIbox, M&oacute;dulo SHX8
 
-<p class="INFO">El m&oacute;dulo MBHP_SHX8 expande <a href="mbhp_aout.html">MBHP_AOUT</a>
+<center><img src="mbhp/mbhp_shx8.jpg" height="377" width="600"></center>
+
+El m&oacute;dulo MBHP_SHX8 expande [MBHP_AOUT](mbhp_aout.html)
 &nbsp;para conseguir salidas de hasta 64 CV. Consiste en 8 chips
-Sample&amp;Hold que multiplexan las salidas anal&oacute;gicas del
+Sample&Hold que multiplexan las salidas anal&oacute;gicas del
 MAX525. Reuerda que este m&oacute;dulo requiere un soporte especial de
 la aplicaci&oacute;n que no es posible en todos los casos. Actualmente
-solo la <a href="midibox64.html">MIDIbox64</a> puede manejar el
+solo la [MIDIbox64](midibox64.html) puede manejar el
 m&oacute;dulo, y la latencia , en el peor de los casos, es de 8mS!
-Planeamos dar una opci&oacute;n en el futuro para&nbsp; <a href="midibox_cv.html">MIDIbox CV</a> con una latencia mucho menor, pero sin las caracter&iacute;sticas de entrada anal&oacute;gica de MIDIbox64.</p>
+Planeamos dar una opci&oacute;n en el futuro para&nbsp; [MIDIbox CV](midibox_cv.html) con una latencia mucho menor, pero sin las caracter&iacute;sticas de entrada anal&oacute;gica de MIDIbox64.
 <dl>
-   <dt></dt><h2> <img src="images/bullet.gif" alt=""> Descarga </h2>
+   <dt></dt><h2>  Descarga </h2>
    <dd>
    </dd><dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
     <tbody><tr>
@@ -25,8 +27,6 @@ Planeamos dar una opci&oacute;n en el futuro para&nbsp; <a href="midibox_cv.html
       <td class="TABCOLOR2"><a href="mbhp/mbhp_shx8_v1.gif">mbhp_shx8_v1.gif</a></td>
     </tr>
   </tbody></table></dd>
-
-
   <dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
     <tbody><tr>
       <td colspan="4" class="TABCOLOR1"><font size="3">Informaci&oacute;n adicional</font></td></tr><tr><td class="TABCOLOR1"><font size="2"><strong>Archivo</strong></font></td>
@@ -38,7 +38,9 @@ Planeamos dar una opci&oacute;n en el futuro para&nbsp; <a href="midibox_cv.html
       <td class="TABCOLOR2">1k</td>
       <td class="TABCOLOR2"><a href="http://www.mouser.com/" target="_blank">Lista de pedido para Mouser</a> </td></tr><tr><td class="TABCOLOR2"><a href="mbhp/mbhp_shx8_interconnections.pdf">mbhp_shx8_interconnections.pdf</a></td>
       <td class="TABCOLOR2">9k</td>
-      <td class="TABCOLOR2">Diagrama de conexi&oacute;n para el m&oacute;dulo SHX8</td></tr></tbody></table></dd></dl><dl><h2> <img src="images/bullet.gif" alt=""> Pinning </h2>
+      <td class="TABCOLOR2">Diagrama de conexi&oacute;n para el m&oacute;dulo SHX8</td></tr></tbody></table></dd></dl>
+
+<dl><h2>  Pinning </h2>
    <dd>
    </dd><dd><p class="INFO">Los siguientes proyectos soportan el m&oacute;dulo MBHP_SHX8&nbsp;:<br>
    </p><dl>
@@ -65,8 +67,9 @@ Planeamos dar una opci&oacute;n en el futuro para&nbsp; <a href="midibox_cv.html
      </tr>
      </tbody></table></dd>
    </dl>
+
 <dl>
-  <dt></dt><h2> <img src="images/bullet.gif" alt=""> Gu&iacute;a de Soldadura </h2>
+  <dt></dt><h2>  Gu&iacute;a de Soldadura </h2>
   <dd>
   </dd><dd><table cellpadding="0" cellspacing="0">
     <tbody><tr>
@@ -85,7 +88,9 @@ capacitadores y resistencias, antes de tirarlos! :-)</td>
       <td class="TABCOLOR2">Conecta
 la PCB al m&oacute;dulo AOUT y a tu MIDIbox- El pinning depende de la
 aplicaci&oacute;n, ver arriba. Es buena idea empezar con la
-aplicaci&oacute;n <a href="midibox_cv.html">MIDIbox CV</a> para probar el m&oacute;dulo antes de usar otra aplicaci&oacute;n, ya que su uso es m&aacute;s f&aacute;cil.</td></tr></tbody></table></dd></dl><dl><h2> <img src="images/bullet.gif" alt=""> Nota </h2>
+aplicaci&oacute;n <a href="midibox_cv.html">MIDIbox CV</a> para probar el m&oacute;dulo antes de usar otra aplicaci&oacute;n, ya que su uso es m&aacute;s f&aacute;cil.</td></tr></tbody></table></dd></dl>
+
+<dl><h2>  Nota </h2>
   <dd>
      <p class="INFO">Para
 hacer que el m&oacute;dulo funcione, tienes que modificar la
@@ -97,14 +102,13 @@ las siguientes opciones:</p><p>
 #define DEFAULT_ENABLE_AMUX 1
      </tt></pre>
      <p class="INFO">Despu&eacute;s, reconstruye tu aplicaci&oacute;n como se describe <a href="howto_tools_mpasm.html">aqu&iacute;</a>.</p><p>
-  
 </p></dd></dl>
 
 <dl>
-  <dt></dt><h2> <img src="images/bullet.gif" alt=""> &Uacute;ltimas noticias </h2>
+  <dt></dt><h2>  &Uacute;ltimas noticias </h2>
   <dd>
      <p class="INFO">Actualmente, SmashTV (<a href="http://mbhp.coinoptech.com" target="_blank">http://mbhp.coinoptech.com</a>) crea una base alternativa con muchos menos puentes (o puede que ninguno) !</p>
   </dd>
 </dl>
 
-FOOTER
+<!-- FOOTER -->

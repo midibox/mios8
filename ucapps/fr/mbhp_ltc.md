@@ -1,33 +1,36 @@
-HEADER 3 MBHP LTC Module
-<h1>MIDIbox Hardware Platform, Le Module LED/Thru/COM&nbsp;</h1>
-<p></p><center><img src="mbhp/mbhp_ltc.jpg" height="361" width="500"></center><p></p>
-<p class="INFO">Le module LTC (LED/Thru/COM) est une carte multi-fonctions qui propose:
-</p><ul class="CL">
-<li>un pilote LED pour le MIDI IN</li>
-<li>un pilote&nbsp;LED pour le MIDI OUT</li>
-<li>un pilote pour un port MIDI THRU&nbsp;</li>
-<li>un second pilote MIDI OUT&nbsp;</li>
-<li>un port MIDIbox-to-COM&nbsp;(voir <a href="midibox_to_com.html">la page MIDIbox-to-COM</a>)</li>
-</ul>
-<p></p>
-<p class="INFO">Dans la
+<!-- HEADER 3 MBHP LTC Module -->
+
+# MIDIbox Hardware Platform, Le Module LED/Thru/COM&nbsp;
+
+<center><img src="mbhp/mbhp_ltc.jpg" height="361" width="500"></center>
+
+Le module LTC (LED/Thru/COM) est une carte multi-fonctions qui propose:
+- un pilote LED pour le MIDI IN
+- un pilote&nbsp;LED pour le MIDI OUT
+- un pilote pour un port MIDI THRU&nbsp;
+- un second pilote MIDI OUT&nbsp;
+- un port MIDIbox-to-COM&nbsp;(voir [la page MIDIbox-to-COM](midibox_to_com.html))
+
+Dans la
 plupart des cas, tous les chips n'ont pas &agrave; &ecirc;tre
 mont&eacute;s. Les deux configurations suivantes seront les plus
-utiles:</p>
-<p class="DESC">-Configuration n&deg;1) : vous
+utiles:
+
+-Configuration n&deg;1) : vous
 d&eacute;sirez contr&ocirc;ler l'activit&eacute; des ports
 MIDI In/Out avec des LEDs et vous d&eacute;sirez un second
 port&nbsp; MIDI Out et/ou un port MIDI Thru pour un autre appareil
-MIDI (par exemple pour un second PC) - dans ce cas lemodule LTC se comporte comme un module MIDI&nbsp; <b>passif</b> avec une <b>Entr&eacute;e </b><b>Tx&nbsp;</b>et une <b>Entr&eacute;e </b><b>Rx&nbsp;</b>.
+MIDI (par exemple pour un second PC) - dans ce cas lemodule LTC se comporte comme un module MIDI&nbsp; **passif** avec une **Entr&eacute;e** <b>Tx&nbsp;</b>et une **Entr&eacute;e** **Rx&nbsp;**.
 vous devez alors installer les deux 74HC00 qui pilotent les LEDs et les
 ports MIDI suppl&eacute;mentaires (&agrave;
 c&ocirc;t&eacute; des r&eacute;sistances et des
-condensateurs)<br>
-</p><center><img src="mbhp/mbhp_ltc_passive.gif" height="534" width="454"></center><p></p>
-<p class="DESC">-Configuration n&deg;2) : vous
+condensateurs)
+<center><img src="mbhp/mbhp_ltc_passive.gif" height="534" width="454"></center>
+
+-Configuration n&deg;2) : vous
 d&eacute;sirez contr&ocirc;ler l'activit&eacute; des ports
 MIDI In/Out avec des LEDs et vous souhaitez connecter votre module CORE
-sur le port RS232 de votre PC/Mac - dans ce cas le module LTC se comporte comme un module MIDI <b>actif</b> avec une <b>Entr&eacute;e</b><b> Tx&nbsp;</b>et une <b>Sortie</b><b> Rx</b>
+sur le port RS232 de votre PC/Mac - dans ce cas le module LTC se comporte comme un module MIDI **actif** avec une **Entr&eacute;e** <b>Tx&nbsp;</b>et une **Sortie** **Rx**
 qui alimente l'entr&eacute;e Rx&nbsp;du PIC. Vous devez installer un
 seul 74HC00 pour les LEDs et le MAX232&nbsp;(&agrave; c&ocirc;t&eacute;
 des r&eacute;sistances et des condensateurs),
@@ -35,15 +38,18 @@ et vous devez retirer l'optocoupleur du module CORE afin
 d'&eacute;viter un court-circuit (il n'est permis d'utiliser qu'un
 seul pilote pour l'entr&eacute;e Rx du PIC, donc soit
 l'optocoupleur 6N138, soit le MAX232, soit un second module CORE)
-</p><center><img src="mbhp/mbhp_ltc_active.gif" height="534" width="454"></center><p></p>
-<p class="INFO">Voici un autre exemple pour vous expliquer comment r&eacute;aliser une connection en s&eacute;rie "<a href="midibox_link.html">MIDIbox Link</a>"
+<center><img src="mbhp/mbhp_ltc_active.gif" height="534" width="454"></center>
+
+Voici un autre exemple pour vous expliquer comment r&eacute;aliser une connection en s&eacute;rie "[MIDIbox Link](midibox_link.html)"
 entre deux ou plusieurs modules CORE lorsque que vous avez choisi
-d'utiliser l'option To-COM&nbsp; (MAX232 install&eacute;):<br>
-</p><center><img src="mbhp/mbhp_ltc_active_mblink.gif" height="310" width="450"></center><p></p><p></p>
-<p class="INFO">Et voici un exemple illustrant comment fonctionne l'option To-COM avec des modules MIDIbox SID Ma&icirc;tre/esclaves:<br>
-</p><center><img src="mbhp/mbhp_ltc_active_mbsid.gif" height="306" width="449"></center><p></p><p></p>
+d'utiliser l'option To-COM&nbsp; (MAX232 install&eacute;):
+<center><img src="mbhp/mbhp_ltc_active_mblink.gif" height="310" width="450"></center>
+
+Et voici un exemple illustrant comment fonctionne l'option To-COM avec des modules MIDIbox SID Ma&icirc;tre/esclaves:
+<center><img src="mbhp/mbhp_ltc_active_mbsid.gif" height="306" width="449"></center>
+
 <dl>
-<dt></dt><h2> <img src="images/bullet.gif" alt=""> T&eacute;l&eacute;chargements </h2>
+<dt></dt><h2>  T&eacute;l&eacute;chargements </h2>
 <dd>
 </dd><dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
 <tbody><tr>
@@ -83,13 +89,15 @@ d'utiliser l'option To-COM&nbsp; (MAX232 install&eacute;):<br>
 </tr>
 </tbody></table></dd>
 </dl>
+
 <dl>
-<dt></dt><h2> <img src="images/bullet.gif" alt=""> Compatibilit&eacute; </h2>
+<dt></dt><h2>  Compatibilit&eacute; </h2>
 <dd>
 <p class="DESC">Le module LTC peut &ecirc;tre utilis&eacute; avec n'importe quel firmware - &eacute;galement avec la <a href="midibox_plus.html">MIDIbox Plus</a>.</p>
 </dd></dl>
+
 <dl>
-<dt></dt><h2> <img src="images/bullet.gif" alt=""> Ports Disponibles </h2>
+<dt></dt><h2>  Ports Disponibles </h2>
 <dd>
 <p class="DESC">Le module LTC dispose des interfaces suivantes:</p>
 </dd><dd><table class="BOX" border="1" cellpadding="0" cellspacing="5" width="100%">
@@ -130,8 +138,9 @@ d'utiliser l'option To-COM&nbsp; (MAX232 install&eacute;):<br>
 </tr>
 </tbody></table></dd>
 </dl>
+
 <dl>
-<dt></dt><h2> <img src="images/bullet.gif" alt=""> Composants Utilis&eacute;s </h2>
+<dt></dt><h2>  Composants Utilis&eacute;s </h2>
 <dd>
 <p class="DESC">Voici la liste des composants utilis&eacute;s. Une liste de commande compl&egrave;te chez&nbsp;<a href="http://www.reichelt.de" target="_blank">Reichelt</a>&nbsp;est disponible&nbsp;<a href="mbhp/mbhp_ltc_orderlist.txt">ici</a>,&nbsp;pour les U.S.A. une liste de commande chez MOUSER est disponible sur le site de <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV's</a>,&nbsp;et si vous avez fait une liste pour un fournisseur dans votre pays,
 n'h&eacute;sitez pas &agrave; me la faire parvenir, elle sera
@@ -202,11 +211,11 @@ court-circuit&eacute;s par erreur.</td>
                       <td>SOCKETS</td>
                       <td>2 embases MIDI&nbsp; sont n&eacute;cessaires pour les ports MIDI Thru/Out.</td>
                     </tr>
-
 </tbody></table></dd>
 </dl>
+
 <dl>
-<dt></dt><h2> <img src="images/bullet.gif" alt=""> Guide de soudage </h2>
+<dt></dt><h2>  Guide de soudage </h2>
 <dd>
 </dd><dd><table cellpadding="0" cellspacing="0">
 <tbody><tr>
@@ -252,4 +261,5 @@ dans la configuration n&deg;1).</td>
 </tr>
 </tbody></table></dd>
 </dl>
-FOOTER
+
+<!-- FOOTER -->

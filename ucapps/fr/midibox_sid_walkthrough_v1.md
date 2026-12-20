@@ -1,21 +1,20 @@
-HEADER 3 MIDIbox SID V1 Walkthrough
+<!-- HEADER 3 MIDIbox SID V1 Walkthrough -->
 
-<h1>MIDIbox SID V1: marche &agrave; suivre</h1>
+# MIDIbox SID V1: marche &agrave; suivre
 
-<P CLASS=INFO><B><I>NOTE:</I> This is a walkthrough for an expired design. The MIDIbox SID V2 Walkthrough is located <A HREF="midibox_sid_walkthrough.html">here</A>.</B></P>
+<b>*NOTE:* This is a walkthrough for an expired design. The MIDIbox SID V2 Walkthrough is located [here](midibox_sid_walkthrough.html).</b>
 
-<p class="INFO">Cette page r&eacute;sume les &eacute;tapes requises pour construire avec succ&eacute;s une <a href="midibox_sid_v1.html">MIDIbox SID</a>.
+Cette page r&eacute;sume les &eacute;tapes requises pour construire avec succ&eacute;s une [MIDIbox SID](midibox_sid_v1.html).
 J'ai fait en sorte de recenser ici la plupart des obstacles
 rencontr&eacute;s par tous ceux qui se sont lanc&eacute;s dans la
-construction sans &ecirc;tre familiers des projets MIDIbox.</p>
+construction sans &ecirc;tre familiers des projets MIDIbox.
 
-<p class="INFO">Si quelques pr&eacute;cisions ou conseils pouvaient
+Si quelques pr&eacute;cisions ou conseils pouvaient
 &ecirc;tre ajout&eacute;s, n'h&eacute;sitez pas &agrave; m'en faire
 part, le but &eacute;tant de r&eacute;unir sur une m&ecirc;me page les
-information disp&eacute;rs&eacute;es entre le <a href="http://www.ucapps.de" target="_blank">Site</a>, le <a href="http://wiki.midibox.org" target="_blank">MIDIbox Wiki</a> et le <a href="http://forum.midibox.org" target="_blank">Forum</a>.</p>
-
+information disp&eacute;rs&eacute;es entre le <a href="http://www.ucapps.de" target="_blank">Site</a>, le <a href="http://wiki.midibox.org" target="_blank">MIDIbox Wiki</a> et le <a href="http://forum.midibox.org" target="_blank">Forum</a>.
 <dl>
-  <dt></dt><h2> <img src="images/bullet.gif" alt=""> Pr&eacute;parer la construction </h2>
+  <dt></dt><h2>  Pr&eacute;parer la construction </h2>
   <dd>
     <ul class="CL">
       <li>Si
@@ -100,7 +99,7 @@ mod&egrave;le de base et pas cher suffira!)</li>
 </dl>
 
 <dl>
-  <dt></dt><h2> <img src="images/bullet.gif" alt=""> Mise en place du module CORE </h2>
+  <dt></dt><h2>  Mise en place du module CORE </h2>
   <dd>
     <ul class="CL">
       <li>la page <a href="mbhp_core.html">MBHP_CORE</a> contient un guide pour la soudure des composants et la construction du module.</li>
@@ -152,7 +151,7 @@ pass&eacute;es avec succ&eacute;s, vous pouvez passer au module SID.</li>
 </dl>
 
 <dl>
-  <dt></dt><h2> <img src="images/bullet.gif" alt=""> Tests du module SID </h2>
+  <dt></dt><h2>  Tests du module SID </h2>
   <dd>
     <ul class="CL">
       <li>La page <a href="mbhp_sid.html">MBHP_SID</a>&nbsp;contient un guide pour la soudure des composants et la construction du module.</li>
@@ -213,7 +212,6 @@ est li&eacute; &agrave; votre mat&eacute;riel.</li>
 le test des interconnections r&eacute;ussi, il reste quelques
 d&eacute;tails &agrave; conna&icirc;tre, qui ne sont pas
 forc&eacute;ment anodins:&nbsp; <ul class="CL">
-          
           <li>Les
 sorties audio du SID n'ont pas un niveau aussi &eacute;lev&eacute; que
 mes autres synth&eacute;s, vous devez l'amplifier si n&eacute;cessaire.
@@ -324,7 +322,7 @@ connecter le Bankstick qu'une fois ces premiers tests termin&eacute;s.</li>
 </dl>
 
 <dl>
-  <dt></dt><h2> <img src="images/bullet.gif" alt=""> Construire une surface de contr&ocirc;le Step A </h2>
+  <dt></dt><h2>  Construire une surface de contr&ocirc;le Step A </h2>
   <dd>
     <ul class="CL">
       <li>Bien qu'il soit possible, comme indiqu&eacute; sur la page <a href="midibox_sid_cs.html">Step A</a>
@@ -355,7 +353,7 @@ utilis&eacute;e, mais ce n'est pas inesth&eacute;tique.&nbsp;</li>
 </dl>
 
 <dl>
-  <dt></dt><h2> <img src="images/bullet.gif" alt=""> Mise en place de la configuration Master-Slave (Step B) </h2>
+  <dt></dt><h2>  Mise en place de la configuration Master-Slave (Step B) </h2>
   <dd>
     <ul class="CL">
       <li>Les d&eacute;tails de cette &eacute;tape (par ex. l'installation d'un SIDs esclave)sont recens&eacute;s&nbsp;<a href="midibox_sid_csB.html">ici</a></li>
@@ -364,7 +362,11 @@ utilis&eacute;e, mais ce n'est pas inesth&eacute;tique.&nbsp;</li>
 </dl>
 
 <dl>
-  <dt></dt><h2> <img src="images/bullet.gif" alt="">&nbsp;</h2></dl><h2>Mise en place de la Surface de Contr&ocirc;le Step C </h2><dl>
+  <dt></dt><h2> &nbsp;</h2></dl>
+
+## Mise en place de la Surface de Contr&ocirc;le Step C
+
+<dl>
   <dd>
     <ul class="CL">
       <li>Tous les sch&eacute;mas, diagrammes, et projet de fa&ccedil;ade sont r&eacute;unis <span style="text-decoration: underline;"></span><a href="midibox_sid_csC.html">ici</a></li>
@@ -420,9 +422,9 @@ modulation normale dans un menu sp&eacute;cial.</li>
 </dl>
 
 <dl>
-  <dt></dt><h2> <img src="images/bullet.gif" alt=""> Plus de Conseils... </h2>
+  <dt></dt><h2>  Plus de Conseils... </h2>
   <dd><p class="DESC">...sont disponibles dans la <a href="http://www.midibox.org/dokuwiki/midibox_sid_faq" target="_blank">FAQ </a><a href="http://www.midibox.org/dokuwiki/midibox_sid_faq" target="_blank">MIDIbox SID</a> et sur le <a href="http://www.midibox.org/forum/index.php?board=26.0" target="_blank">Forum</a> (utilisez la fonction "search"!)</p>
   </dd>
 </dl>
 
-FOOTER
+<!-- FOOTER -->

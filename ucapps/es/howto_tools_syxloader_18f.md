@@ -1,50 +1,49 @@
-HEADER 3 Serge's SysEx Loader
+<!-- HEADER 3 Serge's SysEx Loader -->
 
-<h1>Cargador SysEx de Serge, Versi&oacute;n PIC18F&nbsp;</h1>
+# Cargador SysEx de Serge, Versi&oacute;n PIC18F&nbsp;
 
-<p class="INFO">El c&oacute;modo Cargador SysEx de Serge simplifica la carga y descarga del
+El c&oacute;modo Cargador SysEx de Serge simplifica la carga y descarga del
 contenido del banco. A diferencia de MIDI-Ox, no tienes que ocuparte de
-los tiempos, sino solo cargar el archivo .syx file y pulsar el bot&oacute;n.<br>:-)</p>
-
+los tiempos, sino solo cargar el archivo .syx file y pulsar el bot&oacute;n.\
+:-)
 <center><img src="howto_tools/sysexbox_18f.gif" alt="Serge's SysEx Loader" height="451" width="576"></center>
 
-<h2>Descarga</h2>
+## Descarga
 
-<p class="INFO"><a href="http://miostools.midibox.org" target="_blank">Puedes descargar este programa de miostools.midibox.org</a>.
+<a href="http://miostools.midibox.org" target="_blank">Puedes descargar este programa de miostools.midibox.org</a>.
 
-</p><h2>Carga de un archivo SysEx&nbsp;</h2>
+## Carga de un archivo SysEx&nbsp;
 
-<p class="INFO">Solo pulsa sobre el bot&oacute;n "Open SysEx file"
+Solo pulsa sobre el bot&oacute;n "Open SysEx file"
 (Abrir archivo SysEx) y selecciona el archivo .syx que quieras cargar
 en el core. Se detectar&aacute; autom&aacute;ticamente el formato SysEx
 y mostrado en el lado derecho. Pulsa sobre el bot&oacute;n "Send
 SysEx"(enviar SysEx) para enviar el archivo. El estatus de
 recepci&oacute;n se mostrar&aacute; en la caja de mensajes de la parte
-inferior.</p>
+inferior.
 
-<h2>Descarga de un archivo SysEx&nbsp;</h2>
+## Descarga de un archivo SysEx&nbsp;
 
-<p class="INFO">Selecciona el tipo de formato que quieres pedirle a tu
+Selecciona el tipo de formato que quieres pedirle a tu
 MIDIbox. Por ej. si quieres coger un parche MIDIbox SID, selecciona
 "MIDIbox SID Patch", La ID del dispositivo SID (normalmente 0) y el
 n&uacute;mero de parche. Pulsa sobre el bot&oacute;n "Request SysEx
 Dump" ( Pedir descarga SysEx) y espera hasta que se haya recibido el
 parche. Despu&eacute;s, pulsa sobre "Store SysEx File" para almacenar
 el parche. Ahora puedes&nbsp;cargar el nuevo archivo .syx file otra vez
-y mandarlo de vuelta a tu MIDIbox si quieres.</p>
+y mandarlo de vuelta a tu MIDIbox si quieres.
 
-<p class="INFO">Otro ejemplo: si quieres hacer una copia de seguridad
+Otro ejemplo: si quieres hacer una copia de seguridad
 de tu BankStick, selecciona "MIOS 32k BankStick" (o 64k si est&aacute;s
 usando uno m&aacute;s grande), selecciona la ID de dispositivo MIOS de
 tu core (normalmente 0) y selecciona el n&uacute;mero (1) de tu
 BankStick. Pulsa sobre el bot&oacute;n de "Request SysEx Dump" y espera
 hasta que se hayan recibido los 32 bloques. Despu&eacute;s, almacena el
-archivo .syx.</p>
+archivo .syx.
 
-<h2>ID de Dispositivo y n&uacute;mero de Parche/Banco/Patr&oacute;n&nbsp;</h2>
+## ID de Dispositivo y n&uacute;mero de Parche/Banco/Patr&oacute;n&nbsp;
 
-<p class="INFO">Dependiendo del formato del archivo, tienes opciones adicionales:</p>
-
+Dependiendo del formato del archivo, tienes opciones adicionales:
 <table class="BOX" align="center" border="1" cellpadding="3" cellspacing="2" width="100%">
   <tbody><tr>
     <th> <span class="BIG">Contenido de archivo</span></th>
@@ -119,17 +118,17 @@ archivo .syx.</p>
   </tr>
 </tbody></table>
 
-<p class="INFO">Estas opciones siempre sobreesctiben los valores de la
+Estas opciones siempre sobreesctiben los valores de la
 descarga SysEx- esto significa que si el archivo cargado contiene ID de
 dispositivo 0, puedes seleccionar ID de dispositivo 1, 2, 3, ... para
 mandar la descarga a un core con otra ID. Se aplica lo mismo al
 n&uacute;mero de Parche/Patr&oacute;n/Banco (dependiendo del formato).
 De esta manera, eres capaz de copiar contenidos entre m&uacute;ltiples
 cores o BankSticks sin tener que editar (o regenerar) el archivo
-.syx&nbsp;.</p>
+.syx&nbsp;.
 
-<h2>Recuerda:</h2>
+## Recuerda:
 
-<p class="INFO">Este cargador solo funciona con los proyectos basados en MIOS. Para proyectos del&nbsp; PIC16F usa <a href="howto_tools_syxloader.html">la vieja versi&oacute;n del Cargador SysEx</a></p>
+Este cargador solo funciona con los proyectos basados en MIOS. Para proyectos del&nbsp; PIC16F usa [la vieja versi&oacute;n del Cargador SysEx](howto_tools_syxloader.html)
 
-FOOTER
+<!-- FOOTER -->

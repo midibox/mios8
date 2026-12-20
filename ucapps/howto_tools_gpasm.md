@@ -1,13 +1,11 @@
-HEADER 3 Short GPASM Guide
+<!-- HEADER 3 Short GPASM Guide -->
 
-<P CLASS=INFO>Obsolete page!</P>
+Obsolete page!
 
-<P CLASS=INFO>See also <A HREF="http://www.midibox.org/forum/index.php/topic,11882.0.html" TARGET="_blank">this forum article</A> which introduces the new MIOS programming platform.</P>
+See also <a href="http://www.midibox.org/forum/index.php/topic,11882.0.html" target="_blank">this forum article</a> which introduces the new MIOS programming platform.
 
-<P CLASS=INFO>Helpful Wiki links:<UL CLASS=CL>
-  <LI><A HREF="http://www.midibox.org/dokuwiki/application_development" TARGET="_blank">Introduction of the toolchain</A></LI>
-  <LI><A HREF="http://www.midibox.org/dokuwiki/windows_toolchain_quickstart" TARGET="_blank">Quickstart Guide for Windows users</A></LI>
-</UL>
+Helpful Wiki links:
+- <a href="http://www.midibox.org/dokuwiki/application_development" target="_blank">Introduction of the toolchain</a>
+- <a href="http://www.midibox.org/dokuwiki/windows_toolchain_quickstart" target="_blank">Quickstart Guide for Windows users</a>
 
-FOOTER
-
+<!-- FOOTER -->

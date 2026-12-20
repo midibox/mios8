@@ -1,38 +1,34 @@
-HEADER 3 MIDIbox LC
+<!-- HEADER 3 MIDIbox LC -->
 
-<H1>MIDIbox LC</H1>
+# MIDIbox LC
 
-<P><CENTER><IMG SRC="midibox_lc/midibox_lc_1.jpg" width=575 height=765></CENTER></P>
+<center><img src="midibox_lc/midibox_lc_1.jpg" width="575" height="765"></center>
 
-<H2>Resources</H2>
-<UL CLASS=CL>
-   <LI><B>Firmware</B>: see the <A HREF="mios_download.html">MIOS download</A> page.</LI>
-   <LI><B>Connection diagram for motorfaders</B>: <A HREF="mbhp/mbhp_mf_interconnections.pdf">mbhp_mf_interconnections.pdf</A></LI>
-   <LI><B>Connection diagram for the power supply unit</B>: <A HREF="midibox_lc/midibox_ng_switching_psu.pdf">midibox_ng_switching_psu.pdf</A></LI>
-   <LI><B>Connection diagram for graphical KS0108 LCD (resolution: 240x64)</B>: <A HREF="mbhp/mbhp_glcd0.pdf">mbhp_glcd0.pdf</A></LI>
-   <LI><B>Connection diagram for 2 2x40 displays (alternative solution)</B>: <A HREF="mbhp/mbhp_2xclcd.pdf">mbhp_2xclcd.pdf</A></LI>
-   <LI><B>Connection diagram for buttons</B>: <A HREF="midibox_lc/midibox_lc_buttons.pdf">midibox_lc_buttons.pdf</A></LI>
-   <LI><B>Connection diagram for encoders and touch sensors</B>: <A HREF="midibox_lc/midibox_lc_enc_ts.pdf">midibox_lc_enc_ts.pdf</A></LI>
-   <LI><B>Connection diagram for LEDs</B>: <A HREF="midibox_lc/midibox_lc_leds.pdf">midibox_lc_leds.pdf</A></LI>
-   <LI><B>Connection diagram for LEDrings and meters</B>: <A HREF="midibox_lc/midibox_lc_ledrings_meters.pdf">midibox_lc_ledrings_meters.pdf</A></LI>
-   <LI><B>Connection diagram for Time Code/BBS and Status Digits</B>: <A HREF="midibox_lc/midibox_lc_leddigits.pdf">midibox_lc_leddigits.pdf</A></LI>
-   <LI><B>More Photos</B>: <A HREF="http://www.midibox.org/midibox_lc_photos/" TARGET="_blank">midibox_lc_photos/</A></LI>
-   <LI><B>Panel template</B>: <A HREF="midibox_lc/midibox_lc_panel.fpd">midibox_lc_panel.fpd</A> - can be edited with Frontpanel Designer, available at <A HREF="http://www.schaeffer-apparatebau.de" TARGET="_blank">Schaeffer Apparatebau</A></LI>
-   <LI><B>MIDIbox LC FAQ</B>: <A HREF="http://www.midibox.org/dokuwiki/midibox_lc">MBLC FAQ</A> (currently only in german)</LI>
-   <LI><B>MIDIbox LC Tutorial</B>: <A HREF="http://www.midibox.org/forum/index.php?topic=1504.0">Link to MIDIbox Forum</A></LI>
-</UL>
+## Resources
 
-<IMG SRC="images/1x1dot.gif" height=30 ALT=""><BR>
+- **Firmware**: see the [MIOS download](mios_download.html) page.
+- **Connection diagram for motorfaders**: [mbhp_mf_interconnections.pdf](mbhp/mbhp_mf_interconnections.pdf)
+- **Connection diagram for the power supply unit**: [midibox_ng_switching_psu.pdf](midibox_lc/midibox_ng_switching_psu.pdf)
+- **Connection diagram for graphical KS0108 LCD (resolution: 240x64)**: [mbhp_glcd0.pdf](mbhp/mbhp_glcd0.pdf)
+- **Connection diagram for 2 2x40 displays (alternative solution)**: [mbhp_2xclcd.pdf](mbhp/mbhp_2xclcd.pdf)
+- **Connection diagram for buttons**: [midibox_lc_buttons.pdf](midibox_lc/midibox_lc_buttons.pdf)
+- **Connection diagram for encoders and touch sensors**: [midibox_lc_enc_ts.pdf](midibox_lc/midibox_lc_enc_ts.pdf)
+- **Connection diagram for LEDs**: [midibox_lc_leds.pdf](midibox_lc/midibox_lc_leds.pdf)
+- **Connection diagram for LEDrings and meters**: [midibox_lc_ledrings_meters.pdf](midibox_lc/midibox_lc_ledrings_meters.pdf)
+- **Connection diagram for Time Code/BBS and Status Digits**: [midibox_lc_leddigits.pdf](midibox_lc/midibox_lc_leddigits.pdf)
+- **More Photos**: <a href="http://www.midibox.org/midibox_lc_photos/" target="_blank">midibox_lc_photos/</a>
+- **Panel template**: [midibox_lc_panel.fpd](midibox_lc/midibox_lc_panel.fpd) - can be edited with Frontpanel Designer, available at <a href="http://www.schaeffer-apparatebau.de" target="_blank">Schaeffer Apparatebau</a>
+- **MIDIbox LC FAQ**: [MBLC FAQ](http://www.midibox.org/dokuwiki/midibox_lc) (currently only in german)
+- **MIDIbox LC Tutorial**: [Link to MIDIbox Forum](http://www.midibox.org/forum/index.php?topic=1504.0)
 
-<P CLASS=INFO><CENTER><IMG SRC="http://www.midibox.org/midibox_gallery/axel_lc24_11.jpg" width=575 height=431></CENTER><SPAN CLASS=MEDIUM><B>MIDIbox of the Year 2003</B> three MIDIbox LC made by Axel - see the <A HREF="midibox_gallery.html">MIDIbox Gallery</A> for more pictures, see <A HREF="http://www.midibox.org/forum/index.php?topic=2516.0" TARGET="_blank">this forum article</A> for more details.</SPAN></P>
+<center><img src="http://www.midibox.org/midibox_gallery/axel_lc24_11.jpg" width="575" height="431"></center>
 
-<IMG SRC="images/1x1dot.gif" height=30 ALT=""><BR>
+<span class="MEDIUM"><b>MIDIbox of the Year 2003</b> three MIDIbox LC made by Axel - see the <a href="midibox_gallery.html">MIDIbox Gallery</a> for more pictures, see <a href="http://www.midibox.org/forum/index.php?topic=2516.0" target="_blank">this forum article</a> for more details.</span>
+<center><img src="http://www.midibox.org/midibox_gallery/doc08.jpg" width="575" height="431"></center>
 
-<P CLASS=INFO><CENTER><IMG SRC="http://www.midibox.org/midibox_gallery/doc08.jpg" width=575 height=431></CENTER><SPAN CLASS=MEDIUM><B>Aspirant for the MIDIbox of the Year 2004?</B> two MIDIbox LC made by Doc - see the <A HREF="midibox_gallery.html">MIDIbox Gallery</A> for more pictures, see <A HREF="http://www.midibox.org/forum/index.php?topic=2699.0" TARGET="_blank">this forum article</A> for more details.</SPAN></P>
+<span class="MEDIUM"><b>Aspirant for the MIDIbox of the Year 2004?</b> two MIDIbox LC made by Doc - see the <a href="midibox_gallery.html">MIDIbox Gallery</a> for more pictures, see <a href="http://www.midibox.org/forum/index.php?topic=2699.0" target="_blank">this forum article</a> for more details.</span>
+<center><img src="http://www.midibox.org/midibox_gallery/dan_lc1.jpg" width="575" height="431"></center>
 
-<IMG SRC="images/1x1dot.gif" height=30 ALT=""><BR>
+<span class="MEDIUM"><b>Another aspirant for the MIDIbox of the Year 2004?</b> two MIDIbox LC made by D2k - see the <a href="midibox_gallery.html">MIDIbox Gallery</a> for more pictures, see <a href="http://www.midibox.org/forum/index.php?topic=2734.0" target="_blank">this forum article</a> for more details.</span>
 
-<P CLASS=INFO><CENTER><IMG SRC="http://www.midibox.org/midibox_gallery/dan_lc1.jpg" width=575 height=431></CENTER><SPAN CLASS=MEDIUM><B>Another aspirant for the MIDIbox of the Year 2004?</B> two MIDIbox LC made by D2k - see the <A HREF="midibox_gallery.html">MIDIbox Gallery</A> for more pictures, see <A HREF="http://www.midibox.org/forum/index.php?topic=2734.0" TARGET="_blank">this forum article</A> for more details.</SPAN></P>
-
-
-FOOTER
+<!-- FOOTER -->

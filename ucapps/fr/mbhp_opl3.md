@@ -1,10 +1,14 @@
-HEADER 3 MBHP OPL3 Module
-<h1>MIDIbox Hardware Platform, Le Module OPL3</h1>
-<p></p><center><img src="mbhp/mbhp_opl3.jpg" height="449" width="600"></center><p></p>
-<p class="INFO">Cette page
+<!-- HEADER 3 MBHP OPL3 Module -->
+
+# MIDIbox Hardware Platform, Le Module OPL3
+
+<center><img src="mbhp/mbhp_opl3.jpg" height="449" width="600"></center>
+
+Cette page
 est consacr&eacute;e au d&eacute;tails techniques du module
-MBHP_OPL3 , utilis&eacute; dans le projet <a href="midibox_fm.html">MIDIbox FM</a>&nbsp;.</p>
-<p class="DESC">La synth&egrave;se FM est devenue vraiment populaire
+MBHP_OPL3 , utilis&eacute; dans le projet [MIDIbox FM](midibox_fm.html)&nbsp;.
+
+La synth&egrave;se FM est devenue vraiment populaire
 dans les ann&eacute;es 80 avec la sortie du Yamaha GS1, et deux ans
 plus tard du DX7,&nbsp;qui repr&eacute;sent&egrave;rent une vraie
 r&eacute;volution compar&eacute;s aux synth&eacute;tiseurs bas&eacute;s
@@ -30,20 +34,19 @@ ann&eacute;es 90&nbsp;au profit de chips bas&eacute;s sur la
 synth&egrave;se &agrave; table
 d'onde&nbsp;) - les constructeurs d'ordinateur appr&eacute;ciaient ces
 chips FM car ils &eacute;taient
-&eacute;conomiques et couvraient une large gamme d'instruments.</p>
-<p class="DESC">Vous trouverez des informations plus approfondies sur la synth&egrave;se FM et l'OPL3 sur ces pages:
-</p><ul class="CL">
-<li><a href="http://www.angelfire.com/music/creon/bgfm.htm" target="_blank">Guide d'initiation &agrave; la synth&egrave;se FM (en anglais)&nbsp;</a></li>
-<li><a href="http://www.soundonsound.com/sos/may00/articles/synth.htm" target="_blank">Article sur la synth&egrave;se FM sur Sound-On-Sound</a></li>
-<li><a href="http://news.harmony-central.com/Newp/1998/PLG100DX.html" target="_blank">Article sur l'historique de la synth&egrave;se FM chez Yamaha</a></li>
-<li><a href="http://www.vorc.org/text/column/hally/ymxxxx.html" target="_blank">Vortexions page on sound chips</a></li>
-<li><a href="http://www.fit.vutbr.cz/%7Earnost/opl/opl3.html" target="_blank">Guide de programation des chips de synth&eacute;se Yamaha YMF 262/OPL3 FM</a></li>
-<li><a href="http://www.fit.vutbr.cz/%7Earnost/opl/lost+found/ymf262.pdf" target="_blank">Datasheet du YMF262</a></li>
-<li><a href="http://www.jaero.sk/elektro/yac512-m.pdf" target="_blank">Datasheet du YAC512</a></li>
-</ul>
-<p></p>
+&eacute;conomiques et couvraient une large gamme d'instruments.
+
+Vous trouverez des informations plus approfondies sur la synth&egrave;se FM et l'OPL3 sur ces pages:
+- <a href="http://www.angelfire.com/music/creon/bgfm.htm" target="_blank">Guide d'initiation &agrave; la synth&egrave;se FM (en anglais)&nbsp;</a>
+- <a href="http://www.soundonsound.com/sos/may00/articles/synth.htm" target="_blank">Article sur la synth&egrave;se FM sur Sound-On-Sound</a>
+- <a href="http://news.harmony-central.com/Newp/1998/PLG100DX.html" target="_blank">Article sur l'historique de la synth&egrave;se FM chez Yamaha</a>
+- <a href="http://www.vorc.org/text/column/hally/ymxxxx.html" target="_blank">Vortexions page on sound chips</a>
+- <a href="http://www.fit.vutbr.cz/%7Earnost/opl/opl3.html" target="_blank">Guide de programation des chips de synth&eacute;se Yamaha YMF 262/OPL3 FM</a>
+- <a href="http://www.fit.vutbr.cz/%7Earnost/opl/lost+found/ymf262.pdf" target="_blank">Datasheet du YMF262</a>
+- <a href="http://www.jaero.sk/elektro/yac512-m.pdf" target="_blank">Datasheet du YAC512</a>
+
 <dl>
-<dt></dt><h2> <img src="images/bullet.gif" alt=""> D&eacute;tails Techniques </h2>
+<dt></dt><h2>  D&eacute;tails Techniques </h2>
 <dd>
 <p class="DESC">Le
 chipset sonore YMF262 est principalement disponible en boitier 24-pin
@@ -72,8 +75,9 @@ que les amplis-OP sont aliment&eacute;s par une source
 sym&eacute;trique (+/- 12V). J'ai choisi ce voltage afin de pouvoir
 utiliser la m&ecirc;me alimentation que celle requise pour le module <a href="mbhp_aout.html">MBHP_AOUT</a>&nbsp;. Les TL074 acceptent des voltages allant de +/-5V &agrave; +/-18V.
 </p></dd></dl>
+
 <dl>
-<dt></dt><h2> <img src="images/bullet.gif" alt=""> Disponibilt&eacute; </h2>
+<dt></dt><h2>  Disponibilt&eacute; </h2>
 <dd>
 <p class="DESC">Il n'est plus tr&eacute;s courant&nbsp;de trouver des
 distributeurs qui proposent encore des YMF262/YAC512 et qui acceptent
@@ -121,8 +125,9 @@ chipsets recherch&eacute;s:<br>
 <p class="INFO">Tenez-moi inform&eacute; si vous trouvez ce chipset sur d'autre cartes son!</p>
 </dd>
 </dl>
+
 <dl>
-<dt></dt><h2> <img src="images/bullet.gif" alt=""> T&eacute;l&eacute;chargements </h2>
+<dt></dt><h2>  T&eacute;l&eacute;chargements </h2>
 <dd>
 </dd><dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
 <tbody><tr>
@@ -165,11 +170,11 @@ chipsets recherch&eacute;s:<br>
 <td class="TABCOLOR2">Wiki</td>
 <td class="TABCOLOR2">Wiki article about bipolar PSUs (required to get a +/- 12V voltage)</td>
     </tr>
-
 </tbody></table></dd>
 </dl>
+
 <dl>
-<dt></dt><h2> <img src="images/bullet.gif" alt=""> Guide de "D&eacute;ssoudage" </h2>
+<dt></dt><h2>  Guide de "D&eacute;ssoudage" </h2>
 <dd>
 </dd><dd><table cellpadding="0" cellspacing="0">
 <tbody><tr>
@@ -202,8 +207,9 @@ Vraiment important (une fois de plus): ne pas faire trop chauffer les chips!</td
 </tr>
 </tbody></table></dd>
 </dl>
+
 <dl>
-<dt></dt><h2> <img src="images/bullet.gif" alt=""> Guide de Soudage </h2>
+<dt></dt><h2>  Guide de Soudage </h2>
 <dd>
 </dd><dd><table cellpadding="0" cellspacing="0">
 <tbody><tr>
@@ -250,4 +256,5 @@ sur&nbsp;les 4 canaux audio.</td>
 </tr>
 </tbody></table></dd>
 </dl>
-FOOTER
+
+<!-- FOOTER -->

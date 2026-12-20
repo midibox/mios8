@@ -1,9 +1,10 @@
-HEADER 3 MIDIfilter/Processor Example 1
+<!-- HEADER 3 MIDIfilter/Processor Example 1 -->
 
-<H1>MIDIfilter/Processor Example 1</H1>
-<H3>Filter out every MIDI Event except Bn 07 xx (Volume Controllers)</H3>
+# MIDIfilter/Processor Example 1
 
-<PRE>
+### Filter out every MIDI Event except Bn 07 xx (Volume Controllers)
+
+```
 ;
 ; MIDI Processor
 ;
@@ -108,7 +109,6 @@ PROC_ReceivedEn
 PROC_ReceivedFx
         ;; do nothing
         return
+```
 
-</PRE>
-
-FOOTER
+<!-- FOOTER -->

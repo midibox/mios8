@@ -1,27 +1,32 @@
-HEADER 3 MBHP IIC MIDI Module
+<!-- HEADER 3 MBHP IIC MIDI Module -->
 
-<h1>Plataforma de Hardware MIDIbox, M&oacute;dulo IIC MIDI</h1>
-<p></p><center><img src="mbhp/mbhp_iic_midi_sideview.jpg" height="464" width="550"></center><p></p>
-<p class="INFO">El m&oacute;dulo IIC MIDI provee un puente entre IIC and MIDI, y solo consiste en un miscocontrolador PIC16F88 de <a href="http://www.microchip.com" target="_blank">Microchip</a>, que funciona con un firmware especial (&iexcl;no MIOS!).</p>
-<p class="INFO">IIC y MIDI son ambas interfaces seriales:
-</p><ul class="CL">
-  <li>IIC (Inter-IC, la abreviatura "I2C"
-tambi&eacute;n se usa a menudo) est&aacute; preparada para intercambio
-r&aacute;pido de datos entre m&uacute;ltiples dispositivos via un solo
-reloj y una&nbsp; l&iacute;nea de datos. </li><li>MIDI (Musical Instrument Digital Interface) es una
-interfaz as&iacute;ncrona que probablemente conozcas muy bien (de otro
-modo no te interesar&iacute;a esta web) ;-)
-</li></ul><p></p>
-<p class="INFO">La combinaci&oacute;n de estas dos interfaces abre la
+# Plataforma de Hardware MIDIbox, M&oacute;dulo IIC MIDI
+
+<center><img src="mbhp/mbhp_iic_midi_sideview.jpg" height="464" width="550"></center>
+
+El m&oacute;dulo IIC MIDI provee un puente entre IIC and MIDI, y solo consiste en un miscocontrolador PIC16F88 de <a href="http://www.microchip.com" target="_blank">Microchip</a>, que funciona con un firmware especial (&iexcl;no MIOS!).
+
+IIC y MIDI son ambas interfaces seriales:
+- IIC (Inter-IC, la abreviatura "I2C"
+  tambi&eacute;n se usa a menudo) est&aacute; preparada para intercambio
+  r&aacute;pido de datos entre m&uacute;ltiples dispositivos via un solo
+  reloj y una&nbsp; l&iacute;nea de datos.
+- MIDI (Musical Instrument Digital Interface) es una
+  interfaz as&iacute;ncrona que probablemente conozcas muy bien (de otro
+  modo no te interesar&iacute;a esta web) ;-)
+
+La combinaci&oacute;n de estas dos interfaces abre la
 posibilidad de acceder a m&uacute;ltiples puertos&nbsp;MIDI In y Out
-desde un solo <a href="mbhp_core.html">microcontrolador</a>.
+desde un solo [microcontrolador](mbhp_core.html).
 Adem&aacute;s, los esclavos IIC MIDI se ocupan del manejo de algunos
 altos niveles de protocolo MIDI para aliviar al core master
 ahorr&aacute;ndole tiempo y tareas de memoria intensiva. Esto mejora el
-funcionamiento en general.</p>
-<p class="INFO">Se ha preparado el firmware para hasta 4 esclavos IIC MIDI conectados v&iacute;a bus IIC a un solo master:<br>
-</p><center><img src="mbhp/mbhp_iic_midi_bus.gif" height="250" width="550"></center><p></p>
-<p class="INFO">Cada esclavo necesita una direcci&oacute;n
+funcionamiento en general.
+
+Se ha preparado el firmware para hasta 4 esclavos IIC MIDI conectados v&iacute;a bus IIC a un solo master:
+<center><img src="mbhp/mbhp_iic_midi_bus.gif" height="250" width="550"></center>
+
+Cada esclavo necesita una direcci&oacute;n
 &uacute;nica, que debe ser seleccionada con dos jumpers (codificado
 binario). En teor&iacute;a se podr&iacute;an a&ntilde;adir127 esclavos
 al bus alterando la direcci&oacute;n base desde el firmware, pero en la
@@ -31,15 +36,16 @@ consideraciones de Rendimiento son un tema complejo, y no s&eacute; si
 alg&uacute;n d&iacute;a encontrar&eacute; tiempo para explicar todos
 los aspectos al detalle, pero puedo decir que no deber&iacute;a haber
 problemas de rendimiento con 4 esclavos IIC_MIDI&nbsp; - esta es la
-configuraci&oacute;n que uso para mi propio <a href="midi_router.html">Router MIDI</a>, que ser&aacute; probado con dureza en , en condiciones de uso real, en los pr&oacute;ximos a&ntilde;os :)</p>
-<p class="INFO">Hay que mencionar que no s&oacute;lo se pueden a&ntilde;adir m&oacute;dulos MBHP_IIC_MIDI al bus IIC, sino tambi&eacute;n <a href="mbhp_bankstick.html">BankSticks</a>
+configuraci&oacute;n que uso para mi propio [Router MIDI](midi_router.html), que ser&aacute; probado con dureza en , en condiciones de uso real, en los pr&oacute;ximos a&ntilde;os :)
+
+Hay que mencionar que no s&oacute;lo se pueden a&ntilde;adir m&oacute;dulos MBHP_IIC_MIDI al bus IIC, sino tambi&eacute;n [BankSticks](mbhp_bankstick.html)
 (IIC EEPROMs), IIC LCDs o incluso otros microcontroladores con interfaz
 de esclavo IIC - el firmware de MBHP_IIC_MIDI se puede usar como
 plantilla para este tipo de inventos, como sensores especiales,
 extensiones anal&oacute;gicas/digitales IO, puentes a RS232, puertos
 PS2&nbsp;o... &iquest;qu&eacute; me dices de ethernet, un enlace
-wireless o un m&oacute;dem? ;-)</p>
-<dl><dt></dt><h2> <img src="images/bullet.gif" alt=""> Casos de Uso </h2>
+wireless o un m&oacute;dem? ;-)
+<dl><dt></dt><h2>  Casos de Uso </h2>
   <dd>
   <p class="DESC">El m&oacute;dulo se ha desarrollado con los siguientes usos en mente:
   </p><ul class="CL">
@@ -51,8 +57,9 @@ afecta a la fiabilidad del puerto MIDI Out</li>
     <li>como una simple posibilidad para conseguir puertos MIDI In y Out adicionales, independientes, para proyectos como <a href="midibox_seq.html">MIDIbox SEQ</a> y <a href="midibox_sid.html">MIDIbox SID</a></li>
     <li>como plantilla para inventos m&aacute;s poderosos, desarrollados por miembros de la comunidad MIDIbox! :-)</li>
   </ul> </dd></dl>
+
 <dl>
-  <dt></dt><h2> <img src="images/bullet.gif" alt=""> Configuraci&oacute;n e Interconexiones </h2>
+  <dt></dt><h2>  Configuraci&oacute;n e Interconexiones </h2>
   <dd>
     <p class="DESC">El esquema <a href="mbhp/mbhp_iic_midi.pdf">MBHP_IIC_MIDI</a> contiene un super-set de todos los componentes soportados por el firmware.</p>
 <p class="DESC">Tambi&eacute;n hay una versi&oacute;n reducida <a href="mbhp/mbhp_iic_midi_out_only.pdf">"OUT solo"</a>
@@ -106,7 +113,8 @@ tambi&eacute;n est&aacute; disponible en el m&oacute;dulo Core
 usuarios de MBHP_CORE_V3 se dar&aacute;n cuenta de que ambas
 resistencias ya est&aacute;n puestas - no hace falta a&ntilde;adir nada!</p>
 </dd></dl>
-<dl><dt></dt><h2> <img src="images/bullet.gif" alt=""> Adaptador de programaci&oacute;n para PIC16F88&nbsp;</h2>
+
+<dl><dt></dt><h2>  Adaptador de programaci&oacute;n para PIC16F88&nbsp;</h2>
   <dd><p class="DESC">Es probable que SmashTV y Mike distribuyan PIC16F88
 pre-programados en el futuro, pero ya que este servicio a&uacute;n no
 est&aacute; disponible, tendr&aacute;s que "quemar" el firmware en el
@@ -116,8 +124,10 @@ PIC16F88 por tus propios medios, usando un programador PIC como <a href="mbhp_bu
 </p><center><img src="mbhp/mbhp_burner_16f88_adapter.jpg" height="200" width="345"></center><p></p>
 <p class="DESC">El voltaje de programaci&oacute;n es de 13.1V ( &iexcl;dispositivo PIC16F!), Hay que usar el software de programaci&oacute;n <a href="http://www.sprut.de/electronic/soft/pbrenner.htm" target="_blank">PBrenner</a>.</p>
   </dd>
-</dl><dl>
-  <dt></dt><h2> <img src="images/bullet.gif" alt=""> Protocolo de transferencia MBHP_IIC_MIDI&nbsp; </h2>
+</dl>
+
+<dl>
+  <dt></dt><h2>  Protocolo de transferencia MBHP_IIC_MIDI&nbsp; </h2>
   <dd> <p class="DESC">Se describen los detalles del protocolo I2C en <a href="http://www.semiconductors.philips.com/acrobat/literature/9398/39340011_21.pdf">especificaciones de bus I2C</a> de <a href="http://www.philips-semiconductors.com" target="_blank">Philips</a>. Mientras est&eacute;s usando las <a href="cmios_fun.html#MIOS_IIC_AckSend">funciones MIOS</a>
 para acceder al m&oacute;dulo, no necesitas ocuparte de estas
 corrientes de bits - solo contin&uacute;a hasta el siguiente
@@ -195,8 +205,7 @@ implementaci&oacute;n de un MIDI merger, ya que para todos los paquetes
 aparte de SysEx, las corrientes de redirecci&oacute;n no tienen que ser
 bloqueadas - MBHP_IIC_MIDI
 transmite el evento MIDI completo:<br>
-
-s    <table border="0" cellpadding="1" cellspacing="1" width="100%">
+s    </p><table border="0" cellpadding="1" cellspacing="1" width="100%">
   <tbody><tr>
     <td class="TABCOLOR1"><font size="2"><strong>Tipo</strong></font></td>
     <td class="TABCOLOR1"><font size="2"><strong>Tama&ntilde;o</strong></font></td>
@@ -283,17 +292,15 @@ s    <table border="0" cellpadding="1" cellspacing="1" width="100%">
     <td class="TABCOLOR2">&Uacute;nico Byte</td>
   </tr><tr>
 </tr></tbody></table>
-</p>
-
   </dd>
 </dl>
 
 <dl>
-  <dt></dt><h2> <img src="images/bullet.gif" alt=""> algoritmos de acceso MBHP_IIC_MIDI </h2>
+  <dt></dt><h2>  algoritmos de acceso MBHP_IIC_MIDI </h2>
   <dd>
     <p class="DESC">Con MIOS V1.9 y superiores, se puede acceder al dispositivo MBHP_IIC_MIDI de las siguientes maneras:</p>
     <p class="DESC"><b>Redirecci&oacute;n del Buffer Tx MIOS:</b> las operaciones de <a href="cmios_fun.html#MIOS_MIDI_TxBufferPut">MIOS_MIDI_TxBufferPut</a> se pueden redirigir a un esclavo seleccionando la direcci&oacute;n con la funci&oacute;n <a href="cmios_fun.html#MIOS_MIDI_InterfaceSet">MIOS_MIDI_InterfaceSet</a>:<br>
-<tt><pre>  // env&iacute;a reloj MIDI a trav&eacute;s del MIDI Out interno con tasa de baudios normal<br>  MIOS_MIDI_InterfaceSet(MIOS_MIDI_INTERFACE_COMMON);<br>  MIOS_MIDI_TxBufferPut(0xf8);<br><br>  // env&iacute;a reloj MIDI a trav&eacute;s de MBHP_IIC_MIDI con direcci&oacute;n 0x10<br>  MIOS_MIDI_InterfaceSet(0x10);<br>  MIOS_MIDI_TxBufferPut(0xf8);<br><br>  // vuelve a la interfaz por defecto<br>  MIOS_MIDI_InterfaceAutoSet();<br></pre></tt></p>
+<tt></tt></p><pre>  // env&iacute;a reloj MIDI a trav&eacute;s del MIDI Out interno con tasa de baudios normal<br>  MIOS_MIDI_InterfaceSet(MIOS_MIDI_INTERFACE_COMMON);<br>  MIOS_MIDI_TxBufferPut(0xf8);<br><br>  // env&iacute;a reloj MIDI a trav&eacute;s de MBHP_IIC_MIDI con direcci&oacute;n 0x10<br>  MIOS_MIDI_InterfaceSet(0x10);<br>  MIOS_MIDI_TxBufferPut(0xf8);<br><br>  // vuelve a la interfaz por defecto<br>  MIOS_MIDI_InterfaceAutoSet();<br></pre>
 <p class="DESC"><b>Redirecci&oacute;n Tx por defecto:</b>
 con el Bootloader de MIOS V1.2 y superiores, las operaciones del buffer
 Tx ser&aacute;n autom&aacute;ticamente redirigidos a un m&oacute;dulo
@@ -302,9 +309,9 @@ cabecero ID. Ejemplo ID: 0000000000100000: env&iacute;a los datos MIDI
 salientes al m&oacute;dulo MBHP_IIC_MODULE con direcci&oacute;n 0x10.
 La direcci&oacute;n se puede cambiar con <a href="cmios_fun.html#MIOS_MIDI_InterfaceSet">MIOS_MIDI_InterfaceSet</a> en el tiempo de funcionamiento, y se puede volver a establecer el valor por defecto con <a href="cmios_fun.html#MIOS_MIDI_InterfaceAutoSet">MIOS_MIDI_InterfaceAutoSet</a></p>
 <p class="DESC"><b>Funci&oacute;n de Recepci&oacute;n:</b> se puede usar esta funci&oacute;n para recibir un paquete MIDI:<br>
-<tt><pre>// arsenal global que almacena el paquete<br>unsigned char iic_midi_package[4];<br><br>/////////////////////////////////////////////////////////////////////////////<br>// Esta funci&oacute;n vota el m&oacute;dulo MBHP_IIC_MIDI dado para un nuevo paquete<br>// devuelve != 0 en un nuevo paquete, los datos se copiar&aacute;n en el arsenal global<br>// "iic_midi_package[4]" (esto es para agilizar el paso de par&aacute;metros)<br>/////////////////////////////////////////////////////////////////////////////<br>unsigned char IIC_MIDI_Receive(unsigned char addr) __wparam<br>{<br>  // start IIC access<br>  MIOS_IIC_Start();<br><br>  // env&iacute;a direcci&oacute;n, aborta si se recibe NAK<br>  if( !MIOS_IIC_ByteSend(addr | 1) ) {<br>    MIOS_IIC_Stop();<br>    return 0;<br>  }<br><br>  // recibe el tipo de paquete, aborta si el tipo es 0x00<br>  if( (iic_midi_package[0] = MIOS_IIC_ByteReceive()) == 0x00 ) {<br>    MIOS_IIC_NakSend();  // abort transfer<br>    MIOS_IIC_Stop();     // stop IIC<br>    return 0;<br>  }<br>  MIOS_IIC_AckSend();<br><br>  // recibe tres bytes<br>  iic_midi_package[1] = MIOS_IIC_ByteReceive();<br>  MIOS_IIC_AckSend();<br>  iic_midi_package[2] = MIOS_IIC_ByteReceive();<br>  MIOS_IIC_AckSend();<br>  iic_midi_package[3] = MIOS_IIC_ByteReceive();<br>  MIOS_IIC_NakSend();<br><br>  //pata acceso IIC<br>  MIOS_IIC_Stop();<br><br>  return 1;<br>}<br></pre></tt></p>
+<tt></tt></p><pre>// arsenal global que almacena el paquete<br>unsigned char iic_midi_package[4];<br><br>/////////////////////////////////////////////////////////////////////////////<br>// Esta funci&oacute;n vota el m&oacute;dulo MBHP_IIC_MIDI dado para un nuevo paquete<br>// devuelve != 0 en un nuevo paquete, los datos se copiar&aacute;n en el arsenal global<br>// "iic_midi_package[4]" (esto es para agilizar el paso de par&aacute;metros)<br>/////////////////////////////////////////////////////////////////////////////<br>unsigned char IIC_MIDI_Receive(unsigned char addr) __wparam<br>{<br>  // start IIC access<br>  MIOS_IIC_Start();<br><br>  // env&iacute;a direcci&oacute;n, aborta si se recibe NAK<br>  if( !MIOS_IIC_ByteSend(addr | 1) ) {<br>    MIOS_IIC_Stop();<br>    return 0;<br>  }<br><br>  // recibe el tipo de paquete, aborta si el tipo es 0x00<br>  if( (iic_midi_package[0] = MIOS_IIC_ByteReceive()) == 0x00 ) {<br>    MIOS_IIC_NakSend();  // abort transfer<br>    MIOS_IIC_Stop();     // stop IIC<br>    return 0;<br>  }<br>  MIOS_IIC_AckSend();<br><br>  // recibe tres bytes<br>  iic_midi_package[1] = MIOS_IIC_ByteReceive();<br>  MIOS_IIC_AckSend();<br>  iic_midi_package[2] = MIOS_IIC_ByteReceive();<br>  MIOS_IIC_AckSend();<br>  iic_midi_package[3] = MIOS_IIC_ByteReceive();<br>  MIOS_IIC_NakSend();<br><br>  //pata acceso IIC<br>  MIOS_IIC_Stop();<br><br>  return 1;<br>}<br></pre>
 <p class="DESC"><b>Funci&oacute;n de Transmisi&oacute;n:</b> se puede usar esta funci&oacute;n para enviar un paquete&nbsp;MIDI:<br>
-<tt><pre>//esta tabla contiene el n&uacute;mero de bytes, dependiendo del tipo de paquete<br>const unsigned char iic_midi_type_bytes[16] = { 0,0,2,3,3,1,2,3,3,3,3,3,2,2,3,1 };<br><br>/////////////////////////////////////////////////////////////////////////////<br>// Esta funci&oacute;n env&iacute;a un paquete al m&oacute;dulo MBHP_IIC_MIDI dado,<br>//el contenido del paquete se espera en el arsenal global  iic_midi_package[4]<br>// devuelve 0 si el m&oacute;dulo no est&aacute; disponible<br>/////////////////////////////////////////////////////////////////////////////<br>unsigned char IIC_MIDI_Send(unsigned char addr) __wparam<br>{<br>  unsigned char retry_ctr;<br>  unsigned char i;<br>  unsigned char num_bytes;<br><br>  // inicia acceso IIC<br>  MIOS_IIC_Start();<br><br>  // env&iacute;a direcci&oacute;n<br>  retry_ctr = 0;<br>  while( !MIOS_IIC_ByteSend(addr) ) {<br>    // el esclavo ha enviado un NAK - reintentar 255 veces<br>    MIOS_IIC_Stop();<br>    if( ++retry_ctr == 255 )<br>      return 0;<br>    MIOS_IIC_Start();<br>  }<br><br>  // env&iacute;a paquete<br>  num_bytes = iic_midi_type_bytes[iic_midi_package[0] &amp; 0x0f];<br>  for(i=0; i&lt;num_bytes; ++i) {<br>    retry_ctr = 0;<br>    while( !MIOS_IIC_ByteSend(iic_midi_package[i+1]) ) {<br>      // el esclavo ha enviado un NAK- reintentar<br>      // &iexcl;hay que enviar de nuevo la direcci&oacute;n!<br>      MIOS_IIC_Stop();<br>      MIOS_IIC_Start();<br>      while( !MIOS_IIC_ByteSend(addr) ) {<br>	MIOS_IIC_Stop();<br>	if( ++retry_ctr == 255 )<br>	  return 0;<br>	MIOS_IIC_Start();<br>      }<br>    }<br>  }<br><br>  // para accso IIC<br>  MIOS_IIC_Stop();<br><br>  // se ha transmitido el paquete completo<br>  return 1;<br>}<br></pre></tt></p>
+<tt></tt></p><pre>//esta tabla contiene el n&uacute;mero de bytes, dependiendo del tipo de paquete<br>const unsigned char iic_midi_type_bytes[16] = { 0,0,2,3,3,1,2,3,3,3,3,3,2,2,3,1 };<br><br>/////////////////////////////////////////////////////////////////////////////<br>// Esta funci&oacute;n env&iacute;a un paquete al m&oacute;dulo MBHP_IIC_MIDI dado,<br>//el contenido del paquete se espera en el arsenal global  iic_midi_package[4]<br>// devuelve 0 si el m&oacute;dulo no est&aacute; disponible<br>/////////////////////////////////////////////////////////////////////////////<br>unsigned char IIC_MIDI_Send(unsigned char addr) __wparam<br>{<br>  unsigned char retry_ctr;<br>  unsigned char i;<br>  unsigned char num_bytes;<br><br>  // inicia acceso IIC<br>  MIOS_IIC_Start();<br><br>  // env&iacute;a direcci&oacute;n<br>  retry_ctr = 0;<br>  while( !MIOS_IIC_ByteSend(addr) ) {<br>    // el esclavo ha enviado un NAK - reintentar 255 veces<br>    MIOS_IIC_Stop();<br>    if( ++retry_ctr == 255 )<br>      return 0;<br>    MIOS_IIC_Start();<br>  }<br><br>  // env&iacute;a paquete<br>  num_bytes = iic_midi_type_bytes[iic_midi_package[0] &amp; 0x0f];<br>  for(i=0; i&lt;num_bytes; ++i) {<br>    retry_ctr = 0;<br>    while( !MIOS_IIC_ByteSend(iic_midi_package[i+1]) ) {<br>      // el esclavo ha enviado un NAK- reintentar<br>      // &iexcl;hay que enviar de nuevo la direcci&oacute;n!<br>      MIOS_IIC_Stop();<br>      MIOS_IIC_Start();<br>      while( !MIOS_IIC_ByteSend(addr) ) {<br>	MIOS_IIC_Stop();<br>	if( ++retry_ctr == 255 )<br>	  return 0;<br>	MIOS_IIC_Start();<br>      }<br>    }<br>  }<br><br>  // para accso IIC<br>  MIOS_IIC_Stop();<br><br>  // se ha transmitido el paquete completo<br>  return 1;<br>}<br></pre>
 <p class="DESC">Recuerda
 que la funci&oacute;n IIC_MIDI_Send() puede ser "embellecida" usando
 una funci&oacute;n separada para enviar la direcci&oacute;n- He elegido
@@ -323,11 +330,13 @@ they simplify MIDI routing a
 lot - aqu&iacute; un simple y &uacute;til c&oacute;digo, que redirige
 los paquetes entrantes del primer m&oacute;dulo MBHP_IIC_MIDI al
 segundo:<br>
-<tt><pre>/////////////////////////////////////////////////////////////////////////////<br>// MIOS llama a esta funci&oacute;n despu&eacute;s del arranque para inicializar la aplicaci&oacute;n<br>/////////////////////////////////////////////////////////////////////////////<br>void Init(void) __wparam<br>{<br>  // enable clock stretching<br>  MIOS_IIC_CtrlSet(0x01);<br>}<br><br>/////////////////////////////////////////////////////////////////////////////<br>// MIOS llama a esta funci&oacute;n en el loop principal, cuando no hay nada m&aacute;s que hacer<br>/////////////////////////////////////////////////////////////////////////////<br>void Tick(void) __wparam<br>{<br>  if( IIC_MIDI_Receive(0x10) ) {<br>    if( !IIC_MIDI_Send(0x12) ) {<br>      MIOS_LCD_Clear();<br>      MIOS_LCD_PrintCString("Slave 0x12 not connected");<br>      MIOS_LCD_MessageStart(255);<br>    }<br>  }<br>}<br></pre></tt></p>
+<tt></tt></p><pre>/////////////////////////////////////////////////////////////////////////////<br>// MIOS llama a esta funci&oacute;n despu&eacute;s del arranque para inicializar la aplicaci&oacute;n<br>/////////////////////////////////////////////////////////////////////////////<br>void Init(void) __wparam<br>{<br>  // enable clock stretching<br>  MIOS_IIC_CtrlSet(0x01);<br>}<br><br>/////////////////////////////////////////////////////////////////////////////<br>// MIOS llama a esta funci&oacute;n en el loop principal, cuando no hay nada m&aacute;s que hacer<br>/////////////////////////////////////////////////////////////////////////////<br>void Tick(void) __wparam<br>{<br>  if( IIC_MIDI_Receive(0x10) ) {<br>    if( !IIC_MIDI_Send(0x12) ) {<br>      MIOS_LCD_Clear();<br>      MIOS_LCD_PrintCString("Slave 0x12 not connected");<br>      MIOS_LCD_MessageStart(255);<br>    }<br>  }<br>}<br></pre>
 <p class="DESC">Aqu&iacute; una variante que solo redirige los paquetes de Cambio de Control (CC):<br>
-<tt><pre>/////////////////////////////////////////////////////////////////////////////<br>//MIOS llama a esta funci&oacute;n en el loop principal, cuando no hay nada m&aacute;s que hacer<br>/////////////////////////////////////////////////////////////////////////////<br>void Tick(void) __wparam<br>{<br>  if( IIC_MIDI_Receive(0x10) &amp;&amp; iic_midi_package[0] == 0x0b ) {<br>    if( !IIC_MIDI_Send(0x12) ) {<br>      MIOS_LCD_Clear();<br>      MIOS_LCD_PrintCString("Slave 0x12 not connected");<br>      MIOS_LCD_MessageStart(255);<br>    }<br>  }<br>}<br></pre></tt></p>
-</dd></dl><dl>
-   <dt></dt><h2> <img src="images/bullet.gif" alt=""> Descarga </h2>
+<tt></tt></p><pre>/////////////////////////////////////////////////////////////////////////////<br>//MIOS llama a esta funci&oacute;n en el loop principal, cuando no hay nada m&aacute;s que hacer<br>/////////////////////////////////////////////////////////////////////////////<br>void Tick(void) __wparam<br>{<br>  if( IIC_MIDI_Receive(0x10) &amp;&amp; iic_midi_package[0] == 0x0b ) {<br>    if( !IIC_MIDI_Send(0x12) ) {<br>      MIOS_LCD_Clear();<br>      MIOS_LCD_PrintCString("Slave 0x12 not connected");<br>      MIOS_LCD_MessageStart(255);<br>    }<br>  }<br>}<br></pre>
+</dd></dl>
+
+<dl>
+   <dt></dt><h2>  Descarga </h2>
    <dd>
    </dd><dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
     <tbody><tr>
@@ -352,7 +361,6 @@ segundo:<br>
       <td class="TABCOLOR2">-</td>
     </tr>
   </tbody></table></dd>
-
   <dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
     <tbody><tr>
       <td colspan="4" class="TABCOLOR1"><font size="3">Firmware</font></td>
@@ -368,7 +376,6 @@ segundo:<br>
       <td class="TABCOLOR2">Este paquete contiene el firmware precompilado y el c&oacute;digo fuente de para el PIC16F88</td>
     </tr>
   </tbody></table></dd>
-
   <dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
     <tbody><tr>
       <td colspan="4" class="TABCOLOR1"><font size="3">Informaci&oacute;n adicional</font></td>
@@ -384,8 +391,9 @@ segundo:<br>
       <td class="TABCOLOR2"><a href="http://www.reichelt.de/" target="_blank">lista de pedido Reichelt</a></td>
     </tr>
   </tbody></table></dd></dl>
+
 <dl>
-  <dt></dt><h2> <img src="images/bullet.gif" alt=""> Probando </h2>
+  <dt></dt><h2>  Probando </h2>
   <dd><p class="DESC">Puedes encontrar una aplicaci&oacute;n de software loopback (iic_midi_sw_loopback) en la secci&oacute;n <a href="mios_download.html">MIOS Download</a>,
 que escanea buscando esclavos disponibles, y redirige directamente los
 datos MIDI entrantes a los puertos de salida de los mismos
@@ -394,15 +402,18 @@ para probar el m&oacute;dulo ( o los m&oacute;dulos) y se pueden usar
 los archivos iic_midi.asm/iic_midi.h &nbsp;inclu&iacute;dos&nbsp;como
 controlador de m&oacute;dulo para aplicaciones propias.</p><p>
   </p></dd></dl>
+
 <dl>
-  <dt></dt><h2> <img src="images/bullet.gif" alt=""> M&aacute;s PICs </h2>
+  <dt></dt><h2>  M&aacute;s PICs </h2>
 <dd><p class="DESC"><img src="mbhp/mbhp_iic_midi_connected_to_core.jpg" height="320" width="500"><br>A single full stuffed MBHP_IIC_MIDI module connected to a MBHP_CORE (SmashTV's PCB version)</p></dd>
   <dd><p class="DESC"><img src="mbhp/mbhp_iic_midi_two_out_only.jpg" height="487" width="500"><br>Dos m&oacute;dulos solo MIDI-Out&nbsp; (versi&oacute;n PCB de SmashTV's)</p></dd>
-</dl><dl>
-  <dt></dt><h2> <img src="images/bullet.gif" alt=""> Agradecimientos </h2>
+</dl>
+
+<dl>
+  <dt></dt><h2>  Agradecimientos </h2>
   <dd><p class="DESC">Gracias
 a SmashTV, que crearon la base PCB y a Michael Klein, que me
 proporcion&oacute; muchas placas-prototipo de forma gratu&iacute;ta
 (&iexcl;gran servicio!)</p><p></p></dd></dl>
 
-FOOTER
+<!-- FOOTER -->

@@ -1,16 +1,15 @@
-HEADER 3 MBHP AOUT Module
+<!-- HEADER 3 MBHP AOUT Module -->
 
-<h1>Plataforma de Hardware MIDIbox, M&oacute;dulo AOUT</h1>
+# Plataforma de Hardware MIDIbox, M&oacute;dulo AOUT
 
-<p></p><center><img src="mbhp/mbhp_aout_main.jpg" height="390" width="600"></center><p></p>
+<center><img src="mbhp/mbhp_aout_main.jpg" height="390" width="600"></center>
 
-<p class="INFO">El m&oacute;dulo AOUT tiene 8 salidas de control de
+El m&oacute;dulo AOUT tiene 8 salidas de control de
 voltaje (CV) con resoluci&oacute;n de 12 bits y dos salidas gate. se
 usa en varios proyectos MIDIbox para controlar sintetizadores
-anal&oacute;gicos y/o engranaje de FX.</p>
-
+anal&oacute;gicos y/o engranaje de FX.
 <dl>
-   <dt></dt><h2> <img src="images/bullet.gif" alt=""> Descarga </h2>
+   <dt></dt><h2>  Descarga </h2>
    <dd>
    </dd><dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
     <tbody><tr>
@@ -29,8 +28,6 @@ anal&oacute;gicos y/o engranaje de FX.</p>
       <td class="TABCOLOR2"><a href="mbhp/mbhp_aout_v1.gif">mbhp_aout_v1.gif</a></td>
     </tr>
   </tbody></table></dd>
-
-
   <dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
     <tbody><tr>
       <td colspan="4" class="TABCOLOR1"><font size="3">Informaci&oacute;n adicional</font></td>
@@ -56,11 +53,10 @@ anal&oacute;gicos y/o engranaje de FX.</p>
       <td class="TABCOLOR2">Extensi&oacute;n de salida balanceada, por ejemplo en un rango CV de -5V/+5V</td>
     </tr>
   </tbody></table></dd>
-  
 </dl>
 
 <dl>
-   <dt></dt><h2> <img src="images/bullet.gif" alt=""> Conexi&oacute;n de Pines </h2>
+   <dt></dt><h2>  Conexi&oacute;n de Pines </h2>
    <dd>
    </dd><dd><p class="INFO">Los
 siguientes proyectos soportam el m&oacute;dulo MBHP_AOUT&nbsp; - en
@@ -118,11 +114,9 @@ J10 est&aacute; compartido con otros m&oacute;dulos:<br>
      </tr>
      </tbody></table><p class="INFO">(*) MIDIbox64 tambi&eacute;n soporta la extensi&oacute;n <a href="mbhp_shx8.html">MBHP_SHX8</a> para salidas de hasta 64 CV.
    </p></dd></dl>
-  
-
 
 <dl>
-  <dt></dt><h2> <img src="images/bullet.gif" alt=""> Gu&iacute;a de Soldadura </h2>
+  <dt></dt><h2>  Gu&iacute;a de Soldadura </h2>
   <dd>
   </dd><dd><table cellpadding="0" cellspacing="0">
     <tbody><tr>
@@ -150,7 +144,6 @@ probar el m&oacute;dulo antes de usar cualquier otra aplicaci&oacute;n,
 dado que esta calibraci&oacute;n es m&aacute;s f&aacute;cil.</td>
     </tr>
   </tbody></table></dd>
-  
 </dl>
 
-FOOTER
+<!-- FOOTER -->

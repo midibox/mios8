@@ -1,7 +1,10 @@
-HEADER 3 MIDIbox SEQ Tutorial #1
-<h1>Tutoriel #1</h1>
-<p class="INFO">Le but de ce tutoriel est de vous donner quelques conseils pour utiliser le <a href="midibox_seq.html">MIDIbox SEQ</a> et tirer profit de toutes les fonctionnalit&eacute;s dont il dispose! ;-)</p>
-<p class="INFO">Pour cette
+<!-- HEADER 3 MIDIbox SEQ Tutorial #1 -->
+
+# Tutoriel #1
+
+Le but de ce tutoriel est de vous donner quelques conseils pour utiliser le [MIDIbox SEQ](midibox_seq.html) et tirer profit de toutes les fonctionnalit&eacute;s dont il dispose! ;-)
+
+Pour cette
 premi&egrave;re le&ccedil;on, vous allez
 apprendre comment cr&eacute;er un arp&egrave;ge, comment
 l'enrichir simplement avec une ligne de basse et un rythme, et comment
@@ -12,15 +15,15 @@ page, mais je
 vous conseille plut&ocirc;t de les &eacute;diter
 vous-m&ecirc;mes en
 suivant mes instructions, vous deviendrez ainsi plus familier avec les
-diff&eacute;rentes fonctions.</p>
-<p class="INFO">Voici l'assignement de mes canaux MIDI (adaptez-les en fonction de vos &eacute;quipements):
-</p><ul class="CL">
-<li><b>Channel #1:</b> MIDIbox SID #1 (forme d'onde "saw", poly mode! portamento!)</li>
-<li><b>Channel #2:</b> MIDIbox SID #2 et #3 (PWM "modulated pulse", poly mode! portamento! detuned!)</li>
-<li><b>Channel #10:</b> GM Drums ("Analog Kit")</li>
-<li><b>Channel #15:</b> GM Bass ("Flat Bass")</li>
-<li><b>Channel #16:</b> GM Bass ("Distorted Bass")</li>
-</ul>
+diff&eacute;rentes fonctions.
+
+Voici l'assignement de mes canaux MIDI (adaptez-les en fonction de vos &eacute;quipements):
+- **Channel #1:** MIDIbox SID #1 (forme d'onde "saw", poly mode! portamento!)
+- **Channel #2:** MIDIbox SID #2 et #3 (PWM "modulated pulse", poly mode! portamento! detuned!)
+- **Channel #10:** GM Drums ("Analog Kit")
+- **Channel #15:** GM Bass ("Flat Bass")
+- **Channel #16:** GM Bass ("Distorted Bass")
+
 <table class="BOX" align="center" border="1" cellpadding="3" cellspacing="2" width="100%">
 <tbody><tr>
 <td> <span class="BIG"><a href="http://www.ucapps.de/mp3/midibox_seq/mbseq_tutorial1_1.mp3">MP3</a></span></td>
@@ -269,13 +272,17 @@ base, non? :-)</td></tr>
 </span></td>
 </tr>
 </tbody></table>
-<p class="INFO">Vous pouvez t&eacute;l&eacute;charger ici les patterns pour le MIDIbox SEQ&nbsp;: <a href="midibox_seq/tutorial1/mbseq_tutorial1_synth1.syx">Synth1</a>, <a href="midibox_seq/tutorial1/mbseq_tutorial1_synth2.syx">Synth2</a>, <a href="midibox_seq/tutorial1/mbseq_tutorial1_bass.syx">Bass</a>, <a href="midibox_seq/tutorial1/mbseq_tutorial1_drums.syx">Drums</a></p>
-<p class="INFO">ous pouvez t&eacute;l&eacute;charger ici les patchs pour le&nbsp;MIDIbox SID&nbsp;: <a href="midibox_seq/tutorial1/mbsid_tutorial1_patch1.syx">Patch1</a>, <a href="midibox_seq/tutorial1/mbsid_tutorial1_patch2.syx">Patch2</a>, <a href="midibox_seq/tutorial1/mbsid_tutorial1_patch3.syx">Patch3</a></p>
-<p class="INFO">Notez que les patterns SEQ sont charg&eacute;s par d&eacute;faut
+
+Vous pouvez t&eacute;l&eacute;charger ici les patterns pour le MIDIbox SEQ&nbsp;: [Synth1](midibox_seq/tutorial1/mbseq_tutorial1_synth1.syx), [Synth2](midibox_seq/tutorial1/mbseq_tutorial1_synth2.syx), [Bass](midibox_seq/tutorial1/mbseq_tutorial1_bass.syx), [Drums](midibox_seq/tutorial1/mbseq_tutorial1_drums.syx)
+
+ous pouvez t&eacute;l&eacute;charger ici les patchs pour le&nbsp;MIDIbox SID&nbsp;: [Patch1](midibox_seq/tutorial1/mbsid_tutorial1_patch1.syx), [Patch2](midibox_seq/tutorial1/mbsid_tutorial1_patch2.syx), [Patch3](midibox_seq/tutorial1/mbsid_tutorial1_patch3.syx)
+
+Notez que les patterns SEQ sont charg&eacute;s par d&eacute;faut
 dans l'emplacement A1, les patchs du SID sur Patch #1 , ceci afin
 d'&eacute;viter tout rique d'&eacute;craser vos propres
 cr&eacute;ations. Copiez simplement ces patchs vers des emplacements
 libres du BankStick avant de les utiliser. Vous pouvez aussi changer
 directement le num&eacute;ro de pattern/patch en modifiant directement
-le 8th byte dans le fichier SysEx.</p>
-FOOTER
+le 8th byte dans le fichier SysEx.
+
+<!-- FOOTER -->

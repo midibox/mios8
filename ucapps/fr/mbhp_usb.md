@@ -1,12 +1,17 @@
-HEADER 3 MBHP USB Module
-<h1>MIDIbox Hardware Platform, Le Module USB&nbsp;</h1>
-<h2>NOTE: UN NOUVEAU MODULE USB PLUS ECONOMIQUE EST&nbsp;<a href="mbhp_usb_pic.html">EN DEVELOPPEMENT</a>!</h2>
-<p></p><center><img src="mbhp/mbhp_usb.jpg" height="384" width="512"></center><p></p>
-<p class="INFO">Le module USB&nbsp; propose 2 ports MIDI In et 2 ports
+<!-- HEADER 3 MBHP USB Module -->
+
+# MIDIbox Hardware Platform, Le Module USB&nbsp;
+
+## NOTE: UN NOUVEAU MODULE USB PLUS ECONOMIQUE EST&nbsp;[EN DEVELOPPEMENT](mbhp_usb_pic.html)!
+
+<center><img src="mbhp/mbhp_usb.jpg" height="384" width="512"></center>
+
+Le module USB&nbsp; propose 2 ports MIDI In et 2 ports
 MIDI Out&nbsp;reli&eacute;s &agrave; l'ordinateur via le port USB. Le
-pilote USB est bas&eacute; sur la norme officielle "<a href="http://www.usb.org/developers/devclass_docs/midi10.pdf">Device Class Definition</a>"&nbsp;de&nbsp; <a href="http://www.usb.org" target="_blank">www.usb.org</a> et fonctionnera avec tout les syst&egrave;mes supportant cette norme: WinME, Win2k, WinXP, Mac OS X, Linux, <a href="http://www.pegasosppc.com/" target="_blank">Pegasos</a>, MorphOS ou OS4.<br>
-<i>Note: la classe mat&eacute;rielle MIDI-USB&nbsp;<b>n'est pas</b> support&eacute;e par Win95, Win98, Win98SE, OS/2 ou Mac OS9!</i></p>
-<p class="INFO">Le module n'a pour l'instant &eacute;t&eacute;
+pilote USB est bas&eacute; sur la norme officielle "[Device Class Definition](http://www.usb.org/developers/devclass_docs/midi10.pdf)"&nbsp;de&nbsp; <a href="http://www.usb.org" target="_blank">www.usb.org</a> et fonctionnera avec tout les syst&egrave;mes supportant cette norme: WinME, Win2k, WinXP, Mac OS X, Linux, <a href="http://www.pegasosppc.com/" target="_blank">Pegasos</a>, MorphOS ou OS4.\
+<i>Note: la classe mat&eacute;rielle MIDI-USB&nbsp;**n'est pas** support&eacute;e par Win95, Win98, Win98SE, OS/2 ou Mac OS9!</i>
+
+Le module n'a pour l'instant &eacute;t&eacute;
 test&eacute; qu'avec WinME, WinXP et Linux (v2.4.21), je ne peux
 garantir qu'il fonctionnera avec d'autres syst&egrave;mes, m&ecirc;me
 si ils supportent cette classe de pilote. Lors de son
@@ -20,79 +25,82 @@ Dans le m&ecirc;me temps, j'ai pu trouver des "workarounds" qui
 permettent &agrave; l'impl&eacute;mentation actuelle de fonctionner
 sans&nbsp; crasher. Il reste malgr&egrave;s tout trois
 imperfections qui doivent &ecirc;tre prise en compte avant de se lancer
-dans la construction de ce module:</p>
-<ul class="CL">
-<li>Le pilote Microsoft n'est pas multi-client.
-Cela signifie que plusieurs applications ne pourront acc&eacute;der au
-port MIDI simultan&eacute;ment.</li>
-<li>Le pilote Microsoft n'est
-pas capable d'envoyer une commande SysEx splitt&eacute;e et
-renvoy&eacute;e via&nbsp; plusieurs buffers sans erreur. La commande
-SysEx
-compl&egrave;te doit &ecirc;tre envoy&eacute;e depuis un seul buffer
-(cela affecte plus particuli&egrave;rement le download du
-MIOS,&nbsp;dans le <a href="mios/bootstrap_sysex1.gif">menu</a><a href="mios/bootstrap_sysex1.gif"> de configuration des ports de MIDI-Ox&nbsp;</a>, vous aurez &agrave; augmenter la taille du buffer "Low level Output" de 256 &agrave; 2048).</li>
-<li>Le pilote Microsoft
-n'autorise pas le module USB &agrave; changer le nom du
-p&eacute;riph&eacute;rique. Dans la distribution en allemand de
-Windows, les ports sont simplement appell&eacute;s&nbsp; <a href="mbhp/mbhp_usb_proto1_3.gif">"Audiogeraet" (Audio Device)</a>. Utilisez&nbsp;"regedit" et recherchez l'entr&eacute;e portant ce nom puis renommez-la en&nbsp;"MBHP_USB"</li>
-</ul>
-<p class="INFO">Mis &agrave; part ces probl&egrave;mes, le module
+dans la construction de ce module:
+- Le pilote Microsoft n'est pas multi-client.
+  Cela signifie que plusieurs applications ne pourront acc&eacute;der au
+  port MIDI simultan&eacute;ment.
+- Le pilote Microsoft n'est
+  pas capable d'envoyer une commande SysEx splitt&eacute;e et
+  renvoy&eacute;e via&nbsp; plusieurs buffers sans erreur. La commande
+  SysEx
+  compl&egrave;te doit &ecirc;tre envoy&eacute;e depuis un seul buffer
+  (cela affecte plus particuli&egrave;rement le download du
+  MIOS,&nbsp;dans le [menu](mios/bootstrap_sysex1.gif) [de configuration des ports de MIDI-Ox&nbsp;](mios/bootstrap_sysex1.gif), vous aurez &agrave; augmenter la taille du buffer "Low level Output" de 256 &agrave; 2048).
+- Le pilote Microsoft
+  n'autorise pas le module USB &agrave; changer le nom du
+  p&eacute;riph&eacute;rique. Dans la distribution en allemand de
+  Windows, les ports sont simplement appell&eacute;s&nbsp; ["Audiogeraet" (Audio Device)](mbhp/mbhp_usb_proto1_3.gif). Utilisez&nbsp;"regedit" et recherchez l'entr&eacute;e portant ce nom puis renommez-la en&nbsp;"MBHP_USB"
+
+Mis &agrave; part ces probl&egrave;mes, le module
 fonctionne tr&egrave;s bien (sous WinME et Linux...). si vous
 construisez ce module, n'h&eacute;sitez pas &agrave; me faire part de
-vos exp&eacute;riences!</p>
-<p class="INFO">Mais il y a aussi des bonnes nouvelles:</p>
-<ul class="CL">
-<li>Le pilote Linux est multiclient et n'a aucun probl&egrave;me avec les longues commandes SysEx .</li>
-</ul>
-<p class="INFO">...et juste quelques pr&eacute;cisions ;-)</p>
-<p class="INFO">Le firmware USB firmware est &eacute;crit en C, en "open source", pour ceux qui voudraient am&eacute;liorer le pilote ou juste mettre
+vos exp&eacute;riences!
+
+Mais il y a aussi des bonnes nouvelles:
+- Le pilote Linux est multiclient et n'a aucun probl&egrave;me avec les longues commandes SysEx .
+
+...et juste quelques pr&eacute;cisions ;-)
+
+Le firmware USB firmware est &eacute;crit en C, en "open source", pour ceux qui voudraient am&eacute;liorer le pilote ou juste mettre
 un premier pied dans le monde de l'USB. Le code a &eacute;t&eacute;
 d&eacute;velopp&eacute; avec la chaine d'outils gratuite EZ-USB
 t&eacute;l&eacute;chargeable sur le site <a href="http://www.cypress.com/" target="_blank">Cypress</a>&nbsp; (Design Resources-&gt;Developer Kits-&gt;Universal Serial
 Bus-&gt;Full Speed Peripherals-&gt;AN2131-DK001 EZ-USB Development
-Kit-&gt;EZ-USB Development Tools V2.61.700 - 62 MB!).<br>Notez
+Kit-&gt;EZ-USB Development Tools V2.61.700 - 62 MB!).\
+Notez
 que ces outils ne sont pas requis pour faire fonctionner le module MBHP USB, le
 panneau de contr&ocirc;le qui permet l'upload du firmware est inclus
 dans l'archive
-mbhp_usb_v1_2.zip&nbsp;!</p>
-<p class="INFO">Le coeur de ce module est le AN2131SC de <a href="http://www.cypress.com">Cypress</a>,
+mbhp_usb_v1_2.zip&nbsp;!
+
+Le coeur de ce module est le AN2131SC de [Cypress](http://www.cypress.com),
 un&nbsp;d&eacute;riv&eacute; du 8051 int&eacute;grant un
 p&eacute;riph&eacute;rique USB&nbsp;. l'avantage de ce chip est sa
-disponibilit&eacute; pour les hobbyistes (<a href="http://www.reichelt.de">Reichelt</a>: 10.50 EUR, <a href="http://www.digikey.com/">DigiKey</a>:
+disponibilit&eacute; pour les hobbyistes ([Reichelt](http://www.reichelt.de): 10.50 EUR, [DigiKey](http://www.digikey.com/):
 US $10.50), la m&eacute;moire 8k SRAM embarqu&eacute;e qui vous
 &eacute;vite d'avoir &agrave; y adjoindre une m&eacute;moire externe,
 le bootloader IIC qui permet de charger le firmware depuis une
 EEPROM (24LC64) dans la SRAM au d&eacute;marrage, et bien s&ucirc;r le
 kit de d&eacute;veloppement gratuit
-EZ-USB&nbsp;.</p>
-<p class="INFO">D&eacute;savantage de ce chip: il n'est disponible qu'en boitier SMD&nbsp;! Cela suppose que vous disposiez:</p>
-<ul class="CL">
-<li>d'une certaine exp&eacute;rience en
-soudure&nbsp; (soyez tr&eacute;s prudent si vous d&eacute;butez et que
-vous d&eacute;sirez construire ce module!!!)</li>
-<li>d'un bon fer
-&agrave; souder ou d'une station avec une panne assez fine! un fer avec
-une r&eacute;gulation de la temp&eacute;rature est recommand&eacute;
-(la temp&eacute;rature de soudure doit &ecirc;tre d'environ 310&deg;
-Celsius/590
-Fahrenheit).</li>
-<li>d'une pompe &agrave; d&eacute;ssouder au cas
-o&ugrave; vous soudiez malencontreusement&nbsp;deux pins c&ocirc;te &agrave;
-c&ocirc;te&nbsp;</li>
-</ul>
-<p class="INFO">Du fait de ces contraintes, le module USB n'est pas
+EZ-USB&nbsp;.
+
+D&eacute;savantage de ce chip: il n'est disponible qu'en boitier SMD&nbsp;! Cela suppose que vous disposiez:
+- d'une certaine exp&eacute;rience en
+  soudure&nbsp; (soyez tr&eacute;s prudent si vous d&eacute;butez et que
+  vous d&eacute;sirez construire ce module!!!)
+- d'un bon fer
+  &agrave; souder ou d'une station avec une panne assez fine! un fer avec
+  une r&eacute;gulation de la temp&eacute;rature est recommand&eacute;
+  (la temp&eacute;rature de soudure doit &ecirc;tre d'environ 310&deg;
+  Celsius/590
+  Fahrenheit).
+- d'une pompe &agrave; d&eacute;ssouder au cas
+  o&ugrave; vous soudiez malencontreusement&nbsp;deux pins c&ocirc;te &agrave;
+  c&ocirc;te&nbsp;
+
+Du fait de ces contraintes, le module USB n'est pas
 forc&eacute;ment une alternative plus &eacute;conomique que les
 interfaces MIDI propos&eacute;es dans le commerce, bien que les
 composants ne co&ucirc;tent pas plus de 20 Euro! Il est plus
 destin&eacute; aux passion&eacute;s d'&eacute;lectronique ou &agrave;
 ceux ayant d&eacute;j&agrave; r&eacute;alis&eacute; tous les modules
 MBHP avec succ&eacute;s et cherchant un nouveau projet &agrave;
-r&eacute;aliser ;-)<br>Si vous cherchez une interface &eacute;conomique, achetez une <a href="http://www.m-audio.com" target="_blank">M-Audio MIDIsport 2x2</a> (environ 90 EUR), ou allez faire un tour sur <a href="http://www.ebay.de" target="_blank">EBay</a>
+r&eacute;aliser ;-)\
+Si vous cherchez une interface &eacute;conomique, achetez une <a href="http://www.m-audio.com" target="_blank">M-Audio MIDIsport 2x2</a> (environ 90 EUR), ou allez faire un tour sur <a href="http://www.ebay.de" target="_blank">EBay</a>
 pour trouvez quelque chose d'&eacute;quivalent, ou cherchez une
-carte-son d'occasion avec des ports MIDI int&eacute;gr&eacute;s.</p>
+carte-son d'occasion avec des ports MIDI int&eacute;gr&eacute;s.
 <dl>
-<dt></dt><h2> <img src="images/bullet.gif" alt=""> T&eacute;l&eacute;chargements </h2>
+<dt></dt><h2>  T&eacute;l&eacute;chargements </h2>
 <dd>
 </dd><dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
 <tbody><tr>
@@ -186,8 +194,9 @@ port est maintenant "buffris&eacute;" avec 128 bytes&nbsp;!</td>
 </tr>
 </tbody></table></dd>
 </dl>
+
 <dl>
-<dt></dt><h2> <img src="images/bullet.gif" alt=""> Ports Disponibles </h2>
+<dt></dt><h2>  Ports Disponibles </h2>
 <dd>
 <p class="DESC">Les interfaces suivantes sont disponibles sur le module USB:</p>
 </dd><dd><table class="BOX" border="1" cellpadding="0" cellspacing="5" width="100%">
@@ -251,11 +260,13 @@ d&eacute;sirez alimenter le&nbsp;module CORE, utilisez J1.</td>
 </tr>
 </tbody></table></dd>
 </dl>
-<dl>
-<dt></dt><h2> <img src="images/bullet.gif" alt="">&nbsp;</h2></dl>
-            <h2>Composants Utilis&eacute;s</h2>
-            <dl>
 
+<dl>
+<dt></dt><h2> &nbsp;</h2></dl>
+
+## Composants Utilis&eacute;s
+
+<dl>
 <dd>
 <p class="DESC">Voici la liste des composants utilis&eacute;s. Une liste de commande compl&egrave;te chez&nbsp;<a href="http://www.reichelt.de" target="_blank">Reichelt</a>&nbsp;est disponible&nbsp;<a href="mbhp/mbhp_usb_orderlist.txt">ici</a>,&nbsp;pour les U.S.A. une liste de commande chez MOUSER est disponible sur le site de <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV's</a>,&nbsp;et si vous avez fait une liste pour un fournisseur dans votre pays,
 n'h&eacute;sitez pas &agrave; me la faire parvenir, elle sera
@@ -264,10 +275,11 @@ publi&eacute;e ici.</p>
             </dl>
 
 <dl>
-<dt></dt><h2> <img src="images/bullet.gif" alt="">&nbsp;</h2></dl>
-            <h2>Guide de Soudage</h2>
-            <dl>
+<dt></dt><h2> &nbsp;</h2></dl>
 
+## Guide de Soudage
+
+<dl>
 <dd>
 <p class="DESC">Voici quelques photos du premier prototype. Notez que
 le layout final "mbhp_usb_v1" est un peu diff&eacute;rent. Des
@@ -317,7 +329,7 @@ le PCB de Mike.</p>
             </dl>
 
 <dl>
-<dt></dt><h2> <img src="images/bullet.gif" alt=""> Guide d'Installation </h2>
+<dt></dt><h2>  Guide d'Installation </h2>
 <dd>
 <p class="DESC">Pas encore &eacute;crit! Malgr&eacute;s tout, c'est tr&eacute;s simple: connectez votre&nbsp; PC Windows
 au module USB,une fois le module d&eacute;tect&eacute;, vous serez
@@ -330,18 +342,21 @@ pourra d&eacute;marrer sans le pilote EZ-USB et sur d'autres
 syst&egrave;mes d'exploitation</p>
 </dd>
 </dl>
+
 <dl>
-<dt></dt><h2> <img src="images/bullet.gif" alt=""> Performance </h2>
+<dt></dt><h2>  Performance </h2>
 <dd>
 <p class="DESC">Aucun probl&egrave;me de ce c&ocirc;t&eacute; ;-) Voir aussi <a href="http://www.midibox.org/forum/index.php?topic=2342.0">the Benchmark Results</a></p>
 </dd>
 </dl>
+
 <dl>
-<dt></dt><h2> <img src="images/bullet.gif" alt=""> Cr&eacute;dits </h2>
+<dt></dt><h2>  Cr&eacute;dits </h2>
 <dd><p class="DESC">Un grand merci &agrave; SmashTV qui m'a
 donn&eacute; pleins de conseils pour la conception et &agrave;
 r&eacute;alis&eacute; le layout du PCB du module USB - il a aussi
 r&eacute;alis&eacute; les deux cartes
 prototypes pour moi! :-)</p><p>
 </p></dd></dl>
-FOOTER
+
+<!-- FOOTER -->

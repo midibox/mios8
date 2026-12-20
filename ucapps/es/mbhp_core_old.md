@@ -1,27 +1,25 @@
-HEADER 3 Differences between MBHP_CORE_V3 and MBHP_CORE_V2
+<!-- HEADER 3 Differences between MBHP_CORE_V3 and MBHP_CORE_V2 -->
 
-<h1>Diferencias entre MBHP_CORE_V3 y MBHP_CORE_V2</h1>
+# Diferencias entre MBHP_CORE_V3 y MBHP_CORE_V2
 
-<p class="INFO">Esta p&aacute;gina contiene algunos documentos viejos
+Esta p&aacute;gina contiene algunos documentos viejos
 que solo te har&aacute;n falta si vas a compadrear con una vieja
 versi&oacute;n del m&oacute;dulo core. La versi&oacute;n m&aacute;s
-actual est&aacute; documentada <a href="mbhp_core.html">aqu&iacute;</a>.<br>Las diferencias principales:
-</p><ul class="CL">
-   <li>la programaci&oacute;n del puerto J3 ha
-sido eliminada, ya que la&nbsp; <span style="font-style: italic;">programaci&oacute;n-en-circuito</span> se hace
-ahora v&iacute;a interfaz MIDI.</li>
-   <li>J6/J7 y J8/J9 se han combinado como 2*5 pin sockets DIL&nbsp;</li>
-   <li>El cristal ahora se monta en la parte superior de la placa</li>
-   <li>la
-resistencia pull-up de 1k&nbsp; R12 se ha a&ntilde;adido al puerto
-J4:RC&nbsp; - este arreglo es necesario si planeas usar un
-m&oacute;dulo MBHP_IIC_*como <a href="mbhp_iic_midi.html">MBHP_IIC_MIDI</a>.</li>
-   <li>Se han a&ntilde;adido dos capacitadores bypass, C7 y C8, para mejorar la integridad de energ&iacute;a.</li>
-</ul>
-<p></p>
+actual est&aacute; documentada [aqu&iacute;](mbhp_core.html).\
+Las diferencias principales:
+- la programaci&oacute;n del puerto J3 ha
+  sido eliminada, ya que la&nbsp; <span style="font-style: italic;">programaci&oacute;n-en-circuito</span> se hace
+  ahora v&iacute;a interfaz MIDI.
+- J6/J7 y J8/J9 se han combinado como 2\*5 pin sockets DIL&nbsp;
+- El cristal ahora se monta en la parte superior de la placa
+- la
+  resistencia pull-up de 1k&nbsp; R12 se ha a&ntilde;adido al puerto
+  J4:RC&nbsp; - este arreglo es necesario si planeas usar un
+  m&oacute;dulo MBHP_IIC\_\*como [MBHP_IIC_MIDI](mbhp_iic_midi.html).
+- Se han a&ntilde;adido dos capacitadores bypass, C7 y C8, para mejorar la integridad de energ&iacute;a.
 
 <dl>
-   <dt></dt><h2> <img src="images/bullet.gif" alt=""> Descarga </h2>
+   <dt></dt><h2>  Descarga </h2>
    <dd>
    </dd><dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
     <tbody><tr>
@@ -40,12 +38,10 @@ m&oacute;dulo MBHP_IIC_*como <a href="mbhp_iic_midi.html">MBHP_IIC_MIDI</a>.</li
       <td class="TABCOLOR2"><a href="mbhp/mbhp_core_v2.gif">mbhp_core_v2.gif</a></td>
     </tr>
   </tbody></table></dd>
-  
 </dl>
 
-
 <dl>
-  <dt></dt><h2> <img src="images/bullet.gif" alt=""> Gu&iacute;a de soldadura </h2>
+  <dt></dt><h2>  Gu&iacute;a de soldadura </h2>
   <dd>
   </dd><dd><table cellpadding="0" cellspacing="0">
     <tbody><tr>
@@ -108,4 +104,4 @@ IC2(8) - IC2:(5) = 5V</td>
       <td><img src="mbhp/mbhp_core_7.jpg" alt="" border="0" height="374" width="280"></td>
       <td class="TABCOLOR2">Una imagen de la placa terminada- solo por nostalgia ;-)<br>Esta ha sido la base oficial entre el 2002 y 2006.</td></tr></tbody></table></dd></dl>
 
-FOOTER
+<!-- FOOTER -->

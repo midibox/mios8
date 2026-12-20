@@ -1,25 +1,23 @@
-HEADER 3 MBHP Burner Module
+<!-- HEADER 3 MBHP Burner Module -->
 
-<h1>Plataforma de Hardware MIDIbox, PIC Burner</h1>
+# Plataforma de Hardware MIDIbox, PIC Burner
 
-<p></p><center><img src="mbhp/mbhp_burner.jpg" height="402" width="501"></center><p></p>
+<center><img src="mbhp/mbhp_burner.jpg" height="402" width="501"></center>
 
-<p class="INFO">Este programador ha sido desarrollado como un
+Este programador ha sido desarrollado como un
 sustituto, m&aacute;s fiable, para el descontinuado m&oacute;dulo
 MBHP_JDM. Tiene que ser conectado al puerto paralelo de un PC y
-requiere fuente de alimentaci&oacute;n externa.</p>
+requiere fuente de alimentaci&oacute;n externa.
 
-<p class="INFO">MBHP_BURNER es compatible con <a href="http://www.sprut.de/electronic/pic/projekte/brenner5/index.htm" target="_blank">Brenner5</a> de <a href="http://www.sprut.de" target="_blank">sprut.de</a> y se puede usar para programar todos los&nbsp; PICs de la MBHP, especialmente para PIC16F87x y PIC16F88(A) (-&gt; <a href="http://www.sprut.de/electronic/soft/pbrenner.htm" target="_blank">PBrenner</a>) y el PIC18F452, PIC18F4550 y PIC18F4620 (-&gt; <a href="http://www.sprut.de/electronic/soft/p18/p18.htm" target="_blank">P18</a>) - gracias a&nbsp;sprut.de por esta bonita pieza de software!</p>
+MBHP_BURNER es compatible con <a href="http://www.sprut.de/electronic/pic/projekte/brenner5/index.htm" target="_blank">Brenner5</a> de <a href="http://www.sprut.de" target="_blank">sprut.de</a> y se puede usar para programar todos los&nbsp; PICs de la MBHP, especialmente para PIC16F87x y PIC16F88(A) (-&gt; <a href="http://www.sprut.de/electronic/soft/pbrenner.htm" target="_blank">PBrenner</a>) y el PIC18F452, PIC18F4550 y PIC18F4620 (-&gt; <a href="http://www.sprut.de/electronic/soft/p18/p18.htm" target="_blank">P18</a>) - gracias a&nbsp;sprut.de por esta bonita pieza de software!
 
-<p class="INFO">A diferencia del "Brenner5", MBHP_BURNER usa un LM317
+A diferencia del "Brenner5", MBHP_BURNER usa un LM317
 para una programaci&oacute;n ajustable del voltaje. Las resistencias
 Pulldown se han a&ntilde;adido al&nbsp;pin RB5 (para PIC18F) y RB3
 (para PIC16F) para asegurar que el modo LVP est&eacute; deshabilitado.
-Las salidas LPT se precargan&nbsp;via Disparadores de Schmitt, que se necesitan especialmente para se&ntilde;ales de reloj sin interferencias.</p>
-
-<p class="INFO">
-</p><dl>
-   <dt></dt><h2> <img src="images/bullet.gif" alt=""> NOVATOS: Por favor, recordad...</h2>
+Las salidas LPT se precargan&nbsp;via Disparadores de Schmitt, que se necesitan especialmente para se&ntilde;ales de reloj sin interferencias.
+<dl>
+   <dt></dt><h2>  NOVATOS: Por favor, recordad...</h2>
    <dd>
 <p class="DESC">Si planeais construir solo un peque&ntilde;o
 n&uacute;mero de proyectos MIOS, que est&eacute;n basados en el
@@ -29,7 +27,7 @@ PIC18F452 o el PIC18F4620, es muy recomendable que compreis
 </dl>
 
 <dl>
-   <dt></dt><h2> <img src="images/bullet.gif" alt=""> Descarga </h2>
+   <dt></dt><h2>  Descarga </h2>
    <dd>
    </dd><dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
     <tbody><tr><td colspan="4" class="TABCOLOR1"><font size="3">Los datos&nbsp;PCB &nbsp;se pueden ver, modificar y convertir con <a href="http://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a></font></td></tr>
@@ -52,7 +50,6 @@ PIC18F452 o el PIC18F4620, es muy recomendable que compreis
       <td class="TABCOLOR2"><a href="mbhp/mbhp_burner_v1_plus.gif">mbhp_burner_v1_plus.gif</a><br><a href="mbhp/mbhp_burner_v1_plus.jpg">mbhp_burner_v1_plus.jpg</a></td>
     </tr>
   </tbody></table></dd>
-
   <dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
     <tbody><tr>
       <td colspan="4" class="TABCOLOR1"><font size="3">Informaci&oacute;n adicional</font></td>
@@ -73,11 +70,10 @@ PIC18F452 o el PIC18F4620, es muy recomendable que compreis
       <td class="TABCOLOR2">Lista de pedido de <a href="http://www.reichelt.de/" target="_blank">Reichelt</a></td>
     </tr>
   </tbody></table></dd>
-  
 </dl>
 
 <dl>
-  <dt></dt><h2> <img src="images/bullet.gif" alt=""> Gu&iacute;a de soldadura </h2>
+  <dt></dt><h2>  Gu&iacute;a de soldadura </h2>
   <dd>
   </dd><dd><table cellpadding="0" cellspacing="0" width="100%">
     <tbody><tr>
@@ -86,35 +82,30 @@ PIC18F452 o el PIC18F4620, es muy recomendable que compreis
 capacitadores y resistencias, antes de tirarlas cuando hayas acabado
 todos los m&oacute;dulos :-)</td>
     </tr>
-
     <tr>
       <td><img src="mbhp/mbhp_burner_2.jpg" alt="" border="0" height="250" width="280"></td>
       <td class="TABCOLOR2">Coloca los componente: IC-socket, Resistencias, Capacitadores, Diodos, Transistores, Conectores...</td>
     </tr>
-
     <tr>
       <td><img src="mbhp/mbhp_burner_3.jpg" alt="" border="0" height="195" width="281"></td>
       <td class="TABCOLOR2">Antes de poner los ICs en los sockets, ajusta la programaci&oacute;n del voltaje como se describe en "Probando".</td>
     </tr>
-
     <tr>
       <td><img src="mbhp/mbhp_burner_4.jpg" alt="" border="0" height="180" width="279"></td>
       <td class="TABCOLOR2">Despu&eacute;s, enchufa el PIC en el socket e intenta programar el chip.</td>
     </tr>
-
     <tr>
       <td><img src="mbhp/mbhp_burner_5.jpg" alt="" border="0" height="203" width="281"></td>
       <td class="TABCOLOR2">El mismo circuito en una tabla de vectores.</td>
     </tr>
   </tbody></table></dd>
-  
    <dd>
 <p class="DESC">Michael Klein ha escrito un tutorial alternativo en alem&aacute;n e ingl&eacute;s, que puedes encontrar en&nbsp;: <a href="http://www.mikes-elektronikseite.de/edrumprojekt.htm" target="_blank">http://www.mikes-elektronikseite.de/edrumprojekt.htm</a></p>
   </dd>
 </dl>
 
 <dl>
-   <dt></dt><h2> <img src="images/bullet.gif" alt=""> Probando </h2>
+   <dt></dt><h2>  Probando </h2>
    <dd>
       <ul class="CL">
         <li><b>&iexcl;Nunca
@@ -158,7 +149,7 @@ Aparecer&aacute; un mensaje de&nbsp;OK una vez esto est&eacute; hecho.</li>
 </dl>
 
 <dl>
-   <dt></dt><h2> <img src="images/bullet.gif" alt=""> Soluci&oacute;n de problemas </h2>
+   <dt></dt><h2>  Soluci&oacute;n de problemas </h2>
    <dd>
       <ul class="CL">
          <li>Si
@@ -179,7 +170,7 @@ solo cuesta&nbsp; 1 &euro; en <a href="http://www.reichelt.de" target="_blank">R
 </dl>
 
 <dl>
-   <dt></dt><h2> <img src="images/bullet.gif" alt=""> Grabando en Linux </h2>
+   <dt></dt><h2>  Grabando en Linux </h2>
    <dd>
      <p class="INFO"><a href="http://pikdev.free.fr/" target="_blank">PiKdev</a>
 es un estupendo medio de desarrollo que tiene un programa independiente
@@ -192,11 +183,10 @@ archivo .pkprc para m&aacute;s documentaci&oacute;n:</p>
 </dl>
 
 <dl>
-   <dt></dt><h2> <img src="images/bullet.gif" alt=""> Cr&eacute;ditos </h2>
+   <dt></dt><h2>  Cr&eacute;ditos </h2>
    <dd>
      <p class="INFO">La mayor&iacute;a de las partes del circuito est&aacute;n inspiradas en <a href="http://www.sprut.de/electronic/pic/projekte/brenner5/index.htm" target="_blank">Brenner5</a> de sprut.de, y <a href="http://www.rotgradpsi.de/mc/picprog/picproge.html" target="_blank">PICProg</a> de Martin Clausen. Gracias tambi&eacute;n a Michael Klein, que cre&oacute; la base PCB.</p>
   </dd>
 </dl>
 
-
-FOOTER
+<!-- FOOTER -->

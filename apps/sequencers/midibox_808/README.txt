@@ -16,7 +16,7 @@ The MIDIbox 808 project is introduced at this webpage:
 http://www.ucapps.de/midibox_808.html
 
 
-Please read also CHANGELOG.txt for the last changes.
+Please read also CHANGELOG.md for the last changes.
 
 
 Some precompiled setups are part of this package:

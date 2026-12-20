@@ -1,12 +1,9 @@
-HEADER 3 MIOS Functions
+<!-- HEADER 3 MIOS Functions -->
 
-<H1>MIOS Functions</H1>
+# MIOS Functions
 
-<ul class="CL">
-  <li><b><a href="mios8_fun.html">MIOS8 (for PIC) Assembly API</a></b></li>
-  <li><b><a href="cmios8_fun.html">MIOS8 (for PIC) C API</a></b></li>
-  <li><b><a href="http://www.midibox.org/mios32/manual">MIOS32 (for STM32 and LPC17) C API</a></b></li>
-</ul>
+- **[MIOS8 (for PIC) Assembly API](mios8_fun.html)**
+- **[MIOS8 (for PIC) C API](cmios8_fun.html)**
+- **[MIOS32 (for STM32 and LPC17) C API](http://www.midibox.org/mios32/manual)**
 
-FOOTER
-
+<!-- FOOTER -->

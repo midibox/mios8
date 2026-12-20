@@ -1,13 +1,12 @@
-HEADER 3 MIDIbox SID
+<!-- HEADER 3 MIDIbox SID -->
 
-<h1>MIDIbox SID "Control Surface"</h1>
-<h3>Date de Cr&eacute;ation: 2003</h3>
+# MIDIbox SID "Control Surface"
 
-<p></p><center><img src="midibox_sid_cs/mini_unit.jpg" height="233" width="550"></center>
+### Date de Cr&eacute;ation: 2003
 
-<p class="INFO"><br>
-</p>
-            <p class="INFO">La MIDIbox SID "Control surface" a pour but
+<center><img src="midibox_sid_cs/mini_unit.jpg" height="233" width="550"></center>
+
+La MIDIbox SID "Control surface" a pour but
 de permettre une navigation ergonomique dans les menus de
 l'application, afin d'avoir acc&eacute;s rapidement &agrave; tous les
 param&egrave;tres &eacute;ditables. Elle est tr&eacute;s peu gourmande
@@ -16,10 +15,9 @@ programmation de fonction d&eacute;di&eacute;es &agrave;
 l'&eacute;dition des sons. Cette surface de Contr&ocirc;le supporte
 diff&eacute;rentes configurations mat&eacute;rielles, permettant ainsi
 &agrave; l'utilisateur de d&eacute;cider quelle somme investir dans son
-synth&eacute;tiseur SID.</p>
+synth&eacute;tiseur SID.
 
-
-<p class="INFO">Si vous n'avez pas encore lu la page de <a href="mios.html">pr&eacute;sentation du MIOS</a>,
+Si vous n'avez pas encore lu la page de [pr&eacute;sentation du MIOS](mios.html),
 je vous recommande de le faire avant tout, car l'unit&eacute; de
 Contr&ocirc;le n'est support&eacute;e qu'avec la version PIC18F de la
 MIDIbox SID. Il n'existe aucun moyen de r&eacute;aliser cette
@@ -28,48 +26,45 @@ cette s&eacute;rie de chip ayant de trop faibles performances. Les
 modules CORE avec un PIC16F ne peuvent donc &ecirc;tre utilis&eacute;s
 que pour r&eacute;aliser un module sonore sans interface et uniquement
 pilotable via MIDI. Une future version permettra de piloter gr&acirc;ce
-&agrave; l'option <a href="midibox_link.html">MIDIbox link</a>
-des modules COREs PIC16F (et PIC18F) depuis la Control Surface PIC18F.</p>
+&agrave; l'option [MIDIbox link](midibox_link.html)
+des modules COREs PIC16F (et PIC18F) depuis la Control Surface PIC18F.
 
-<h2>Historique:</h2>
+## Historique:
 
+- [**Step A:**](midibox_sid_cs.html) *termin&eacute;*
+  \- une unit&eacute; de contr&ocirc;le avec quelques boutons de
+  navigation et un encodeur rotatif (datawheel) optionnel pour
+  l'entr&eacute;e des donn&eacute;es.
+- [**Step B:**](midibox_sid_csB.html)&nbsp;*termin&eacute;* - offre la possibilit&eacute; de piloter 4 SIDs depuis la Control Surface
+- [**Step C:**](midibox_sid_csC.html)&nbsp;*termin&eacute;* - la [surface](midibox_sid/mbsid_surface4.gif) [de contr&ocirc;le](midibox_sid/mbsid_surface4.gif) [compl&egrave;te](midibox_sid/mbsid_surface4.gif)
 
-  <ul class="CL">
-    <li> <a href="midibox_sid_cs.html"><b>Step A:</b></a> <i>termin&eacute;</i>
-- une unit&eacute; de contr&ocirc;le avec quelques boutons de
-navigation et un encodeur rotatif (datawheel) optionnel pour
-l'entr&eacute;e des donn&eacute;es.</li>
-    <li> <a href="midibox_sid_csB.html"><b>Step B:</b></a>&nbsp;<i>termin&eacute;</i> - offre la possibilit&eacute; de piloter 4 SIDs depuis la Control Surface</li>
-    <li> <a href="midibox_sid_csC.html"><b>Step C:</b></a>&nbsp;<i>termin&eacute;</i> - la  <a href="midibox_sid/mbsid_surface4.gif">surface</a><a href="midibox_sid/mbsid_surface4.gif"> de contr&ocirc;le </a><a href="midibox_sid/mbsid_surface4.gif">compl&egrave;te</a></li>
-  </ul>
+## Options Mat&eacute;rielles
 
-<h2>Options Mat&eacute;rielles</h2>
-
-<p class="DESC">Actuellement,&nbsp;les options suivantes sont
+Actuellement,&nbsp;les options suivantes sont
 propos&eacute;es. En fonction de vos choix, vous devez configurer votre
-MIDIbox SID en &eacute;ditant le fichier <b>main.asm</b>, pr&eacute;sent dans <a href="mios_download.html">le code source de l'application</a>:</p>
-  <ul class="CL">
-    <li> <b>LCD</b><b> 2x40 </b> <img src="midibox_sid_cs/2x40.gif" alt="2x40 option" height="38" width="482"><br>Avec encodeur rotatif (<a href="midibox_sid_cs/2x40_enc.pdf">2x40_enc.pdf</a>) ou boutons Inc/Dec (<a href="midibox_sid_cs/2x40_b.pdf">2x40_b.pdf</a>), un bouton MENU et 10 boutons de s&eacute;lection.</li>
-    <li> <b>LCD</b><b> 2x20</b> <img src="midibox_sid_cs/2x20.gif" alt="2x20 option" height="38" width="242"><br>Avec encodeur rotatif&nbsp;(<a href="midibox_sid_cs/2x20_enc.pdf">2x20_enc.pdf</a>)&nbsp;ou boutons Inc/Dec (<a href="midibox_sid_cs/2x20_b.pdf">2x20_b.pdf</a>),&nbsp;un bouton MENU et 5 boutons de s&eacute;lection.</li>
-    <li> <b>2x16 LCD</b> <img src="midibox_sid_cs/2x16.gif" alt="2x16 option" height="38" width="194"><br>Avec encodeur rotatif&nbsp;(<a href="midibox_sid_cs/2x16_enc.pdf">2x16_enc.pdf</a>)&nbsp;ou boutons Inc/Dec (<a href="midibox_sid_cs/2x16_b.pdf">2x16_b.pdf</a>),&nbsp;un bouton MENU et 4 boutons de s&eacute;lection.</li>
-  </ul>
+MIDIbox SID en &eacute;ditant le fichier **main.asm**, pr&eacute;sent dans [le code source de l'application](mios_download.html):
+- **LCD** **2x40**  <img src="midibox_sid_cs/2x40.gif" alt="2x40 option" height="38" width="482">\
+  Avec encodeur rotatif ([2x40_enc.pdf](midibox_sid_cs/2x40_enc.pdf)) ou boutons Inc/Dec ([2x40_b.pdf](midibox_sid_cs/2x40_b.pdf)), un bouton MENU et 10 boutons de s&eacute;lection.
+- **LCD** **2x20** <img src="midibox_sid_cs/2x20.gif" alt="2x20 option" height="38" width="242">\
+  Avec encodeur rotatif&nbsp;([2x20_enc.pdf](midibox_sid_cs/2x20_enc.pdf))&nbsp;ou boutons Inc/Dec ([2x20_b.pdf](midibox_sid_cs/2x20_b.pdf)),&nbsp;un bouton MENU et 5 boutons de s&eacute;lection.
+- **2x16 LCD** <img src="midibox_sid_cs/2x16.gif" alt="2x16 option" height="38" width="194">\
+  Avec encodeur rotatif&nbsp;([2x16_enc.pdf](midibox_sid_cs/2x16_enc.pdf))&nbsp;ou boutons Inc/Dec ([2x16_b.pdf](midibox_sid_cs/2x16_b.pdf)),&nbsp;un bouton MENU et 4 boutons de s&eacute;lection.
 
-<p class="DESC">J'ai d&eacute;cid&eacute; d'utiliser un LCD 2x20 LCD pour ma <a href="midibox_sid/mbsid_surface4.jpg">Surface de Contr&ocirc;le</a>,
+J'ai d&eacute;cid&eacute; d'utiliser un LCD 2x20 LCD pour ma [Surface de Contr&ocirc;le](midibox_sid/mbsid_surface4.jpg),
 car un LCD 2x40 serait trop grand pour la fa&ccedil;ade, et de plus pas
 forc&eacute;ment n&eacute;cessaire avec les encodeurs
 suppl&eacute;mentaires . M&ecirc;me avec la surface de contr&ocirc;le
 compl&egrave;te, l'unit&eacute; d'&eacute;dition (encodeurs, LCD,
 boutons de s&eacute;lection) reste utile, notament pour &eacute;diter
 les wavetables et pour configurer quelques options
-(canal MIDI, num&eacute;ro de patch&nbsp;, nom de patch, etc...)</p>
+(canal MIDI, num&eacute;ro de patch&nbsp;, nom de patch, etc...)
 
-<h2>Navigation dans les Menus</h2>
+## Navigation dans les Menus
 
-<p class="DESC">La navigation dans les menus est librement
+La navigation dans les menus est librement
 inspir&eacute;e des fonctionnalit&eacute;s offertes pour
 contr&ocirc;ler les VST par la Logic Control, et de la gestion des
-menus de ma calculatrice HP48&nbsp; ;-)</p>
-
+menus de ma calculatrice HP48&nbsp; ;-)
 <table cellpadding="0" cellspacing="20">
   <tbody><tr>
     <td><img src="midibox_sid_cs/nav1.gif" alt="" height="38" width="242"></td>
@@ -129,13 +124,12 @@ param&egrave;tre.</span></td>
   </tr>
 </tbody></table>
 
-<h2>Description des Param&egrave;tres</h2>
+## Description des Param&egrave;tres
 
-<p class="DESC">Voici une&nbsp;pr&eacute;sentation rapide des
+Voici une&nbsp;pr&eacute;sentation rapide des
 param&egrave;tres d'&eacute;dition des noms disponibles. Notez que les
 versions &agrave; venir de la MIDIbox SID proposerons probablement des
-options dont vous ne trouverez pas la description ici!</p>
-
+options dont vous ne trouverez pas la description ici!
 <table cellpadding="0" cellspacing="20">
   <tbody><tr>
     <td><img src="midibox_sid_cs/main1.gif" alt="" height="38" width="242"></td>
@@ -149,7 +143,7 @@ options dont vous ne trouverez pas la description ici!</p>
   </tr>
 </tbody></table>
 
-<h2>Sous-menu OSC</h2>
+## Sous-menu OSC
 
 <table cellpadding="0" cellspacing="20">
   <tbody><tr>
@@ -177,7 +171,7 @@ Atk</b> : Attack</span></td>
   </tr>
 </tbody></table>
 
-<h2>Sous-menu FIL (Filtres)</h2>
+## Sous-menu FIL (Filtres)
 
 <table cellpadding="0" cellspacing="20">
   <tbody><tr>
@@ -192,7 +186,7 @@ Atk</b> : Attack</span></td>
   </tr>
 </tbody></table>
 
-<h2>Sous-menu LFO</h2>
+## Sous-menu LFO
 
 <table cellpadding="0" cellspacing="20">
   <tbody><tr>
@@ -202,7 +196,7 @@ Atk</b> : Attack</span></td>
   </tr>
 </tbody></table>
 
-<h2>Sous-menu ENV</h2>
+## Sous-menu ENV
 
 <table cellpadding="0" cellspacing="20">
   <tbody><tr>
@@ -217,7 +211,7 @@ Atk</b> : Attack</span></td>
   </tr>
 </tbody></table>
 
-<h2>Sous-menu MOD</h2>
+## Sous-menu MOD
 
 <table cellpadding="0" cellspacing="20">
   <tbody><tr>
@@ -235,7 +229,7 @@ s&eacute;lectionn&eacute;.</span></td>
   </tr>
 </tbody></table>
 
-<h2>Sous-menu WT (Wave Tables)</h2>
+## Sous-menu WT (Wave Tables)
 
 <table cellpadding="0" cellspacing="20">
   <tbody><tr>
@@ -258,7 +252,7 @@ entr&eacute;e.</span></td>
   </tr>
 </tbody></table>
 
-<h2>Sous-menu CFG (configuration)</h2>
+## Sous-menu CFG (configuration)
 
 <table cellpadding="0" cellspacing="20">
   <tbody><tr>
@@ -290,7 +284,7 @@ entr&eacute;e.</span></td>
   </tr>
 </tbody></table>
 
-<h2>Page Principale</h2>
+## Page Principale
 
 <table cellpadding="0" cellspacing="20">
   <tbody><tr>
@@ -311,7 +305,8 @@ s&eacute;lectionn&eacute;s</span></td>
   </tr>
 </tbody></table>
 
+## Ce n'est pas assez pour vous?
 
-<h2>Ce n'est pas assez pour vous?</h2>
-<p class="INFO"><a href="midibox_sid_csB.html">...alors continuez par l&agrave;...</a></p>
-FOOTER
+[...alors continuez par l&agrave;...](midibox_sid_csB.html)
+
+<!-- FOOTER -->

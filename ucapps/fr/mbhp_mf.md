@@ -1,14 +1,17 @@
-HEADER 3 MBHP MF Module
-<h1>MIDIbox Hardware Platform, Motorfader</h1>
-<p></p><center><img src="mbhp/mbhp_mf.jpg" alt="MBHP MF Module" height="370" width="600"></center><p></p>
-<p class="INFO">Le module MF permet au module <a href="mbhp_core.html">CORE</a>
+<!-- HEADER 3 MBHP MF Module -->
+
+# MIDIbox Hardware Platform, Motorfader
+
+<center><img src="mbhp/mbhp_mf.jpg" alt="MBHP MF Module" height="370" width="600"></center>
+
+Le module MF permet au module [CORE](mbhp_core.html)
 de contr&ocirc;ler 8 faders motoris&eacute;s (ou pots
 motoris&eacute;s) avec une r&eacute;solution allant
 jusqu'&agrave; 10-bit. Notez que tous les types de faders
 motoris&eacute;s ne sont pas support&eacute;s par le module MF,
-ceci est d&eacute;taill&eacute; plus bas.</p>
+ceci est d&eacute;taill&eacute; plus bas.
 <dl>
-<dt></dt><h2> <img src="images/bullet.gif" alt=""> T&eacute;l&eacute;chargements </h2>
+<dt></dt><h2>  T&eacute;l&eacute;chargements </h2>
 <dd>
 </dd><dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
 <tbody><tr>
@@ -53,12 +56,15 @@ ceci est d&eacute;taill&eacute; plus bas.</p>
 </tr>
 </tbody></table></dd>
 </dl>
-<dt></dt><h2> <img src="images/bullet.gif" alt=""> Composants Utilis&eacute;s&nbsp;</h2>
-            <h2>&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; <a href="mbhp/mbhp_mf_orderlist.txt">Liste des composants</a><br>
-            </h2>
+
+<dt></dt>
+
+## Composants Utilis&eacute;s&nbsp;
+
+## &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; [Liste des composants](mbhp/mbhp_mf_orderlist.txt)
 
 <dd><dl>
-<h2> <img src="images/bullet.gif" alt=""> Historique </h2>
+<h2>  Historique </h2>
 <dd>
 <p class="INFO">Le d&eacute;veloppement du pilote MF a une longue
 histoire. Voici un petit r&eacute;sum&eacute; pour vous expliquer
@@ -86,7 +92,6 @@ au&nbsp;H-Bridge TC4427(en fran&ccedil;ais: <a href="http://fribotte.free.fr/bdt
 qui d&eacute;livre l'alimentation et contr&ocirc;le le sens de rotation
 jusqu'&agrave; que le fader atteigne la position cible, quand ces deux
 signaux sont &agrave; 0 (voir aussi <a href="http://www.robotroom.com/HBridge.html" target="_blank">la page de David Cook's</a>, vous y trouverez d'autres informations sur les&nbsp;H-Bridges&nbsp;).</li>
-
 <li>L'inconv&eacute;nient de ce circuit, c'est sa complexit&eacute;. Un
 circuit distinct est requis pour chaque fader, le co&ucirc;t des composants
 et&nbsp;la place n&eacute;cessaire deviennent vite trop importants.
@@ -127,7 +132,6 @@ Du coup il n'&eacute;tait plus possible de piloter plus de 8 faders
 avec un seul PIC. Mais ceci reste tout &agrave; fait acceptable lorsque
 l'on compare le prix d'un
 PIC &agrave; celui de 8 faders motoris&eacute;s.</li>
-
 <li>le contr&ocirc;le moteur n'&eacute;tait toujours pas parfait.
 Parfois les faders &eacute;taient d&eacute;plac&eacute;s si vite qu'ils
 exc&eacute;daient la "deadband", m&ecirc;me apr&eacute;s plusieurs
@@ -190,7 +194,7 @@ SRAM lorsque le pilote MF est actif:<br>
 </dd>
 </dl>
 <dl>
-<dt></dt><h2> <img src="images/bullet.gif" alt=""> Etat Actuel Du Pilote </h2>
+<dt></dt><h2>  Etat Actuel Du Pilote </h2>
 <dd>
 <p class="INFO">Le pilote MIOS V1.8 est pour l'instant
 l'impl&eacute;mentation la plus satisfaisante gr&acirc;ce &agrave; la
@@ -234,7 +238,7 @@ consacrer moi-m&ecirc;me (je n'utilise pas de tels faders).</li>
 </dd>
 </dl>
 <dl>
-<dt></dt><h2> <img src="images/bullet.gif" alt=""> Faders Motoris&eacute;s Compatibles </h2>
+<dt></dt><h2>  Faders Motoris&eacute;s Compatibles </h2>
 <dd>
 <p class="INFO">Il est important encore de pr&eacute;ciser que tous les
 faders motoris&eacute;s ne sont pas pris en charge par le pilote MIOS.
@@ -277,11 +281,8 @@ Duty Cycle: 1<br>(<a href="mbhp/mf/final/evanmkp08b14.gif">full view</a>)</td>
 <tr>
 <td class="TABCOLOR2"><img src="mbhp/mf/final/rsaok11vp.gif" align="left" height="248" width="318">Atteint la position cible en environ<br>
 &nbsp;200 mS (dans le plus mauvais cas).<br>
-
 R&eacute;glages ad&eacute;quats:<br>
-
 v_mf = 7.5V,<br>
-
 P&eacute;riode PWM&nbsp;: 6,<br>Duty Cycle: 2<br>(<a href="mbhp/mf/final/rsaok11vp.gif">full view</a>)</td>
 </tr>
 <tr>
@@ -310,10 +311,10 @@ MIOS MF (ALPS 10KBX2). Ils fonctionnent sans probl&egrave;me car il
 sont beaucoup plus lents que les faders motoris&eacute;s.</p>
 </ul></dd></dl>
 <dl>
-<dt></dt><h2> <img src="images/bullet.gif" alt=""> Disponibilit&eacute;s Des Faders Motoris&eacute;s</h2>
+<dt></dt><h2>  Disponibilit&eacute;s Des Faders Motoris&eacute;s</h2>
 <dd>
 <ul>
-<li><a href="http://www.allelectronics.com/cgi-bin/category.cgi?category=search&amp;item=MSP-10K&amp;type=store" target="_blank">PANASONIC #EVANMKP08B14</a> chez <a href="http://www.allelectronics.com" target="_blank">All Electronics Corp./USA</a> pour environ 7$ US </li>
+<li><a href="http://www.allelectronics.com/cgi-bin/category.cgi?category=search&item=MSP-10K&type=store" target="_blank">PANASONIC #EVANMKP08B14</a> chez <a href="http://www.allelectronics.com" target="_blank">All Electronics Corp./USA</a> pour environ 7$ US </li>
 <li><a href="http://www.alps.de" target="_blank">ALPS Fader #RSAON11M9</a> chez <a href="http://www.albs.de" target="_blank">albs ALLTRONIC/Germany</a>&nbsp;pour environ&nbsp;20 EUR</li>
 <li><a href="http://www.deltron-emcon.com/jkcm/default.aspx?pg=14" target="_blank">ALPS Fader #RSAON11M9</a> chez <a href="http://www.deltron-emcon.com/jkcm/default.aspx?pg=14" target="_blank">Deltron Roxburgh/UK</a>&nbsp;pour environ 10&pound;</li>
 <li><a href="http://www.conrad.com/" target="_blank">ALPS Fader RSAON11M9, num&eacute;ro de commande #442081-07</a> chez <a href="http://www.conrad.cm/" target="_blank">Conrad</a>&nbsp;pour environ 23 EUR</li>
@@ -321,7 +322,7 @@ sont beaucoup plus lents que les faders motoris&eacute;s.</p>
 </dd>
 </dl>
 <dl>
-<dt></dt><h2> <img src="images/bullet.gif" alt=""> Guide De Soudage </h2>
+<dt></dt><h2>  Guide De Soudage </h2>
 <dd>
 </dd><dd><table cellpadding="0" cellspacing="0">
 <tbody><tr>
@@ -354,7 +355,7 @@ les voltages Vss/Vdd avant d'installer tout IC dans son support!</td>
 </tbody></table></dd>
 </dl>
 <dl>
-<dt></dt><h2> <img src="images/bullet.gif" alt=""> Calibration </h2>
+<dt></dt><h2>  Calibration </h2>
 <dd>
                   <p class="INFO">La calibration consiste &agrave;
 d&eacute;finir le meilleur voltage pour le moteur (v_mf) ainsi que la
@@ -364,7 +365,6 @@ Deadband&nbsp;. Vous trouverez une base pour vos r&eacute;glages plus
 haut ("Faders Motoris&eacute;s Compatibles"), mais il est
 pr&eacute;f&eacute;rable d'optimiser ces r&eacute;glages une fois que
 les faders sont install&eacute;s dans la MIDIbox.</p>
-
 <p class="INFO">L'application <b>mf_calibration</b> est disponible &agrave; la page <a href="mios_download.html">MIOS download</a>&nbsp;.
 Une fois upload&eacute;e, vous pouvez utiliser le premier fader pour
 d&eacute;placer tous les faders d'un coup. Les valeurs de calibration
@@ -404,10 +404,9 @@ les faders vers le haut/vers directement avec les boutons
 #1-16. Cela vous aidera &agrave; d&eacute;boguer les connections de vos
 faders.</p>
                 </dd>
-
 </dl>
 <dl>
-<dt></dt><h2> <img src="images/bullet.gif" alt=""> Touch Sensors </h2>
+<dt></dt><h2>  Touch Sensors </h2>
 <dd>
 <p class="INFO">La plupart des faders motoris&eacute;s disposent de
 touch sensors, qui peuvent &ecirc;tre utilis&eacute;s pour envoyer des
@@ -465,7 +464,7 @@ Vous trouverez plus d'informations dans </a><a href="http://www.midibox.org/foru
 </dd>
 </dl>
 <dl>
-<dt></dt><h2> <img src="images/bullet.gif" alt=""> Cr&eacute;dits </h2>
+<dt></dt><h2>  Cr&eacute;dits </h2>
 <dd>
 <p class="DESC">Remerciements &agrave; Rasmus (<a href="mailto:rasmail@mail.dk">rasmail@mail.dk</a>) et &agrave; son ami Arne&nbsp;qui ont r&eacute;alis&eacute; la
 majeur partie du travail pr&eacute;paratoire. Ils ont mis au point les
@@ -478,4 +477,6 @@ brainstorming et de la r&eacute;alisation des prototypes. :)</p>
 <p class="DESC">Remerciements &agrave; <a href="http://www.albs.de" target="_blank">albs.de</a> qui ont bien voulu me pr&ecirc;ter un exemplaire des faders RSAOK11VP et RSAOK11W&nbsp;pour nos tests.</p>
 </dd>
 </dl>
-FOOTER
+</dd>
+
+<!-- FOOTER -->

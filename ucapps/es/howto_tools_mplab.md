@@ -1,21 +1,23 @@
-HEADER 3 Short MPLAB Guide
+<!-- HEADER 3 Short MPLAB Guide -->
 
-<h1>Gu&iacute;a corta de MPLAB</h1>
+# Gu&iacute;a corta de MPLAB
 
-<HR>
-<P CLASS=INFO><B>Note:</B> The usage of MPASM is expired, all MIOS applications have to be compiled with <A HREF="howto_tools_gpasm.html">GPASM</A> now!</P>
-<HR>
+---
 
-<p class="INFO">MPLAB IDE es una herramienta encadenadora
+**Note:** The usage of MPASM is expired, all MIOS applications have to be compiled with [GPASM](howto_tools_gpasm.html) now!
+
+---
+
+MPLAB IDE es una herramienta encadenadora
 gratu&iacute;ta provista por&nbsp;<a href="http://www.microchip.com/" target="_blank">Microchip</a>,
 el fabricante del microcontrolador PIC. Cada vez que cambias el
 c&oacute;digo fuente de una aplicaci&oacute;n MIOS, debe ser
 reensamblado y convertido en un archivo .syx - Tambi&eacute;n
-puedes usar en ensamblador MPASM &nbsp;minimal como se describe <a href="../translation/translated%20page/howtos/howto_tools_mpasm.html">aqu&iacute;</a>,
+puedes usar en ensamblador MPASM &nbsp;minimal como se describe [aqu&iacute;](../translation/translated%20page/howtos/howto_tools_mpasm.html),
 o puedes editar o ensamblar el proyecto dentro del medio de desarrollo
-integrado.</p><p>
+integrado.
 <table align="center" cellpadding="0" cellspacing="20"><tbody><tr>
-<td><a href="http://www.microchip.com/stellent/idcplg?IdcService=SS_GET_PAGE&amp;nodeId=1406&amp;dDocName=en019469&amp;part=SW007002" target="_blank"><img src="images/microchip.gif" alt="Link to the microchip.com" height="60" width="160"></a></td>
+<td><a href="http://www.microchip.com/stellent/idcplg?IdcService=SS_GET_PAGE&nodeId=1406&dDocName=en019469&part=SW007002" target="_blank"><img src="images/microchip.gif" alt="Link to the microchip.com" height="60" width="160"></a></td>
 <td><img src="images/1x1dot.gif" alt="" width="10"></td> <td><span class="NORM">Descarga
 el medio de desarrollo MPLAB IDE si no lo tienes ya instalado en tu
 computadora.</span></td> </tr><tr> <td><a href="http://www.perl.com" target="_blank"><img src="images/lcamel.gif" alt="Link to the perl.com" height="81" width="72"></a></td> <td><img src="images/1x1dot.gif" alt="" width="10"></td>
@@ -50,8 +52,10 @@ Studio.(ver tambi&eacute;n <a href="../mios_bootstrap_newbies.html">esta
 p&aacute;gina</a>).</span></td> </tr>
 </tbody></table>
 
-<HR>
-<P CLASS=INFO><B>Note:</B> The usage of MPASM is expired, all MIOS applications have to be compiled with <A HREF="howto_tools_gpasm.html">GPASM</A> now!</P>
-<HR>
+---
 
-FOOTER
+**Note:** The usage of MPASM is expired, all MIOS applications have to be compiled with [GPASM](howto_tools_gpasm.html) now!
+
+---
+
+<!-- FOOTER -->

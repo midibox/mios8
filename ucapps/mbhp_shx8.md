@@ -1,124 +1,121 @@
-HEADER 3 MBHP SHX8 Module
+<!-- HEADER 3 MBHP SHX8 Module -->
 
-<H1>MIDIbox Hardware Platform, SHX8 Module</H1>
+# MIDIbox Hardware Platform, SHX8 Module
 
-<P><CENTER><IMG SRC="mbhp/mbhp_shx8.jpg" width=600 height=377></CENTER></P>
+<center><img src="mbhp/mbhp_shx8.jpg" width="600" height="377"></center>
 
-<P><B>This module is <A HREF="mbhp_expired.html">expired</A>, as the NJU7304 chip isn't produced anymore!</B></P>
+**This module is [expired](mbhp_expired.html), as the NJU7304 chip isn't produced anymore!**
 
-<P CLASS=INFO>The MBHP_SHX8 module expands <A HREF="mbhp_aout.html">MBHP_AOUT</A> to up to 64 CV outputs. It consists of 8 Sample&Hold chips which multiplex the analog outputs of the MAX525. Please note that this module requires special support from the application which is not possible in all cases. Currently only the <A HREF="midibox64.html">MIDIbox64</A> can drive the module, the worst case latency is 8 mS!</P>
+The MBHP_SHX8 module expands [MBHP_AOUT](mbhp_aout.html) to up to 64 CV outputs. It consists of 8 Sample&Hold chips which multiplex the analog outputs of the MAX525. Please note that this module requires special support from the application which is not possible in all cases. Currently only the [MIDIbox64](midibox64.html) can drive the module, the worst case latency is 8 mS!
+<dl>
+   <dt><h2>  Download </h2></dt>
+   <dd>
+   <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
+    <tr>
+      <td colspan="4" class="TABCOLOR1">PCB data, can be viewed, modified and converted with <a href="http://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a>. The .pdf based schematic has been created with <a href="http://opencircuitdesign.com/xcircuit" target="_blank">xcircuit</a>. There are no special eagle schematics available, since components have been netlisted in the .brd file directly!</td>
+    </tr>
+    <tr>
+      <td class="TABCOLOR1"><font size="2"><strong>Module</strong></font></td>
+      <td class="TABCOLOR1"><font size="2"><strong>Schematic</strong></font></td>
+      <td class="TABCOLOR1"><font size="2"><strong>Layout Data</strong></font></td>
+      <td class="TABCOLOR1"><font size="2"><strong>Quick-view</strong></font></td>
+    </tr>
+    <tr>
+      <td class="TABCOLOR2"><i>MBHP_SHX8_V1</i></td>
+      <td class="TABCOLOR2"><a href="mbhp/mbhp_shx8.pdf">mbhp_shx8.pdf</a></td>
+      <td class="TABCOLOR2"><a href="mbhp/mbhp_shx8_v1.brd">mbhp_shx8_v1.brd</a></td>
+      <td class="TABCOLOR2"><a href="mbhp/mbhp_shx8_v1.gif">mbhp_shx8_v1.gif</a></td>
+    </tr>
+  </table></dd>
+  <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
+    <tr>
+      <td colspan="4" class="TABCOLOR1"><font size="3">Additional informations</font></td>
+    </tr>
+    <tr>
+      <td class="TABCOLOR1"><font size="2"><strong>File</strong></font></td>
+      <td class="TABCOLOR1"><font size="2"><strong>Size</strong></font></td>
+      <td nowrap class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
+    </tr>
+    <tr>
+      <td class="TABCOLOR2"><a href="mbhp/mbhp_shx8_orderlist.txt">mbhp_shx8_orderlist.txt</a></td>
+      <td class="TABCOLOR2">1k</td>
+      <td class="TABCOLOR2"><a href="http://www.mouser.com/" target="_blank">Mouser</a> orderlist</td>
+    </tr>
+    <tr>
+      <td class="TABCOLOR2"><a href="mbhp/mbhp_shx8_interconnections.pdf">mbhp_shx8_interconnections.pdf</a></td>
+      <td class="TABCOLOR2">9k</td>
+      <td class="TABCOLOR2">connection diagram for the SHX8 module</td>
+    </tr>
+  </table></dd>
+  </dd>
+</dl>
 
-<DL>
-   <DT><H2> <IMG SRC="images/bullet.gif" ALT=""> Download </H2></DT>
-   <DD>
-   <DD><TABLE WIDTH="100%" BORDER=0 CELLSPACING=5 CELLPADDING=0>
-    <TR>
-      <TD COLSPAN=4 CLASS=TABCOLOR1>PCB data, can be viewed, modified and converted with <A HREF="http://www.cadsoft.de/download.htm" TARGET="_blank">Eagle Light</A>. The .pdf based schematic has been created with <A HREF="http://opencircuitdesign.com/xcircuit" TARGET="_blank">xcircuit</A>. There are no special eagle schematics available, since components have been netlisted in the .brd file directly!</TD>
-    </TR>
-    <TR>
-      <TD CLASS=TABCOLOR1><FONT SIZE=2><STRONG>Module</STRONG></FONT></td>
-      <TD CLASS=TABCOLOR1><FONT SIZE=2><STRONG>Schematic</STRONG></FONT></td>
-      <TD CLASS=TABCOLOR1><FONT SIZE=2><STRONG>Layout Data</STRONG></FONT></td>
-      <TD CLASS=TABCOLOR1><FONT SIZE=2><STRONG>Quick-view</STRONG></FONT></TD>
-    </TR>
-    <TR>
-      <TD CLASS=TABCOLOR2><I>MBHP_SHX8_V1</I></TD>
-      <TD CLASS=TABCOLOR2><A HREF="mbhp/mbhp_shx8.pdf">mbhp_shx8.pdf</A></TD>
-      <TD CLASS=TABCOLOR2><A HREF="mbhp/mbhp_shx8_v1.brd">mbhp_shx8_v1.brd</A></TD>
-      <TD CLASS=TABCOLOR2><A HREF="mbhp/mbhp_shx8_v1.gif">mbhp_shx8_v1.gif</A></TD>
-    </TR>
-  </TABLE></DD>
+<dl>
+   <dt><h2>  Pinning </h2></dt>
+   <dd>
+   <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
+<p class="INFO">Following projects support the MBHP_SHX8 module:<br>
+   </p><dl>
+     <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
+     <tr>
+       <td class="TABCOLOR1"><font size="2"><strong>Application</strong></font></td>
+       <td class="TABCOLOR1"><font size="2"><strong>SHX8:J1:SO</strong></font></td>
+       <td class="TABCOLOR1"><font size="2"><strong>SHX8:J1:SC</strong></font></td>
+       <td class="TABCOLOR1"><font size="2"><strong>SHX8:J1:RC</strong></font></td>
+     </tr>
+     <tr>
+       <td class="TABCOLOR2"><a href="midibox64.html">MIDIbox64</a></td>
+       <td class="TABCOLOR2"><font size="2"><strong>CORE:J10:RC (RC4)</strong></font></td>
+       <td class="TABCOLOR2"><font size="2"><strong>CORE:J8:DO (RD0)</strong></font></td>
+       <td class="TABCOLOR2"><font size="2"><strong>CORE:J14 (RD4)</strong></font></td>
+     </tr>
+     <tr>
+       <td class="TABCOLOR2"><a href="midibox16e.html">MIDIbox64E</a></td>
+       <td class="TABCOLOR2" colspan="3"><font size="2">planned</font></td>
+     </tr>
+     </table></dd>
+   </dl>
+  </table></dd>
+</dd></dl>
 
+<dl>
+  <dt><h2>  Soldering Guide </h2></dt>
+  <dd>
+  <dd><table cellspacing="0" cellpadding="0">
+    <tr>
+      <td><img src="mbhp/mbhp_shx8_1.jpg" width="280" height="230" border="0" alt=""></td>
+      <td class="TABCOLOR2">Start with soldering the 48 (!) bridges which save you from creating a 2-layer board. You can use the cutted legs of caps and resistors, before you throw them away after you finished all the modules! :-)</td>
+    </tr>
+    <tr>
+      <td><img src="mbhp/mbhp_shx8_2.jpg" width="280" height="251" border="0" alt=""></td>
+      <td class="TABCOLOR2">Mount all parts with exception of the ICs and check the power supply voltages (see <a href="mbhp/mbhp_shx8.pdf">schematic</a>. Thereafter put the ICs into the socket and measure the voltages again.</td>
+    </tr>
+    <tr>
+      <td><img src="mbhp/mbhp_shx8_3.jpg" width="280" height="198" border="0" alt=""></td>
+      <td class="TABCOLOR2">Connect the PCB to the AOUT module and to your MIDIbox - the pinning depends on the application, see above. It's a good idea to start with the <a href="midibox_cv_v1.html">MIDIbox CV V1</a> application in order to test the module before using another application, since the usage is easier.</td>
+    </tr>
+  </table></dd>
+  </dd>
+</dl>
 
-  <DD><TABLE WIDTH="100%" BORDER=0 CELLSPACING=5 CELLPADDING=0>
-    <TR>
-      <TD COLSPAN=4 CLASS=TABCOLOR1><FONT SIZE=3>Additional informations</FONT></TD>
-    </TR>
-    <TR>
-      <TD CLASS=TABCOLOR1><FONT SIZE=2><STRONG>File</STRONG></FONT></td>
-      <TD CLASS=TABCOLOR1><FONT SIZE=2><STRONG>Size</STRONG></FONT></td>
-      <TD NOWRAP CLASS=TABCOLOR1><FONT SIZE=2><STRONG>Description</STRONG></FONT></TD>
-    </TR>
-    <TR>
-      <TD CLASS=TABCOLOR2><A HREF="mbhp/mbhp_shx8_orderlist.txt">mbhp_shx8_orderlist.txt</A></TD>
-      <TD CLASS=TABCOLOR2>1k</TD>
-      <TD CLASS=TABCOLOR2><A HREF="http://www.mouser.com/" TARGET="_blank">Mouser</A> orderlist</TD>
-    </TR>
-    <TR>
-      <TD CLASS=TABCOLOR2><A HREF="mbhp/mbhp_shx8_interconnections.pdf">mbhp_shx8_interconnections.pdf</A></TD>
-      <TD CLASS=TABCOLOR2>9k</TD>
-      <TD CLASS=TABCOLOR2>connection diagram for the SHX8 module</TD>
-    </TR>
-  </TABLE></DD>
-  </DD>
-</DL>
-
-<DL>
-   <DT><H2> <IMG SRC="images/bullet.gif" ALT=""> Pinning </H2></DT>
-   <DD>
-   <DD><TABLE WIDTH="100%" BORDER=0 CELLSPACING=5 CELLPADDING=0>
-<P CLASS=INFO>Following projects support the MBHP_SHX8 module:<BR>
-   <DL>
-     <DD><TABLE WIDTH="100%" BORDER=0 CELLSPACING=5 CELLPADDING=0>
-     <TR>
-       <TD CLASS=TABCOLOR1><FONT SIZE=2><STRONG>Application</STRONG></FONT></tD>
-       <TD CLASS=TABCOLOR1><FONT SIZE=2><STRONG>SHX8:J1:SO</STRONG></FONT></TD>
-       <TD CLASS=TABCOLOR1><FONT SIZE=2><STRONG>SHX8:J1:SC</STRONG></FONT></TD>
-       <TD CLASS=TABCOLOR1><FONT SIZE=2><STRONG>SHX8:J1:RC</STRONG></TD>
-     </TR>
-     <TR>
-       <TD CLASS=TABCOLOR2><A HREF="midibox64.html">MIDIbox64</A></TD>
-       <TD CLASS=TABCOLOR2><FONT SIZE=2><STRONG>CORE:J10:RC (RC4)</STRONG></FONT></Td>
-       <TD CLASS=TABCOLOR2><FONT SIZE=2><STRONG>CORE:J8:DO (RD0)</STRONG></FONT></Td>
-       <TD CLASS=TABCOLOR2><FONT SIZE=2><STRONG>CORE:J14 (RD4)</STRONG></FONT></Td>
-     </TR>
-     <TR>
-       <TD CLASS=TABCOLOR2><A HREF="midibox16e.html">MIDIbox64E</A></TD>
-       <TD CLASS=TABCOLOR2 COLSPAN=3><FONT SIZE=2>planned</FONT></Td>
-     </TR>
-     </TABLE></DD>
-   </DL>
-  </DD>
-</DL>
-
-<DL>
-  <DT><H2> <IMG SRC="images/bullet.gif" ALT=""> Soldering Guide </H2></DT>
-  <DD>
-  <DD><TABLE CELLSPACING=0 CELLPADDING=0>
-    <TR>
-      <TD><IMG SRC="mbhp/mbhp_shx8_1.jpg" WIDTH=280 HEIGHT=230 BORDER=0 ALT=""></TD>
-      <TD CLASS=TABCOLOR2>Start with soldering the 48 (!) bridges which save you from creating a 2-layer board. You can use the cutted legs of caps and resistors, before you throw them away after you finished all the modules! :-)</TD>
-    </TR>
-    <TR>
-      <TD><IMG SRC="mbhp/mbhp_shx8_2.jpg" WIDTH=280 HEIGHT=251 BORDER=0 ALT=""></TD>
-      <TD CLASS=TABCOLOR2>Mount all parts with exception of the ICs and check the power supply voltages (see <A HREF="mbhp/mbhp_shx8.pdf">schematic</A>. Thereafter put the ICs into the socket and measure the voltages again.</TD>
-    </TR>
-    <TR>
-      <TD><IMG SRC="mbhp/mbhp_shx8_3.jpg" WIDTH=280 HEIGHT=198 BORDER=0 ALT=""></TD>
-      <TD CLASS=TABCOLOR2>Connect the PCB to the AOUT module and to your MIDIbox - the pinning depends on the application, see above. It's a good idea to start with the <A HREF="midibox_cv_v1.html">MIDIbox CV V1</A> application in order to test the module before using another application, since the usage is easier.</TD>
-    </TR>
-  </TABLE></DD>
-  </DD>
-</DL>
-
-<DL>
-  <DT><H2> <IMG SRC="images/bullet.gif" ALT=""> Note </H2></DT>
-  <DD>
-     <P CLASS=INFO>In order to get the module running, you have to modify the MIDIbox64 setup. Open the main.asm and change following options:<P>
-     <PRE><TT>
+<dl>
+  <dt><h2>  Note </h2></dt>
+  <dd>
+     <p class="INFO">In order to get the module running, you have to modify the MIDIbox64 setup. Open the main.asm and change following options:</p><p>
+     </p><pre><tt>
 #define DEFAULT_ENABLE_AOUT 1
 #define DEFAULT_NUMBER_AOUTS 8
 #define DEFAULT_ENABLE_AMUX 1
-     </TT></PRE>
-     <P CLASS=INFO>Thereafter rebuild the application like described <A HREF="howto_tools_gpasm.html">here</A>.<P>
-  </DD>
-</DL>
+     </tt></pre>
+     <p class="INFO">Thereafter rebuild the application like described <a href="howto_tools_gpasm.html">here</a>.</p><p>
+  </p></dd>
+</dl>
 
-<DL>
-  <DT><H2> <IMG SRC="images/bullet.gif" ALT=""> Latest News </H2></DT>
-  <DD>
-     <P CLASS=INFO>Currently SmashTV (<A HREF="http://mbhp.coinoptech.com" TARGET="_blank">http://mbhp.coinoptech.com</A>) creates an alternative layout with much less (or maybe without any) bridges!</P>
-  </DD>
-</DL>
+<dl>
+  <dt><h2>  Latest News </h2></dt>
+  <dd>
+     <p class="INFO">Currently SmashTV (<a href="http://mbhp.coinoptech.com" target="_blank">http://mbhp.coinoptech.com</a>) creates an alternative layout with much less (or maybe without any) bridges!</p>
+  </dd>
+</dl>
 
-FOOTER
+<!-- FOOTER -->

@@ -1,13 +1,12 @@
-HEADER 3 Wavetable Sounds Tutorial #2
+<!-- HEADER 3 Wavetable Sounds Tutorial #2 -->
 
-<h1>Tutorial de Sonidos Wavetable #2</h1>
+# Tutorial de Sonidos Wavetable #2
 
-<p class="INFO">Este tutorial da algunas ideas del uso del secuenciador Wavetable del <a href="midibox_sid.html">MIDIbox SID</a>
+Este tutorial da algunas ideas del uso del secuenciador Wavetable del [MIDIbox SID](midibox_sid.html)
 para modular par&aacute;metros de sonido. Todos los parches que se
 discuten abajo tambi&eacute;n pueden introducirse con el editor basado
 en JSynthLib, o directamente desde la Superficie de Control. Los
-parches prefabricados se pueden descargar de <a href="midibox_sid/tutor2_patches_v1.zip" target="_blank">este sitio</a>.</p>
-
+parches prefabricados se pueden descargar de <a href="midibox_sid/tutor2_patches_v1.zip" target="_blank">este sitio</a>.
 <table class="BOX" align="center" border="1" cellpadding="3" cellspacing="2" width="100%">
 <tbody><tr><td>
    **MP3**"http://www.ucapps.de/mp3/midibox_sid/mbsid_tutor_trancegate.mp3"#dddddd**<br>
@@ -198,9 +197,9 @@ r&iacute;tmico.</li>
   </li></ul>
   </span></td></tr>
 </tbody></table>
-<h2>Enlaces relacionados</h2>
-<ul class="CL">
-  <li><a href="midibox_sid/tutor2_patches_v1.zip">tutor2_patches_v1.zip</a></li>
-</ul>
 
-FOOTER
+## Enlaces relacionados
+
+- [tutor2_patches_v1.zip](midibox_sid/tutor2_patches_v1.zip)
+
+<!-- FOOTER -->

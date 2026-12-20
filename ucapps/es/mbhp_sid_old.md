@@ -1,21 +1,22 @@
-HEADER 3 Differences between MBHP_SID_V3 and MBHP_SID_V2
+<!-- HEADER 3 Differences between MBHP_SID_V3 and MBHP_SID_V2 -->
 
-<h1>Diferencias entre MBHP_SID_V3 y MBHP_SID_V2</h1>
+# Diferencias entre MBHP_SID_V3 y MBHP_SID_V2
 
-<p class="INFO">Esta p&aacute;gina contiene algunos documentos antiguos
+Esta p&aacute;gina contiene algunos documentos antiguos
 que solo son necesarios si vas a hacerte una versi&oacute;n vieja del
-m&oacute;dulo SID . La versi&oacute;n nueva est&aacute; documentada <a href="mbhp_sid.html">aqu&iacute;</a>.<br>Las diferencias principales&nbsp;:
-</p><ul class="CL">
-  <li>Se ha quitado del circuito el oscilador de 1
-MHz. Si el reloj del SID funciona de forma as&iacute;ncrona en
-relaci&oacute;n al PIC, puede que se active la puerta de un DCO no
-intencionadamente. Se describen los detalles en <a href="http://www.midibox.org/forum/index.php?topic=5748.0" target="_blank">este art&iacute;culo del foro</a></li><li>Ahora est&aacute; muy recomendado registrar el m&oacute;dulo SID desde el Core ::J7:SO/PIC Pin #17&nbsp;</li>
-  <li>Se ha replanteado el cableado de J2, de manera que la conexi&oacute;n&nbsp;1:1 al J10 del <a href="mbhp_core.html">m&oacute;dulo Core</a> es de nuevo posible</li><li>R1 (una pull-up de 10k&nbsp;) se ha eliminado, era solo un artefacto de mis primeros experimentos y no era realmente necesario.</li>
-   <li>se han a&ntilde;adido dos capacitadores bypass C13 y C14 para mejorar el rendimiento energ&eacute;tico.</li>
-</ul>
+m&oacute;dulo SID . La versi&oacute;n nueva est&aacute; documentada [aqu&iacute;](mbhp_sid.html).\
+Las diferencias principales&nbsp;:
+- Se ha quitado del circuito el oscilador de 1
+  MHz. Si el reloj del SID funciona de forma as&iacute;ncrona en
+  relaci&oacute;n al PIC, puede que se active la puerta de un DCO no
+  intencionadamente. Se describen los detalles en <a href="http://www.midibox.org/forum/index.php?topic=5748.0" target="_blank">este art&iacute;culo del foro</a>
+- Ahora est&aacute; muy recomendado registrar el m&oacute;dulo SID desde el Core ::J7:SO/PIC Pin #17&nbsp;
+- Se ha replanteado el cableado de J2, de manera que la conexi&oacute;n&nbsp;1:1 al J10 del [m&oacute;dulo Core](mbhp_core.html) es de nuevo posible
+- R1 (una pull-up de 10k&nbsp;) se ha eliminado, era solo un artefacto de mis primeros experimentos y no era realmente necesario.
+- se han a&ntilde;adido dos capacitadores bypass C13 y C14 para mejorar el rendimiento energ&eacute;tico.
 
 <dl>
-  <dt></dt><h2> <img src="images/bullet.gif" alt=""> Descarga </h2>
+  <dt></dt><h2>  Descarga </h2>
   <dd>
   </dd><dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
     <tbody><tr>
@@ -34,19 +35,17 @@ intencionadamente. Se describen los detalles en <a href="http://www.midibox.org/
       <td class="TABCOLOR2"><a href="mbhp/mbhp_sid_v2.gif">mbhp_sid_v2.gif</a></td>
     </tr>
   </tbody></table></dd>
-  
 </dl>
 
 <dl>
-  <dt></dt><h2> <img src="images/bullet.gif" alt=""> MBHP_CORE -&gt; interconexiones MBHP_SID_V2 </h2>
+  <dt></dt><h2>  MBHP_CORE -&gt; interconexiones MBHP_SID_V2 </h2>
   <dd>
   <p class="INFO">Este diagrama muestra c&oacute;mo hay que conectar un m&oacute;dulo&nbsp;V2 al Core:
   </p><center><img src="mbhp/mbhp_sid_v2_core_interconnections.gif" height="730" width="300"></center><p>
-  
 </p></dd></dl>
 
 <dl>
-  <dt></dt><h2> <img src="images/bullet.gif" alt=""> Gu&iacute;a de Soldadura </h2>
+  <dt></dt><h2>  Gu&iacute;a de Soldadura </h2>
   <dd>
   </dd><dd><table cellpadding="0" cellspacing="0">
     <tbody><tr>
@@ -88,11 +87,10 @@ con ciclo de duty 1:1&nbsp;) - esto requiere una conexi&oacute;n
 cruzada adicional entre&nbsp; MBHP_SID y MBHP_CORE.</td>
     </tr>
   </tbody></table></dd>
-  
 </dl>
 
 <dl>
-  <dt></dt><h2> <img src="images/bullet.gif" alt=""> Probando </h2>
+  <dt></dt><h2>  Probando </h2>
   <dd>
     <p class="DESC">Muchos de los detalles se describen en el <a href="midibox_sid_walkthrough.html">Paseo por MIDIbox SID.</a> Un res&uacute;men: una vez que hayas cargado la aplicaci&oacute;n <a href="midibox_sid.html">MIDIbox SID</a>, podr&aacute;s reproducir unas cuantas notas en el canal MIDI #1.<br>Si
 no escuchas ning&uacute;n sonido, carga la aplicaci&oacute;n
@@ -101,4 +99,4 @@ SID. Si sigues sin escuchar nada, prueba con mbsid_interconnection_test
 para comprobar que funcionan todas las interconexiones entre CORE y
 m&oacute;dulo SID.<br>Se pueden descargar estos tres programas de la p&aacute;gina de <a href="mios_download.html">Descarga MIOS.</a></p></dd></dl>
 
-FOOTER
+<!-- FOOTER -->

@@ -1,17 +1,20 @@
-HEADER 3 MIDIbox64E V2.x Tutorial
+<!-- HEADER 3 MIDIbox64E V2.x Tutorial -->
 
-<p></p><h1>Tutorial V2.x MIDIbox64E&nbsp;</h1>
-<p class="INFO">Ya est&aacute; constru&iacute;da la MIDIbox64E , la
+# Tutorial V2.x MIDIbox64E&nbsp;
+
+Ya est&aacute; constru&iacute;da la MIDIbox64E , la
 alimentaci&oacute;n est&aacute; en on, el cable MIDI conectado...
 &iquest;y ahora?... Este tutorial te ense&ntilde;ar&aacute; lo que
-puedes hacer con la Caja.</p>
-<p class="INFO">Como primera prueba deber&iacute;as hacerte con un
+puedes hacer con la Caja.
+
+Como primera prueba deber&iacute;as hacerte con un
 monitor MIDI con funci&oacute;n MIDI Thru para PC, para poder ver las
 se&ntilde;ales MIDI entrantes. La mayor&iacute;a de los monitores MIDI
 dan la posibilidad de redireccionar los datos MIDI hacia otro
 dispositivo MIDI como tu tarjeta de sonido o alg&uacute;n software
-sintetizador. Recomiendo la herramienta <a href="http://www.midiox.com/" target="_blank">MIDI-OX</a> de Jamie O'Connell y Jerry Jorgenrud, que es realmente estupenda!</p>
-<p><img src="midibox64e/midibox64e_intro_pic.jpg" alt="MIDIbox64E" height="423" width="720"></p>
+sintetizador. Recomiendo la herramienta <a href="http://www.midiox.com/" target="_blank">MIDI-OX</a> de Jamie O'Connell y Jerry Jorgenrud, que es realmente estupenda!
+
+<img src="midibox64e/midibox64e_intro_pic.jpg" alt="MIDIbox64E" height="423" width="720">
 <table class="BOX" align="center" border="1" cellpadding="3" cellspacing="2" width="100%">
 <tbody><tr>
 <td> <p class="INFO">(1,2,3)</p> </td>
@@ -81,15 +84,19 @@ opcional, extensi&oacute;n de memoria intercambiable</p>
 </td>
 </tr>                                                             
 </tbody></table>
-<p class="DESC">Despu&eacute;s de encender la caja, el monitor MIDI deber&iacute;a mostrar mensajes de controlador como este:&nbsp;<i>bn 07 XX</i> (E=pote 0-16, XX=valor).&nbsp;Si no lo hace: comprueba el circuito,
+
+Despu&eacute;s de encender la caja, el monitor MIDI deber&iacute;a mostrar mensajes de controlador como este:&nbsp;*bn 07 XX* (E=pote 0-16, XX=valor).&nbsp;Si no lo hace: comprueba el circuito,
 el cable y tu instalaci&oacute;n de Wintendo. Si esto no ayuda,
-re-comprueba Wintendo y tu tarjeta de sonido!<br><b>&nbsp;<a href="howto_debug_midi.html">Aqu&iacute;</a></b><b> encontrar&aacute;s un tutorial de correcci&oacute;n de fallos</b></p>
-<h2>Manejo del Men&uacute;</h2>
-<p class="DESC">El manejo del men&uacute;
+re-comprueba Wintendo y tu tarjeta de sonido!\
+**&nbsp;[Aqu&iacute;](howto_debug_midi.html)** **encontrar&aacute;s un tutorial de correcci&oacute;n de fallos**
+
+## Manejo del Men&uacute;
+
+El manejo del men&uacute;
 es muy sencillo. Se selecciona la p&aacute;gina de men&uacute; con los
 Botones de men&uacute; izquierdo/derecho, y con el bot&oacute;n Exec de
 men&uacute; puedes acceder al submen&uacute;. Aqu&iacute; debajo tienes
-una introducci&oacute;n a los diferentes submen&uacute;s:</p>
+una introducci&oacute;n a los diferentes submen&uacute;s:
 <table class="BOX" align="center" border="1" cellpadding="3" cellspacing="2" width="100%">
 <tbody><tr>
   <td><p><img src="midibox64e_tutor/cs04.gif" alt="Displaymenu" height="38" width="194"></p><p class="INFO">Submen&uacute; Pantalla</p></td>
@@ -144,7 +151,6 @@ standard 32k IIC EEPROM, estos cacharritos son realmente baratos
 (alrededor de 5 EUR). As&iacute; que hazte con un stick para Reaktor,
 otro para Logic (or Cubase/Cakewalk/Sonar/Ableton, por supuesto),
 algunos para tus sintetizadores, etc... :)<br>El diagrama simple del circuito para el BankStick <a href="mbhp_bankstick.html">aqu&iacute;</a>.</p>
-
   <table align="center" cellpadding="3" cellspacing="2">
   <tbody><tr>   
      <td><img src="midibox/midibox64_bankstick.jpg" alt="The BankStick" height="69" width="161"></td>
@@ -190,7 +196,6 @@ activaci&oacute;n MIDI- (Solo en este men&uacute;)</p></td>
   </tbody></table>
   </td>
 </tr>
-
 <tr>
   <td><p><img src="midibox64e_tutor/cs05_5.gif" alt="GlobalChnmenu" height="38" width="194"></p><p class="INFO"> Submen&uacute; Global Channel</p></td>
   <td>
@@ -209,7 +214,6 @@ botones en vez de los canales predefinidos</p></td>
   </tbody></table>
   </td>
 </tr>
-
 <tr>
   <td><p><img src="midibox64e_tutor/cs06.gif" alt="MIDI Learn" height="38" width="194"></p><p class="INFO">Submen&uacute; MIDI Learn</p></td>
   <td>
@@ -219,16 +223,12 @@ adaptarlos a tus necesidades. Funciona de la siguiente manera: Enchufa
 un cable MIDI desde el puerto MIDI In de la MIDIbox hasta el puerto
 MIDI Out de tu teclado o PC. Entra en el modo MIDI Learn. Ahora la caja
 espera un mensaje del MIDI IN:</p>
-
   <p><img src="midibox64e_tutor/cs27.gif" alt="MIDI Learn 0" height="38" width="194"></p>
-
   <p class="DESC">Env&iacute;a
 un controlador a la MIDIbox (para eso solo tienes que usar tu Sinte o
 MIDI-OX&nbsp;). La&nbsp; MIDIbox reconoce todos los eventos MIDI y
 muestra el &uacute;ltimo recibido:</p>
-
   <p><img src="midibox64e_tutor/cs28.gif" alt="MIDI Learn 1" height="38" width="194"></p>
-
   <p class="DESC">Si
 quieres asignar el evento a un encoder, r&oacute;talo un poco. Si es un
 bot&oacute;n el que debe aprender el evento, s&oacute;lo p&uacute;lsalo.</p>
@@ -238,16 +238,12 @@ un encoder o bot&oacute;n. Algunas veces es &uacute;til asignar el
 mismo controlador a todos los encoders y botones, pero en diferentes
 canales. MIDIbox tiene una funci&oacute;n especial para esto, solo
 tienes que seleccionarla con los botones de men&uacute;:</p>
-
   <p><img src="midibox64e_tutor/cs29.gif" alt="MIDI Learn 2" height="38" width="194"></p>
-
   <p class="DESC">Tambi&eacute;n
 es posible incrementar autom&aacute;ticamente el valor del
 controlador.Esto es favorable si hay que asignar n&uacute;mero
 &uacute;nicos a los botones y encoders:</p>
-
   <p><img src="midibox64e_tutor/cs30.gif" alt="MIDI Learn 3" height="38" width="194"></p>
-
   <p class="DESC">Se
 ha implementado una caracter&iacute;stica especial para los botones: se
 puede especificar&nbsp;el comportamiento de cada bot&oacute;n pulsando
@@ -268,7 +264,6 @@ el valor aprendido con la primera presi&oacute;n de tecla, env&iacute;a
 el valor cero con la segunda presi&oacute;n.</p></td>
   </tr>
   </tbody></table>
-
   <p class="DESC">Adem&aacute;s de eventos de controlador, &nbsp;puede aprender Note On/Off, Program Change, PitchBender, ...&nbsp;</p>
   <p>
     <img src="midibox64e_tutor/cs34.gif" alt="MIDI Learn 7" height="38" width="194">
@@ -280,7 +275,6 @@ el valor cero con la segunda presi&oacute;n.</p></td>
   </p>
   </td>
 </tr>
-
 <tr>
   <td><p><img src="midibox64e_tutor/cs07.gif" alt="Morphing Fun" height="38" width="194"></p><p class="INFO">Funci&oacute;n Morphing&nbsp;</p></td>
   <td>
@@ -288,8 +282,7 @@ el valor cero con la segunda presi&oacute;n.</p></td>
 funci&oacute;n Morphing permite desvanecer suevemente entre dos escenas
 de encoder - entre la posici&oacute;n actual de los encoders y las
 posiciones salvadas en un banco - con un solo encoder..
-
-  <table align="center" cellpadding="3" cellspacing="2">
+  </p><table align="center" cellpadding="3" cellspacing="2">
   <tbody><tr>   
      <td><img src="midibox64e_tutor/cs41.gif" alt="Morhping" height="38" width="194"></td>
      <td><p class="DESC">Una
@@ -309,7 +302,6 @@ general).</p></td>
      <td><img src="midibox64e_tutor/cs43.gif" alt="Morhping" height="38" width="194"></td>
      <td><p class="DESC">Usa el noveno encoder para desvanecer los 128 par&aacute;metros a la vez</p></td>
   </tr>
-  
      <tr><td><img src="midibox64e_tutor/mb_bankshort2.jpg" alt="Morph Bank Select" width="161"></td>
      <td><p class="INFO">Pulsando
 uno de los 16 botones de selecci&oacute;n de banco puedes aplicar
@@ -319,9 +311,8 @@ segundos&nbsp;ser&aacute;n alcanzadas para hacer movimientos de
 par&aacute;metros sin saltos..</p></td>
   </tr>
   </tbody></table>
-  </p></td>
+  </td>
 </tr><tr>
-
 </tr><tr>
   <td><p><img src="midibox64e_tutor/cs08.gif" alt="Encoder Mode" height="38" width="194"></p><p class="INFO">Modo Encoder</p></td>
   <td>
@@ -530,7 +521,6 @@ c&oacute;mo trabajar con el modo de selecci&oacute;n de
 par&aacute;metro - aqu&iacute; se usa la configuraci&oacute;n de
 muestra del sample/midibox64e_sid.ini &nbsp;del archivo <a href="midibox/mk_syx.zip">mk_syx</a> para controlar <a href="midibox_sid.html">MIDIbox SID</a>:<br>
 <img src="midibox64e_tutor/selparameter.jpg" alt="SelParPic" height="228" width="320"></p>
-
   <table align="center" cellpadding="3" cellspacing="2">
   <tbody><tr>   
      <td><img src="midibox64e_tutor/cs64.gif" alt="SelPar1" height="38" width="194"></td>
@@ -572,12 +562,11 @@ par&aacute;metros - &iexcl;Funciona! :)</li>
    <p class="INFO">Recuerda: esta funci&oacute;n requiere una LCD!</p>
   </td>
 </tr><tr>
-
 </tr><tr>
   <td><p><img src="midibox64e_tutor/cs68.gif" alt="SelBP" height="38" width="194"></p><p class="INFO">Seleccionar Group/Bank</p></td>
   <td>
     <p class="INFO">Hay disponibles algunos <a href="midibox64e/midibox64e_sfb_table.txt">Botones de Funciones Especiales</a> para cambiar entre los diferentes grupos y bancos. 
-  <table align="center" cellpadding="3" cellspacing="2">
+  </p><table align="center" cellpadding="3" cellspacing="2">
   <tbody><tr>   
      <td><img src="midibox64e_tutor/cs69.gif" alt="SelBP" height="38" width="194"></td>
      <td><p class="DESC">Una
@@ -585,7 +574,7 @@ vez que presionas dichos botones, aparecer&aacute; la pantalla de
 informaci&oacute;n de banco que muestra tu selecci&oacute;n</p></td>
   </tr>
   </tbody></table>
-    </p><p class="INFO">Piensa
+    <p class="INFO">Piensa
 sobre la mejor soluci&oacute;n para tu ritmo de trabajo antes de
 empezar a constru&iacute;r una MIDIbox64E; Algunos ejemplos:<br>
   </p><ul class="CL">
@@ -603,43 +592,39 @@ quer&iacute;as seleccionar (<a href="midibox64e/midibox64e_sfb_table.txt">SFB</a
 encoders mientras el bot&oacute;n est&eacute; siendo presionado</li>
   </ul></td>
 </tr><tr>
-
 </tr></tbody></table>
 
-<h2>Configuraci&oacute;n v&iacute;a descarga SysEx</h2>
-<p class="DESC">Mira el&nbsp;<a href="howtosysex.html">SysEx HowTo</a>
+## Configuraci&oacute;n v&iacute;a descarga SysEx
+
+Mira el&nbsp;[SysEx HowTo](howtosysex.html)
 para m&aacute;s informaci&oacute;n. Recuerda que algunas
 caracter&iacute;sticas como los valores Min/Max para los encoders, o
-patrones para los LEDs, ... solo se pueden configurar v&iacute;a SysEx.</p>
+patrones para los LEDs, ... solo se pueden configurar v&iacute;a SysEx.
 
-<h2>Ejemplo de configuraci&oacute;n para Reaktor (o cualquier otro software sinte de <a href="http://www.nativeinstruments.com" target="_blank">NI</a>)</h2>
-<p class="DESC">Hay que conectar MIDI In/Out a MIDI Out/In de tu ordenador. Ahora tienes dos posibilidades para controlar Reaktor:
-  </p><ul class="CL">
-    <li>Encoders
-en modo absoluto: es la mejor elecci&oacute;n si controlas los
-instrumentos virtuales no s&oacute;o con la MIDIbox64E, sino
-tambi&eacute;n con MIDIbox64 o cualquier otro controlador MIDI que
-env&iacute;e valores absolutos. El par&aacute;metro "SubOsc" se asigna
-al controlador Bn 10 xx (10 hex = 16 dec), Remote est&aacute;
-habilitado y el panel a remote tambi&eacute;n est&aacute; habilitada
-para la retroalimentaci&oacute;n, para que el valor absoluto sea
-actualizado cuando muevas el fader con el rat&oacute;n..<br>
-        <img src="midibox64e_tutor/reaktor_abs.gif" alt="Reaktor Absolute Mode" height="532" width="394">
-    </li>
-    <li>Encoders
-en modo relativo (velocidad 40 +/-&nbsp;): es la mejor elecci&oacute;n
-si controlas tus instrumentos virtuales s&oacute;lo con
-MIDIbox64E&nbsp;. Remote, Incremental y Panel a MIDI habilitados,
-Remote a MIDI tambi&eacute;n habilitado para recuperar el valor
-absoluto del par&aacute;metro cambiado para actualizar el anillo de
-LEDs.<br>
-        <img src="midibox64e_tutor/reaktor_rel.gif" alt="Reaktor Relative Mode" height="522" width="384">
-    </li>
-  </ul>
-<p></p>
-<h2>FAQ, Pistas &amp; Trucos</h2>
-<p class="DESC">Puedes encontrar los conocimientos compilados en la <a href="http://wiki.midibox.org/">Wiki MIDIbox&nbsp;</a> y el&nbsp; <a href="http://forum.midibox.org/" target="_blank">Foro MIDIbox</a><span style="text-decoration: underline;">.</span><a href="http://midibox64.mystifistisk.net/" target="_blank"></a><a href="http://forum.ucapps.de"></a></p>
+## Ejemplo de configuraci&oacute;n para Reaktor (o cualquier otro software sinte de <a href="http://www.nativeinstruments.com" target="_blank">NI</a>)
 
+Hay que conectar MIDI In/Out a MIDI Out/In de tu ordenador. Ahora tienes dos posibilidades para controlar Reaktor:
+- Encoders
+  en modo absoluto: es la mejor elecci&oacute;n si controlas los
+  instrumentos virtuales no s&oacute;o con la MIDIbox64E, sino
+  tambi&eacute;n con MIDIbox64 o cualquier otro controlador MIDI que
+  env&iacute;e valores absolutos. El par&aacute;metro "SubOsc" se asigna
+  al controlador Bn 10 xx (10 hex = 16 dec), Remote est&aacute;
+  habilitado y el panel a remote tambi&eacute;n est&aacute; habilitada
+  para la retroalimentaci&oacute;n, para que el valor absoluto sea
+  actualizado cuando muevas el fader con el rat&oacute;n..\
+  <img src="midibox64e_tutor/reaktor_abs.gif" alt="Reaktor Absolute Mode" height="532" width="394">
+- Encoders
+  en modo relativo (velocidad 40 +/-&nbsp;): es la mejor elecci&oacute;n
+  si controlas tus instrumentos virtuales s&oacute;lo con
+  MIDIbox64E&nbsp;. Remote, Incremental y Panel a MIDI habilitados,
+  Remote a MIDI tambi&eacute;n habilitado para recuperar el valor
+  absoluto del par&aacute;metro cambiado para actualizar el anillo de
+  LEDs.\
+  <img src="midibox64e_tutor/reaktor_rel.gif" alt="Reaktor Relative Mode" height="522" width="384">
 
+## FAQ, Pistas & Trucos
 
-FOOTER
+Puedes encontrar los conocimientos compilados en la [Wiki MIDIbox&nbsp;](http://wiki.midibox.org/) y el&nbsp; <a href="http://forum.midibox.org/" target="_blank">Foro MIDIbox</a><span style="text-decoration: underline;">.</span><a href="http://midibox64.mystifistisk.net/" target="_blank"></a><a href="http://forum.ucapps.de"></a>
+
+<!-- FOOTER -->

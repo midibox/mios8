@@ -1,13 +1,13 @@
-HEADER 3 MBHP JDM Module
+<!-- HEADER 3 MBHP JDM Module -->
 
-<H1>MIDIbox Hardware Platform, JDM Programmer Module</H1>
+# MIDIbox Hardware Platform, JDM Programmer Module
 
-<H2>EXPIRED!</H2>
+## EXPIRED!
 
-<P CLASS=INFO>This module has been discontinued due to problems with newer PC hardware.</P>
+This module has been discontinued due to problems with newer PC hardware.
 
-<P CLASS=INFO>See "Programming the PIC" chapter at the <A HREF="mbhp_core.html">MBHP_CORE</A> page for updated info about options today.
+See "Programming the PIC" chapter at the [MBHP_CORE](mbhp_core.html) page for updated info about options today.
 
-<P CLASS=INFO>If you are searching for informations on the old module, please click <A HREF="mbhp_jdm_expired.html">here</A>.</P>
+If you are searching for informations on the old module, please click [here](mbhp_jdm_expired.html).
 
-FOOTER
+<!-- FOOTER -->

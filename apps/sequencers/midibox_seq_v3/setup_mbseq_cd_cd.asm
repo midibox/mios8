@@ -349,21 +349,21 @@ SEQ_IO_TABLE_DIN
 	DIN_ENTRY	SEQ_BUTTON_GP15,	10,	 6
 	DIN_ENTRY	SEQ_BUTTON_GP16,	10,	 7
 
-	;; OPTIONAL! see CHANGELOG.txt
+	;; OPTIONAL! see CHANGELOG.md
 	DIN_ENTRY	SEQ_BUTTON_Group1,	13,	 0
 	DIN_ENTRY	SEQ_BUTTON_Group2,	13,	 1
 	DIN_ENTRY	SEQ_BUTTON_Group3,	13,	 2
 	DIN_ENTRY	SEQ_BUTTON_Group4,	13,	 3
 
-	;; OPTIONAL! see CHANGELOG.txt
+	;; OPTIONAL! see CHANGELOG.md
 	DIN_ENTRY	SEQ_BUTTON_TrgLayerA,	13,	 4
 	DIN_ENTRY	SEQ_BUTTON_TrgLayerB,	13,	 5
 	DIN_ENTRY	SEQ_BUTTON_TrgLayerC,	13,	 6
 
-	;; OPTIONAL! see CHANGELOG.txt
+	;; OPTIONAL! see CHANGELOG.md
 	DIN_ENTRY	SEQ_BUTTON_ToggleStepView, 13,	 7
 
-	;; OPTIONAL! see CHANGELOG.txt
+	;; OPTIONAL! see CHANGELOG.md
 	DIN_ENTRY	SEQ_BUTTON_TapTempo,	14,	 0
 
 	DIN_ENTRY_EOT
@@ -407,29 +407,29 @@ LED_FAST	EQU	((( 2   -1)<<3)+    5)
 LED_ALL		EQU	((( 2   -1)<<3)+    6)
 
 ;;                         SR    ignore    Pin
-LED_GROUP1	EQU	(((11   -1)<<3)+    0) ; OPTIONAL! see CHANGELOG.txt
+LED_GROUP1	EQU	(((11   -1)<<3)+    0) ; OPTIONAL! see CHANGELOG.md
 LED_GROUP2	EQU	(((11   -1)<<3)+    2) ; assigned to pin 2 due to DUO LED
 LED_GROUP3	EQU	(((11   -1)<<3)+    4) ; assigned to pin 4 due to DUO LED
 LED_GROUP4	EQU	(((11   -1)<<3)+    6) ; assigned to pin 6 due to DUO LED
 
 ;;                         SR    ignore    Pin
-LED_TRG_LAYER_A	EQU	(((12   -1)<<3)+    0) ; OPTIONAL! see CHANGELOG.txt
+LED_TRG_LAYER_A	EQU	(((12   -1)<<3)+    0) ; OPTIONAL! see CHANGELOG.md
 LED_TRG_LAYER_B	EQU	(((12   -1)<<3)+    1)
 LED_TRG_LAYER_C	EQU	(((12   -1)<<3)+    2)
 
 ;;                         SR    ignore    Pin
-LED_PLAY	EQU	(((12   -1)<<3)+    3) ; OPTIONAL! see CHANGELOG.txt
+LED_PLAY	EQU	(((12   -1)<<3)+    3) ; OPTIONAL! see CHANGELOG.md
 LED_STOP	EQU	(((12   -1)<<3)+    4)
 LED_PAUSE	EQU	(((12   -1)<<3)+    5)
 LED_REW		EQU	((( 0   -1)<<3)+    0)	; SR=0 -> disabled by default
 LED_FWD		EQU	((( 0   -1)<<3)+    0)	; SR=0 -> disabled by default
 
 ;;                         SR    ignore    Pin
-LED_STEP_1_16	EQU	(((12   -1)<<3)+    6) ; OPTIONAL! see CHANGELOG.txt
+LED_STEP_1_16	EQU	(((12   -1)<<3)+    6) ; OPTIONAL! see CHANGELOG.md
 LED_STEP_17_32	EQU	(((12   -1)<<3)+    7)
 
 ;;                         SR    ignore    Pin
-LED_MIDI_RX	EQU	(((2    -1)<<3)+    7) ; OPTIONAL! see CHANGELOG.txt
+LED_MIDI_RX	EQU	(((2    -1)<<3)+    7) ; OPTIONAL! see CHANGELOG.md
 LED_MIDI_TX	EQU	(((0    -1)<<3)+    0) ; SR=0 -> disabled by default
 
 

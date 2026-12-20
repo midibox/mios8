@@ -1,14 +1,13 @@
-HEADER 3 MIOS C Example
+<!-- HEADER 3 MIOS C Example -->
 
-<H3>Controlling 128 LEDs via MIDI</H3>
+### Controlling 128 LEDs via MIDI
 
-<P CLASS=INFO>We want to set/clear LEDs, which are connected to one or more DOUTX4 modules, with Note Events over MIDI Channel #1</P>
+We want to set/clear LEDs, which are connected to one or more DOUTX4 modules, with Note Events over MIDI Channel #1
 
-<P CLASS=INFO>Copy the SDCC skeleton into a new directory, open the main.c file and enhance the hooks like described below. Thereafter type "make" in the command shell, and upload the new project.hex file to the core.</P>
+Copy the SDCC skeleton into a new directory, open the main.c file and enhance the hooks like described below. Thereafter type "make" in the command shell, and upload the new project.hex file to the core.
 
-<P CLASS=INFO>Within the Init() function, you have to specify, how many shift registers are connected to the core:</P>
-
-<TT><PRE>
+Within the Init() function, you have to specify, how many shift registers are connected to the core:
+<div><tt><pre>
 /////////////////////////////////////////////////////////////////////////////
 // This function is called by MIOS after startup to initialize the 
 // application
@@ -17,15 +16,14 @@ void Init(void) __wparam
 {
   // set shift register update frequency
   MIOS_SRIO_UpdateFrqSet(1); // ms
-
+<!---->
   // Up to 4 DOUTX4 modules (=16 shift registers = 128 digital outputs) can be connected
   // set the maximum number here - it doesn't really hurt!
   MIOS_SRIO_NumberSet(16);
 }
-</PRE></TT>
+</pre></tt></div>
 
-<P CLASS=INFO>
-<TT><PRE>
+```
 /////////////////////////////////////////////////////////////////////////////
 //  This function is called by MIOS when a complete MIDI event has been received
 /////////////////////////////////////////////////////////////////////////////
@@ -54,8 +52,8 @@ void MPROC_NotifyReceivedEvnt(
     }
   }
 }
-</PRE></TT>
+```
 
-<P CLASS=INFO>A list of available MIOS function can be found <A HREF="cmios_fun.html">here</A>.</P>
+A list of available MIOS function can be found [here](cmios_fun.html).
 
-FOOTER
+<!-- FOOTER -->

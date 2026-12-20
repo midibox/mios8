@@ -1,9 +1,10 @@
-HEADER 3 Virtual MIDIbox SEQ V4
+<!-- HEADER 3 Virtual MIDIbox SEQ V4 -->
 
-<H1>The virtual MIDIbox SEQ</H1>
-<H1>Comming in Q1 2009</H1>
+# The virtual MIDIbox SEQ
 
-<applet code="JpegAnim.class" width=1181 height=400>
+# Comming in Q1 2009
+
+<div><applet code="JpegAnim.class" width="1181" height="400">
 <param name="image1" value="midibox_seq/virtual/seq1.png">
 <param name="delay1" value="125">
 <param name="image2" value="midibox_seq/virtual/seq2.png">
@@ -39,11 +40,12 @@ HEADER 3 Virtual MIDIbox SEQ V4
 <!-- This text is shown to people who do not have Java -->
 Sorry, your web browser does not support Java applets,
 or you have turned them off.
-</applet>
-<P CLASS=INFO>Accurate Emulation of upcoming MIDIbox SEQ V4!<BR>
-Freeware & Open Source!<BR>
-Currently only MacOS X version planned, but adaptions to other operating systems possible.</P>
+</applet></div>
 
-<P CLASS=INFO><I>(please wait until animation has been loaded)</I></P>
+Accurate Emulation of upcoming MIDIbox SEQ V4!\
+Freeware & Open Source!\
+Currently only MacOS X version planned, but adaptions to other operating systems possible.
 
-FOOTER
+*(please wait until animation has been loaded)*
+
+<!-- FOOTER -->

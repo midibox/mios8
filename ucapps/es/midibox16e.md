@@ -1,16 +1,16 @@
-HEADER 3 MIDIbox64E
+<!-- HEADER 3 MIDIbox64E -->
 
-<h1>MIDIbox64E</h1>
-<h3>Creado en Mayo 2002, redise&ntilde;o del inacabado <a href="midibox/midibox_2_foto.jpg">proyecto MIDIbox2&nbsp;</a> de 1999</h3>
+# MIDIbox64E
 
-<p></p><center><img src="midibox16e/midibox16e.jpg" width="575"></center><p></p>
+### Creado en Mayo 2002, redise&ntilde;o del inacabado [proyecto MIDIbox2&nbsp;](midibox/midibox_2_foto.jpg) de 1999
 
-<h1> Revisa abajo la larga lista de caracter&iacute;sticas :-) </h1>
+<center><img src="midibox16e/midibox16e.jpg" width="575"></center>
+
+# Revisa abajo la larga lista de caracter&iacute;sticas :-)
 
 <dl>
-  <dt></dt><h2> <img src="images/bullet.gif" alt=""> Descarga </h2>
+  <dt></dt><h2>  Descarga </h2>
   <dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
-
     <tbody><tr>
       <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Esquemas &amp; PCBs</strong></font></td>
     </tr>
@@ -37,7 +37,6 @@ HEADER 3 MIDIbox64E
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">MIDIbox64E Cambios&nbsp;</td>
     </tr>
-
     <tr>
       <td colspan="3" class="TABCOLOR1"><font size="3"><strong>&nbsp;Base de Panel</strong></font></td>
     </tr>
@@ -49,7 +48,6 @@ Les mand&eacute; mi archivo y tuve el panel listo en 9 d&iacute;as
 m&aacute;s o menos! :-) El panel se ajusta al ch&aacute;sis TEKO364
 chassis, que se puede comprar en <a href="http://www.reichelt.de" target="_blank">Reichelt</a>. Si&eacute;ntete libre de usar este archivo como plantilla para tu propio panel.</td>
     </tr>
-
     <tr>
       <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Generador de archivo .syx </strong></font></td></tr><tr><td class="TABCOLOR2"><a href="midibox/mk_syx.zip">mk_syx.zip</a></td>
       <td class="TABCOLOR2">11k</td>
@@ -62,7 +60,6 @@ chassis, que se puede comprar en <a href="http://www.reichelt.de" target="_blank
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">Editor MIDIbox64E por <a href="mailto:serge@programmeert.com">Serge</a></td>
     </tr>
-
     <tr>
       <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Tutorial</strong></font></td>
     </tr>
@@ -97,13 +94,11 @@ chassis, que se puede comprar en <a href="http://www.reichelt.de" target="_blank
       <td class="TABCOLOR2">18k</td>
       <td class="TABCOLOR2">Ambiente de Logic Audio de muestra para V4 y superiores.</td>
     </tr>
-
   </tbody></table></dd>
 </dl>
 
 <dl>
-  <dt></dt><h2> <img src="images/bullet.gif" alt=""> &iquest;Cuantos rotary encoders debo usar? </h2>
-
+  <dt></dt><h2>  &iquest;Cuantos rotary encoders debo usar? </h2>
   <dd><p class="DESC">En
 principio hay disponibles 128 entradas digitales, cada bot&oacute;n
 sit&uacute;a una entrada, cada rotary encoder sit&uacute;a 2 entradas.
@@ -143,15 +138,13 @@ conectar 8 botones.</li>
 </dl>
 
 <dl>
-  <dt></dt><h2> <img src="images/bullet.gif" alt=""> &iquest;Cuantos botones debo usar? </h2>
-
+  <dt></dt><h2>  &iquest;Cuantos botones debo usar? </h2>
   <dd><p class="DESC">Por lo menos 8 para la navegaci&oacute;n del men&uacute; y para las 4 funciones especiales m&aacute;s importantes (ver <a href="midibox64e_tutorial.html">Tutorial MIDIbox64E</a>)</p>
   </dd>
 </dl>
 
 <dl>
-  <dt></dt><h2> <img src="images/bullet.gif" alt=""> &iquest;Cu&aacute;ntos LEDs debo usar? </h2>
-
+  <dt></dt><h2>  &iquest;Cu&aacute;ntos LEDs debo usar? </h2>
   <dd><p class="DESC">Hay que diferenciar entre los LEDs asignados a los botones y los anillos de LEDs asignados a los rotary encoders.</p>
    <p class="DESC">Tener
 los anillos de LEDs es guay, pero no imprescindible. Cada anillo de
@@ -169,8 +162,7 @@ nativo MIDI). Ver tambi&eacute;n <a href="mbhp/mbhp_doutx4_32leds.pdf">este esqu
 </dl>
 
 <dl>
-  <dt></dt><h2> <img src="images/bullet.gif" alt=""> Disponibilidad de Rotary Encoders </h2>
-
+  <dt></dt><h2>  Disponibilidad de Rotary Encoders </h2>
   <dd><p class="DESC"><b>Nota:</b> los rotary encoders no mec&aacute;nicos (en alem&aacute;n: <i>"ohne mechanische Rasterung"</i>),
 deber&iacute;an ser los favoritos para la MIDIbox64e, de otra manera la
 caracter&iacute;stica de resoluci&oacute;n cuadruplicada del firmware
@@ -185,7 +177,7 @@ Puedes encontrar una lista de rotary encoders en el Wiki MIDIbox en <a href="htt
 
 <a name="Configuration"></a>
 <dl>
-   <dt></dt><h2> <img src="images/bullet.gif" alt=""> Configuraci&oacute;n </h2>
+   <dt></dt><h2>  Configuraci&oacute;n </h2>
    <dd>
 <p class="DESC">Si tu MIDIbox incluye una pantalla se pueden configurar
 muchos par&aacute;metros directamente en la MIDIbox. La funci&oacute;n
@@ -204,11 +196,64 @@ Linux, ...<br>
    </dd>
 </dl>
 
-
 <dl>
-  <dt></dt><h2> <img src="images/bullet.gif" alt=""> Progreso </h2>
+  <dt></dt><h2>  Progreso </h2>
 </dl>
-<pre>   || Implementado:<br>   ||<br>  0% Se pueden controlar de |  a 128 potes virtuales hasta con 64 <br>   ||     rotary encoders<br>   ||   o Rotary Encoder Handler con interpolador (resoluci&oacute;n cuadruplicada)<br>   ||     Ejemplo: un STEC16B normalmente env&iacute;a 24 pulsos por revoluci&oacute;n, pero<br>   ||     el controlador MIOS reacciona en cada campo de subida o bajada, esto resulta en<br>   ||     96 pasos por revoluci&oacute;n!<br>   ||   o hasta 64 botones, 64 LEDs (como MIDIbox64)<br>   ||   o selecci&oacute;n independiente de par&aacute;metros (1 de 128) al-vuelo<br>   ||   o soporte BankStick  (+4*8=32 bancons con cada BankStick)<br>   ||   o soporte para pantalla de 2*16  <br>   ||   o soporte para anillos LED (opcional) con hasta 16*16 LEDs<br>   ||   o 4 patrones de Anillos LED personalizables en cada banco <br>   ||   o Men&uacute; con 2 cursores y un bot&oacute;n de exec <br>   ||   o Diferentes modos de pantalla <br>   ||   o Eventos Nombrados (hace falta BankStick)<br>   ||   o bot&oacute;n de pantallazo con comportamiento de Guardar/Rellamar<br>  &nbsp;||   o Modo de aprendizaje MIDI para cada encoder<br>   ||   o Aprendizaje MIDI para &uacute;nico encoder, canal de fila autom&aacute;tico, <br>   ||     adici&oacute;n autom&aacute;tica de filas<br>  &nbsp;||   o Meta Eventos te permiten definir cadenas SysEx y m&aacute;s<br>  &nbsp;||   o MIDI Merger<br>   ||   o Configuraciones de intercambio v&iacute;a SysEx <br>   ||   o valores min/max para encoders<br>   ||   o Env&iacute;o de valores absolutos: xx xx [del min al max]<br>   ||   o Env&iacute;o de eventos relativos: xx xx 40 +/- velocidad<br>   ||   o Env&iacute;o de eventos relativos : xx xx 00 +/- velocidad<br>   ||   o Env&iacute;o de eventos relativos : xx xx 40 +/- 1<br>   ||   o Env&iacute;o de eventos relativos: xx xx 00 +/- 1<br>   ||   o Env&iacute;o de eventos CC relativos: CC Inc/Dec xx<br>   ||   o Modo progresivo para Encoders (cambios m&aacute;s r&aacute;pidos: inc/dec m&aacute;s altas)<br>   ||   o Bot&oacute;n "r&aacute;pido" para habilitar el modo progresivo<br>  &nbsp;||   o Bot&oacute;n "Lento" <br>   ||   o comportamiento de bot&oacute;n diferente como en MIDIbox Plus<br>   ||   o Filtro de efectos opcional de eventos MIDI para el merger<br>   ||<br>   || Caracter&iacute;sticas adicionales dadas por la versi&oacute;n basada en MIOS:<br>   ||   o funciona en un PIC18F452<br>   ||   o Edici&oacute;n en pantalla de Evento MIDI<br>&nbsp;  ||   o Edici&oacute;n en pantalla de etiquetas de potes<br>  &nbsp;||   o Edici&oacute;n en pantalla de nombres de bancos<br>   ||   o se pueden conectar hasta 8 BankSticks (-&gt; hasta 64 bancos)<br>   ||   o Control Remoto v&iacute;a SysEx<br>   ||   o se pueden copiar los bancos<br>   ||   o un canal MIDI global opcional <br>   ||   o Funci&oacute;n Morphing que permite desvanecer suavemente los cambios entre dos escenas de potes<br>   ||   o opcionalmente se pueden conectar hasta 64 potes o hasta 8 motorfaders<br>&nbsp;  ||     adicionalmente a  los rotary encoders<br>   ||<br>100%|<br>   ||<br>   \/<br></pre>
 
+```
+   || Implementado:
+   ||
+  0% Se pueden controlar de |  a 128 potes virtuales hasta con 64 
+   ||     rotary encoders
+   ||   o Rotary Encoder Handler con interpolador (resolución cuadruplicada)
+   ||     Ejemplo: un STEC16B normalmente envía 24 pulsos por revolución, pero
+   ||     el controlador MIOS reacciona en cada campo de subida o bajada, esto resulta en
+   ||     96 pasos por revolución!
+   ||   o hasta 64 botones, 64 LEDs (como MIDIbox64)
+   ||   o selección independiente de parámetros (1 de 128) al-vuelo
+   ||   o soporte BankStick  (+4*8=32 bancons con cada BankStick)
+   ||   o soporte para pantalla de 2*16  
+   ||   o soporte para anillos LED (opcional) con hasta 16*16 LEDs
+   ||   o 4 patrones de Anillos LED personalizables en cada banco 
+   ||   o Menú con 2 cursores y un botón de exec 
+   ||   o Diferentes modos de pantalla 
+   ||   o Eventos Nombrados (hace falta BankStick)
+   ||   o botón de pantallazo con comportamiento de Guardar/Rellamar
+   ||   o Modo de aprendizaje MIDI para cada encoder
+   ||   o Aprendizaje MIDI para único encoder, canal de fila automático, 
+   ||     adición automática de filas
+   ||   o Meta Eventos te permiten definir cadenas SysEx y más
+   ||   o MIDI Merger
+   ||   o Configuraciones de intercambio vía SysEx 
+   ||   o valores min/max para encoders
+   ||   o Envío de valores absolutos: xx xx [del min al max]
+   ||   o Envío de eventos relativos: xx xx 40 +/- velocidad
+   ||   o Envío de eventos relativos : xx xx 00 +/- velocidad
+   ||   o Envío de eventos relativos : xx xx 40 +/- 1
+   ||   o Envío de eventos relativos: xx xx 00 +/- 1
+   ||   o Envío de eventos CC relativos: CC Inc/Dec xx
+   ||   o Modo progresivo para Encoders (cambios más rápidos: inc/dec más altas)
+   ||   o Botón "rápido" para habilitar el modo progresivo
+   ||   o Botón "Lento" 
+   ||   o comportamiento de botón diferente como en MIDIbox Plus
+   ||   o Filtro de efectos opcional de eventos MIDI para el merger
+   ||
+   || Características adicionales dadas por la versión basada en MIOS:
+   ||   o funciona en un PIC18F452
+   ||   o Edición en pantalla de Evento MIDI
+   ||   o Edición en pantalla de etiquetas de potes
+   ||   o Edición en pantalla de nombres de bancos
+   ||   o se pueden conectar hasta 8 BankSticks (-> hasta 64 bancos)
+   ||   o Control Remoto vía SysEx
+   ||   o se pueden copiar los bancos
+   ||   o un canal MIDI global opcional 
+   ||   o Función Morphing que permite desvanecer suavemente los cambios entre dos escenas de potes
+   ||   o opcionalmente se pueden conectar hasta 64 potes o hasta 8 motorfaders
+   ||     adicionalmente a  los rotary encoders
+   ||
+100%|
+   ||
+   \/
+```
 
-FOOTER
+<!-- FOOTER -->

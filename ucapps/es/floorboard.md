@@ -1,16 +1,17 @@
-HEADER 3 Floorboard
+<!-- HEADER 3 Floorboard -->
 
-<H1>Floorboard</H1>
-<H3>Creado en Julio del a&ntilde;o 2000</H3>
+# Floorboard
 
-<P><CENTER><IMG SRC="floorboard/floorboard.gif" WIDTH=575></CENTER></P>
+### Creado en Julio del a&ntilde;o 2000
 
+<center><img src="floorboard/floorboard.gif" width="575"></center>
 
-<P CLASS=INFO>Esto es un Floorboard (pedalera) simple que
+Esto es un Floorboard (pedalera) simple que
 consta de 12 botones de pie&nbsp;y una pantalla LED. Te permite "saltarte" los mensajes de Cambio de Programa con los pies para cambiar
 entre parches de sintetizador y configuraciones FX gear, o lo que sea.
-El parche seleccionado es mostrado por los LEDs.</P>
-<P CLASS="INFO">Cuando presionas en el bot&oacute;n 1,
+El parche seleccionado es mostrado por los LEDs.
+
+Cuando presionas en el bot&oacute;n 1,
 2, 3, ... 0, se env&iacute;a un Cambio de Programa inmediatamente.
 Cuando presionas los botones&nbsp;+10 o -10&nbsp;, los LEDs
 empiezan a parpadear- de esta manera se&ntilde;alizan la
@@ -18,12 +19,13 @@ selecci&oacute;n de una nueva d&eacute;cada. Puedes
 incrementar/decrecer la d&eacute;cada desde x, 1x, 2x, 3x ... hasta
 12x. Los LEDs paran de parpadear cuando vuelves a pulsar sobre los
 botones 1, 2, 3, ... 0&nbsp;. Desde entonces el Cambio de Programa
-apropiado se env&iacute;a a trav&eacute;s del cable MIDI.</P>
-<P class="INFO">Disfrutad esta simp&aacute;tica
+apropiado se env&iacute;a a trav&eacute;s del cable MIDI.
+
+Disfrutad esta simp&aacute;tica
 aplicaci&oacute;n- si necesitais m&aacute;s funcionalidades,
-solo teneis que mejorar el c&oacute;digo fuente. :) </P>
-<img src="images/1x1dot.gif" alt="" height="10"><br><dl>
-<dt></dt><h2> <img src="images/bullet.gif" alt=""> Descarga </h2> <dd><table border="0" cellpadding="0" cellspacing="5" width="100%"> <tbody><tr>
+solo teneis que mejorar el c&oacute;digo fuente. :)
+<dl>
+<dt></dt><h2>  Descarga </h2> <dd><table border="0" cellpadding="0" cellspacing="5" width="100%"> <tbody><tr>
 <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Esquem&aacute;tico</strong></font></td>
 </tr> <tr> <td class="TABCOLOR1"><font size="2"><strong>Archivo</strong></font></td>
 <td class="TABCOLOR1"><font size="2"><strong>Tama&ntilde;o</strong></font></td>
@@ -44,4 +46,5 @@ de Pedido</strong></font></td> </tr> <tr>
 <td class="TABCOLOR2">1k</td> <td class="TABCOLOR2">Lista de pedido Reichelt para usuarios
 alemanes</td> </tr> </tbody></table></dd>
 </dl>
-FOOTER
+
+<!-- FOOTER -->

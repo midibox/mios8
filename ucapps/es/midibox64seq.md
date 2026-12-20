@@ -1,16 +1,16 @@
-HEADER 3 MIDIbox 64 SEQ
+<!-- HEADER 3 MIDIbox 64 SEQ -->
 
-<h1>SEQ MIDIbox 64&nbsp;</h1>
-<h3>Creado en 2001-2003</h3>
+# SEQ MIDIbox 64&nbsp;
 
-<p></p><center><img src="midibox/midibox64_foto.jpg" width="575"></center><p></p>
-<h1><b>Importante:</b> esta p&aacute;gina describe el secuenciador
-basado en el viejo PIC16F, que era mucho m&aacute;s limitado comparado
-con el redise&ntilde;ado "SEQ MIDIbox". Si planeas constru&iacute;r un
-nuevo secuenciador, <a href="midibox_seq.html">sigue este enlace</a></h1>
+### Creado en 2001-2003
+
+<center><img src="midibox/midibox64_foto.jpg" width="575"></center>
+
+# **Importante:** esta p&aacute;gina describe el secuenciador basado en el viejo PIC16F, que era mucho m&aacute;s limitado comparado con el redise&ntilde;ado "SEQ MIDIbox". Si planeas constru&iacute;r un nuevo secuenciador, [sigue este enlace](midibox_seq.html)
+
 <a name="features"></a>
 <dl>
-  <dt></dt><h2> <img src="images/bullet.gif" alt=""> Lista de caracter&iacute;sticas de la versi&oacute;n basada en el<b> PIC16F</b>:</h2>
+  <dt></dt><h2>  Lista de caracter&iacute;sticas de la versi&oacute;n basada en el<b> PIC16F</b>:</h2>
   <ul class="CL" type="disc">
     <li>Cada fila de potes controla una pista.</li>
     <li>  Disponibles 4 pistas independientes</li>
@@ -32,13 +32,12 @@ nuevo secuenciador, <a href="midibox_seq.html">sigue este enlace</a></h1>
     <li>los patrones se pueden encadenar y es posible hacer bucles con ellos</li>
   </ul>
 </dl>
-<h1><b>Importante:</b> esta p&aacute;gina describe el secuenciador
-basado en el viejo PIC16F que era muy limitado en comparaci&oacute;n
-con el redise&ntilde;ado "SEQ MIDIbox". Si planeas construir un nuevo
-secuenciador, sigue <a href="midibox_seq.html">este enlace</a></h1>
+
+# **Importante:** esta p&aacute;gina describe el secuenciador basado en el viejo PIC16F que era muy limitado en comparaci&oacute;n con el redise&ntilde;ado "SEQ MIDIbox". Si planeas construir un nuevo secuenciador, sigue [este enlace](midibox_seq.html)
+
 <a name="Hardware"></a>
 <dl>
-   <dt></dt><h2> <img src="images/bullet.gif" alt=""> Men&uacute;s </h2>
+   <dt></dt><h2>  Men&uacute;s </h2>
    <dd>
 <table class="BOX" align="center" border="1" cellpadding="3" cellspacing="2" width="100%">
 <tbody><tr>
@@ -145,7 +144,6 @@ bot&oacute;n&nbsp;Start/Stop/Select. </p>
   </tbody></table>
   </td>
 </tr>
-
 <tr>
   <td><p><img src="mb64seq_tutor/cs05.gif" alt="TrkModeMenu" height="38" width="194"></p><p class="INFO">Submen&uacute; Track Mode (Modo de pista)</p></td>
   <td>
@@ -217,7 +215,6 @@ de pista con el bot&oacute;n Start/Stop/Select&nbsp;. </p>
   </tbody></table>
   </td>
 </tr>
-
 <tr>
   <td><p><img src="mb64seq_tutor/cs07.gif" alt="TrkDivMenu" height="38" width="194"></p><p class="INFO">Submen&uacute; Track Divider (divisor de pista) </p></td><td><p class="DESC">Se
 puede asignar un divisor de reloj a cada pista para ralentizar la
@@ -235,7 +232,6 @@ bot&oacute;n Start/Stop/Select. </p>
   </tbody></table>
   </td>
 </tr>
-
 <tr>
   <td><p><img src="mb64seq_tutor/cs08.gif" alt="TrkLenMenu" height="38" width="194"></p><p class="INFO">Submen&uacute; Track Length (Longitud de pista)&nbsp;</p></td>
   <td>
@@ -279,10 +275,8 @@ las otras capas.<br>Ejemplo de configuraci&oacute;n:</p>
   </tbody></table>
   </td>
 </tr>
-
 <tr>
   <td><p><img src="mb64seq_tutor/cs11.gif" alt="NextMenu" height="38" width="194"></p><p class="INFO">Submen&uacute;
-  
   Next Pattern( siguiente patr&oacute;n)</p></td><td><p class="DESC">Este men&uacute; te permite encadenar patrones:</p>
   <table align="center" cellpadding="3" cellspacing="2">
   <tbody><tr>   
@@ -305,10 +299,8 @@ cambiar el n&uacute;mero de bucles).</p></td>
   </tbody></table>
   </td>
 </tr>
-
 <tr>
   <td><p><img src="mb64seq_tutor/cs12.gif" alt="ManualTrigger" height="38" width="194"></p><p class="INFO">Submen&uacute;
-  
   Manual Trigger (activaci&oacute;n manual)</p></td>
   <td>
   <p class="DESC">Este
@@ -371,7 +363,6 @@ otros secuenciadores MIDI.</p></td>
 </tr>
 <tr>
   <td><p><img src="mb64seq_tutor/cs16.gif" alt="PresetMenu" height="38" width="194"></p><p class="INFO">Submen&uacute;
-  
   Preset</p></td>
   <td>
   <p class="DESC">hay
@@ -415,11 +406,8 @@ secuenciador (Normal/Transpose/T+Hold/Arpeggiator) al mismo tiempo</p></td>
   </tbody></table>
   </td>
 </tr>
-
-
 <tr>
   <td><p><img src="mb64seq_tutor/cs17.gif" alt="MIDIMenu" height="38" width="194"></p><p class="INFO">Submen&uacute;
-  
   MIDI Config.&nbsp;</p></td>
   <td>
     <p class="DESC">El
@@ -459,8 +447,9 @@ basada en MIOS.</p></td>
 </tr></tbody></table>
 </dd>
 </dl>
+
 <dl>
-  <dt></dt><h2> <img src="images/bullet.gif" alt=""> Limitaciones del firmware basado en el PIC16F&nbsp; </h2>
+  <dt></dt><h2>  Limitaciones del firmware basado en el PIC16F&nbsp; </h2>
    <p class="INFO">Debido
 a limitaciones de memoria, el firmware basado en el PIC16F tiene
 algunas imperfecciones que se solucionar&aacute;n en la
@@ -521,9 +510,8 @@ cambiar el PIC y el cristal..</li>
 </dl>
 
 <dl>
-  <dt></dt><h2> <img src="images/bullet.gif" alt=""> Descarga </h2>
+  <dt></dt><h2>  Descarga </h2>
   <dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
-
     <tbody><tr>
       <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Esquema y&nbsp;PCBs</strong></font></td>
     </tr>
@@ -541,8 +529,6 @@ cambiar el PIC y el cristal..</li>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">Firmware para el PIC16F877 (caducado, no lo uses para MIDIboxes nuevas!)</td>
     </tr>
-
-
     <tr>
       <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Paseos y Tutoriales</strong></font></td>
     </tr>
@@ -571,8 +557,7 @@ extravagante!</td>
   </tbody></table></dd>
 </dl>
 
-
-<dl><dt></dt><h2> <img src="images/bullet.gif" alt=""> Muestras "Demo" de secuenciador </h2>
+<dl><dt></dt><h2>  Muestras "Demo" de secuenciador </h2>
    <dl> <p class="INFO">Estos
 samples son para la gente que quiere saber m&aacute;s sobre las
 ventajas de hardware de secuenciador por pasos. Recuerda que la
@@ -584,9 +569,7 @@ r&aacute;pidamente y el sonido es muy interesante:)<br>Se usaron como fuente de 
     <td> <a href="http://www.ucapps.de/mp3/midibox/mb64_demo1.mp3">MP3</a> <i>(515k)</i> </td>
     <td> <span class="NORM">Un cl&aacute;sico bucle de secuenciador por pasos. Se reproducen 4 voces simult&aacute;neamente&nbsp;<br>
     <i>(Seq Mode Independent, Loop Mode 1111, Play Mode 1111, Loop Length 16)</i></span></td>
-    
 </tr>                                                             
-
   <tr>
     <td> <a href="http://www.ucapps.de/mp3/midibox/mb64_demo2.mp3">MP3</a> <i>(990k)</i> </td>
     <td> <span class="NORM">Esta
@@ -600,9 +583,7 @@ segundos se modifican algunos efectos (porque el efecto gater reside en
 la modulaci&oacute;n de los par&aacute;metros)
 y se empiezan a reproducir las percusiones.<br>
     <i>(Seq Mode Independent, Loop Mode 1---, Play Mode L111, Loop Length 4)</i></span></td>
-    
   </tr>                                                             
-
   <tr>
     <td> <a href="http://www.ucapps.de/mp3/midibox/mb64_demo3.mp3">MP3</a> <i>(1550k)</i> </td>
     <td> <span class="NORM">Est&aacute;s escuchando la raz&oacute;n por la que constru&iacute; el secuenciador. ;-)<br>Se
@@ -612,9 +593,7 @@ la frecuencia cutoff del sonido. Derspu&eacute;s, los potes dedicados a
 la frecuencia cutoff pasan a tomar un "feeling" especiamente
 r&iacute;tmico..<br>
     <i>(Seq Mode Independent, Loop Mode 11--, Play Mode 2211, Loop Length 16)</i></span></td>
-    
   </tr>                                                             
-
   <tr>
     <td> <a href="http://www.ucapps.de/mp3/midibox/mb64_demo4.mp3">MP3</a> <i>(380k)</i> </td>
     <td> <span class="NORM">3
@@ -623,17 +602,13 @@ muestras de percusi&oacute;n de una tarjeta de sonido XG.
 Despu&eacute;s de 12 segundos, la cuarta pista de pote se cambia por la
 que modula adicionalmente la frecuencia cutoff.<br>
     <i>(Seq Mode Independent, Loop Mode 1111, Play Mode 1112, Loop Length 16)</i></span></td>
-    
   </tr>                                                             
-
   <tr>
     <td> <a href="http://www.ucapps.de/mp3/midibox/mb64_demo5.mp3">MP3</a> <i>(235k)</i> </td>
     <td> <span class="NORM">Se reproducen dos voces simult&aacute;neamente. Las pistas de pote #1 y #2 controlan la frecuencia
 cutoff y la resonancia de la primera, las pistas de pote #3 y #4 controlan los par&aacute;metros de la segunda voz..<br>
     <i>(Seq Mode Independent, Loop Mode 1111, Play Mode 1111, Loop Length 16)</i></span></td>
-    
   </tr>                                                             
-
   <tr>
     <td> <img src="images/new.gif" alt="NEW"> <a href="http://www.ucapps.de/mp3/midibox/mb64_demo6.mp3">MP3</a> <i>(996k)</i> </td>
     <td> <span class="NORM">Un
@@ -642,9 +617,7 @@ sonido "de plomo" se controla con el secuenciador MIDIbox64 (notas y
 tasa de sincronizaci&oacute;n), los otros sonidos vienen de una caja de
 ritmos RM1x, que se sincroniza v&iacute;a reloj MIDI.<br>
     <i>(Seq Mode Tranpose, Loop Mode ---1, Play Mode ---2, Loop Length 8)</i></span></td>
-    
   </tr>                                                             
-
   <tr>
     <td> <img src="images/new.gif" alt="NEW"> <a href="http://www.ucapps.de/mp3/midibox/mb64_demo7.mp3">MP3</a> <i>(540k)</i> </td>
     <td> <span class="NORM">Una
@@ -656,7 +629,6 @@ env&iacute;a los controladores cutoff <i>(Seq Mode Arpeggiator, Loop Mode ---1, 
     <td> <span class="NORM">Velocidad de Arpeggiator incrementada de 100 BPM a 250 BPM.<br>
     Recuerdas la C=64? :-)<br>
     <i>(Seq Mode Arpeggiator, Loop Mode ----, Play Mode ----, Loop Length 4)</i></span></td>
-    
   </tr> <tr>
     <td> <a href="http://mp3.de/frequencies" target="_blank">LINK</a></td>
     <td> <span class="NORM">Puedes
@@ -665,11 +637,11 @@ y "Secu&eacute;nciate"('Get Sequenced'). Muestra especialmente los
 diferentes modos de reproducci&oacute;n del secuenciador.</span>
     </td>
   </tr>                                                             
-
   </tbody></table></dl>
 </dl>
 
-<p></p><center><img src="images/workbench.jpg" width="575"></center><span class="MEDIUM">TK en el rinc&oacute;n DIY.</span><p></p>
+<center><img src="images/workbench.jpg" width="575"></center>
 
+<span class="MEDIUM">TK en el rinc&oacute;n DIY.</span>
 
-FOOTER
+<!-- FOOTER -->

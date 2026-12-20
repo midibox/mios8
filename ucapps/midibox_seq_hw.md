@@ -1,10 +1,10 @@
-HEADER 3 MIDIbox SEQ V4 Hardware Options
+<!-- HEADER 3 MIDIbox SEQ V4 Hardware Options -->
 
-<H1>MIDIbox SEQ V4</H1>
-<H1>Hardware Options</H1>
+# MIDIbox SEQ V4
 
-<P CLASS=INFO>Placeholder...<BR>
-<A HREF="midibox_seq_v3_options.html">Link to MIDIbox SEQ V3 Options</A>
-</P>
+# Hardware Options
 
-FOOTER
+Placeholder...\
+[Link to MIDIbox SEQ V3 Options](midibox_seq_v3_options.html)
+
+<!-- FOOTER -->

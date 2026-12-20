@@ -1,89 +1,73 @@
-HEADER 3 MIDIbox .syx configuration
+<!-- HEADER 3 MIDIbox .syx configuration -->
 
-<P CLASS=INFO><I>This page has been written for the old PIC16F877/PIC16F874 firmwares. For newer MIOS based PIC18F projects see <A HREF="howto_tools_mbsyx.html">this page</A></I></P>
+*This page has been written for the old PIC16F877/PIC16F874 firmwares. For newer MIOS based PIC18F projects see [this page](howto_tools_mbsyx.html)*
 
-<H1>MIDIbox .syx configuration</H1>
+# MIDIbox .syx configuration
 
-<P CLASS=INFO>Some MIDIbox applications like <A HREF="midibox_plus.html">MIDIbox Plus</A>, <A HREF="midibox64.html">MIDIbox64</A>, <A HREF="midibox64e.html">MIDIbox64E</A>, <A HREF="midibox_mf.html">MIDIbox MF</A> and <A HREF="midio128.html">MIDIO128</A> are providing additional configuration possibilities which are part of a "Bank". In difference to the program code, such memory dumps can be uploaded on-the-fly during runtime, and some of the applications also allow to store the dumps in a <A HREF="mbhp_bankstick.html">BankStick</A>, so that you are able to switch between different setups very quickly.<P>
+Some MIDIbox applications like [MIDIbox Plus](midibox_plus.html), [MIDIbox64](midibox64.html), [MIDIbox64E](midibox64e.html), [MIDIbox MF](midibox_mf.html) and [MIDIO128](midio128.html) are providing additional configuration possibilities which are part of a "Bank". In difference to the program code, such memory dumps can be uploaded on-the-fly during runtime, and some of the applications also allow to store the dumps in a [BankStick](mbhp_bankstick.html), so that you are able to switch between different setups very quickly.
 
-<P CLASS=INFO>There are two ways to edit the bank content. You can either use the <A HREF="midibox/mk_syx.zip">mk_syx</A> or <A HREF="midio128/mk_midio128_syx.zip">mk_midio128_syx</A> script for a text based configuration (the fastest way to customize a large number of settings), or you can use Serge's vmidibox editors which are described <A HREF="howto_tools_syxedit.html">here</A> (GUI based configuration).
+There are two ways to edit the bank content. You can either use the [mk_syx](midibox/mk_syx.zip) or [mk_midio128_syx](midio128/mk_midio128_syx.zip) script for a text based configuration (the fastest way to customize a large number of settings), or you can use Serge's vmidibox editors which are described [here](howto_tools_syxedit.html) (GUI based configuration).
+<table align="CENTER" cellspacing="20" cellpadding="0">
+  <tr>
+    <td><a href="http://www.midiox.com" target="_blank"><img src="images/moxtitle.gif" width="160" alt="Link to the MIDI-OX site"></a></td>
+    <td><img src="images/1x1dot.gif" width="10" alt=""></td>
+    <td><span class="NORM"> Download MIDI-OX from <a href="http://www.midiox.com" target="_blank">this site</a>.</span></td>
+  </tr>
+  <tr>
+    <td><a href="http://www.perl.com" target="_blank"><img src="images/lcamel.gif" width="72" height="81" alt="Link to the perl.com"></a></td>
+    <td><img src="images/1x1dot.gif" width="10" alt=""></td>
+    <td><span class="NORM"> Download perl if it isn't installed on your computer.<br>Unix users: it comes mostly with your distribution.<br>Windows users: take <a href="http://www.activestate.com/Products/Download/Register.plex?id=ActivePerl" target="_blank">Active Perl</a>.<br>Mac users: take <a href="http://www.macperl.com/" target="_blank">MacPerl</a></span></td>
+  </tr>
+  <tr>
+    <td><a href="howto_tools/mbsyx1.gif"><img src="howto_tools/mbsyx1.gif" width="160"></a></td>
+    <td><img src="images/1x1dot.gif" width="10" alt=""></td>
+    <td><span class="NORM"> Open a .ini file with your favourite text editor and change the settings for your needs.</span></td>
+  </tr>
+  <tr>
+    <td><a href="howto_tools/mbsyx2.gif"><img src="howto_tools/mbsyx2.gif" width="160"></a></td>
+    <td><img src="images/1x1dot.gif" width="10" alt=""></td>
+    <td><span class="NORM"> Open a shell and change to the directory which contains the .ini file. Start the mk_syx.pl script with <i>perl mk_syx.pl [ini-file]</i>.<br>Example: <i>perl mk_syx.pl midibox64.ini</i></span></td>
+  </tr>
+  <tr>
+    <td><a href="howtosysex/snap1.gif"><img src="howtosysex/snap1.gif" width="160" alt="snap1.gif"></a></td>
+    <td><img src="images/1x1dot.gif" width="10" alt=""></td>
+    <td><span class="NORM"> Now Start MIDI-OX and configure the MIDI In/Out Ports.</span></td>
+  </tr>
+  <tr>
+    <td><a href="mios/bootstrap_sysex0.gif"><img src="mios/bootstrap_sysex0.gif" width="160" alt="snap1.gif"></a></td>
+    <td><img src="images/1x1dot.gif" width="10" alt=""></td>
+    <td><span class="NORM"> Ensure that the datastream from the MIDI In port is not forwarded to the MIDI Out port in order to avoid a feedback loop! Deselect the Auto-switch in the lower left corner before selecting a MIDI In/Out port so that this connection will not be done automatically. Check the port mapping at the right side: the MIDI In port should not appear in the list!</span></td>
+  </tr>
+  <tr>
+    <td><a href="howtosysex/snap2.gif"><img src="howtosysex/snap2.gif" width="160" alt="snap2.gif"></a></td>
+    <td><img src="images/1x1dot.gif" width="10" alt=""></td>
+    <td><span class="NORM"> Ensure that SysEx is enabled.</span></td>
+  </tr>
+  <tr>
+    <td><a href="howtosysex/snap3.gif"><img src="howtosysex/snap3.gif" width="160" alt="snap3.gif"></a></td>
+    <td><img src="images/1x1dot.gif" width="10" alt=""></td>
+    <td><span class="NORM"> Start the SysEx tool.</span></td>
+  </tr>
+  <tr>
+    <td><a href="howtosysex/snap4.gif"><img src="howtosysex/snap4.gif" width="160" alt="snap4.gif"></a></td>
+    <td><img src="images/1x1dot.gif" width="10" alt=""></td>
+    <td><span class="NORM"> Go into the configure menu.</span></td>
+  </tr>
+  <tr>
+    <td><a href="howto_tools/midiox_mbsyx_setup.gif"><img src="howto_tools/midiox_mbsyx_setup.gif" width="160" alt="snap5.gif"></a></td>
+    <td><img src="images/1x1dot.gif" width="10" alt=""></td>
+    <td><span class="NORM"><b>IMPORTANT:</b> the SysEx tool configuration is <b>different</b> to the configuration required for the <a href="mios_bootstrap.html">Bootstrap Loader</a>! For a bank upload, the Low Level Output Buffer has to be configured to : Size = 1 Byte, Delay = 20 ms!</span></td>
+  </tr>
+  <tr>
+    <td><a href="howto_tools/mbsyx3.gif"><img src="howto_tools/mbsyx3.gif" width="160"></a></td>
+    <td><img src="images/1x1dot.gif" width="10" alt=""></td>
+    <td><span class="NORM"> Load the .syx file</span></td>
+  </tr>
+  <tr>
+    <td><a href="howtosysex/snap7.gif"><img src="howtosysex/snap7.gif" width="160" alt="snap7.gif"></a></td>
+    <td><img src="images/1x1dot.gif" width="10" alt=""></td>
+    <td><span class="NORM"> Send it to the MIDIbox/MIDIO.</span></td>
+  </tr>
+</table>
 
-<TABLE ALIGN=CENTER CELLSPACING=20 CELLPADDING=0>
-
-  <TR>
-    <TD><A HREF="http://www.midiox.com" TARGET="_blank"><IMG SRC="images/moxtitle.gif" WIDTH=160 ALT="Link to the MIDI-OX site"></A></TD>
-    <TD><IMG SRC="images/1x1dot.gif" width=10 ALT=""></TD>
-    <TD><SPAN CLASS=NORM> Download MIDI-OX from <A HREF="http://www.midiox.com" TARGET="_blank">this site</A>.</SPAN></TD>
-  </TR>
-
-  <TR>
-    <TD><A HREF="http://www.perl.com" TARGET="_blank"><IMG SRC="images/lcamel.gif" WIDTH=72 HEIGHT=81 ALT="Link to the perl.com"></A></TD>
-    <TD><IMG SRC="images/1x1dot.gif" width=10 ALT=""></TD>
-    <TD><SPAN CLASS=NORM> Download perl if it isn't installed on your computer.<BR>Unix users: it comes mostly with your distribution.<BR>Windows users: take <A HREF="http://www.activestate.com/Products/Download/Register.plex?id=ActivePerl" TARGET="_blank">Active Perl</A>.<BR>Mac users: take <A HREF="http://www.macperl.com/" TARGET="_blank">MacPerl</A></SPAN></TD>
-  </TR>
-
-  <TR>
-    <TD><A HREF="howto_tools/mbsyx1.gif"><IMG SRC="howto_tools/mbsyx1.gif" WIDTH=160></A></TD>
-    <TD><IMG SRC="images/1x1dot.gif" width=10 ALT=""></TD>
-    <TD><SPAN CLASS=NORM> Open a .ini file with your favourite text editor and change the settings for your needs.</SPAN></TD>
-  </TR>
-
-  <TR>
-    <TD><A HREF="howto_tools/mbsyx2.gif"><IMG SRC="howto_tools/mbsyx2.gif" WIDTH=160></A></TD>
-    <TD><IMG SRC="images/1x1dot.gif" width=10 ALT=""></TD>
-    <TD><SPAN CLASS=NORM> Open a shell and change to the directory which contains the .ini file. Start the mk_syx.pl script with <I>perl mk_syx.pl [ini-file]</I>.<BR>Example: <I>perl mk_syx.pl midibox64.ini</I></TD>
-  </TR>
-
-  <TR>
-    <TD><A HREF="howtosysex/snap1.gif"><IMG SRC="howtosysex/snap1.gif" WIDTH=160 ALT="snap1.gif"></A></TD>
-    <TD><IMG SRC="images/1x1dot.gif" width=10 ALT=""></TD>
-    <TD><SPAN CLASS=NORM> Now Start MIDI-OX and configure the MIDI In/Out Ports.</SPAN></TD>
-  </TR>
-
-  <TR>
-    <TD><A HREF="mios/bootstrap_sysex0.gif"><IMG SRC="mios/bootstrap_sysex0.gif" WIDTH=160 ALT="snap1.gif"></A></TD>
-    <TD><IMG SRC="images/1x1dot.gif" width=10 ALT=""></TD>
-    <TD><SPAN CLASS=NORM> Ensure that the datastream from the MIDI In port is not forwarded to the MIDI Out port in order to avoid a feedback loop! Deselect the Auto-switch in the lower left corner before selecting a MIDI In/Out port so that this connection will not be done automatically. Check the port mapping at the right side: the MIDI In port should not appear in the list!</SPAN></TD>
-  </TR>
-
-  <TR>
-    <TD><A HREF="howtosysex/snap2.gif"><IMG SRC="howtosysex/snap2.gif" WIDTH=160 ALT="snap2.gif"></A></TD>
-    <TD><IMG SRC="images/1x1dot.gif" width=10 ALT=""></TD>
-    <TD><SPAN CLASS=NORM> Ensure that SysEx is enabled.</SPAN></TD>
-  </TR>
-
-  <TR>
-    <TD><A HREF="howtosysex/snap3.gif"><IMG SRC="howtosysex/snap3.gif" WIDTH=160 ALT="snap3.gif"></A></TD>
-    <TD><IMG SRC="images/1x1dot.gif" width=10 ALT=""></TD>
-    <TD><SPAN CLASS=NORM> Start the SysEx tool.</SPAN></TD>
-  </TR>
-
-  <TR>
-    <TD><A HREF="howtosysex/snap4.gif"><IMG SRC="howtosysex/snap4.gif" WIDTH=160 ALT="snap4.gif"></A></TD>
-    <TD><IMG SRC="images/1x1dot.gif" width=10 ALT=""></TD>
-    <TD><SPAN CLASS=NORM> Go into the configure menu.</SPAN></TD>
-  </TR>
-
-  <TR>
-    <TD><A HREF="howto_tools/midiox_mbsyx_setup.gif"><IMG SRC="howto_tools/midiox_mbsyx_setup.gif" WIDTH=160 ALT="snap5.gif"></A></TD>
-    <TD><IMG SRC="images/1x1dot.gif" width=10 ALT=""></TD>
-    <TD><SPAN CLASS=NORM><B>IMPORTANT:</B> the SysEx tool configuration is <B>different</B> to the configuration required for the <A HREF="mios_bootstrap.html">Bootstrap Loader</A>! For a bank upload, the Low Level Output Buffer has to be configured to : Size = 1 Byte, Delay = 20 ms!</SPAN></TD>
-  </TR>
-
-  <TR>
-    <TD><A HREF="howto_tools/mbsyx3.gif"><IMG SRC="howto_tools/mbsyx3.gif" WIDTH=160></A></TD>
-    <TD><IMG SRC="images/1x1dot.gif" width=10 ALT=""></TD>
-    <TD><SPAN CLASS=NORM> Load the .syx file</SPAN></TD>
-  </TR>
-
-  <TR>
-    <TD><A HREF="howtosysex/snap7.gif"><IMG SRC="howtosysex/snap7.gif" WIDTH=160 ALT="snap7.gif"></A></TD>
-    <TD><IMG SRC="images/1x1dot.gif" width=10 ALT=""></TD>
-    <TD><SPAN CLASS=NORM> Send it to the MIDIbox/MIDIO.</SPAN></TD>
-  </TR>
-
-
-</TABLE>
-
-FOOTER
-
+<!-- FOOTER -->

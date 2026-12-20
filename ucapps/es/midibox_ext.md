@@ -1,26 +1,37 @@
+<!-- HEADER 3 MIDIbox Extensions -->
 
-HEADER 3 MIDIbox Extensions
+# Extensiones Externas MIDIbox&nbsp;
 
-<center><h1>Extensiones Externas MIDIbox&nbsp;</h1></center>
-<p class="DESC">No s&oacute;lo se pueden conectar potes y faders a las
+No s&oacute;lo se pueden conectar potes y faders a las
 salidas anal&oacute;gicas y digitales de la MIDIbox, sino que se le
 puede conectar cualquier cosa que entregue un voltaje de entre 0V y 5V.
-</p>
-<p class="DESC">Esta p&aacute;gina es un contenedor de todos los
+
+Esta p&aacute;gina es un contenedor de todos los
 circuitos inventados por los usuarios MIDIbox&nbsp;. Insp&iacute;rate y
-si&eacute;ntete libre de contactar <a href="mailto:tk@midibox.org">conmigo</a> si te gustar&iacute;a publicar tus propias extensiones!</p>
-<hr>
-<h2> MIDI Drums por <a href="mailto:admir@iname.com">Admir Salahovic</a> </h2>
-<p class="INFO"> Convertir se&ntilde;ales de pad de percusi&oacute;n en
+si&eacute;ntete libre de contactar [conmigo](mailto:tk@midibox.org) si te gustar&iacute;a publicar tus propias extensiones!
+
+---
+
+## MIDI Drums por [Admir Salahovic](mailto:admir@iname.com)
+
+Convertir se&ntilde;ales de pad de percusi&oacute;n en
 eventos MIDI requiere much&iacute;simo trabajo extra de
 programaci&oacute;n, pero Admir Salahovic lo ha hecho. Su p&aacute;gina
-personal, que actualiza frecuentemente, est&aacute; en <A HREF="http://edrum.info" TARGET="_blank">http://edrum.info</A></p>
-<hr>
-<h2> Conector de Pedal de Expresi&oacute;n por <a href="mailto:matteo@alchemystudio.it">Matteo Bosi</a> </h2>
-<p class="INFO"> Este circuito muestra c&oacute;mo conectar un Pedal de expresi&oacute;n a la MIDIbox: <a href="midibox_ext/ep/expressionpedal.gif">expressionpedal.gif</a> (32 k)</p><hr>
-<h2> Un circuito Controlador de respiraci&oacute;n, tambi&eacute;n por <a href="mailto:matteo@alchemystudio.it">Matteo Bosi</a> </h2>
-<p class="INFO">Dise&ntilde;o por Matteo Bosi (2002) <a href="mailto:matteo@alchemystudio.it">matteo@alchemystudio.it</a> - Visitad mi p&aacute;gina y escuchad mi m&uacute;sica en <a href="http://www.alchemystudio.it" target="_blank">http://www.alchemystudio.it</a></p>
-<p class="INFO">NOTA: NO asumo NINGUNA responsabilidad por cualquier
+personal, que actualiza frecuentemente, est&aacute; en <a href="http://edrum.info" target="_blank">http://edrum.info</a>
+
+---
+
+## Conector de Pedal de Expresi&oacute;n por [Matteo Bosi](mailto:matteo@alchemystudio.it)
+
+Este circuito muestra c&oacute;mo conectar un Pedal de expresi&oacute;n a la MIDIbox: [expressionpedal.gif](midibox_ext/ep/expressionpedal.gif) (32 k)
+
+---
+
+## Un circuito Controlador de respiraci&oacute;n, tambi&eacute;n por [Matteo Bosi](mailto:matteo@alchemystudio.it)
+
+Dise&ntilde;o por Matteo Bosi (2002) [matteo@alchemystudio.it](mailto:matteo@alchemystudio.it) - Visitad mi p&aacute;gina y escuchad mi m&uacute;sica en <a href="http://www.alchemystudio.it" target="_blank">http://www.alchemystudio.it</a>
+
+NOTA: NO asumo NINGUNA responsabilidad por cualquier
 da&ntilde;o causado a ti o a tu instrumentaci&oacute;n que pudiera
 derivar del uso o construcci&oacute;n de este a&ntilde;adido. (ni
 siquiera si este error fuera por un error en esta
@@ -31,14 +42,16 @@ funciona bien. No os quejeis luego si no os gustan los resultados
 obtenidos usando este esquema!! En vez de eso, contactad conmigo e
 intentaremos resolver juntos el problema! El esquema actual es la
 versi&oacute;n 1.0, y puede ser mejorada en el futuro (eso espero!). si
-tienes cualquier pregunta o sugerencia, por favor, escribe a <a href="mailto:matteo@alchemystudio.it">matteo@alchemystudio.it </a></p>
-<p class="INFO">Quiero dar las gracias efusivamente a Ian Fritz (<a href="mailto:ijfritz@earthlink.net">ijfritz@earthlink.net</a>), 
-  dise&ntilde;ador del "<a href="http://home.earthlink.net/%7Eijfritz/" target="_blank">Controlador de Viento Invisible</a>",
+tienes cualquier pregunta o sugerencia, por favor, escribe a [matteo@alchemystudio.it](mailto:matteo@alchemystudio.it)
+
+Quiero dar las gracias efusivamente a Ian Fritz ([ijfritz@earthlink.net](mailto:ijfritz@earthlink.net)),
+dise&ntilde;ador del "<a href="http://home.earthlink.net/%7Eijfritz/" target="_blank">Controlador de Viento Invisible</a>",
 que me ayud&oacute; a elegir el sensor y en el dise&ntilde;o
 electr&oacute;nico. Tambi&eacute;n me gustar&iacute;a agradecer su
 trabajo a Thorsten Klose , creador de MIDIBOX, sus maravillosos
-proyectos MIDI y su ayuda. </p>
-<p class="DESC">Este archivo describe c&oacute;mo crear un
+proyectos MIDI y su ayuda.
+
+Este archivo describe c&oacute;mo crear un
 a&ntilde;adido de controlador por respiraci&oacute;n ( Breath
 controller o BC) para la MIDIbox de Thorsten Klose. Mi BC es algo que
 convierte la respiraci&oacute;n que exhalas en un peque&ntilde;o
@@ -67,9 +80,9 @@ en internet recursos y trucos para el BC, ver&aacute;s las diferentes
 maneras de usarlo, tanto en secuenciaci&oacute;n como en
 reproducci&oacute;n en vivo. La parte principal de este dise&ntilde;o
 es el sensor de presi&oacute;n SDX01G2, fabricado por Sensym (puedes
-encontrar informaci&oacute;n en&nbsp; <a href="http://www.sensortechnics.com" target="_blank">www.sensortechnics.com</a> 
-  o tecleando SDX01G2 en <a href="http://www.google.com" target="_blank">google</a> por ejemplo). Mide la presi&oacute;n media en un rango de 0-1 psi (0-60 mbar) 
-  y una se&ntilde;al de salida que va de 0 a 18 mV. Puedes ver su especificaci&oacute;n <a href="midibox_ext/breath/sdx01g2.pdf">descargando el archivo datasheet</a>.
+encontrar informaci&oacute;n en&nbsp; <a href="http://www.sensortechnics.com" target="_blank">www.sensortechnics.com</a>
+o tecleando SDX01G2 en <a href="http://www.google.com" target="_blank">google</a> por ejemplo). Mide la presi&oacute;n media en un rango de 0-1 psi (0-60 mbar)
+y una se&ntilde;al de salida que va de 0 a 18 mV. Puedes ver su especificaci&oacute;n [descargando el archivo datasheet](midibox_ext/breath/sdx01g2.pdf).
 Este sensor funciona en un "modo com&uacute;n". Tiene dos salidas (+ y
 -): cuando le aplicas una fuente de alimentaci&oacute;n, su salida se
 eleva hasta aproximadamente 3V y cuando se aplica presi&oacute;n al
@@ -84,8 +97,9 @@ medido por este sensor (60mbar), as&iacute; que el SDX01G2 es perfecto
 para medir la presi&oacute;n de tu respiraci&oacute;n. El circuito es
 b&aacute;sicamente un amplificador de instrumentaci&oacute;n seguido
 por una segunda etapa de gain con calibraci&oacute;n de offset. Puedes
-descargar todos los esquemas <a href="midibox_ext/breath/Breath_controller_schematics.zip">aqu&iacute;</a> y la lista de todos los componentes <a href="midibox_ext/breath/Breath_controller_components.txt">aqu&iacute;</a></p>
-<p>El archivo <a href="midibox_ext/breath/Breath_controller_Schematics1.gif">Breath_controller_Schematics1 </a>muestra
+descargar todos los esquemas [aqu&iacute;](midibox_ext/breath/Breath_controller_schematics.zip) y la lista de todos los componentes [aqu&iacute;](midibox_ext/breath/Breath_controller_components.txt)
+
+El archivo [Breath_controller_Schematics1](midibox_ext/breath/Breath_controller_Schematics1.gif) muestra
 como constru&iacute;r la alimentaci&oacute;n (us&eacute; una
 alimentaci&oacute;n de 12V, b&aacute;sicamente porque planeo construir
 Edrums Admir&nbsp;, y me har&aacute; falta esta alimentaci&oacute;n).
@@ -93,7 +107,7 @@ Es un esquema cl&aacute;sico (creo) por lo que no creo que hagan falta
 comentarios. S&oacute;lo aseg&uacute;rate de que conectas la polaridad
 correcta del &nbsp;condensador de tantalio electrol&iacute;tico! El
 segundo dibujo de este archivo muestra las conexiones del sensor en
-s&iacute; mismo (deber&iacute;as mirar tambi&eacute;n la <a href="midibox_ext/breath/sdx01g2.pdf">datasheet</a>).
+s&iacute; mismo (deber&iacute;as mirar tambi&eacute;n la [datasheet](midibox_ext/breath/sdx01g2.pdf)).
 La salida + y la salida - se conectar&aacute;n directamente a los
 pines&nbsp;3 y 5 de LM324 op-amp (ver siguiente) El &uacute;ltimo
 dibujo muestra como conectar el BC a tu midibox, con un interruptor de
@@ -106,7 +120,7 @@ Practicamente tienes que quitar el cable que va desde el pote hasta el
 tienes que conectar la otra parte del interruptor a la se&ntilde;al
 proveniente de la unidad BC, luego hay que soldar un cable desde el pin
 central del interruptor hasta la entrada 4051 que acabas de quitar. El
-archivo <a href="midibox_ext/breath/Breath_controller_Schematics2.gif">Breath_controller_Schematics2</a>
+archivo [Breath_controller_Schematics2](midibox_ext/breath/Breath_controller_Schematics2.gif)
 en la unidad BC en s&iacute;.. No explicar&eacute; todo el circuito,
 pero s&iacute; dar&eacute; algunas pistas. Hay dos etapas de
 amplificaci&oacute;n, la primera (los&nbsp;tres op-amps de la
@@ -135,9 +149,11 @@ entrada anal&oacute;gica de un PIC, porque se da&ntilde;ar&iacute;a.
 &iexcl;&iexcl;NO OLVIDES ESTE DIODO!! Este dise&ntilde;o de bloqueo es
 similar al que us&oacute; Thorsten en su unidad LFO. No estoy muy
 seguro de la utilidad de la resistencia R12, pero de todas formas la
-mont&eacute; y todo funciona bien! </p>
-<p class="DESC">El &uacute;ltimo archivo (<a href="midibox_ext/breath/Breath_controller_connections.gif">Breath_controller_connections</a>) muestra como he distribu&iacute;do los componentes en una placa normal.</p>
-<p class="DESC">Para mostrar como funciona mi BC he hecho 3 archivos. El primero (<a href="midibox_ext/breath/trumpets.mid">trumpets.mid</a>)
+mont&eacute; y todo funciona bien!
+
+El &uacute;ltimo archivo ([Breath_controller_connections](midibox_ext/breath/Breath_controller_connections.gif)) muestra como he distribu&iacute;do los componentes en una placa normal.
+
+Para mostrar como funciona mi BC he hecho 3 archivos. El primero ([trumpets.mid](midibox_ext/breath/trumpets.mid))
 es s&oacute;lo un ejemplo MIDI de los datos que saca mi unidad.
 Asign&eacute; el BC a CC2, para que podais ver , junto con las notas
 tocadas en mi teclado MIDI , el CC del BC (CC2) . Por favor, recuerda
@@ -145,29 +161,39 @@ que el MIDI est&aacute; grabado en vivo, con muy pocas correcciones en
 mi secuenciador. Los mensajes CC2 se grabaron con mi unidad BC MIENTRAS
 estaba tocando la secuencia de trompeta - una improvisaci&oacute;n
 simple as&iacute; que , por favor, sin comentarios sobre la
-m&uacute;sica en s&iacute; misma! ;-) El segundo archivo es <a href="http://www.ucapps.de/mp3/midibox_ext/breath/Trumpets_withoutBC.mp3">Trumpets_withoutBC.mp3</a>
+m&uacute;sica en s&iacute; misma! ;-) El segundo archivo es [Trumpets_withoutBC.mp3](http://www.ucapps.de/mp3/midibox_ext/breath/Trumpets_withoutBC.mp3)
 que es solo un renderizado del archivo MIDI SIN en uso de los mensajes
 de cambio de control del BC. Utilic&eacute; un banco profesional de
 trompetas que se encontraba en un CD de muestras que ven&iacute;a con
 mi tarjeta de sonido Creamware Pulsar. El banco de sonidos se
 us&oacute; tal cual, sin ninguna programaci&oacute;n adicional en el
-sampler. El tercer archivo <a href="http://www.ucapps.de/mp3/midibox_ext/breath/Trumpets_withBC.mp3">Trumpets_withBC.mp3</a>
+sampler. El tercer archivo [Trumpets_withBC.mp3](http://www.ucapps.de/mp3/midibox_ext/breath/Trumpets_withBC.mp3)
 muestra el resultado obtenido con el uso del BC junto con una
 programaci&oacute;n de muestras b&aacute;sica. El sampler usado es el
 Creamware STS3000. Asign&eacute; el CC2 a la frecuencia Cutoff del
 filtro Y el control de volumen. Cuanto mayores sean los datos CC2,
 m&aacute;s alto se reproducir&aacute; la muestra y mayor ser&aacute; la
 frecuencia de cutoff del filtro. De nuevo os recuerdo que la unidad BC
-se toc&oacute; en vivo, mientras se pulsaban las teclas del teclado! </p>
-<p class="INFO">M&aacute;s ejemplos MIDI y mp3, tan pronto como componga nuevas canciones ;-) </p>
-<p class="INFO">&nbsp;</p>
-<p class="INFO">Matteo Bosi</p>
-<p class="INFO">P.S.: Algunas fotos del BC: <a href="midibox_ext/breath/breath1.jpg">1</a>, <a href="midibox_ext/breath/breath2.jpg">2</a>, <a href="midibox_ext/breath/breath3.jpg">3</a>, <a href="midibox_ext/breath/breath4.jpg">4</a>, <a href="midibox_ext/breath/breath5.jpg">5</a>, <a href="midibox_ext/breath/breath6.jpg">6</a>, <a href="midibox_ext/breath/breath7.jpg">7</a></p>
-<hr><h2> Extensi&oacute;n 3 LFO&nbsp; (y ejemplo de entrada CV) por <a href="mailto:tk@midibox.org">Thorsten Klose</a> </h2>
-<p class="INFO"> Este es un ejemplo b&aacute;sico para aprendizaje que
+se toc&oacute; en vivo, mientras se pulsaban las teclas del teclado!
+
+M&aacute;s ejemplos MIDI y mp3, tan pronto como componga nuevas canciones ;-)
+
+&nbsp;
+
+Matteo Bosi
+
+P.S.: Algunas fotos del BC: [1](midibox_ext/breath/breath1.jpg), [2](midibox_ext/breath/breath2.jpg), [3](midibox_ext/breath/breath3.jpg), [4](midibox_ext/breath/breath4.jpg), [5](midibox_ext/breath/breath5.jpg), [6](midibox_ext/breath/breath6.jpg), [7](midibox_ext/breath/breath7.jpg)
+
+---
+
+## Extensi&oacute;n 3 LFO&nbsp; (y ejemplo de entrada CV) por [Thorsten Klose](mailto:tk@midibox.org)
+
+Este es un ejemplo b&aacute;sico para aprendizaje que
 muestra como conectar circuitos con salida de voltaje sim&eacute;trica
-(aqu&iacute;: -12V a 12V) a la MIDIbox sin riesgo de cargarse el PIC.<br><i>Nunca apliques voltajes por debajo de los 0V o por encima de los 5V a los pines de entrada anal&oacute;gica/digital de un PIC!</i></p>
-<p class="INFO"> Recuerda que el sonido en s&iacute; mismo no viene de
+(aqu&iacute;: -12V a 12V) a la MIDIbox sin riesgo de cargarse el PIC.\
+*Nunca apliques voltajes por debajo de los 0V o por encima de los 5V a los pines de entrada anal&oacute;gica/digital de un PIC!*
+
+Recuerda que el sonido en s&iacute; mismo no viene de
 los LFOs, sino de un sintetizador MIDI. Los LFOs se usan para modular
 los par&aacute;metros de sonido como la frecuencia&nbsp; VCO&nbsp;, la
 Frecuencia CutOff&nbsp;, Resonance,
@@ -177,9 +203,10 @@ la MIDIBOX. La caja samplea la curva que proviene de los LFOs y
 env&iacute;a una corriente cont&iacute;nua de controladores MIDI al
 sintetizador. Es como si estuvieras girando los potes por ti mismo,
 pero los LFOs son m&aacute;s r&aacute;pidos que tus dedos y funcionan a
-tope autom&aacute;ticamente..<br>El
+tope autom&aacute;ticamente..\
+El
 Ejemplo #6: Demuestra que esta extensi&oacute;n se puede usar como una
-"m&aacute;quina de ritmos aleatorios y scratching" ;-) </p>
+"m&aacute;quina de ritmos aleatorios y scratching" ;-)
 <dl><dt> <img src="images/bullet.gif" alt=""> <a href="midibox_ext/lfo/lfo_schematic.pdf" target="_blank">lfo_schematic.pdf</a> <font size="-1"> <i>(14 k)</i> Esquema de la extensi&oacute;n LFO (+ Mezclador y unidad de interfaz) </font></dt>
    <dt> <img src="images/bullet.gif" alt=""> <a href="midibox_ext/lfo/lfo_powersupply.pdf" target="_blank">lfo_powersupply.pdf</a> <font size="-1"> <i>(6 k)</i> Alimentaci&oacute;n +/- 12 V </font></dt>
       <dt> <img src="images/bullet.gif" alt=""> <a href="midibox_ext/lfo/lfo_indicator.gif">lfo_indicator.gif</a> <font size="-1"> <i>(5k)</i> indicador de LED simple para los LFOs por </font><a href="mailto:groovejet@freenet.de">Peter</a></dt>
@@ -191,5 +218,4 @@ Ejemplo #6: Demuestra que esta extensi&oacute;n se puede usar como una
    <dt> <img src="images/bullet.gif" alt=""> <a href="http://www.national.com/pf/LM/LM324.html" target="_blank">LM324</a> <font size="-1"> Datasheet </font></dt>
 </dl>
 
-
-FOOTER
+<!-- FOOTER -->

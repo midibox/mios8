@@ -1,9 +1,10 @@
-HEADER 3 MIOS status
+<!-- HEADER 3 MIOS status -->
 
-<H1>MIOS - the MIDIbox Operating System</H1>
-<H3>Status</H3>
+# MIOS - the MIDIbox Operating System
 
-<PRE>
+### Status
+
+<div><pre>
    ||
    ||   Done:
    ||
@@ -11,7 +12,7 @@ HEADER 3 MIOS status
    ||   o performance of PIC18F452 evaluated
    ||   o first concepts for an uniformed MIDI system, based
    ||     on experiences from MIDIbox controllers, sequencer, synth
-   ||   o quick&dirty port of MIDIbox16e firmware in order to learn
+   ||   o quick&amp;dirty port of MIDIbox16e firmware in order to learn
    ||     more about the pitfalls with the new controller
    ||   o LC protocol machine (will be moved to application layer later)
    ||   o Bootstrap loader written which allows to upload the firmware
@@ -91,11 +92,11 @@ HEADER 3 MIOS status
    ||     9 encoders, 8 LED rings, 96 buttons, 64 LEDs), but I have to
    ||      change the wiring of my MIDIbox LC to ensure this.
    ||   o wiring changed - no performance impact noticed - perfect :)
-   ||   o a <A HREF="mios_fun.html">Functions Reference</A> has been generated
+   ||   o a <a href="mios_fun.html">Functions Reference</a> has been generated
    ||   o first release of MIOS: done
    ||   o MIDIbox LC application (open source)
    ||   o MIDIbox HN (Houston) application (open source)
-   ||   o finally the <A HREF="mios_bootstrap.html">bootstrap loader and upload procedure</A> has been
+   ||   o finally the <a href="mios_bootstrap.html">bootstrap loader and upload procedure</a> has been
    ||     documented
    ||   o the first "toy of the week" has been released: a Magic MIDI Delay
    ||   o I've heart the first noise from my MIDIbox SID/18F :-)
@@ -106,7 +107,7 @@ HEADER 3 MIOS status
    ||     fixed which appeared when realtime messages like MIDI clock
    ||     and Active Sense were send during the upload of new code.
    ||     The encoder handler sometimes left out a increment due to
-   ||     a missing codeline (copy&paste error ;-)
+   ||     a missing codeline (copy&amp;paste error ;-)
    ||     These issues are solved now in mios_v1_0b and 
    ||     mios_bootstrap_loader_v1_1 (please update!)
    ||   o Hint for MIDIbox LC users: if you notice that the motorfaders
@@ -117,8 +118,8 @@ HEADER 3 MIOS status
    ||   o MIDIbox SID (without control surface) application has
    ||     been released.
    ||   o Toy of the week: MIDIbox Tiny Control (TC)
-   ||   o MIOS V1.1 has been released (see <A HREF="mios_changelog.html">ChangeLog</A>)
-   ||   o An <A HREF="mios.html">introduction page</A> has been written.
+   ||   o MIOS V1.1 has been released (see <a href="mios_changelog.html">ChangeLog</a>)
+   ||   o An <a href="mios.html">introduction page</a> has been written.
    ||   o Step A of the MIDIbox SID control surface has been completed
    ||   o some more examples have been uploaded (AIN/Enc/MF)
    ||   o new release of MIDIbox LC V1.1.2
@@ -128,22 +129,22 @@ HEADER 3 MIOS status
    ||     with the exception of his own SysEx string
    ||   o new release MIDIbox LC V1.1.2b: horizontal bars for 2LCD option
    ||   o new release MBSID V1.4_stepA3: patch select and save function
-   ||   o MIOS V1.2 has been released (see <A HREF="mios_changelog.html">ChangeLog</A>)
-   ||   o MIOS V1.3 has been released (see <A HREF="mios_changelog.html">ChangeLog</A>)
+   ||   o MIOS V1.2 has been released (see <a href="mios_changelog.html">ChangeLog</a>)
+   ||   o MIOS V1.3 has been released (see <a href="mios_changelog.html">ChangeLog</a>)
    ||   o MIDIbox SID control surface Step ABC has been released
-   ||   o MIOS V1.4 has been released (see <A HREF="mios_changelog.html">ChangeLog</A>)
+   ||   o MIOS V1.4 has been released (see <a href="mios_changelog.html">ChangeLog</a>)
    ||   o some new applications examples have been released
    ||   o the MIOS port of MIDIbox64 has been released
-   ||   o MIOS V1.4b has been released (see <A HREF="mios_changelog.html">ChangeLog</A>)
+   ||   o MIOS V1.4b has been released (see <a href="mios_changelog.html">ChangeLog</a>)
    ||   o the MIOS port of MIDIbox64E has been released
    ||   o the MIOS port of MIDIbox MF has been released
    ||   o the MIOS port of MIDIO128 has been released
    ||   o the MIOS port of MIDImon has been released
-   ||   o MIOS V1.5 has been released (see <A HREF="mios_changelog.html">ChangeLog</A>)
-   ||   o MIOS V1.5b has been released (see <A HREF="mios_changelog.html">ChangeLog</A>)
-   ||   o MIOS V1.6 has been released (see <A HREF="mios_changelog.html">ChangeLog</A>)
+   ||   o MIOS V1.5 has been released (see <a href="mios_changelog.html">ChangeLog</a>)
+   ||   o MIOS V1.5b has been released (see <a href="mios_changelog.html">ChangeLog</a>)
+   ||   o MIOS V1.6 has been released (see <a href="mios_changelog.html">ChangeLog</a>)
    ||   o the MIOS port of MIDIbox SEQ has been released
-   ||   o MIOS V1.7 has been released (see <A HREF="mios_changelog.html">ChangeLog</A>)
+   ||   o MIOS V1.7 has been released (see <a href="mios_changelog.html">ChangeLog</a>)
    ||                
    ||
   -++-  ToDo:
@@ -160,6 +161,6 @@ HEADER 3 MIOS status
 100%|
    ||
    \/
-</PRE>
+</pre></div>
 
-FOOTER
+<!-- FOOTER -->

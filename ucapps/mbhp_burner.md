@@ -1,159 +1,150 @@
-HEADER 3 MBHP Burner Module
+<!-- HEADER 3 MBHP Burner Module -->
 
-<H1>MIDIbox Hardware Platform, PIC Burner</H1>
+# MIDIbox Hardware Platform, PIC Burner
 
-<P><CENTER><IMG SRC="mbhp/mbhp_burner.jpg" width=501 height=402></CENTER></P>
+<center><img src="mbhp/mbhp_burner.jpg" width="501" height="402"></center>
 
-<P CLASS=INFO>
-<DL>
-   <DT><H2> <IMG SRC="images/bullet.gif" ALT=""> Please note...</H2></DT>
-   <DD>
-<P CLASS=INFO>This module has been discontinued due to problems with newer PC hardware.</P>
+<dl>
+   <dt><h2>  Please note...</h2></dt>
+   <dd>
+<p class="INFO">This module has been discontinued due to problems with newer PC hardware.</p>
+<p class="INFO">See "Programming the PIC" chapter at the <a href="mbhp_core.html">MBHP_CORE</a> page for updated info about options today.</p>
+  </dd>
+</dl>
 
-<P CLASS=INFO>See "Programming the PIC" chapter at the <A HREF="mbhp_core.html">MBHP_CORE</A> page for updated info about options today.</P>
-  </DD>
-</DL>
+<dl>
+   <dt><h2>  Overview</h2></dt>
+   <dd>
+<p class="INFO">MBHP_BURNER is compatible to <a href="http://www.sprut.de/electronic/pic/projekte/brenner5/index.htm" target="_blank">Brenner5</a> from <a href="http://www.sprut.de" target="_blank">sprut.de</a> and can be used to program all PICs of the MBHP, especially for the PIC16F87x and PIC16F88(A) (-> <a href="http://www.sprut.de/electronic/soft/pbrenner.htm" target="_blank">PBrenner</a>) and the PIC18F452, PIC18F4550, PIC18F4620 and PIC18F4685 (-> <a href="http://www.sprut.de/electronic/soft/p18/p18.htm" target="_blank">P18</a>) - thanks to sprut.de for this nice piece of software!</p>
+<p class="INFO">In difference to "Brenner5", MBHP_BURNER uses a LM317 for an adjustable programming voltage. Pulldown resistors have been added to pin RB5 (for PIC18F) and RB3 (for PIC16F) to ensure that the LVP mode is disabled. The LPT outputs are buffered via Schmitt Triggers, which are especially required for a glitchless clock signal.</p>
+  </dd>
+</dl>
 
-<DL>
-   <DT><H2> <IMG SRC="images/bullet.gif" ALT=""> Overview</H2></DT>
-   <DD>
+<dl>
+   <dt><h2>  Download </h2></dt>
+   <dd>
+   <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
+    <tr>
+      <td colspan="4" class="TABCOLOR1">PCB data, can be viewed, modified and converted with <a href="http://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a>. The .pdf based schematic has been created with <a href="http://opencircuitdesign.com/xcircuit" target="_blank">xcircuit</a>. There are no special eagle schematics available, since components have been netlisted in the .brd file directly!</td>
+    </tr>
+    <tr>
+      <td class="TABCOLOR1"><font size="2"><strong>Module</strong></font></td>
+      <td class="TABCOLOR1"><font size="2"><strong>Schematic</strong></font></td>
+      <td class="TABCOLOR1"><font size="2"><strong>Layout Data</strong></font></td>
+      <td class="TABCOLOR1"><font size="2"><strong>Quick-view</strong></font></td>
+    </tr>
+    <tr>
+      <td class="TABCOLOR2"><i>MBHP_BURNER_V1</i></td>
+      <td class="TABCOLOR2"><a href="mbhp/mbhp_burner.pdf">mbhp_burner.pdf</a></td>
+      <td class="TABCOLOR2"><a href="mbhp/mbhp_burner_v1.brd">mbhp_burner_v1.brd</a></td>
+      <td class="TABCOLOR2"><a href="mbhp/mbhp_burner_v1.gif">mbhp_burner_v1.gif</a></td>
+    </tr>
+    <tr>
+      <td class="TABCOLOR2"><i>MBHP_BURNER_V1_PLUS</i></td>
+      <td class="TABCOLOR2"><a href="mbhp/mbhp_burner.pdf">mbhp_burner.pdf</a> + <a href="mbhp/mbhp_burner_16f88_adapter.pdf">mbhp_burner_16f88_adapter.pdf</a></td>
+      <td class="TABCOLOR2"><a href="mbhp/mbhp_burner_v1_plusC.brd">mbhp_burner_v1_plusC.brd</a></td>
+      <td class="TABCOLOR2"><a href="mbhp/mbhp_burner_v1_plus.gif">mbhp_burner_v1_plus.gif</a><br><a href="mbhp/mbhp_burner_v1_plus.jpg">mbhp_burner_v1_plus.jpg</a></td>
+    </tr>
+  </table></dd>
+  <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
+    <tr>
+      <td colspan="4" class="TABCOLOR1"><font size="3">Additional informations</font></td>
+    </tr>
+    <tr>
+      <td class="TABCOLOR1"><font size="2"><strong>File</strong></font></td>
+      <td class="TABCOLOR1"><font size="2"><strong>Size</strong></font></td>
+      <td nowrap class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
+    </tr>
+    <tr>
+      <td class="TABCOLOR2"><a href="mbhp/mbhp_burner_16f88_adapter.pdf">mbhp_burner_16f88_adapter.pdf</a></td>
+      <td class="TABCOLOR2">3k</td>
+      <td class="TABCOLOR2">Programming Adapter for PIC16F88 (used by the <a href="mbhp_iic_midi.html">MBHP_IIC_MIDI</a> project)</td>
+    </tr>
+    <tr>
+      <td class="TABCOLOR2"><a href="mbhp/mbhp_burner_orderlist.txt">mbhp_burner_orderlist.txt</a></td>
+      <td class="TABCOLOR2">1k</td>
+      <td class="TABCOLOR2"><a href="http://www.reichelt.de/" target="_blank">Reichelt</a> orderlist</td>
+    </tr>
+  </table></dd>
+  </dd>
+</dl>
 
-<P CLASS=INFO>MBHP_BURNER is compatible to <A HREF="http://www.sprut.de/electronic/pic/projekte/brenner5/index.htm" TARGET="_blank">Brenner5</A> from <A HREF="http://www.sprut.de" TARGET="_blank">sprut.de</A> and can be used to program all PICs of the MBHP, especially for the PIC16F87x and PIC16F88(A) (-> <A HREF="http://www.sprut.de/electronic/soft/pbrenner.htm" TARGET="_blank">PBrenner</A>) and the PIC18F452, PIC18F4550, PIC18F4620 and PIC18F4685 (-> <A HREF="http://www.sprut.de/electronic/soft/p18/p18.htm" TARGET="_blank">P18</A>) - thanks to sprut.de for this nice piece of software!</P>
+<dl>
+  <dt><h2>  Soldering Guide </h2></dt>
+  <dd>
+  <dd><table width="100%" cellspacing="0" cellpadding="0">
+    <tr>
+      <td><img src="mbhp/mbhp_burner_1.jpg" width="280" height="272" border="0" alt=""></td>
+      <td class="TABCOLOR2">Start with soldering the 2 bridges which save you from creating a 2-layer board. You can use the cutted legs of caps and resistors, before you throw them away after you finished all the modules! :-)</td>
+    </tr>
+    <tr>
+      <td><img src="mbhp/mbhp_burner_2.jpg" width="280" height="250" border="0" alt=""></td>
+      <td class="TABCOLOR2">Stuff the components: IC-socket, Resistors, Caps, Diodes, Transistors, Connectors...</td>
+    </tr>
+    <tr>
+      <td><img src="mbhp/mbhp_burner_3.jpg" width="281" height="195" border="0" alt=""></td>
+      <td class="TABCOLOR2">Before putting the ICs into the sockets, adjust the programming voltage like described under "Testing".</td>
+    </tr>
+    <tr>
+      <td><img src="mbhp/mbhp_burner_4.jpg" width="279" height="180" border="0" alt=""></td>
+      <td class="TABCOLOR2">Thereafter plug the PIC into the socket and try to program the chip.</td>
+    </tr>
+    <tr>
+      <td><img src="mbhp/mbhp_burner_5.jpg" width="281" height="203" border="0" alt=""></td>
+      <td class="TABCOLOR2">Same circuit on a vectorboard.</td>
+    </tr>
+  </table></dd>
+  </dd>
+   <dd>
+<p class="DESC">Michael Klein has written an alternative tutorial in german and english, which can be found under: <a href="http://www.mikes-elektronikseite.de/edrumprojekt.htm" target="_blank">http://www.mikes-elektronikseite.de/edrumprojekt.htm</a></p>
+  </dd>
+</dl>
 
-<P CLASS=INFO>In difference to "Brenner5", MBHP_BURNER uses a LM317 for an adjustable programming voltage. Pulldown resistors have been added to pin RB5 (for PIC18F) and RB3 (for PIC16F) to ensure that the LVP mode is disabled. The LPT outputs are buffered via Schmitt Triggers, which are especially required for a glitchless clock signal.</P>
-  </DD>
-</DL>
+<dl>
+   <dt><h2>  Testing </h2></dt>
+   <dd>
+      <ul class="CL">
+        <li><b>Never plug a PIC into the socket if you haven't done the initial hardware checks. Also, do not plug in a PIC if the RED or YELLOW LED is lit, because the PIC could be permanently damaged if the pins are getting in touch with an active Vdd/Vpp level before the Vss pins are connected to ground!</b></li>
+        <li>Connect the external power supply, the green power LED should light up</li>
+        <li>Adjust the programming voltage with pot P1 and measure it at J2:VP (MCLR# pin)
+           <ul class="CL">
+              <li>12.5V for a PIC18F or PIC16F...A device</li>
+              <li>13.1V for a PIC16F... device</li>
+           </ul>
+        </li>
+        <li>Connect MBHP_BURNER to the parallel port</li>
+        <li>Start the <a href="http://www.sprut.de/electronic/soft/p18/p18.htm" target="_blank">P18</a> programming software</li>
+        <li><center><img src="howtoprog/p18_2.gif" width="631" height="396"></center>If the "programmer detected" message doesn't appear, you can check the parallel port with a simple test adapter which is described in the help file of P18</li>
+        <li><center><img src="howtoprog/p18_1.gif" width="631" height="396"></center>Change to the Options->Hardware menu, select the "Tait classic, Brenner5, Brenner3" mode</li>
+        <li>switch on Vpp - the red LED should go on. Measure the voltage at the MCLR# pin, it should be the same like adjusted before</li>
+        <li>switch off Vpp - the red LED should go off, the voltage at MCLR# should turn to 0V</li>
+        <li>switch on Vdd - the yellow LED should go on. Measure the voltage at the Vdd pins, it should be 5V</li>
+        <li>switch off Vdd - the yellow LED should go off, the voltage at the Vdd pins should be 0V</li>
+        <li>do the same checks with the clock and data pin (RB6 and RB7). The voltage should switch between 0V and 5V</li>
+        <li>Click on the "Data In" button - Data In should get the same value like selected with one of the above sData buttons</li>
+        <li>If these tests are passing, Vpp and Vdd should be switched off. Thereafter insert the PIC into the socket.</li>
+        <li>Click on "Identify PIC in Programmer" -- the right PIC type number should appear in the message screen</li>
+        <li><center><img src="howtoprog/p18_3.gif" width="631" height="396"></center>Load the .hex file and click in "write HEX-file into PIC". P18 will program and verify the memory image. An OK message will appear once this is done.</li>
+      </ul>
+  </dd>
+</dl>
 
-<DL>
-   <DT><H2> <IMG SRC="images/bullet.gif" ALT=""> Download </H2></DT>
-   <DD>
-   <DD><TABLE WIDTH="100%" BORDER=0 CELLSPACING=5 CELLPADDING=0>
-    <TR>
-      <TD COLSPAN=4 CLASS=TABCOLOR1>PCB data, can be viewed, modified and converted with <A HREF="http://www.cadsoft.de/download.htm" TARGET="_blank">Eagle Light</A>. The .pdf based schematic has been created with <A HREF="http://opencircuitdesign.com/xcircuit" TARGET="_blank">xcircuit</A>. There are no special eagle schematics available, since components have been netlisted in the .brd file directly!</TD>
-    </TR>
-    <TR>
-      <TD CLASS=TABCOLOR1><FONT SIZE=2><STRONG>Module</STRONG></FONT></td>
-      <TD CLASS=TABCOLOR1><FONT SIZE=2><STRONG>Schematic</STRONG></FONT></td>
-      <TD CLASS=TABCOLOR1><FONT SIZE=2><STRONG>Layout Data</STRONG></FONT></td>
-      <TD CLASS=TABCOLOR1><FONT SIZE=2><STRONG>Quick-view</STRONG></FONT></TD>
-    </TR>
-    <TR>
-      <TD CLASS=TABCOLOR2><I>MBHP_BURNER_V1</I></TD>
-      <TD CLASS=TABCOLOR2><A HREF="mbhp/mbhp_burner.pdf">mbhp_burner.pdf</A></TD>
-      <TD CLASS=TABCOLOR2><A HREF="mbhp/mbhp_burner_v1.brd">mbhp_burner_v1.brd</A></TD>
-      <TD CLASS=TABCOLOR2><A HREF="mbhp/mbhp_burner_v1.gif">mbhp_burner_v1.gif</A></TD>
-    </TR>
-    <TR>
-      <TD CLASS=TABCOLOR2><I>MBHP_BURNER_V1_PLUS</I></TD>
-      <TD CLASS=TABCOLOR2><A HREF="mbhp/mbhp_burner.pdf">mbhp_burner.pdf</A> + <A HREF="mbhp/mbhp_burner_16f88_adapter.pdf">mbhp_burner_16f88_adapter.pdf</A></TD>
-      <TD CLASS=TABCOLOR2><A HREF="mbhp/mbhp_burner_v1_plusC.brd">mbhp_burner_v1_plusC.brd</A></TD>
-      <TD CLASS=TABCOLOR2><A HREF="mbhp/mbhp_burner_v1_plus.gif">mbhp_burner_v1_plus.gif</A><BR><A HREF="mbhp/mbhp_burner_v1_plus.jpg">mbhp_burner_v1_plus.jpg</A></TD>
-    </TR>
-  </TABLE></DD>
+<dl>
+   <dt><h2>  Troubleshooting </h2></dt>
+   <dd>
+      <ul class="CL">
+         <li>If the PIC cannot be detected, or if the programming procedure works unstable, a printer or scanner driver which is running in background could be the reason - the driver has to be disabled in this case.
+         </li><li>Such an issue could also be related to the interface and PIC timing settings. They can be changed under Options->Timing. In order to check the relevance, you could move the sliders to the slowest timings first - once you were able to program the PIC with success, you can try to find the best values.</li>
+         <li>Check the cable to the parallel port; in the meantime two guys had problems just because they tried to recycle an older one. A 1:1 LPT cable just only costs 1 EUR at <a href="http://www.reichelt.de" target="_blank">Reichelt</a> (AK 404)</li>
+      </ul>
+  </dd>
+</dl>
 
-  <DD><TABLE WIDTH="100%" BORDER=0 CELLSPACING=5 CELLPADDING=0>
-    <TR>
-      <TD COLSPAN=4 CLASS=TABCOLOR1><FONT SIZE=3>Additional informations</FONT></TD>
-    </TR>
-    <TR>
-      <TD CLASS=TABCOLOR1><FONT SIZE=2><STRONG>File</STRONG></FONT></td>
-      <TD CLASS=TABCOLOR1><FONT SIZE=2><STRONG>Size</STRONG></FONT></td>
-      <TD NOWRAP CLASS=TABCOLOR1><FONT SIZE=2><STRONG>Description</STRONG></FONT></TD>
-    </TR>
-    <TR>
-      <TD CLASS=TABCOLOR2><A HREF="mbhp/mbhp_burner_16f88_adapter.pdf">mbhp_burner_16f88_adapter.pdf</A></TD>
-      <TD CLASS=TABCOLOR2>3k</TD>
-      <TD CLASS=TABCOLOR2>Programming Adapter for PIC16F88 (used by the <A HREF="mbhp_iic_midi.html">MBHP_IIC_MIDI</A> project)</TD>
-    </TR>
-    <TR>
-      <TD CLASS=TABCOLOR2><A HREF="mbhp/mbhp_burner_orderlist.txt">mbhp_burner_orderlist.txt</A></TD>
-      <TD CLASS=TABCOLOR2>1k</TD>
-      <TD CLASS=TABCOLOR2><A HREF="http://www.reichelt.de/" TARGET="_blank">Reichelt</A> orderlist</TD>
-    </TR>
-  </TABLE></DD>
-  </DD>
-</DL>
-
-<DL>
-  <DT><H2> <IMG SRC="images/bullet.gif" ALT=""> Soldering Guide </H2></DT>
-  <DD>
-  <DD><TABLE WIDTH="100%" CELLSPACING=0 CELLPADDING=0>
-    <TR>
-      <TD><IMG SRC="mbhp/mbhp_burner_1.jpg" WIDTH=280 HEIGHT=272 BORDER=0 ALT=""></TD>
-      <TD CLASS=TABCOLOR2>Start with soldering the 2 bridges which save you from creating a 2-layer board. You can use the cutted legs of caps and resistors, before you throw them away after you finished all the modules! :-)</TD>
-    </TR>
-
-    <TR>
-      <TD><IMG SRC="mbhp/mbhp_burner_2.jpg" WIDTH=280 HEIGHT=250 BORDER=0 ALT=""></TD>
-      <TD CLASS=TABCOLOR2>Stuff the components: IC-socket, Resistors, Caps, Diodes, Transistors, Connectors...</TD>
-    </TR>
-
-    <TR>
-      <TD><IMG SRC="mbhp/mbhp_burner_3.jpg" WIDTH=281 HEIGHT=195 BORDER=0 ALT=""></TD>
-      <TD CLASS=TABCOLOR2>Before putting the ICs into the sockets, adjust the programming voltage like described under "Testing".</TD>
-    </TR>
-
-    <TR>
-      <TD><IMG SRC="mbhp/mbhp_burner_4.jpg" WIDTH=279 HEIGHT=180 BORDER=0 ALT=""></TD>
-      <TD CLASS=TABCOLOR2>Thereafter plug the PIC into the socket and try to program the chip.</TD>
-    </TR>
-
-    <TR>
-      <TD><IMG SRC="mbhp/mbhp_burner_5.jpg" WIDTH=281 HEIGHT=203 BORDER=0 ALT=""></TD>
-      <TD CLASS=TABCOLOR2>Same circuit on a vectorboard.</TD>
-    </TR>
-  </TABLE></DD>
-  </DD>
-   <DD>
-<P CLASS=DESC>Michael Klein has written an alternative tutorial in german and english, which can be found under: <A HREF="http://www.mikes-elektronikseite.de/edrumprojekt.htm" TARGET="_blank">http://www.mikes-elektronikseite.de/edrumprojekt.htm</A></P>
-  </DD>
-</DL>
-
-<DL>
-   <DT><H2> <IMG SRC="images/bullet.gif" ALT=""> Testing </H2></DT>
-   <DD>
-      <UL CLASS=CL>
-        <LI><B>Never plug a PIC into the socket if you haven't done the initial hardware checks. Also, do not plug in a PIC if the RED or YELLOW LED is lit, because the PIC could be permanently damaged if the pins are getting in touch with an active Vdd/Vpp level before the Vss pins are connected to ground!</B></LI>
-        <LI>Connect the external power supply, the green power LED should light up</LI>
-        <LI>Adjust the programming voltage with pot P1 and measure it at J2:VP (MCLR# pin)
-           <UL CLASS=CL>
-              <LI>12.5V for a PIC18F or PIC16F...A device</LI>
-              <LI>13.1V for a PIC16F... device</LI>
-           </UL>
-        </LI>
-        <LI>Connect MBHP_BURNER to the parallel port</LI>
-        <LI>Start the <A HREF="http://www.sprut.de/electronic/soft/p18/p18.htm" TARGET="_blank">P18</A> programming software</LI>
-        <LI><CENTER><IMG SRC="howtoprog/p18_2.gif" WIDTH=631 HEIGHT=396></CENTER>If the "programmer detected" message doesn't appear, you can check the parallel port with a simple test adapter which is described in the help file of P18</LI>
-        <LI><CENTER><IMG SRC="howtoprog/p18_1.gif" WIDTH=631 HEIGHT=396></CENTER>Change to the Options->Hardware menu, select the "Tait classic, Brenner5, Brenner3" mode</LI>
-        <LI>switch on Vpp - the red LED should go on. Measure the voltage at the MCLR# pin, it should be the same like adjusted before</LI>
-        <LI>switch off Vpp - the red LED should go off, the voltage at MCLR# should turn to 0V</LI>
-        <LI>switch on Vdd - the yellow LED should go on. Measure the voltage at the Vdd pins, it should be 5V</LI>
-        <LI>switch off Vdd - the yellow LED should go off, the voltage at the Vdd pins should be 0V</LI>
-        <LI>do the same checks with the clock and data pin (RB6 and RB7). The voltage should switch between 0V and 5V</LI>
-        <LI>Click on the "Data In" button - Data In should get the same value like selected with one of the above sData buttons</LI>
-        <LI>If these tests are passing, Vpp and Vdd should be switched off. Thereafter insert the PIC into the socket.</LI>
-        <LI>Click on "Identify PIC in Programmer" -- the right PIC type number should appear in the message screen</LI>
-        <LI><CENTER><IMG SRC="howtoprog/p18_3.gif" WIDTH=631 HEIGHT=396></CENTER>Load the .hex file and click in "write HEX-file into PIC". P18 will program and verify the memory image. An OK message will appear once this is done.</LI>
-      </UL>
-  </DD>
-</DL>
-
-<DL>
-   <DT><H2> <IMG SRC="images/bullet.gif" ALT=""> Troubleshooting </H2></DT>
-   <DD>
-      <UL CLASS=CL>
-         <LI>If the PIC cannot be detected, or if the programming procedure works unstable, a printer or scanner driver which is running in background could be the reason - the driver has to be disabled in this case.
-         <LI>Such an issue could also be related to the interface and PIC timing settings. They can be changed under Options->Timing. In order to check the relevance, you could move the sliders to the slowest timings first - once you were able to program the PIC with success, you can try to find the best values.</LI>
-         <LI>Check the cable to the parallel port; in the meantime two guys had problems just because they tried to recycle an older one. A 1:1 LPT cable just only costs 1 EUR at <A HREF="http://www.reichelt.de" TARGET="_blank">Reichelt</A> (AK 404)</LI>
-      </UL>
-  </DD>
-</DL>
-
-<DL>
-   <DT><H2> <IMG SRC="images/bullet.gif" ALT=""> Burning under Linux </H2></DT>
-   <DD>
-     <P CLASS=INFO><A HREF="http://pikdev.free.fr/" TARGET="_blank">PiKdev</A> is a nice development environment which provides the independent program "pkp" which allows to flash PIC devices from the commandline. The default setup works well with MBHP_BURNER, no additional modifications are required - here my .pkprc file just for documentation:</P>
-<TT><PRE>
+<dl>
+   <dt><h2>  Burning under Linux </h2></dt>
+   <dd>
+     <p class="INFO"><a href="http://pikdev.free.fr/" target="_blank">PiKdev</a> is a nice development environment which provides the independent program "pkp" which allows to flash PIC devices from the commandline. The default setup works well with MBHP_BURNER, no additional modifications are required - here my .pkprc file just for documentation:</p>
+<tt><pre>
 # settings for parallel port device : 
 # (use /dev/parports/x if your system is devfs based)
 port=/dev/parport0
@@ -167,16 +158,15 @@ datao=2
 datai=10
 rw=25
 delay=0
-</PRE></TT>
-  </DD>
-</DL>
+</pre></tt>
+  </dd>
+</dl>
 
-<DL>
-   <DT><H2> <IMG SRC="images/bullet.gif" ALT=""> Credits </H2></DT>
-   <DD>
-     <P CLASS=INFO>Most parts of the circuit are inspired from <A HREF="http://www.sprut.de/electronic/pic/projekte/brenner5/index.htm" TARGET="_blank">Brenner5</A> from sprut.de, and <A HREF="http://www.rotgradpsi.de/mc/picprog/picproge.html" TARGET="_blank">PICProg</A> from Martin Clausen. Thanks also to Michael Klein, who created the PCB layout.</P>
-  </DD>
-</DL>
+<dl>
+   <dt><h2>  Credits </h2></dt>
+   <dd>
+     <p class="INFO">Most parts of the circuit are inspired from <a href="http://www.sprut.de/electronic/pic/projekte/brenner5/index.htm" target="_blank">Brenner5</a> from sprut.de, and <a href="http://www.rotgradpsi.de/mc/picprog/picproge.html" target="_blank">PICProg</a> from Martin Clausen. Thanks also to Michael Klein, who created the PCB layout.</p>
+  </dd>
+</dl>
 
-
-FOOTER
+<!-- FOOTER -->

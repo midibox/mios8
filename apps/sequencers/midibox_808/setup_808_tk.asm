@@ -388,7 +388,7 @@ SEQ_IO_TABLE_DIN
 	DIN_ENTRY	SEQ_BUTTON_Fast,	 0,	 0
 	DIN_ENTRY	SEQ_BUTTON_All,		 0,	 0
 
-	;; OPTIONAL! see CHANGELOG.txt
+	;; OPTIONAL! see CHANGELOG.md
 	DIN_ENTRY	SEQ_BUTTON_Group1,	 0,	 0
 	DIN_ENTRY	SEQ_BUTTON_Group2,	 0,	 0
 	DIN_ENTRY	SEQ_BUTTON_Group3,	 0,	 0
@@ -451,7 +451,7 @@ LED_REW		EQU	((( 6   -1)<<3)+    4)
 LED_LIVE	EQU	((( 6   -1)<<3)+    3)
 
 ;;                         SR    ignore    Pin
-LED_MIDI_RX	EQU	(((0    -1)<<3)+    0) ; OPTIONAL! see CHANGELOG.txt
+LED_MIDI_RX	EQU	(((0    -1)<<3)+    0) ; OPTIONAL! see CHANGELOG.md
 LED_MIDI_TX	EQU	(((0    -1)<<3)+    0) ; SR=0 -> disabled by default
 
 

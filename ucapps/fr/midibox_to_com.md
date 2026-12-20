@@ -1,18 +1,18 @@
-HEADER 3 MIDIbox-to-COM Interface
+<!-- HEADER 3 MIDIbox-to-COM Interface -->
 
-<h1>MIDIbox-to-COM Interface</h1>
-<h3>Date de Cr&eacute;ation: Janvier 2002</h3>
+# MIDIbox-to-COM Interface
 
-<p class="INFO">L'interface MIDIbox-to-COM vous permet de connecter
+### Date de Cr&eacute;ation: Janvier 2002
+
+L'interface MIDIbox-to-COM vous permet de connecter
 votre MIDIbox sur un port COM (RS232) au lieu d'utiliser un port MIDI
 standart. Elle vous permet ainsi de conserver le port MIDI-IN et un
 port MIDI-OUT pour vos &eacute;quipements MIDI. Les donn&eacute;es sont
-transmises environ 20% plus rapidement que via MIDI.</p>
+transmises environ 20% plus rapidement que via MIDI.
 
-<img src="images/1x1dot.gif" alt="" height="20"><br>
 <a name="Hardware"></a>
 <dl>
-   <dt></dt><h2> <img src="images/bullet.gif" alt=""> Mat&eacute;riel Requis </h2>
+   <dt></dt><h2>  Mat&eacute;riel Requis </h2>
    <dd>
 <p class="DESC">L'interface MIDI de la MIDIbox doit &ecirc;tre
 remplac&eacute;e par une interface RS232. Le chip MAX232 effectue cette
@@ -22,10 +22,9 @@ vers les niveaux de tension de -12/+12 V du port RS232.</p>
    </dd>
 </dl>
 
-<img src="images/1x1dot.gif" alt="" height="20"><br>
 <a name="Driver"></a>
 <dl>
-   <dt></dt><h2> <img src="images/bullet.gif" alt=""> Pilotes requis </h2>
+   <dt></dt><h2>  Pilotes requis </h2>
    <dd>
 <p class="DESC">J'ai test&eacute; l'interface RS232 avec le <a href="http://www.yamaha.co.uk/xg/html/software/s_serial.htm" target="_blank">pilote CBX serial port</a> de Yamaha et je n'ai rencontr&eacute; aucun probl&egrave;me. :)<br>Le <a href="http://www.edirol.com/index.php?option=com_content&task=view&id=67&Itemid=394" target="_blank">pilote Roland</a> fonctionne aussi tr&eacute;s bien (chercher "serial MIDI driver")!<br>Et il existe un troisi&egrave;me pilote, fournit par <a href="http://www.kawaius.com/archive/download_archive.html">Kawai pour les </a><a href="http://www.kawai.de/downloads_en.htm">workstation</a><a href="http://www.kawaius-tsd.com/"> K5000</a>.
 Nenad nous a rapport&eacute; que les deux premiers pilotes n'ont pas
@@ -34,10 +33,9 @@ simple) lui fonctionne tr&eacute;s bien.</p>
    </dd>
 </dl>
 
-<img src="images/1x1dot.gif" alt="" height="20"><br>
 <a name="Firmware"></a>
 <dl>
-   <dt></dt><h2> <img src="images/bullet.gif" alt=""> Firmware Requis </h2>
+   <dt></dt><h2>  Firmware Requis </h2>
    <dd>
 <p class="DESC"><b>PIC16F</b>: L'interface RS232 est support&eacute;e
 par la MIDIbox Plus &agrave; partir de la version v1.908, MIDIbox64,
@@ -50,7 +48,7 @@ description de la fonction <a href="http://www.ucapps.de/mios_fun.html#MIOS_MIDI
 
 <a name="second"></a>
 <dl>
-   <dt></dt><h2> <img src="images/bullet.gif" alt=""> Comment connecter un appareil MIDI &agrave; une MIDIbox avec l'interface MIDIbox-to-COM</h2>
+   <dt></dt><h2>  Comment connecter un appareil MIDI &agrave; une MIDIbox avec l'interface MIDIbox-to-COM</h2>
    <dd>
 <p class="DESC">Ceci peut fonctionner avec le projet <a href="midimerger.html">MIDI Merger</a>.
 Pour utiliser le Merger comme convertisseur de baudrate, changez
@@ -66,9 +64,8 @@ simplement les lignes suivantes dans le code-source du MIDI Merger:</p>
 </dl>
 
 <dl>
-  <dt></dt><h2> <img src="images/bullet.gif" alt=""> T&eacute;l&eacute;chargements </h2>
+  <dt></dt><h2>  T&eacute;l&eacute;chargements </h2>
   <dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
-
     <tbody><tr>
       <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Sch&eacute;mas/PCB</strong></font></td>
     </tr>
@@ -87,7 +84,6 @@ simplement les lignes suivantes dans le code-source du MIDI Merger:</p>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">Ce PCB fournit un port MIDIbox-to-COM</td>
     </tr>
-
     <tr>
       <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Test de l'interface RS232</strong></font></td>
     </tr>
@@ -99,5 +95,4 @@ simplement les lignes suivantes dans le code-source du MIDI Merger:</p>
   </tbody></table></dd>
 </dl>
 
-
-FOOTER
+<!-- FOOTER -->

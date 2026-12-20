@@ -1,20 +1,20 @@
-HEADER 3 MIDIbox64 V2.x Tutorial
+<!-- HEADER 3 MIDIbox64 V2.x Tutorial -->
 
-<p></p><h1>Tutorial&nbsp;MIDIbox64 V2.x&nbsp;</h1>
+# Tutorial&nbsp;MIDIbox64 V2.x&nbsp;
 
-<p class="INFO">Ya est&aacute; constru&iacute;da la MIDIbox64&nbsp;, la
+Ya est&aacute; constru&iacute;da la MIDIbox64&nbsp;, la
 alimentaci&oacute;n est&aacute; en on, el cable MIDI conectado...
 &iquest;y ahora?... Este tutorial te ense&ntilde;ar&aacute; lo que
-puedes hacer con la Caja.</p>
+puedes hacer con la Caja.
 
-<p class="INFO">Como primera prueba deber&iacute;as hacerte con un
+Como primera prueba deber&iacute;as hacerte con un
 monitor MIDI con funci&oacute;n MIDI Thru para PC, para poder ver las
 se&ntilde;ales MIDI entrantes. La mayor&iacute;a de los monitores MIDI
 dan la posibilidad de redireccionar los datos MIDI hacia otro
 dispositivo MIDI como tu tarjeta de sonido o alg&uacute;n software
-sintetizador. Recomiendo la herramienta <a href="http://www.midiox.com" target="_blank">MIDI-OX</a> de Jamie O'Connell y Jerry Jorgenrud, que es realmente estupenda!</p>
+sintetizador. Recomiendo la herramienta <a href="http://www.midiox.com" target="_blank">MIDI-OX</a> de Jamie O'Connell y Jerry Jorgenrud, que es realmente estupenda!
 
-<p><img src="midibox/midibox64_intro_pic.jpg" alt="MIDIbox64" height="521" width="723"></p>
+<img src="midibox/midibox64_intro_pic.jpg" alt="MIDIbox64" height="521" width="723">
 <table class="BOX" align="center" border="1" cellpadding="3" cellspacing="2" width="100%">
 <tbody><tr>
 <td> <p class="INFO">(1,2,3)</p> </td>
@@ -80,16 +80,20 @@ MIOS, hay algunos ejemplos listados en la p&aacute;gina <a href="mbhp_lcd.html">
 </td>
 </tr>                                                             
 </tbody></table>
-<p class="DESC">Despu&eacute;s de encender la caja, el monitor MIDI deber&iacute;a mostrar mensajes de controlador como este: <i>bC 1P XX</i>
+
+Despu&eacute;s de encender la caja, el monitor MIDI deber&iacute;a mostrar mensajes de controlador como este: *bC 1P XX*
 (C=canal, P=pote 0-7, XX=valor). Si no lo hace: comprueba el circuito,
 el cable y tu instalaci&oacute;n de Wintendo. Si esto no ayuda,
-re-comprueba Wintendo y tu tarjeta de sonido!<br><b>&nbsp;<a href="howto_debug_midi.html">Aqu&iacute;</a></b><b> encontrar&aacute;s un tutorial de correcci&oacute;n de fallos</b></p>
+re-comprueba Wintendo y tu tarjeta de sonido!\
+**&nbsp;[Aqu&iacute;](howto_debug_midi.html)** **encontrar&aacute;s un tutorial de correcci&oacute;n de fallos**
 
-<h2>Manejo de Men&uacute;</h2><p class="DESC">El manejo del men&uacute;
+## Manejo de Men&uacute;
+
+El manejo del men&uacute;
 es muy sencillo. Se selecciona la p&aacute;gina de men&uacute; con los
 Botones de men&uacute; izquierdo/derecho, y con el bot&oacute;n Exec de
 men&uacute; puedes acceder al submen&uacute;. Aqu&iacute; debajo tienes
-una introducci&oacute;n a los diferentes submen&uacute;s.:</p>
+una introducci&oacute;n a los diferentes submen&uacute;s.:
 <table class="BOX" align="center" border="1" cellpadding="3" cellspacing="2" width="100%">
 <tbody><tr>
   <td><p><img src="midibox64_tutor/cs04.gif" alt="Displaymenu" height="38" width="194"></p><p class="INFO">Pantallas Submenu</p></td>
@@ -131,7 +135,6 @@ l&iacute;nea.</p></td>
   </tbody></table>
   </td>
 </tr>
-
 <tr>
   <td><p><img src="midibox64_tutor/cs05.gif" alt="Bankmenu" height="38" width="194"></p><p class="INFO">Submen&uacute; Bank&nbsp;</p></td>
   <td>
@@ -146,7 +149,6 @@ standard 32k IIC EEPROM, estos cacharritos son realmente baratos
 (alrededor de 5 EUR). As&iacute; que hazte con un stick para Reaktor,
 otro para Logic (or Cubase/Cakewalk/Sonar/Ableton, por supuesto),
 algunos para tus sintetizadores, etc... :)<br>El diagrama simple del circuito para el BankStick <a href="mbhp_bankstick.html">aqu&iacute;</a>.</p>
-
   <table align="center" cellpadding="3" cellspacing="2">
   <tbody><tr>   
      <td><img src="midibox/midibox64_bankstick.jpg" alt="The BankStick" height="69" width="161"></td>
@@ -192,7 +194,6 @@ activaci&oacute;n MIDI- (Solo en este men&uacute;)</p></td>
   </tbody></table>
   </td>
 </tr>
-
 <tr>
   <td><p><img src="midibox64_tutor/cs05_5.gif" alt="GlobalChnmenu" height="38" width="194"></p><p class="INFO">Submen&uacute; Global Channel&nbsp;</p></td>
   <td>
@@ -262,7 +263,6 @@ el valor aprendido con la primera presi&oacute;n de tecla, env&iacute;a
 el valor cero con la segunda presi&oacute;n.</p></td>
   </tr>
   </tbody></table>
-
   <p class="DESC">Adem&aacute;s de eventos de controlador, &nbsp;puede aprender Note On/Off, Program Change, PitchBender, ...&nbsp;:</p>
   <p>
     <img src="midibox64_tutor/cs34.gif" alt="MIDI Learn 7" height="38" width="194">
@@ -274,14 +274,13 @@ el valor cero con la segunda presi&oacute;n.</p></td>
   </p>
   </td>
 </tr>
-
 <tr>
   <td><p><img src="midibox64_tutor/cs07.gif" alt="Morphing Fun" height="38" width="194"></p><p class="INFO">Funci&oacute;n Morphing&nbsp;</p></td>
   <td>
     <p class="INFO">La
 funci&oacute;n Morphing permite desvanecer suevemente entre dos escenas
 de pote - entre la posici&oacute;n actual de los potes y la
-posici&oacute;n salvada en un banco - con un solo pote. <table align="center" cellpadding="3" cellspacing="2">
+posici&oacute;n salvada en un banco - con un solo pote. </p><table align="center" cellpadding="3" cellspacing="2">
   <tbody><tr>   
      <td><img src="midibox64_tutor/cs41.gif" alt="Morhping" height="38" width="194"></td>
      <td><p class="DESC">Para
@@ -313,7 +312,6 @@ este ejemplo, el pote #1 se usa para aplicar morphing a la primera y
 segunda filas de potes y el pote #2 para aplicar morphing a la tercera
 y cuarta filas de potes.</p></td>
   </tr>
-  
      <tr><td><img src="midibox64_tutor/mb_bankshort2.jpg" alt="Morph Bank Select" width="161"></td>
      <td><p class="INFO">Pulsando
 uno de los 16 botones de selecci&oacute;n de banco puedes hacer
@@ -324,14 +322,12 @@ de pote ser&aacute;n alcanzadas para hacer movimientos de
 par&aacute;metro sin saltos..</p></td>
   </tr>
   </tbody></table>
-  </p></td>
+  </td>
 </tr><tr>
-
 </tr><tr>
   <td><p><img src="midibox64_tutor/cs08.gif" alt="PotMode" height="38" width="194"></p><p class="INFO">Comportamiento de Pote&nbsp;</p></td>
   <td>
     <p class="INFO">(Las ideas de estos modos son de&nbsp;<a href="mailto:frankgl@cyberway.com.sg">Frank</a> y <a href="mailto:klive@smug.adelaide.edu.au">Kieran</a>. Las descripciones est&aacute;n parcialmente fusiladas del "Access Virus Synthesizer Manual". Copyright 2001 de <a href="http://www.access-music.de" target="_blank">Access Music GmbH</a>. Ver el <a href="http://forum.ucapps.de">Foro MIDIbox</a> para m&aacute;s detalles)</p>
-
   <table align="center" cellpadding="3" cellspacing="2">
   <tbody><tr>   
      <td><img src="midibox64_tutor/cs46.gif" alt="PotMode 0" height="38" width="194"></td>
@@ -383,7 +379,6 @@ par&aacute;metro).</p></td>
   </tbody></table>
   </td>
 </tr><tr>
-
 </tr><tr>
   <td><p><img src="midibox64_tutor/cs09.gif" alt="Edit Bankname" height="38" width="194"></p><p class="INFO">Editor de nombres de banco integrado</p></td>
   <td>
@@ -395,7 +390,6 @@ caracteres y usa el bot&oacute;n snapshot para mover el cursor.<br>
     </p>
   </td>
 </tr>
-
 <tr>
   <td><p><img src="midibox64_tutor/cs10.gif" alt="Edit Events" height="38" width="194"></p><p class="INFO">Editor de eventos MIDI integrado</p></td>
   <td>
@@ -410,7 +404,6 @@ para mover el cursor.<br>
     </p>
   </td>
 </tr>
-
 <tr>
   <td><p><img src="midibox64_tutor/cs11.gif" alt="Edit Lable" height="38" width="194"></p><p class="INFO">Integrated pot label editor</p></td>
   <td>
@@ -424,16 +417,13 @@ cursor.<br>
     </p>
   </td>
 </tr>
-
 <tr>
   <td><p><img src="midibox64_tutor/cs12.gif" alt="Copy Bank" height="38" width="194"></p><p class="INFO">Submen&uacute; Copy </p></td><td><p class="INFO">En este men&uacute; se puede copiar el banco actual a otro banco.</p>
-
     <table align="center" cellpadding="3" cellspacing="2">
     <tbody><tr>   
       <td><img src="midibox64_tutor/cs54.gif" alt="Copy select" height="38" width="194"></td>
       <td><p class="DESC">El banco objetivo se puede seleccionar con los botones izqdo.y dcho....</p></td>
     </tr>
-    
       <tr><td><img src="midibox64_tutor/mb_bankshort2.jpg" alt="Copy Buttons" width="161"></td>
       <td><p class="INFO">...o con los botones de selecci&oacute;n de banco.</p></td>
     </tr>
@@ -444,7 +434,6 @@ cursor.<br>
   </tbody></table>
   </td>
 </tr><tr>
-
 </tr><tr>
   <td><p><img src="midibox64_tutor/cs13.gif" alt="MIDIMenu" height="38" width="194"></p><p class="INFO">Submen&uacute; MIDI Config.&nbsp;</p></td>
   <td>
@@ -479,7 +468,6 @@ MIDIbox-to-COM con el bot&oacute;n snapshot (4). Puedes encontrar
 m&aacute;s informaci&oacute;n en la p&aacute;gina de <a href="midibox_to_com.html">Interfaz MIDIbox-to-COM&nbsp;</a>!</p>
   </td>
 </tr>
-
 <tr>
   <td><p><img src="midibox64_tutor/cs14.gif" alt="SysEx" height="38" width="194"></p><p class="INFO">Submen&uacute; SysEx&nbsp;</p></td>
   <td>
@@ -491,23 +479,28 @@ Snapshot.<br>
     </p>
   </td>
 </tr>
-
 </tbody></table>
 
-<h2>Cableado MIDIbox </h2><p class="DESC">Tienes algunos ejemplos
+## Cableado MIDIbox
+
+Tienes algunos ejemplos
 debajo. S&oacute;lo hay que conectar MIDI In&nbsp;de una MIDIbox si vas
 a querer usar los Modos Snap/Relative/Parallax (o Motorfader), la
 funci&oacute;n&nbsp; MIDI Learn o la configuraci&oacute;n v&iacute;a
 SysEx. Si est&aacute; habilitada en tu secuenciador la funci&oacute;n
 MIDI Thru (configuraci&oacute;n por defecto en Cubase!) apaga el fusor
-MIDI integrado de la MIDIbox para evitar bucles sin fin!</p>
+MIDI integrado de la MIDIbox para evitar bucles sin fin!
 
-<p><img src="midibox64_tutor/merging0.gif" alt="merging example 1" height="362" width="742"></p>
-<p><img src="midibox64_tutor/merging1.gif" alt="merging example 2" height="362" width="742"></p>
-<p><img src="midibox64_tutor/merging2.gif" alt="merging example 3" height="362" width="742"></p>
-<p><img src="midibox64_tutor/merging3.gif" alt="merging example 4" height="362" width="742"></p>
+<img src="midibox64_tutor/merging0.gif" alt="merging example 1" height="362" width="742">
 
-<h2>FAQ, Trucos&nbsp;&amp; Pistas</h2><p class="DESC">Puedes encontrar los conocimientos compilados en la <a href="http://wiki.midibox.org">Wiki MIDIbox&nbsp;</a> y el&nbsp; <a href="http://forum.midibox.org" target="_blank">Foro MIDIbox</a>, y no olvides echar un vistazo al documento de&nbsp; Tor Arne, <a href="http://midibox64.mystifistisk.net/" target="_blank">Walkthrough</a></p>
+<img src="midibox64_tutor/merging1.gif" alt="merging example 2" height="362" width="742">
 
+<img src="midibox64_tutor/merging2.gif" alt="merging example 3" height="362" width="742">
 
-FOOTER
+<img src="midibox64_tutor/merging3.gif" alt="merging example 4" height="362" width="742">
+
+## FAQ, Trucos&nbsp;& Pistas
+
+Puedes encontrar los conocimientos compilados en la [Wiki MIDIbox&nbsp;](http://wiki.midibox.org) y el&nbsp; <a href="http://forum.midibox.org" target="_blank">Foro MIDIbox</a>, y no olvides echar un vistazo al documento de&nbsp; Tor Arne, <a href="http://midibox64.mystifistisk.net/" target="_blank">Walkthrough</a>
+
+<!-- FOOTER -->

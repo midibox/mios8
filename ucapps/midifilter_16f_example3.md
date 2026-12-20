@@ -1,9 +1,10 @@
-HEADER 3 MIDIfilter/Processor Example 3
+<!-- HEADER 3 MIDIfilter/Processor Example 3 -->
 
-<H1>MIDIfilter/Processor Example 3</H1>
-<H3>Convert CC#0 to NRPN Cutoff for MC303 and CC#1 to NRPN resonance</H3>
+# MIDIfilter/Processor Example 3
 
-<PRE>
+### Convert CC#0 to NRPN Cutoff for MC303 and CC#1 to NRPN resonance
+
+```
 ;
 ; MIDI Processor
 ;
@@ -87,7 +88,6 @@ PROC_ReceivedBn
 	movf	MIDI_LASTEVENT2, W
 	call	MIDI_SendByte
 	return
-
 
 	;; the other variants
 PROC_ReceivedBn00
@@ -180,6 +180,6 @@ PROC_ReceivedFx_SendByte
         movf    MIDI_LASTEVENT1, W
         call    MIDI_SendByte
         return
-</PRE>
+```
 
-FOOTER
+<!-- FOOTER -->

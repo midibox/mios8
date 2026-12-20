@@ -1,14 +1,17 @@
-HEADER 3 MBHP SHX8 Module
-<h1>MIDIbox Hardware Platform, Le Module SHX8</h1>
-<p></p><center><img src="mbhp/mbhp_shx8.jpg" height="377" width="600"></center><p></p>
-<p class="INFO">Le module MBHP_SHX8 est une extention pour le module <a href="mbhp_aout.html">MBHP_AOUT</a>
+<!-- HEADER 3 MBHP SHX8 Module -->
+
+# MIDIbox Hardware Platform, Le Module SHX8
+
+<center><img src="mbhp/mbhp_shx8.jpg" height="377" width="600"></center>
+
+Le module MBHP_SHX8 est une extention pour le module [MBHP_AOUT](mbhp_aout.html)
 qui permets d'obtenir jusqu'&agrave;&nbsp; 64 sorties
-CV&nbsp;. Il dispose de 8 chips Sample&amp;Hold qui permetttent
+CV&nbsp;. Il dispose de 8 chips Sample&Hold qui permetttent
 un multiplexage des sorties du MAX525. Notez que ce module
 n&eacute;cessite un support sp&eacute;cial de l'application qui
-n'est pas toujours possible. Actuellement, seule la <a href="midibox64.html">MIDIbox64</a> peut piloter ce module, avec dans le pire des cas 8 mS de latence! Un support de ce module par la <a href="midibox_cv.html">MIDIbox CV</a> est pr&eacute;vu, avec une latence inf&eacute;rieure, mais sans le support des entr&eacute;es analogiques comme la MIDIbox64.</p>
+n'est pas toujours possible. Actuellement, seule la [MIDIbox64](midibox64.html) peut piloter ce module, avec dans le pire des cas 8 mS de latence! Un support de ce module par la [MIDIbox CV](midibox_cv.html) est pr&eacute;vu, avec une latence inf&eacute;rieure, mais sans le support des entr&eacute;es analogiques comme la MIDIbox64.
 <dl>
-<dt></dt><h2> <img src="images/bullet.gif" alt=""> T&eacute;l&eacute;chargements </h2>
+<dt></dt><h2>  T&eacute;l&eacute;chargements </h2>
 <dd>
 </dd><dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
 <tbody><tr>
@@ -48,8 +51,9 @@ n'est pas toujours possible. Actuellement, seule la <a href="midibox64.html">MID
 </tr>
 </tbody></table></dd>
 </dl>
+
 <dl>
-<dt></dt><h2> <img src="images/bullet.gif" alt=""> Connections </h2>
+<dt></dt><h2>  Connections </h2>
 <dd>
 </dd><dd><p class="INFO">Les projets suivant supportent le module MBHP_SHX8:<br>
 </p><dl>
@@ -77,8 +81,9 @@ n'est pas toujours possible. Actuellement, seule la <a href="midibox64.html">MID
 </tr>
 </tbody></table></dd>
 </dl>
+
 <dl>
-<dt></dt><h2> <img src="images/bullet.gif" alt=""> Guide de Soudage </h2>
+<dt></dt><h2>  Guide de Soudage </h2>
 <dd>
 </dd><dd><table cellpadding="0" cellspacing="0">
 <tbody><tr>
@@ -102,8 +107,9 @@ commencer avec l'application <a href="midibox_cv.html">MIDIbox CV</a>&nbsp;pour 
 </tr>
 </tbody></table></dd>
 </dl>
+
 <dl>
-<dt></dt><h2> <img src="images/bullet.gif" alt=""> Note </h2>
+<dt></dt><h2>  Note </h2>
 <dd>
 <p class="INFO">Pour faire fonctionner le module, vous devez modifier
 le setup de votre MIDIbox64. Ouvrez le fichier "main.asm" et changez
@@ -111,10 +117,12 @@ les options suivantes:</p><p>
 </p><pre><tt><br>#define DEFAULT_ENABLE_AOUT 1<br>#define DEFAULT_NUMBER_AOUTS 8<br>#define DEFAULT_ENABLE_AMUX 1<br></tt></pre>
 <p class="INFO">Recompilez ensuite l'application comme d&eacute;crit <a href="howto_tools_mpasm.html">ici</a>.</p><p>
 </p></dd></dl>
+
 <dl>
-<dt></dt><h2> <img src="images/bullet.gif" alt=""> Derni&egrave;res News </h2>
+<dt></dt><h2>  Derni&egrave;res News </h2>
 <dd>
 <p class="INFO">Actuellement SmashTV (<a href="http://mbhp.coinoptech.com" target="_blank">http://mbhp.coinoptech.com</a>) travaille sur un nouveau layout avec moins de ponts (ou peut &ecirc;tre aucun)!</p>
 </dd>
 </dl>
-FOOTER
+
+<!-- FOOTER -->

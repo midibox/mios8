@@ -1,13 +1,14 @@
-HEADER 3 MIDImerger
+<!-- HEADER 3 MIDImerger -->
 
-<h1>MIDImerger</h1>
-<h3>Date de cr&eacute;ation: Janvier 2002</h3>
+# MIDImerger
 
-<p></p><center><img src="midimerger/midimerger.jpg" width="575"></center><p></p>
+### Date de cr&eacute;ation: Janvier 2002
+
+<center><img src="midimerger/midimerger.jpg" width="575"></center>
 
 <a name="features"></a>
 <dl>
-  <dt></dt><h2> <img src="images/bullet.gif" alt=""> Caract&eacute;ristiques </h2>
+  <dt></dt><h2>  Caract&eacute;ristiques </h2>
   <ul class="CLBIG" type="disc">
     <li>Deux MIDI In&nbsp; </li>
     <li>Un port MIDI Out </li>
@@ -22,12 +23,9 @@ chaque port &agrave; chaque fin d'&eacute;v&egrave;nement </li>
   </ul>
 </dl>
 
-<img src="images/1x1dot.gif" alt="" height="10"><br>
-
 <dl>
-  <dt></dt><h2> <img src="images/bullet.gif" alt=""> T&eacute;l&eacute;chargements </h2>
+  <dt></dt><h2>  T&eacute;l&eacute;chargements </h2>
   <dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
-
     <tbody><tr>
       <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Sch&eacute;mas</strong></font></td>
     </tr>
@@ -51,7 +49,6 @@ chaque port &agrave; chaque fin d'&eacute;v&egrave;nement </li>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">voir aussi la MIDIbox Hardware Platform</td>
     </tr>
-
     <tr>
       <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Firmware</strong></font></td>
     </tr>
@@ -65,12 +62,11 @@ chaque port &agrave; chaque fin d'&eacute;v&egrave;nement </li>
       <td class="TABCOLOR2">1k</td>
       <td class="TABCOLOR2">MIDImerger Firmware pour PIC18F452</td>
     </tr>
-
   </tbody></table></dd>
 </dl>
 
 <dl>
-  <dt></dt><h2> <img src="images/bullet.gif" alt=""> Quelques mots &agrave; propos de la version PIC18F452 </h2>
+  <dt></dt><h2>  Quelques mots &agrave; propos de la version PIC18F452 </h2>
   <dd><p class="INFO">Cette
 version est destin&eacute; &agrave; ceux qui ont de c&ocirc;t&eacute;
 quelques chips PIC18F, et ne veulent pas investir dans un PIC16F877. Le
@@ -83,4 +79,4 @@ tension. Ceux qui ont assembl&eacute; un module <a href="mbhp_core.html">MBHP_CO
   </dd>
 </dl>
 
-FOOTER
+<!-- FOOTER -->

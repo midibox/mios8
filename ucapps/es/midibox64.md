@@ -1,13 +1,14 @@
-HEADER 3 MIDIbox 64
+<!-- HEADER 3 MIDIbox 64 -->
 
-<h1>MIDIbox 64</h1>
-<h3>Creado en 2001-2002</h3>
+# MIDIbox 64
 
-<p></p><center><img src="midibox/midibox64_foto.jpg" width="575"></center><p></p>
+### Creado en 2001-2002
+
+<center><img src="midibox/midibox64_foto.jpg" width="575"></center>
 
 <a name="features"></a>
 <dl>
-  <dt></dt><h2> <img src="images/bullet.gif" alt=""> Caracter&iacute;sticas </h2>
+  <dt></dt><h2>  Caracter&iacute;sticas </h2>
   <ul class="CL">
     <li>hasta 64 Potes o Faders, prioridades din&aacute;micas: latencia &lt; 1 ms! :-)</li>
     <li> hasta 64 Pulsadores</li>
@@ -30,8 +31,10 @@ HEADER 3 MIDIbox 64
     <li>filtro de eventos MIDI para el merger (fusionador)</li>
     <li> Interfaz Opcional RS232&nbsp; </li>
   </ul>
-</dl><dl>
-  <dt></dt><h2> <img src="images/bullet.gif" alt=""> Caracter&iacute;sticas adicionales de la versi&oacute;n basada en&nbsp;<a href="mios.html">MIOS</a>&nbsp;: </h2>
+</dl>
+
+<dl>
+  <dt></dt><h2>  Caracter&iacute;sticas adicionales de la versi&oacute;n basada en&nbsp;<a href="mios.html">MIOS</a>&nbsp;: </h2>
   <ul class="CL">
     <li>Funciona en el PIC18F452</li>
     <li> Edici&oacute;n En-Pantalla de Eventos MIDI&nbsp;</li>
@@ -45,9 +48,11 @@ HEADER 3 MIDIbox 64
     <li>salidas opcionales de&nbsp;8 CV con <a href="mbhp_aout.html">MBHP_AOUT</a></li>
     <li> salidas opcionales de 64 CV con <a href="mbhp_shx8.html">MBHP_SHX8</a></li>
   </ul>
-</dl><a name="Hardware"></a>
+</dl>
+
+<a name="Hardware"></a>
 <dl>
-   <dt></dt><h2> <img src="images/bullet.gif" alt=""> El Hardware </h2>
+   <dt></dt><h2>  El Hardware </h2>
    <dd>
 <p class="DESC">La MIDIbox64 est&aacute; basada en la <a href="mbhp.html">Plataforma de Hardware MIDIbox</a>.
 Ah&iacute; puedes encontrar documentaci&oacute;n sobre los
@@ -63,9 +68,11 @@ Muchas de las caracter&iacute;sticas listadas aqu&iacute; solo vienen
 en esta versi&oacute;n, por lo que es muy recomendable el uso de este
 procesador y no el del antiguo PIC16F877!</p>
    </dd>
-</dl><a name="Software"></a>
+</dl>
+
+<a name="Software"></a>
 <dl>
-   <dt></dt><h2> <img src="images/bullet.gif" alt=""> El Firmware </h2>
+   <dt></dt><h2>  El Firmware </h2>
    <dd>
 <p class="DESC">El software se ha enriquecido con un mont&oacute;n de
 caracter&iacute;sticas en los &uacute;ltimos a&ntilde;os. Se sugirieron
@@ -74,9 +81,10 @@ usan la MIDIbox para diferentes tareas<br>El firmware del PIC16F (que
 no se desarrollar&aacute; m&aacute;s en el futuro) est&aacute; disponible
 como un archivo .hex y se puede cargar en el PIC con un <a href="mbhp_burner.html">programador especial</a>.<br>El firmware del PIC18F basado en&nbsp;<a href="mios.html">MIOS</a> est&aacute; disponible en la secci&oacute;n de <a href="mios_download.html">Descarga MIOS</a> como c&oacute;digo fuente y un archivo .syx pre-ensamblado. Se puede cargar este firmware en la MIDIbox v&iacute;a MIDI.
 </p></dd></dl>
+
 <a name="Configuration"></a>
 <dl>
-   <dt></dt><h2> <img src="images/bullet.gif" alt=""> Configuraci&oacute;n </h2>
+   <dt></dt><h2>  Configuraci&oacute;n </h2>
    <dd>
 <p class="DESC">Si tu MIDIbox tiene pantalla podr&aacute;s configurar
 muchos par&aacute;metros directamente en la caja. La funci&oacute;n de
@@ -91,17 +99,18 @@ que se puede cargar v&iacute;a MIDI. El script se ha escrito en PERL y funciona 
 <center><img src="howto_tools/vmb64_4.gif" height="452" width="577"></center>
    </dd>
 </dl>
+
 <a name="Sequencer Reference"></a>
 <dl>
-   <dt></dt><h2> <img src="images/bullet.gif" alt=""> &iquest;Quieres m&aacute;s? </h2>
+   <dt></dt><h2>  &iquest;Quieres m&aacute;s? </h2>
    <dd>
 <p class="DESC">En <a href="midibox_seq.html">esta p&aacute;gina</a>
 puedes encontrar un firmware alternativo que convierte la MIDIbox64 en
 un secuenciador de 16 pistas de estilo anal&oacute;gico :-) </p></dd></dl>
-<dl>
-  <dt></dt><h2> <img src="images/bullet.gif" alt=""> Descarga </h2>
-  <dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
 
+<dl>
+  <dt></dt><h2>  Descarga </h2>
+  <dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
     <tbody><tr>
       <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Esquemas y PCBs</strong></font></td>
     </tr>
@@ -134,7 +143,6 @@ un secuenciador de 16 pistas de estilo anal&oacute;gico :-) </p></dd></dl>
       <td class="TABCOLOR2">enlace</td>
       <td class="TABCOLOR2">Lista de cambios de la MIDIbox64</td>
     </tr>
-
     <tr>
       <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Generador de archivo .syx </strong></font></td></tr><tr><td class="TABCOLOR2"><a href="midibox/mk_syx.zip">mk_syx.zip</a></td>
       <td class="TABCOLOR2">11k</td>
@@ -147,7 +155,6 @@ un secuenciador de 16 pistas de estilo anal&oacute;gico :-) </p></dd></dl>
       <td class="TABCOLOR2">enlace</td>
       <td class="TABCOLOR2">Editor MIDIbox y Manager de descarga por <a href="mailto:serge@programmeert.com">Serge</a></td>
     </tr>
-
     <tr>
       <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Paseos &amp; Tutoriales</strong></font></td>
     </tr>
@@ -198,6 +205,8 @@ caja extravagante!</td>
   </tbody></table></dd>
 </dl>
 
-<p></p><center><img src="http://www.midibox.org/midibox_gallery/elektromeier1.jpg" width="575"></center><span class="MEDIUM"><b>Piensa de manera diferente:</b> la MIDIbox64 de <a href="mailto:elektromeier@swissonline.ch">Patrick</a><br>Puedes encontrar MIDIboxes m&aacute;s ex&oacute;ticas en la <a href="midibox_gallery.html">Galer&iacute;a MIDIbox</a>.</span><p></p>
+<center><img src="http://www.midibox.org/midibox_gallery/elektromeier1.jpg" width="575"></center>
 
-FOOTER
+<span class="MEDIUM"><b>Piensa de manera diferente:</b> la MIDIbox64 de <a href="mailto:elektromeier@swissonline.ch">Patrick</a><br>Puedes encontrar MIDIboxes m&aacute;s ex&oacute;ticas en la <a href="midibox_gallery.html">Galer&iacute;a MIDIbox</a>.</span>
+
+<!-- FOOTER -->

@@ -1,7 +1,10 @@
-HEADER 3 MBHP Core Module
+<!-- HEADER 3 MBHP Core Module -->
 
-<h1>Plataforma de Hardware MIDIbox, M&oacute;dulo Core</h1><h1></h1>
-<p></p><center><img src="mbhp/mbhp_core_v3.jpg" height="400" width="550"></center><p></p><p class="INFO">El m&oacute;dulo core es el cerebro de
+# Plataforma de Hardware MIDIbox, M&oacute;dulo Core
+
+<center><img src="mbhp/mbhp_core_v3.jpg" height="400" width="550"></center>
+
+El m&oacute;dulo core es el cerebro de
 todos los
 proyectos basados en la Plataforma de Hardware&nbsp;MIDIbox. La
 parte
@@ -28,22 +31,24 @@ memorias externas, es casi indestructible y viene en un manejable
 paquete DIP, para que los que empiezan con la electr&oacute;nica
 puedan
 trabajar con este chip sin el peligro de da&ntilde;ar los
-peque&ntilde;os pins SMD en unos segundos con su soldador.</p>
-<p class="INFO">Una buena perspectiva para el futuro es
+peque&ntilde;os pins SMD en unos segundos con su soldador.
+
+Una buena perspectiva para el futuro es
 que Microchip
 a&uacute;n considera dispositivos compatibles con pines. La MBHP
 empez&oacute; con un PIC16F877, mientras siga suiendo usado el
 PIC18F452, y para venideros proyectos de memoria intensiva
-como&nbsp;<a href="../midibox_seq_v3_wishlist.html">MIDIbox
-SEQ V3</a> o <a href="../midibox_sid_v2_wishlist.html">MIDIbox
-SID V2</a>
+como&nbsp;[MIDIbox
+SEQ V3](../midibox_seq_v3_wishlist.html) o [MIDIbox
+SID V2](../midibox_sid_v2_wishlist.html)
 se usar&aacute; el PIC18F4620. Mientras sea dada esta ruta de
 actualizaci&oacute;n no ser&aacute; necesario un cambio a otra
 familia
 de microcontroladores (como los dispositivos <a href="http://www.atmel.com/" target="_blank">Atmel</a>)
 con todas sus ventajas y desventajas, y las aplicaciones compatibles
 con el hardware/software son de esperar en los pr&oacute;ximos
-a&ntilde;os.</p><dl> <dt></dt><h2> <img src="images/bullet.gif" alt=""> MBHP_CORE_V3 </h2>
+a&ntilde;os.
+<dl> <dt></dt><h2>  MBHP_CORE_V3 </h2>
 <dd><p class="DESC">Hasta la fecha, el
 m&oacute;dulo core
 ha alcanzado su
@@ -55,7 +60,9 @@ viejos. Se ha creado <a href="../mbhp_core_old.html">una
 p&aacute;gina web especial</a> con la antigua
 documentaci&oacute;n para los usuarios que nunca hayan montado una
 tabla vieja</p> </dd>
-</dl><dl> <dt></dt><h2> <img src="images/bullet.gif" alt=""> Descarga: </h2>
+</dl>
+
+<dl> <dt></dt><h2>  Descarga: </h2>
 <dd> </dd><dd><table style="width: 615px; height: 84px;" border="0" cellpadding="0" cellspacing="5"> <tbody><tr><td colspan="4" class="TABCOLOR1"><font size="3">los
 datos PCB, pueden ser abiertos, modificados y convertidos con </font><font size="3"><a href="http://www.cadsoft.de/download.htm" target="_blank">Eagle
 Light</a></font></td> </tr> <tr> <td class="TABCOLOR1"><font size="2"><strong>M&oacute;dulo</strong></font></td>
@@ -72,8 +79,10 @@ adicionales</font></td> </tr> <tr> <td class="TABCOLOR1"><font size="2"><strong>
 <td class="TABCOLOR1" nowrap="nowrap"><font size="2"><strong>Descripci&oacute;n</strong></font></td>
 </tr> <tr> <td class="TABCOLOR2"><a href="mbhp/mbhp_core_orderlist.txt">mbhp_core_orderlist.txt</a></td>
 <td class="TABCOLOR2">1k</td> <td class="TABCOLOR2"><a href="http://www.reichelt.de/" target="_blank">Reichelt</a> lista de pedido</td>
-</tr> </tbody></table></dd> </dl><dl>
-<dt></dt><h2> <img src="images/bullet.gif" alt=""> Puertos disponibles </h2>
+</tr> </tbody></table></dd> </dl>
+
+<dl>
+<dt></dt><h2>  Puertos disponibles </h2>
 <dd><p class="DESC">El m&oacute;dulo core
 proporciona las
 siguientes interfaces:</p> </dd><dd><table style="width: 604px; height: 1090px;" class="BOX" border="1" cellpadding="0" cellspacing="5"> <tbody><tr>
@@ -191,7 +200,9 @@ se usa para correcciones de errores.</td> </tr> <tr>
 <td class="TABCOLOR2">J15</td> <td class="TABCOLOR2">16</td> <td class="TABCOLOR2">Interfaz
 para un <a href="../mbhp_lcd.html">m&oacute;dulo
 de pantalla LC</a>.</td> </tr> </tbody></table></dd>
-</dl><dl> <dt></dt><h2> <img src="images/bullet.gif" alt=""> Componentes
+</dl>
+
+<dl> <dt></dt><h2>  Componentes
 necesarios </h2> <dd>
 <p class="DESC">Aqu&iacute; hay una lista de los
 componentes utilizados. Podeis encontrar <a href="../mbhp/mbhp_core_orderlist.txt">aqu&iacute;</a>
@@ -305,7 +316,9 @@ el&nbsp;PIC y el optoacoplador. El PIC necesita un socket DIL de 40
 pines, el optoacoplador un socket DIL de 8 pines.</td> </tr>
 <tr> <td class="TABCOLOR2">MIDI</td> <td class="TABCOLOR2">SOCKETS</td> <td class="TABCOLOR2">Se necesitan 2 sockets MIDI para MIDI
 In/Out.</td> </tr> </tbody></table></dd>
-</dl><dl> <dt></dt><h2> <img src="images/bullet.gif" alt=""> Gu&iacute;a de
+</dl>
+
+<dl> <dt></dt><h2>  Gu&iacute;a de
 soldadura </h2> <dd> </dd><dd><table style="width: 547px; height: 2077px;" cellpadding="0" cellspacing="0"> <tbody><tr> <td><img src="mbhp/mbhp_core_v3_1.jpg" alt="" border="0" height="358" width="280"></td> <td class="TABCOLOR2">Empieza
 soldando los 4 puentes, lo que te evitar&aacute; crear una placa de
 dos
@@ -349,7 +362,9 @@ constru&iacute;do muchas variaciones.<br>La foto muestra la
 &uacute;ltima versi&oacute;n.<br> El siguiente paso es <a href="mios_bootstrap.html">cargar</a><a href="mios_bootstrap.html"> MIOS</a>, y si esto no
 funciona, <a href="howto_debug_midi.html">arreglar tus
 conexiones MIDI</a>.</td> </tr> </tbody></table></dd>
-</dl><dl> <dt></dt><h2> <img src="images/bullet.gif" alt=""> A&ntilde;adido
+</dl>
+
+<dl> <dt></dt><h2>  A&ntilde;adido
 sobre soldaduras de cables (por petici&oacute;n popular)</h2>
 <dd> </dd><dd><table style="width: 535px; height: 1014px;" cellpadding="0" cellspacing="0"> <tbody><tr> <td><img src="mbhp/cable_soldering1.jpg" alt="" border="0" height="250" width="320"></td> <td class="TABCOLOR2">corta primero el final del cable con un
 cuter</td> </tr> <tr> <td><img src="mbhp/cable_soldering2.jpg" alt="" border="0" height="250" width="320"></td> <td class="TABCOLOR2">Los finales del cable deben ser
@@ -359,4 +374,4 @@ esta&ntilde;ar los conectores</td> </tr> <tr> <td><img src="mbhp/cable_soldering
 conectores f&aacute;cilmente, sin esta&ntilde;o adicional</td>
 </tr> </tbody></table></dd> </dl>
 
-FOOTER
+<!-- FOOTER -->

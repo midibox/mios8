@@ -1,26 +1,24 @@
-HEADER 3 MIDIbox SEQ V4 User Manual --- Tutorial #5
+<!-- HEADER 3 MIDIbox SEQ V4 User Manual --- Tutorial #5 -->
 
-<P CLASS=INFO><B>
-  <A HREF="midibox_seq_manual.html">[ Main Page ]</A>
-  <A HREF="midibox_seq_manual_tut.html">[ Tutorials ]</A>
-  <A HREF="midibox_seq_manual_tut6.html">[ Previous Tutorial ]</A>
-</B></P>
+**[\[ Main Page \]](midibox_seq_manual.html)
+[\[ Tutorials \]](midibox_seq_manual_tut.html)
+[\[ Previous Tutorial \]](midibox_seq_manual_tut6.html)**
 
-<H1>MIDIbox SEQ V4</H1>
-<H1>User Manual --- Tutorial #7</H1>
-<H3>Under construction...</H3>
+# MIDIbox SEQ V4
 
-<P CLASS=DESC>Tutorials are planned for following topics:
-<UL CLASS=CL>
-   <LI>Bassline sequences with glide
-   <LI>Groove functions
-   <LI>Morph function
-   <LI>High-Resolution tracks
-   <LI>Drums patterns: Tips&Tricks&Roll
-   <LI>Random and Euclid generator
-   <LI>Phrases and Songs
-   <LI>Recording and editing of recordings
-   <LI>MIDI Routing and interaction with a DAW
-</UL>
+# User Manual --- Tutorial #7
 
-FOOTER
+### Under construction...
+
+Tutorials are planned for following topics:
+- Bassline sequences with glide
+- Groove functions
+- Morph function
+- High-Resolution tracks
+- Drums patterns: Tips&Tricks&Roll
+- Random and Euclid generator
+- Phrases and Songs
+- Recording and editing of recordings
+- MIDI Routing and interaction with a DAW
+
+<!-- FOOTER -->
