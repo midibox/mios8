@@ -12,7 +12,7 @@ monitor MIDI con funci&oacute;n MIDI Thru para PC, para poder ver las
 se&ntilde;ales MIDI entrantes. La mayor&iacute;a de los monitores MIDI
 dan la posibilidad de redireccionar los datos MIDI hacia otro
 dispositivo MIDI como tu tarjeta de sonido o alg&uacute;n software
-sintetizador. Recomiendo la herramienta <a href="http://www.midiox.com" target="_blank">MIDI-OX</a> de Jamie O'Connell y Jerry Jorgenrud, que es realmente estupenda!
+sintetizador. Recomiendo la herramienta <a href="https://www.midiox.com" target="_blank">MIDI-OX</a> de Jamie O'Connell y Jerry Jorgenrud, que es realmente estupenda!
 
 <img src="midibox/midibox64_intro_pic.jpg" alt="MIDIbox64" height="521" width="723">
 <table class="BOX" align="center" border="1" cellpadding="3" cellspacing="2" width="100%">
@@ -501,6 +501,6 @@ MIDI integrado de la MIDIbox para evitar bucles sin fin!
 
 ## FAQ, Trucos&nbsp;& Pistas
 
-Puedes encontrar los conocimientos compilados en la [Wiki MIDIbox&nbsp;](http://wiki.midibox.org) y el&nbsp; <a href="http://forum.midibox.org" target="_blank">Foro MIDIbox</a>, y no olvides echar un vistazo al documento de&nbsp; Tor Arne, <a href="http://midibox64.mystifistisk.net/" target="_blank">Walkthrough</a>
+Puedes encontrar los conocimientos compilados en la [Wiki MIDIbox&nbsp;](https://wiki.midibox.org) y el&nbsp; <a href="https://forum.midibox.org" target="_blank">Foro MIDIbox</a>, y no olvides echar un vistazo al documento de&nbsp; Tor Arne, <a href="http://midibox64.mystifistisk.net/" target="_blank">Walkthrough</a>
 
 <!-- FOOTER -->

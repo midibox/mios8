@@ -64,7 +64,7 @@ comment des bytes peuvent &ecirc;tres ajout&eacute;es lorsque le
 software est suffisament primitif pour ne pas &ecirc;tre source
 d'erreurs?<br>
                 </p>
-                <center><img src="mbhp/mbhp_usb_pic_eusart_bug.gif" height="365" width="501"></center>
+                <div><img src="mbhp/mbhp_usb_pic_eusart_bug.gif" height="365" width="501"></div>
                 <p></p>
                 <p class="DESC">J'ai test&eacute; quand m&ecirc;me ce
 bout de code sur une puce connue pour bien fonctionner - le
@@ -92,7 +92,7 @@ configuration m'a permis de reproduire facilement le probl&egrave;me,
 et de visualiser sur l'oscillo les donn&eacute;es &eacute;mises en trop.</p>
                 <p class="DESC">Pour faire court - les bytes en trop
 sont&nbsp;caus&eacute;es par un bug sillicone du
-p&eacute;riph&eacute;rique EUSART. Voir aussi cet <a href="http://forum.microchip.com/tm.aspx?m=85120" target="_blank">article</a>sur
+p&eacute;riph&eacute;rique EUSART. Voir aussi cet <a href="https://forum.microchip.com/tm.aspx?m=85120" target="_blank">article</a>sur
 le forum Microchip, o&ugrave; j'ai rapport&eacute; mes
 observations. J'ai d&ucirc; contacter&nbsp; Microchip de multiples fois
 sur ce point, ce bug sillicone existant dans plusieurs puces produites
@@ -101,7 +101,7 @@ des explications sur ce bug dans les rapports d'erreurs de certains
 microcontr&ocirc;leurs affect&eacute;s (mais pas pour tous)&nbsp;. Le
 bug y est d&eacute;cris, avec quelques explications pour contourner le
 probl&egrave;me de fa&ccedil;on logicielle.</p>
-                <p class="DESC">Quelques mots &agrave; propos des solutions d&eacute;crites (voir <a href="http://ww1.microchip.com/downloads/en/DeviceDoc/80220g.pdf">errata sheet</a>,
+                <p class="DESC">Quelques mots &agrave; propos des solutions d&eacute;crites (voir <a href="https://ww1.microchip.com/downloads/en/DeviceDoc/80220g.pdf">errata sheet</a>,
 bug #19): aucune des deux n'est utilisable dans mon cas, &agrave; cause
 d'un risque potentiel de saturation du buffer c&ocirc;t&eacute;
 r&eacute;cepteur lors des transfert de donn&eacute;es. Plus
@@ -164,7 +164,7 @@ pour moi.</p>
 remarquer concerne la perte de donn&eacute;es durant certains
 transferts d'importants dumps SysEx, perte qui se produit lorsque les
 donn&eacute;es sur le port MIDI Out sont renvoy&eacute;es sur le port
-MIDI In. J'ai appell&eacute; ce sympt&ocirc;me "blocked pipes" dans <a href="http://www.midibox.org/forum/index.php/topic,6413.0.html" target="_blank">cet article en allemand</a>,
+MIDI In. J'ai appell&eacute; ce sympt&ocirc;me "blocked pipes" dans <a href="https://www.midibox.org/forum/index.php/topic,6413.0.html" target="_blank">cet article en allemand</a>,
 car &ccedil;a illustre bien le probl&egrave;me: en cas de
 r&eacute;ception importante, le canal d'entr&eacute;e est
 sporadiquement bloqu&eacute; pendant quelques millisecondes si le canal
@@ -172,7 +172,7 @@ de sortie n'est pas appel&eacute; imm&eacute;diatement apr&eacute;s que
 l'h&ocirc;te ait envoy&eacute; de nouvelles donn&eacute;es. La capture
 d'oscilloscope illustre cet effet:<br>
                 </p>
-                <center><img src="mbhp/mbhp_usb_pic_blocked_pipes.jpg" height="240" width="320"></center>
+                <div><img src="mbhp/mbhp_usb_pic_blocked_pipes.jpg" height="240" width="320"></div>
                 <p></p>
                 <p class="DESC">Le canal inferieur bascule &agrave;
 chaque fois que le gestionnaire&nbsp;"endpoint"&nbsp;des IN/OUT
@@ -184,7 +184,7 @@ recepteur MIDI. J'ai re-v&eacute;rifier tout &ccedil;a en
 rempla&ccedil;ant chaque troisi&egrave;me byte d'un flux SysEx par le
 nombre de bytes libres dans le buffer de r&eacute;ception:<br>
                 </p>
-                <center><img src="mbhp/mbhp_usb_pic_rx_underflow.gif" height="434" width="556"></center>
+                <div><img src="mbhp/mbhp_usb_pic_rx_underflow.gif" height="434" width="556"></div>
                 <p></p>
                 <p class="DESC">Ce tra&ccedil;age
 d&eacute;montre:&nbsp; a) que moins de bytes sont recues que
@@ -271,7 +271,7 @@ Windows va vous demander le pilote -vous le trouverez dans le dossier
 l'application "Pdfsusb" et charger le firmware "project.hex", qui se
 trouve dans l'archive MBHP_USB_PIC&nbsp;:<br>
                 </p>
-                <center><img src="mbhp/mbhp_usb_pic_bootloader.gif" height="483" width="560"></center>
+                <div><img src="mbhp/mbhp_usb_pic_bootloader.gif" height="483" width="560"></div>
                 <p></p>
                 <p class="DESC">Cliquez ensuite sur le bouton "Program
 Device", ensuite sur "Execute" dans l'application, ou fa&icirc;tes un
@@ -361,13 +361,13 @@ ignorera de toute fa&ccedil;on l'adresse inf&eacute;rieure.</li>
                 <table border="0" cellpadding="0" cellspacing="5" width="100%">
     <tbody>
                     <tr>
-      <td colspan="4" class="TABCOLOR1"><font size="3">PCB data, can be viewed, modified and converted with <a href="http://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a></font></td>
+      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">PCB data, can be viewed, modified and converted with <a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Module</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Sch&eacute;ma</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Layout&nbsp;</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Aper&ccedil;u</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Module</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Sch&eacute;ma</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Layout&nbsp;</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Aper&ccedil;u</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><i>MBHP_USB_PIC18F4550_V1</i></td>
@@ -394,12 +394,12 @@ ignorera de toute fa&ccedil;on l'adresse inf&eacute;rieure.</li>
                 <table border="0" cellpadding="0" cellspacing="5" width="100%">
     <tbody>
                     <tr>
-      <td colspan="4" class="TABCOLOR1"><font size="3">Firmware et Bootloader</font></td>
+      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">Firmware et Bootloader</span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Fichier</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Taille</strong></font></td>
-      <td class="TABCOLOR1" nowrap="nowrap"><font size="2"><strong>Description</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Fichier</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Taille</strong></span></td>
+      <td class="TABCOLOR1" nowrap="nowrap"><span class="fs-small"><strong>Description</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mbhp/mbhp_usb_pic_v1_1.zip">mbhp_usb_pic_v1_1.zip</a></td>
@@ -409,7 +409,7 @@ ignorera de toute fa&ccedil;on l'adresse inf&eacute;rieure.</li>
     <tr>
       <td class="TABCOLOR2"><a href="mbhp/microchip_usb_bootloader.zip">microchip_usb_bootloader.zip</a></td>
       <td class="TABCOLOR2">988k</td>
-      <td class="TABCOLOR2">Le Bootloader USB que j'ai t&eacute;l&eacute;charg&eacute; sur le site <a href="http://www.microchip.com" target="_blank">Microchip</a>
+      <td class="TABCOLOR2">Le Bootloader USB que j'ai t&eacute;l&eacute;charg&eacute; sur le site <a href="https://www.microchip.com" target="_blank">Microchip</a>
 en 2005. Je n'ai pu le retrouver sur ce site depuis, mais je suppose
 qu'il y est toujours disponible, quelque part... en tout cas cette
 version fonctionne parfaitement!</td>

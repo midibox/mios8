@@ -7,18 +7,20 @@
 # User Manual --- Frontpanel
 
 This chapter introduces the frontpanel of the MIDIbox SID V2. It should give you a feeling about the minimum requirements and an oversight about possible options, which are provided by the firmware.
-<center><a href="midibox_sid/cs2/fp/mbsidv2_front_full.gif"><img src="midibox_sid/cs2/fp/mbsidv2_front.gif" width="550" height="178" alt="MIDIbox SID V2 Frontpanel"></a></center>
+<div><a href="midibox_sid/cs2/fp/mbsidv2_front_full.gif"><img src="midibox_sid/cs2/fp/mbsidv2_front.gif" width="550" height="178" alt="MIDIbox SID V2 Frontpanel"></a></div>
+
+<!-- TOC -->
 
 ## V1 vs. V2 Frontpanel
 
-As highlighted multiple times on my website and in the <a href="http://forum.midibox.org" target="_blank">MIDIbox Forum</a>, one of the hardest requirements during the design phase of MIDIbox SID V2 was to keep the frontpanel compatible with MIDIbox SID V1, so that nobody has to throw away his old case. This requirement has been successfully implemented - I'm still very happy with my own frontpanel which can be seen above. The only things which have been changed/enhanced are the functions of some buttons and encoders. The labels have been modified in the [Frontpanel template](midibox_sid/mbsidv2_front.fpd), which can be viewed and edited with Frontpanel Designer, a freeware available at <a href="http://www.schaeffer-apparatebau.de" target="_blank">Schaeffer Apparatebau</a>. So, if you are planning to create your own frontpanel, please use the new template as origin.
+As highlighted multiple times on my website and in the <a href="https://forum.midibox.org" target="_blank">MIDIbox Forum</a>, one of the hardest requirements during the design phase of MIDIbox SID V2 was to keep the frontpanel compatible with MIDIbox SID V1, so that nobody has to throw away his old case. This requirement has been successfully implemented - I'm still very happy with my own frontpanel which can be seen above. The only things which have been changed/enhanced are the functions of some buttons and encoders. The labels have been modified in the [Frontpanel template](midibox_sid/mbsidv2_front.fpd), which can be viewed and edited with Frontpanel Designer, a freeware available at <a href="http://www.schaeffer-apparatebau.de" target="_blank">Schaeffer Apparatebau</a>. So, if you are planning to create your own frontpanel, please use the new template as origin.
 
 However, the original panel has been created 2003, and in the meantime there are new features where a dedicated button or LED would be "nice-to-have". Such additional options are mentioned below, and it is your own decition to add them to your own frontpanel design or not.
 
 ## Minimum Control Surface
 
 This option has been formerly called "Step A Surface" - it already gives you full access to all sound parameters, but control elements which allow direct modifications without stepping through the menu pages are missing. It's a trade off between ergnomoy and hardware costs.
-<center><img src="midibox_sid/cs2/fp/mbsidv2_front_mini1.gif" width="400" height="176" alt="MIDIbox SID V2 Minimum Frontpanel"></center>
+<div><img src="midibox_sid/cs2/fp/mbsidv2_front_mini1.gif" width="400" height="176" alt="MIDIbox SID V2 Minimum Frontpanel"></div>
 
 It consists of a [2x20 LCD](midibox_sid/cs2/2x20.gif), 9 buttons and one rotary encoder, accordingly 11 digital inputs of a [MBHP_DIN](mbhp_din.html) module are required. You can either etch a DINX2 module by yourself (2 shift registers provide 16 inputs), you can build the circuit on a veroboard (e.g. the same one on which the parts are mounted), or you can buy a premade DINX4 board, where you only need to stuff the two first shift registers.
 
@@ -45,7 +47,7 @@ The 4x20 LCD option is quite new, and has been especially designed for MB-6582. 
 ## Minimum Control Surface for Multiple SIDs
 
 This option has been formerly called "Step B Surface" - four "SID" buttons are added which allow you to select the SID (master/slave) which should be accessed. They behave like "radio buttons" if only one is pressed so that you can quickly change between the SID setups. It's also possible to select multiple SIDs by holding one of the SID buttons and pushing the additional SID buttons - in this case every parameter change will be sent not only to one, but to all selected SIDs.
-<center><img src="midibox_sid/cs2/fp/mbsidv2_front_mini2.gif" width="400" height="178" alt="MIDIbox SID V2 Minimum Frontpanel"></center>
+<div><img src="midibox_sid/cs2/fp/mbsidv2_front_mini2.gif" width="400" height="178" alt="MIDIbox SID V2 Minimum Frontpanel"></div>
 
 It makes sense to add LEDs which show the SID selection. This requires a [DOUT](mbhp_dout.html) module with a single shift register (etch your own, build the circuit on a veroboard, or buy a premade MBHP_DOUTX4 board). As this would only allocate 4 pins, you could add three additional LEDs for the SHIFT/UP/DOWN buttons. The LED next to the SHIFT button will flash on each BPM beat later (not implemented yet), the UP LED shows if the CC function is active, and the DOWN LED shows, if the edit function is active.
 
@@ -54,7 +56,7 @@ Alternatively, J5 of the core module can be used as DOUT replacement by setting 
 ## Complete Control Surface --- OSC section
 
 The complete control surface consists of several sections; the OSC section controls oscillator specific parameters, and gives you direct access to the flexible "Knob" functions.
-<center><img src="midibox_sid/cs2/fp/mbsidv2_osc.gif" width="350" height="118" alt="OSC Section"></center>
+<div><img src="midibox_sid/cs2/fp/mbsidv2_osc.gif" width="350" height="118" alt="OSC Section"></div>
 
 The 5 rotary encoders are mapped to three layers (ENV, MISC and KNOBS) which can be selected with the CTRL button. The OSC buttons allows you to select one of three oscillators. If parameters of multiple oscillators should be changed the same time, the appr. selection flags have to be changed within the menu (leftmost page). There is an additional button for waveform selection, and another for Sync/Ringmodulation selection. 12 LEDs display the current selection status.
 
@@ -65,7 +67,7 @@ The knob layer gives you access to 5 customizable parameters, which can be assig
 ## Complete Control Surface --- FILTER section
 
 The filter section gives you direct access to CutOff Frequency and Resonance. Two buttons allow you to change the filter channel assignments, and the multi state filter type (Lowpass, Bandpass, Highpass - multiple selections possible). 8 LEDs are used to display the selections.
-<center><img src="midibox_sid/cs2/fp/mbsidv2_filter.gif" width="150" height="122" alt="Filter Section"></center>
+<div><img src="midibox_sid/cs2/fp/mbsidv2_filter.gif" width="150" height="122" alt="Filter Section"></div>
 
 Two of these LEDs are not really useful and could be omitted on a new frontpanel: EXT notifies, that the external Audio Input is routed through the filter, and 3O (Oscillator 3 off) disables the audio path of the third oscillator (useful for sync sounds). Both functions cannot be selected with the Channel/Filtermode buttons; instead there are special flags within the Filter menu page for individual control.
 
@@ -74,21 +76,21 @@ As for the OSC section, also the Filter section has two parameter sets - one for
 ## Complete Control Surface --- LFO section
 
 The LFO section gives you direct access to LFO rate and depth. You can select the LFO (1-6 for Lead Engine, 1-2 for Multi Engine) and the waveform.
-<center><img src="midibox_sid/cs2/fp/mbsidv2_lfo.gif" width="231" height="120" alt="LFO Section"></center>
+<div><img src="midibox_sid/cs2/fp/mbsidv2_lfo.gif" width="231" height="120" alt="LFO Section"></div>
 
 Note that MIDIbox SID provides more than 5 waveforms - the additional waveforms are displayed with special LED patterns (for all "positive" waveforms, the Random LED is lit together with another one. E.g., for positive Sine, Random + Sine LED are activated)
 
 ## Complete Control Surface --- ENV section
 
 The ENV section gives you direct access to the Depth/Attack/Decay/Release parameter of two envelopes (Lead engine only, Multi engine: one envelope).
-<center><img src="midibox_sid/cs2/fp/mbsidv2_env.gif" width="320" height="119" alt="ENV Section"></center>
+<div><img src="midibox_sid/cs2/fp/mbsidv2_env.gif" width="320" height="119" alt="ENV Section"></div>
 
 The Ctrl button switches between envelope and assign layer. The assign layer can be adapted for own needs within the firmware. By default, it controls the 5 parameters which are visible on screen. This is a very powerful feature, which especially speeds up editing wavetables.
 
 ## Complete Control Surface --- Modulation Matrix
 
 This is propably the most extraordinary feature of MIDIbox SID: the modulation matrix allows you to enable modulation source->target connections very quickly. It works like a patchbay.
-<center><img src="midibox_sid/cs2/fp/mbsidv2_matrix.gif" width="500" height="187" alt="Modulation Matrix"></center>
+<div><img src="midibox_sid/cs2/fp/mbsidv2_matrix.gif" width="500" height="187" alt="Modulation Matrix"></div>
 
 There are 8 rows of predefined modulation sources (ENV1..2, LFO1..LFO6), and 7 (optionally 8) columns of predefined modulation targets (OSC Pitch/Pulsewidth, Filter, Volume).
 
@@ -124,7 +126,7 @@ Note that this feature can also be used to control the SID from analog signal so
 
 ## Additional Buttons/LEDs/Encoders
 
-Users have started to add additional buttons, LEDs and encoders to their frontpanel. The search function of the <a href="http://forum.midibox.org/" target="_blank">forum</a> gives you some links to reports and source codes. One of the most advanced mod is Wilba's MB-6582. Infos can be found in the <a href="http://www.midibox.org/dokuwiki/doku.php?id=wilba_mb_6582" target="_blank">Wiki</a>.
+Users have started to add additional buttons, LEDs and encoders to their frontpanel. The search function of the <a href="https://forum.midibox.org/" target="_blank">forum</a> gives you some links to reports and source codes. One of the most advanced mod is Wilba's MB-6582. Infos can be found in the <a href="https://www.midibox.org/dokuwiki/doku.php?id=wilba_mb_6582" target="_blank">Wiki</a>.
 
 If you only want to reassign buttons and/or encoders to different DIN pins, or LEDs to different DOUT pins, e.g. to improve the layout of your frontpanel boards, you should be able to do this without learning the PIC assembly language:
 - **Buttons:** there is a table in setup\_\*.asm which maps all button functions to digital input pins. Search for CS_MENU_DIN_TABLE

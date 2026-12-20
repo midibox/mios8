@@ -2,7 +2,7 @@
 
 # MIDIbox Hardware Platform, Le Module LED/Thru/COM&nbsp;
 
-<center><img src="mbhp/mbhp_ltc.jpg" height="361" width="500"></center>
+<div><img src="mbhp/mbhp_ltc.jpg" height="361" width="500"></div>
 
 Le module LTC (LED/Thru/COM) est une carte multi-fonctions qui propose:
 - un pilote LED pour le MIDI IN
@@ -25,7 +25,7 @@ vous devez alors installer les deux 74HC00 qui pilotent les LEDs et les
 ports MIDI suppl&eacute;mentaires (&agrave;
 c&ocirc;t&eacute; des r&eacute;sistances et des
 condensateurs)
-<center><img src="mbhp/mbhp_ltc_passive.gif" height="534" width="454"></center>
+<div><img src="mbhp/mbhp_ltc_passive.gif" height="534" width="454"></div>
 
 -Configuration n&deg;2) : vous
 d&eacute;sirez contr&ocirc;ler l'activit&eacute; des ports
@@ -38,28 +38,28 @@ et vous devez retirer l'optocoupleur du module CORE afin
 d'&eacute;viter un court-circuit (il n'est permis d'utiliser qu'un
 seul pilote pour l'entr&eacute;e Rx du PIC, donc soit
 l'optocoupleur 6N138, soit le MAX232, soit un second module CORE)
-<center><img src="mbhp/mbhp_ltc_active.gif" height="534" width="454"></center>
+<div><img src="mbhp/mbhp_ltc_active.gif" height="534" width="454"></div>
 
 Voici un autre exemple pour vous expliquer comment r&eacute;aliser une connection en s&eacute;rie "[MIDIbox Link](midibox_link.html)"
 entre deux ou plusieurs modules CORE lorsque que vous avez choisi
 d'utiliser l'option To-COM&nbsp; (MAX232 install&eacute;):
-<center><img src="mbhp/mbhp_ltc_active_mblink.gif" height="310" width="450"></center>
+<div><img src="mbhp/mbhp_ltc_active_mblink.gif" height="310" width="450"></div>
 
 Et voici un exemple illustrant comment fonctionne l'option To-COM avec des modules MIDIbox SID Ma&icirc;tre/esclaves:
-<center><img src="mbhp/mbhp_ltc_active_mbsid.gif" height="306" width="449"></center>
+<div><img src="mbhp/mbhp_ltc_active_mbsid.gif" height="306" width="449" alt="Et voici un exemple illustrant comment fonctionne l'option To-COM avec des modules MIDIbox SID Ma&icirc;tre/esclaves"></div>
 
 <dl>
 <dt></dt><h2>  T&eacute;l&eacute;chargements </h2>
 <dd>
 </dd><dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
 <tbody><tr>
-<td colspan="4" class="TABCOLOR1"><font size="3">les mod&egrave;les de PCB peuvent &ecirc;tre ouverts, modifi&eacute;s et convertis avec</font><font size="3">&nbsp;<a href="http://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a></font></td>
+<td colspan="4" class="TABCOLOR1"><span class="fs-medium">les mod&egrave;les de PCB peuvent &ecirc;tre ouverts, modifi&eacute;s et convertis avec</span><span class="fs-medium">&nbsp;<a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a></span></td>
 </tr>
 <tr>
-<td class="TABCOLOR1"><font size="2"><strong>Module</strong></font></td>
-<td class="TABCOLOR1"><font size="2"><strong>Sch&eacute;ma</strong></font></td>
-<td class="TABCOLOR1"><font size="2"><strong>Layout</strong></font></td>
-<td class="TABCOLOR1"><font size="2"><strong>Aper&ccedil;u</strong></font></td>
+<td class="TABCOLOR1"><span class="fs-small"><strong>Module</strong></span></td>
+<td class="TABCOLOR1"><span class="fs-small"><strong>Sch&eacute;ma</strong></span></td>
+<td class="TABCOLOR1"><span class="fs-small"><strong>Layout</strong></span></td>
+<td class="TABCOLOR1"><span class="fs-small"><strong>Aper&ccedil;u</strong></span></td>
 </tr>
 <tr>
 <td class="TABCOLOR2"><i>MBHP_LTC_V1</i></td>
@@ -70,17 +70,17 @@ Et voici un exemple illustrant comment fonctionne l'option To-COM avec des modul
 </tbody></table></dd>
 <dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
 <tbody><tr>
-<td colspan="4" class="TABCOLOR1"><font size="3">Informations Compl&eacute;mentaires</font></td>
+<td colspan="4" class="TABCOLOR1"><span class="fs-medium">Informations Compl&eacute;mentaires</span></td>
 </tr>
 <tr>
-<td class="TABCOLOR1"><font size="2"><strong>Fichiers</strong></font></td>
-<td class="TABCOLOR1"><font size="2"><strong>Taille</strong></font></td>
-<td class="TABCOLOR1" nowrap="nowrap"><font size="2"><strong>Description</strong></font></td>
+<td class="TABCOLOR1"><span class="fs-small"><strong>Fichiers</strong></span></td>
+<td class="TABCOLOR1"><span class="fs-small"><strong>Taille</strong></span></td>
+<td class="TABCOLOR1" nowrap="nowrap"><span class="fs-small"><strong>Description</strong></span></td>
 </tr>
 <tr>
 <td class="TABCOLOR2"><a href="mbhp/mbhp_ltc_orderlist.txt">mbhp_ltc_orderlist.txt</a></td>
 <td class="TABCOLOR2">1k</td>
-<td class="TABCOLOR2">Liste de commande chez <a href="http://www.reichelt.de/" target="_blank">Reichelt</a></td>
+<td class="TABCOLOR2">Liste de commande chez <a href="https://www.reichelt.de/" target="_blank">Reichelt</a></td>
 </tr>
 <tr>
 <td class="TABCOLOR2"><a href="midibox_to_com.html">MIDIbox-to-COM</a></td>
@@ -102,9 +102,9 @@ Et voici un exemple illustrant comment fonctionne l'option To-COM avec des modul
 <p class="DESC">Le module LTC dispose des interfaces suivantes:</p>
 </dd><dd><table class="BOX" border="1" cellpadding="0" cellspacing="5" width="100%">
 <tbody><tr>
-<td class="TABCOLOR1"><font size="2"><strong>Nom</strong></font></td>
-<td class="TABCOLOR1"><font size="2"><strong>Nbre. de pins</strong></font></td>
-<td class="TABCOLOR1" nowrap="nowrap"><font size="2"><strong>Description</strong></font></td>
+<td class="TABCOLOR1"><span class="fs-small"><strong>Nom</strong></span></td>
+<td class="TABCOLOR1"><span class="fs-small"><strong>Nbre. de pins</strong></span></td>
+<td class="TABCOLOR1" nowrap="nowrap"><span class="fs-small"><strong>Description</strong></span></td>
 </tr>
 <tr>
 <td class="TABCOLOR2">J1</td>
@@ -142,14 +142,14 @@ Et voici un exemple illustrant comment fonctionne l'option To-COM avec des modul
 <dl>
 <dt></dt><h2>  Composants Utilis&eacute;s </h2>
 <dd>
-<p class="DESC">Voici la liste des composants utilis&eacute;s. Une liste de commande compl&egrave;te chez&nbsp;<a href="http://www.reichelt.de" target="_blank">Reichelt</a>&nbsp;est disponible&nbsp;<a href="mbhp/mbhp_ltc_orderlist.txt">ici</a>,&nbsp;pour les U.S.A. une liste de commande chez MOUSER est disponible sur le site de <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV's</a>,&nbsp;et si vous avez fait une liste pour un fournisseur dans votre pays,
+<p class="DESC">Voici la liste des composants utilis&eacute;s. Une liste de commande compl&egrave;te chez&nbsp;<a href="https://www.reichelt.de" target="_blank">Reichelt</a>&nbsp;est disponible&nbsp;<a href="mbhp/mbhp_ltc_orderlist.txt">ici</a>,&nbsp;pour les U.S.A. une liste de commande chez MOUSER est disponible sur le site de <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV's</a>,&nbsp;et si vous avez fait une liste pour un fournisseur dans votre pays,
 n'h&eacute;sitez pas &agrave; me la faire parvenir, elle sera
 publi&eacute;e ici.</p>
 </dd><dd><table class="BOX" border="1" cellpadding="0" cellspacing="5" width="100%">
 <tbody><tr>
-<td class="TABCOLOR1"><font size="2"><strong>Nom</strong></font></td>
-<td class="TABCOLOR1"><font size="2"><strong>Valeur</strong></font></td>
-<td class="TABCOLOR1" nowrap="nowrap"><font size="2"><strong>Description</strong></font></td>
+<td class="TABCOLOR1"><span class="fs-small"><strong>Nom</strong></span></td>
+<td class="TABCOLOR1"><span class="fs-small"><strong>Valeur</strong></span></td>
+<td class="TABCOLOR1" nowrap="nowrap"><span class="fs-small"><strong>Description</strong></span></td>
 </tr>
 <tr>
 <td class="TABCOLOR2">IC1, IC2</td>
@@ -219,7 +219,7 @@ court-circuit&eacute;s par erreur.</td>
 <dd>
 </dd><dd><table cellpadding="0" cellspacing="0">
 <tbody><tr>
-<td><img src="mbhp/mbhp_ltc_1.jpg" alt="" border="0" height="234" width="280"></td>
+<td><img src="mbhp/mbhp_ltc_1.jpg" border="0" height="234" width="280" alt="Commencez par souder les 5 ponts, ces derniers vous &eacute;vitent d'avoir &agrave; r&eacute;aliser un pcb double-face..."></td>
 <td class="TABCOLOR2">Commencez par souder les 5 ponts, ces derniers
 vous &eacute;vitent d'avoir &agrave; r&eacute;aliser un pcb double-face
 (2-layer). Utilisez pour cela le reste des pattes de vos
@@ -228,35 +228,35 @@ mont&eacute;s, et attendez d'avoir fini tous vos modules avant de les
 jeter! :-)&nbsp;Notez que pour l'un des ponts, un c&acirc;ble isol&eacute; doit &ecirc;tre utilis&eacute;, vu qu'il croise un autre pont.</td>
 </tr>
 <tr>
-<td><img src="mbhp/mbhp_ltc_2.jpg" alt="" border="0" height="200" width="280"></td>
+<td><img src="mbhp/mbhp_ltc_2.jpg" border="0" height="200" width="280" alt="Montez les r&eacute;sistances, condensateurs, socles, connecteurs."></td>
 <td class="TABCOLOR2">Montez les r&eacute;sistances, condensateurs, socles, connecteurs.</td>
 </tr>
 <tr>
-<td><img src="mbhp/mbhp_ltc_7.jpg" alt="" border="0" height="221" width="280"></td>
+<td><img src="mbhp/mbhp_ltc_7.jpg" border="0" height="221" width="280" alt="Montez les deux condensateurs de &quot;bypass&quot; entre Vss et la masse de chaque 74HC00&nbsp;sur la partie..."></td>
 <td class="TABCOLOR2">Montez les deux condensateurs de "bypass" entre Vss et la masse de chaque
 74HC00&nbsp;sur la
 partie inf&eacute;rieure du PCB aussi pr&eacute;s que possible de l'entr&eacute;e +5V des 74HC00.&nbsp;Ils am&eacute;liore la
 stabilit&eacute; de l'alimentation .</td>
 </tr>
 <tr>
-<td><img src="mbhp/mbhp_ltc_3.jpg" alt="" border="0" height="272" width="280"></td>
+<td><img src="mbhp/mbhp_ltc_3.jpg" border="0" height="272" width="280" alt="Connectez le module LTC au&nbsp;module CORE&nbsp; et v&eacute;rifiez les voltages aux socles des ICs: IC1:Vdd(14)..."></td>
 <td class="TABCOLOR2">Connectez le module LTC au&nbsp;module CORE&nbsp; et v&eacute;rifiez les voltages aux socles des ICs:<br>
 IC1:Vdd(14) - IC1:Vss(7) = 5V<br>
 IC2:Vdd(14) - IC2:Vss(7) = 5V<br>
 IC3:Vdd(16) - IC3:Vss(15) = 5V</td>
 </tr>
 <tr>
-<td><img src="mbhp/mbhp_ltc_6.jpg" alt="" border="0" height="290" width="280"></td>
+<td><img src="mbhp/mbhp_ltc_6.jpg" border="0" height="290" width="280" alt="Installez maintenant les deux 74HC00 si vous d&eacute;sirez utiliser le module LTC comme d&eacute;cris plus haut dans la..."></td>
 <td class="TABCOLOR2">Installez maintenant les deux 74HC00 si vous
 d&eacute;sirez utiliser le module LTC comme d&eacute;cris plus haut
 dans la configuration n&deg;1).</td>
 </tr>
 <tr>
-<td><img src="mbhp/mbhp_ltc_5.jpg" alt="" border="0" height="296" width="280"></td>
+<td><img src="mbhp/mbhp_ltc_5.jpg" border="0" height="296" width="280" alt="N'utilisez pas l'optocoupleur (le 6N138 du module CORE) et le MAX232 en m&ecirc;me temps!"></td>
 <td class="TABCOLOR2">N'utilisez pas l'optocoupleur (le 6N138 du module CORE) et le MAX232 en m&ecirc;me temps!</td>
 </tr>
 <tr>
-<td><img src="mbhp/mbhp_ltc_4.jpg" alt="" border="0" height="297" width="280"></td>
+<td><img src="mbhp/mbhp_ltc_4.jpg" border="0" height="297" width="280" alt="Installez le MAX232 si vous souhaitez utiliser le module LTC comme d&eacute;crit dans la configuration n&deg;2)"></td>
 <td class="TABCOLOR2">Installez le MAX232 si vous souhaitez utiliser le module LTC comme d&eacute;crit dans la configuration n&deg;2)</td>
 </tr>
 </tbody></table></dd>

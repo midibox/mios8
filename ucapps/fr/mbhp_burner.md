@@ -2,7 +2,7 @@
 
 # MIDIbox Hardware Platform, PIC Burner
 
-<center><img src="mbhp/mbhp_burner.jpg" height="402" width="501"></center>
+<div><img src="mbhp/mbhp_burner.jpg" height="402" width="501"></div>
 
 Ce programmateur a &eacute;t&eacute;
 d&eacute;velopp&eacute; pour succ&eacute;der au module
@@ -11,11 +11,11 @@ MBHP_JDM
 sur le port parall&egrave;le d'un PC et requiert une alimentation
 externe.
 
-Le MBHP_BURNER est compatible avec le <a href="http://www.sprut.de/electronic/pic/projekte/brenner5/index.htm" target="_blank">Brenner5</a> de <a href="http://www.sprut.de/" target="_blank">sprut.de</a>
+Le MBHP_BURNER est compatible avec le <a href="https://www.sprut.de/electronic/pic/projekte/brenner5/index.htm" target="_blank">Brenner5</a> de <a href="https://www.sprut.de/" target="_blank">sprut.de</a>
 et peut &ecirc;tre utilis&eacute; pour programmer tous les PICs
 des projets MBHP, plus particuli&egrave;rement les PIC16F87x/PIC16F88(A)
-(-&gt; <a href="http://www.sprut.de/electronic/soft/pbrenner.htm" target="_blank">PBrenner</a>) et les PIC18F452 et
-PIC18F4550 (-&gt; <a href="http://www.sprut.de/electronic/soft/p18/p18.htm" target="_blank">P18</a>) - Remerciements &agrave;
+(-&gt; <a href="https://www.sprut.de/electronic/soft/pbrenner.htm" target="_blank">PBrenner</a>) et les PIC18F452 et
+PIC18F4550 (-&gt; <a href="https://www.sprut.de/electronic/soft/p18/p18.htm" target="_blank">P18</a>) - Remerciements &agrave;
 sprut.de pour leurs logiciels!
 
 A la
@@ -36,7 +36,7 @@ notez que...</h2>
 r&eacute;aliser qu'un ou peu de projets MIOS, &agrave; base de
 PIC18F452, il est fortement recommand&eacute; de se contenter
 d'acheter le ou les PIC18F452(s) pr&eacute;programm&eacute;s
-sur les shops en ligne de <a href="http://www.mikes-elektronikseite.de/" target="_blank">Mike</a>
+sur les shops en ligne de <a href="https://www.mikes-elektronikseite.de/" target="_blank">Mike</a>
 ou de <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV</a>.
 Le <a href="mios_bootstrap.html">MIOS Bootstrap Loader</a>
 ne doit &ecirc;tre programm&eacute; qu'une seule et unique fois
@@ -57,17 +57,17 @@ via MIDI.</p>
                 <table border="0" cellpadding="0" cellspacing="5" width="100%">
  <tbody>
                     <tr>
-                      <td colspan="4" class="TABCOLOR1"><font size="3">les
+                      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">les
 mod&egrave;les de PCB peuvent &ecirc;tre ouverts,
-modifi&eacute;s et convertis avec</font><font size="3">&nbsp;<a href="http://www.cadsoft.de/download.htm" target="_blank">Eagle
-Light</a></font></td>
+modifi&eacute;s et convertis avec</span><span class="fs-medium">&nbsp;<a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle
+Light</a></span></td>
  </tr>
  <tr>
- <td class="TABCOLOR1"><font size="2"><strong>Module</strong></font></td>
-                      <td class="TABCOLOR1"><font size="2"><strong>Sch&eacute;mas</strong></font></td>
-                      <td class="TABCOLOR1"><font size="2"><strong>Layout</strong></font></td>
-                      <td class="TABCOLOR1"><font size="2"><strong>Aper&ccedil;u<br>
-                      </strong></font></td>
+ <td class="TABCOLOR1"><span class="fs-small"><strong>Module</strong></span></td>
+                      <td class="TABCOLOR1"><span class="fs-small"><strong>Sch&eacute;mas</strong></span></td>
+                      <td class="TABCOLOR1"><span class="fs-small"><strong>Layout</strong></span></td>
+                      <td class="TABCOLOR1"><span class="fs-small"><strong>Aper&ccedil;u<br>
+                      </strong></span></td>
                     </tr>
  <tr>
  <td class="TABCOLOR2"><i>MBHP_BURNER_V1</i></td>
@@ -89,13 +89,13 @@ Light</a></font></td>
                 <table border="0" cellpadding="0" cellspacing="5" width="100%">
  <tbody>
                     <tr>
- <td colspan="4" class="TABCOLOR1"><font size="3">Informations
-Compl&eacute;mentaires</font></td>
+ <td colspan="4" class="TABCOLOR1"><span class="fs-medium">Informations
+Compl&eacute;mentaires</span></td>
  </tr>
  <tr>
-                      <td class="TABCOLOR1"><font size="2"><strong>Fichier</strong></font></td>
-                      <td class="TABCOLOR1"><font size="2"><strong>Taille</strong></font></td>
-                      <td class="TABCOLOR1" nowrap="nowrap"><font size="2"><strong>Description</strong></font></td>
+                      <td class="TABCOLOR1"><span class="fs-small"><strong>Fichier</strong></span></td>
+                      <td class="TABCOLOR1"><span class="fs-small"><strong>Taille</strong></span></td>
+                      <td class="TABCOLOR1" nowrap="nowrap"><span class="fs-small"><strong>Description</strong></span></td>
                     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mbhp/mbhp_burner_16f88_adapter.pdf">mbhp_burner_16f88_adapter.pdf</a></td>
@@ -105,7 +105,7 @@ Compl&eacute;mentaires</font></td>
  <tr>
  <td class="TABCOLOR2"><a href="mbhp/mbhp_burner_orderlist.txt">mbhp_burner_orderlist.txt</a></td>
                       <td class="TABCOLOR2">1k</td>
- <td class="TABCOLOR2">liste de commande chez <a href="http://www.reichelt.de/" target="_blank">Reichelt</a>&nbsp;</td>
+ <td class="TABCOLOR2">liste de commande chez <a href="https://www.reichelt.de/" target="_blank">Reichelt</a>&nbsp;</td>
                     </tr>
                   </tbody>
                 </table>
@@ -121,7 +121,7 @@ Compl&eacute;mentaires</font></td>
                 <table cellpadding="0" cellspacing="0" width="100%">
  <tbody>
                     <tr>
-                      <td><img src="mbhp/mbhp_burner_1.jpg" alt="" border="0" height="272" width="280"></td>
+                      <td><img src="mbhp/mbhp_burner_1.jpg" border="0" height="272" width="280" alt="Commencez par souder les 2 ponts, ces derniers vous &eacute;vitent d'avoir &agrave; r&eacute;aliser un pcb double-face..."></td>
                       <td class="TABCOLOR2">Commencez par souder les 2 ponts,
 ces derniers vous &eacute;vitent d'avoir &agrave;
 r&eacute;aliser un pcb double-face (2-layer). Utilisez pour cela le
@@ -130,25 +130,25 @@ que vous avez d&eacute;j&agrave; mont&eacute;s, et attendez
 d'avoir fini tous vos modules avant de les jeter! :-)</td>
  </tr>
                     <tr>
- <td><img src="mbhp/mbhp_burner_2.jpg" alt="" border="0" height="250" width="280"></td>
+ <td><img src="mbhp/mbhp_burner_2.jpg" border="0" height="250" width="280" alt="Montez les composants: supports pour CI, R&eacute;sistances, Condensateurs, Diodes, Transistors, Connecteurs..."></td>
                       <td class="TABCOLOR2">Montez les composants: supports pour
 CI,
 R&eacute;sistances, Condensateurs, Diodes, Transistors,
 Connecteurs...</td>
  </tr>
                     <tr>
- <td><img src="mbhp/mbhp_burner_3.jpg" alt="" border="0" height="195" width="281"></td>
+ <td><img src="mbhp/mbhp_burner_3.jpg" border="0" height="195" width="281" alt="Avant d'installer les CI dans leurs supports, ajustez le voltage de programmation tel que c'est expliqu&eacute; dans la..."></td>
                       <td class="TABCOLOR2">Avant d'installer les CI dans leurs
 supports, ajustez le voltage de programmation tel que c'est
 expliqu&eacute; dans la section "Tests".</td>
                     </tr>
  <tr>
- <td><img src="mbhp/mbhp_burner_4.jpg" alt="" border="0" height="180" width="279"></td>
+ <td><img src="mbhp/mbhp_burner_4.jpg" border="0" height="180" width="279" alt="Installez ensuite le PIC dans son support et lancez la programmation du PIC."></td>
                       <td class="TABCOLOR2">Installez ensuite le PIC dans son support
 et lancez la programmation du PIC.</td>
  </tr>
  <tr>
-                      <td><img src="mbhp/mbhp_burner_5.jpg" alt="" border="0" height="203" width="281"></td>
+                      <td><img src="mbhp/mbhp_burner_5.jpg" border="0" height="203" width="281" alt="Le m&ecirc;me circuit sur une platine d'&eacute;ssai."></td>
                       <td class="TABCOLOR2">Le m&ecirc;me circuit sur une platine
 d'&eacute;ssai.</td>
                     </tr>
@@ -158,7 +158,7 @@ d'&eacute;ssai.</td>
  <dd>
                 <p class="DESC">Michael Klein a r&eacute;dig&eacute; un
 tutoriel suppl&eacute;mentaire en allemand et en anglais,
-disponible ici: <a href="http://www.mikes-elektronikseite.de/edrumprojekt.htm" target="_blank">http://www.mikes-elektronikseite.de/edrumprojekt.htm</a></p>
+disponible ici: <a href="https://www.mikes-elektronikseite.de/edrumprojekt.htm" target="_blank">https://www.mikes-elektronikseite.de/edrumprojekt.htm</a></p>
               </dd>
             </dl>
 
@@ -185,16 +185,16 @@ avec le potentiom&egrave;tre P1 en prenant la mesure sur J2:
  <li>Connectez
 le MBHP_BURNER au port parall&egrave;le</li>
  <li>Lancez
-le logiciel de programmation&nbsp;<a href="http://www.sprut.de/electronic/soft/p18/p18.htm" target="_blank">P18</a></li>
+le logiciel de programmation&nbsp;<a href="https://www.sprut.de/electronic/soft/p18/p18.htm" target="_blank">P18</a></li>
                   <li>
-                    <center><img src="howtoprog/p18_2.gif" height="396" width="631"></center>
+                    <div><img src="howtoprog/p18_2.gif" height="396" width="631"></div>
 Si
 le message "programmer detected" ne s'affiche pas, vous pouvez tester
 votre port parall&egrave;le avec un simple test dont la
 proc&eacute;dure est d&eacute;crite dans le fichier d'aide de
 P18</li>
  <li>
-                    <center><img src="howtoprog/p18_1.gif" height="396" width="631"></center>
+                    <div><img src="howtoprog/p18_1.gif" height="396" width="631"></div>
                   </li>
                   <li>Ouvrez
 le menu Options-&gt;Hardware, s&eacute;lectectionnez le mode
@@ -232,7 +232,7 @@ pouvez ensuite installer le PIC dans son support.</li>
 sur "Identify PIC in Programmer" -- le type de PIC doit s'afficher en
 haut &agrave; droite de la fen&ecirc;tre.</li>
  <li>
-                    <center><img src="howtoprog/p18_3.gif" height="396" width="631"></center>
+                    <div><img src="howtoprog/p18_3.gif" height="396" width="631"></div>
                   </li>
                   <li>chargez
 le fichier .hex et cliquez sur "write HEX-file into PIC". P18 va
@@ -277,7 +277,7 @@ requise - voici mon fichier .pkprc file, juste pour information:</p>
               <h2>
                Cr&eacute;dits </h2>
               <dd>
-                <p class="INFO">La majeure partie du circuit est inspir&eacute;e du&nbsp;<a href="http://www.sprut.de/electronic/pic/projekte/brenner5/index.htm" target="_blank">Brenner5</a>&nbsp;de sprut.de, et du <a href="http://www.rotgradpsi.de/mc/picprog/picproge.html" target="_blank">PICProg</a> de Martin Clausen. Remerciements &eacute;galement &agrave; Michael Klein, qui a cr&eacute;&eacute; le Layout du PCB.</p>
+                <p class="INFO">La majeure partie du circuit est inspir&eacute;e du&nbsp;<a href="https://www.sprut.de/electronic/pic/projekte/brenner5/index.htm" target="_blank">Brenner5</a>&nbsp;de sprut.de, et du <a href="http://www.rotgradpsi.de/mc/picprog/picproge.html" target="_blank">PICProg</a> de Martin Clausen. Remerciements &eacute;galement &agrave; Michael Klein, qui a cr&eacute;&eacute; le Layout du PCB.</p>
  </dd>
             </dl>
 

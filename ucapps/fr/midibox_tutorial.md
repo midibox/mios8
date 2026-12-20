@@ -12,7 +12,7 @@ c&ocirc;t&eacute; PC d'un moniteur MIDI avec une fonction MIDI Thru,
 afin de pouvoir v&eacute;rifier quels sont les &eacute;v&egrave;nements
 MIDI entrants. La plupart des moniteurs MIDI dispose d'une option pour
 renvoyer les donn&eacute;es MIDI vers un autre appareil MIDI comme une
-carte son ou un synth&eacute; virtuel. Je vous recommande l'outils <a href="http://www.midiox.com" target="_blank">MIDI-OX</a> &nbsp;de Jamie O'Connell et Jerry Jorgenrud, il est tr&eacute;s bien!!
+carte son ou un synth&eacute; virtuel. Je vous recommande l'outils <a href="https://www.midiox.com" target="_blank">MIDI-OX</a> &nbsp;de Jamie O'Connell et Jerry Jorgenrud, il est tr&eacute;s bien!!
 <table class="BOX" align="center" border="1" cellpadding="3" cellspacing="2" width="100%">
               <tbody>
                 <tr>
@@ -320,7 +320,7 @@ Program Change, PitchBender, ...&nbsp;:</p>
                   <p class="INFO">Sauvegarde et restauration des setups des banques&nbsp; via SysEx Dump</p>
                   </td>
   <td>
-                  <p class="DESC">Voir aussi le&nbsp;<a href="howtosysex.html">SysEx HowTo</a>&nbsp;pour de plus amples informations..
+                  <p class="DESC">Voir aussi le&nbsp;<a href="howto_tools_mbsyx.html">SysEx HowTo</a>&nbsp;pour de plus amples informations..
 Notez que certaines fonctions telles que les valeurs Min/Max pour les
 potars ne peuvent &ecirc;tre configur&eacute;es que via SysEx. </p>
   </td>
@@ -450,7 +450,7 @@ conversion des valeurs de potars en messages de type NRPN et SysEx
 beaucoup de m&eacute;moire etr rendait impossible l'ajout de nouvelles
 fonctions (notez que l'extension de la RAM n'est pas disponibles pour
 les PICs... ;-)\
-Mais gr&acirc;ce &agrave; la fonction de mapping MIDI de <a href="http://www.midiox.com" target="_blank">MIDI-OX</a>
+Mais gr&acirc;ce &agrave; la fonction de mapping MIDI de <a href="https://www.midiox.com" target="_blank">MIDI-OX</a>
 , le contr&ocirc;le des ces types de synth&eacute;s redevient possible.
 Le MIDI Mapper permet de transformer n'importe quel message de
 contr&ocirc;leur en diff&eacute;rent types d'&eacute;v&egrave;nement
@@ -463,6 +463,6 @@ march&eacute;. :)
 
 ## FAQ, Tips & Tricks
 
-Vous trouverez toutes les informations n&eacute;cessaires sur le [Wiki MIDIbox](http://wiki.midibox.org) et le [Forum MIDIbox](http://forum.ucapps.de).
+Vous trouverez toutes les informations n&eacute;cessaires sur le [Wiki MIDIbox](https://wiki.midibox.org) et le [Forum MIDIbox](http://forum.ucapps.de).
 
 <!-- FOOTER -->

@@ -50,13 +50,13 @@ suma de audio.
 Pero hay ayuda: hoy en d&iacute;a se pueden reproducir canciones SID con emuladores en el PC. <a href="http://www.geocities.com/SiliconValley/Lakes/5147/sidplay/download.html" target="_blank">SIDPLAY</a>
 es uno viejo, pero a diferencia del sidplay2, permite enmudecer canales
 de voces del SID (View-&gt;Mixer). El canal aislado se puede reproducir
-tanto con un SID emulado como con <a href="http://www.midibox.org/forum/index.php?topic=2038.0" target="_blank">la MIDIbox</a>.
+tanto con un SID emulado como con <a href="https://www.midibox.org/forum/index.php?topic=2038.0" target="_blank">la MIDIbox</a>.
 Pero el m&eacute;todo m&aacute;s sencillo es escribir la salida del SID
 emulado en un archivo .wav ("File-&gt;Save as", seleccionar tipo de
 archivo ".wav")
 
 Aqu&iacute; finalmente una vista de la base de tambores emulada, que empieza en&nbsp; 0:38, canal #2:
-<img src="howto_sid_wavetables/mbsid-d_bassdrum_emulated.gif" height="130" width="609">
+<img src="howto_sid_wavetables/mbsid-d_bassdrum_emulated.gif" height="130" width="609" alt="Aqu&iacute; finalmente una vista de la base de tambores emulada, que empieza en&nbsp; 0:38, canal #2">
 
 Tenemos las siguientes partes:
 - empieza con una onda triangular, que se mantiene activa durante 20 mS
@@ -240,7 +240,7 @@ envolvente&nbsp; para evitar los&nbsp;
 "hick-ups" (picos) de* *ADSR, que se pueden dar debido a un error de silicona en el chip de sonido SID .*
 
 Y as&iacute; es como queda finalmente la forma de onda, reproducida por hardware-SID:
-<img src="howto_sid_wavetables/mbsid-d_bassdrum_sid.gif" height="133" width="650">
+<img src="howto_sid_wavetables/mbsid-d_bassdrum_sid.gif" height="133" width="650" alt="Y as&iacute; es como queda finalmente la forma de onda, reproducida por hardware-SID">
 
 &iquest;Echas algo de menos? &iexcl;S&iacute;, la onda
 triangular no es visible! Esto se debe al irritante error de delay ADSR
@@ -257,7 +257,7 @@ estableciendo la tasa de liberaci&oacute;n de&nbsp;ADSR en 0. Pero en
 este caso, el sonido no se desvanece m&aacute;s (-&gt; menos
 din&aacute;mico):
 
-<img src="howto_sid_wavetables/mbsid-d_bassdrum_sid_rel0.gif" height="130" width="502">
+<img src="howto_sid_wavetables/mbsid-d_bassdrum_sid_rel0.gif" height="130" width="502" alt="Pero en este caso, el sonido no se desvanece m&aacute;s (-&gt; menos din&aacute;mico)">
 
 Esta es tambi&eacute;n la explicaci&oacute;n de por
 qu&eacute; la mayor&iacute;a de los sonidos preestablecidos del MIDIbox
@@ -291,7 +291,7 @@ limitaci&oacute;n es poco &oacute;ptima si se debe sintonizar un set
 completo de tambores para la canci&oacute;n, por ello he implementado
 un firmware alternativo optimizado para percusi&oacute;n: MIDIbox SID-D.
 
-Puedes encontrar m&aacute;s informaci&oacute;n sobre&nbsp;MIDIbox SID-D solo&nbsp;en <a href="http://www.midibox.org/forum/index.php?topic=5703.0" target="_blank">este art&iacute;culo del foro</a>. Crear&eacute; una p&aacute;gina web individual una vez que el firmware est&eacute; terminado.
+Puedes encontrar m&aacute;s informaci&oacute;n sobre&nbsp;MIDIbox SID-D solo&nbsp;en <a href="https://www.midibox.org/forum/index.php?topic=5703.0" target="_blank">este art&iacute;culo del foro</a>. Crear&eacute; una p&aacute;gina web individual una vez que el firmware est&eacute; terminado.
 
 En esta demo de sonido he usado los sonidos de tambor
 copiados del tema de Rob Hubbard's "Auf Wiedersehen Monty". Los parches
@@ -301,10 +301,10 @@ MBSID-D (carpeta TK, primer drumkit)\
 
 ## Enlaces relacionados
 
-- <a href="http://hvsc.c64.org/" target="_blank">The High Voltage SID Collection (HVSC)</a>
+- <a href="https://hvsc.c64.org/" target="_blank">The High Voltage SID Collection (HVSC)</a>
 - <a href="http://www.geocities.com/SiliconValley/Lakes/5147/sidplay/download.html" target="_blank">SIDPLAY and SIDPLAY 2</a>
 - <a href="http://covertbitops.c64.org" target="_blank">SIDdump</a>
 - [siddump_convert](midibox_sid/siddump_convert_v1.zip)
-- <a href="http://www.perl.com" target="_blank">Perl</a>, <a href="http://www.activestate.com/Products/Download/Register.plex?id=ActivePerl" target="_blank">Active Perl (Windows)</a>
+- <a href="https://www.perl.com" target="_blank">Perl</a>, <a href="https://www.activestate.com/products/perl/" target="_blank">Active Perl (Windows)</a>
 
 <!-- FOOTER -->

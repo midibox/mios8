@@ -2,7 +2,7 @@
 
 # MIDIbox Hardware Platform, Digital IN Module
 
-<center><img src="mbhp/mbhp_din_r5.jpg" width="500" height="229"></center>
+<div><img src="mbhp/mbhp_din_r5.jpg" width="500" height="229"></div>
 
 The DIN module comes with multiple serial registers 74HC165; every register (SR) provides 8 digital inputs, which are sampled with the latch enable signal LD and shifted out with the clock signal CLK. The advantage of using such shift registers is, that they can be cascaded to a long chain without the need of more than 5 cables to the core module. The DIN board has been designed on a way which allows to cascade not only the ICs on the board, but also several DIN modules. But note that it depends on the firmware how much inputs are processed by the core module:
 - MIOS8 based applications typically allow to cascade up to 4 modules (=16 DIN SRs), makes up to 128 digital inputs
@@ -12,16 +12,16 @@ Some applications also allow to scan the shift registers in a so called "matrix"
 <dl>
   <dt><h2>  Download </h2></dt>
   <dd>
-  <p class="DESC"><b>Note:</b> To reduce effort only the DINX4 variant is available at <a href="http://www.mikes-elektronikseite.de" target="_blank">Mikes PCB shop</a> and <a href="https://modularaddict.com/manufacturer/midibox" target="_blank">Modular Addict's MIDIbox Shop</a>. If you don't want to etch the modules by yourself, just use the DINX4 and stuff just only the ICs which are really required.</p>
+  <p class="DESC"><b>Note:</b> To reduce effort only the DINX4 variant is available at <a href="https://www.mikes-elektronikseite.de" target="_blank">Mikes PCB shop</a> and <a href="https://modularaddict.com/manufacturer/midibox" target="_blank">Modular Addict's MIDIbox Shop</a>. If you don't want to etch the modules by yourself, just use the DINX4 and stuff just only the ICs which are really required.</p>
   <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
     <tr>
-      <td colspan="4" class="TABCOLOR1">PCB data, can be viewed, modified and converted with <a href="http://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a>. The .pdf based schematic has been created with <a href="http://opencircuitdesign.com/xcircuit" target="_blank">xcircuit</a>. There are no special eagle schematics available, since components have been netlisted in the .brd file directly!</td>
+      <td colspan="4" class="TABCOLOR1">PCB data, can be viewed, modified and converted with <a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a>. The .pdf based schematic has been created with <a href="https://opencircuitdesign.com/xcircuit" target="_blank">xcircuit</a>. There are no special eagle schematics available, since components have been netlisted in the .brd file directly!</td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Module</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Schematic</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Layout Data (old PCB)</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Quick-view (old PCB)</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Module</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Schematic</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Layout Data (old PCB)</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Quick-view (old PCB)</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><i>MBHP_DINX4_V2</i></td>
@@ -48,10 +48,10 @@ Some applications also allow to scan the shift registers in a so called "matrix"
       <td class="TABCOLOR2"><a href="mbhp/mbhp_dinx1.jpg">mbhp_dinx1.jpg</a></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Module</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Schematic</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Layout Data (revised PCB)</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Quick-view (revised PCB)</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Module</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Schematic</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Layout Data (revised PCB)</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Quick-view (revised PCB)</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><i>MBHP_DINX4_R5</i></td>
@@ -62,22 +62,22 @@ Some applications also allow to scan the shift registers in a so called "matrix"
   </table></dd>
   <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
     <tr>
-      <td colspan="4" class="TABCOLOR1"><font size="3">Additional informations</font></td>
+      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">Additional informations</span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>File</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Size</strong></font></td>
-      <td nowrap class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>File</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Size</strong></span></td>
+      <td nowrap class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mbhp/mbhp_dinx4_orderlist.txt">mbhp_dinx4_orderlist.txt</a></td>
       <td class="TABCOLOR2">1k</td>
-      <td class="TABCOLOR2"><a href="http://www.reichelt.de/" target="_blank">Reichelt</a> orderlist for old layout</td>
+      <td class="TABCOLOR2"><a href="https://www.reichelt.de/" target="_blank">Reichelt</a> orderlist for old layout</td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mbhp/mbhp_dinx4_r5_orderlist.txt">mbhp_dinx4_r5_orderlist.txt</a></td>
       <td class="TABCOLOR2">1k</td>
-      <td class="TABCOLOR2"><a href="http://www.reichelt.de/" target="_blank">Reichelt</a> orderlist for SmashTV layout</td>
+      <td class="TABCOLOR2"><a href="https://www.reichelt.de/" target="_blank">Reichelt</a> orderlist for SmashTV layout</td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mbhp/mbhp_dinx4_32buttons.pdf">mbhp_dinx4_32buttons.pdf</a></td>
@@ -107,7 +107,7 @@ Some applications also allow to scan the shift registers in a so called "matrix"
     <tr>
       <td class="TABCOLOR2"><a href="mbhp/alps_stec16b03.lbr">alps_stec16b03.lbr</a></td>
       <td class="TABCOLOR2">3k</td>
-      <td class="TABCOLOR2">Eagle Library for Alps STEC16B03, provided by Jack (you can contact him via PM in the <a href="http://forum.midibox.org" target="_blank">Forum</a>)</td>
+      <td class="TABCOLOR2">Eagle Library for Alps STEC16B03, provided by Jack (you can contact him via PM in the <a href="https://forum.midibox.org" target="_blank">Forum</a>)</td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mbhp/mbhp_din_touchsensors.pdf">mbhp_din_touchsensors.pdf</a></td>
@@ -124,9 +124,9 @@ Some applications also allow to scan the shift registers in a so called "matrix"
 <p class="DESC">Following interfaces are provided by the DINX4 module:</p>
   <dd><table class="BOX" width="100%" border="1" cellspacing="5" cellpadding="0">
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Name</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>No. of pins</strong></font></td>
-      <td nowrap class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Name</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>No. of pins</strong></span></td>
+      <td nowrap class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2">J1</td>
@@ -154,9 +154,9 @@ Some applications also allow to scan the shift registers in a so called "matrix"
    <dd>
    <dd><table class="BOX" width="100%" border="1" cellspacing="5" cellpadding="0">
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Part Name</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Value</strong></font></td>
-      <td nowrap class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Part Name</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Value</strong></span></td>
+      <td nowrap class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2">IC1, IC2, IC3, IC4</td>
@@ -195,10 +195,10 @@ Some applications also allow to scan the shift registers in a so called "matrix"
 <dl>
   <dt><h2>  Soldering Guide </h2></dt>
   <dd>
-  <p class="DESC">This soldering guide explains how to build a DIN module based on the revised layout from <a href="https://modularaddict.com/manufacturer/midibox" target="_blank">SmashTV</a>. If you want to build a DIN module based on the old layout (e.g. from <a href="http://www.mikes-elektronikseite.de" target="_blank">Mike</a>) please continue at <a href="mbhp_din_oldpcb.html">this page</a>.</p>
+  <p class="DESC">This soldering guide explains how to build a DIN module based on the revised layout from <a href="https://modularaddict.com/manufacturer/midibox" target="_blank">SmashTV</a>. If you want to build a DIN module based on the old layout (e.g. from <a href="https://www.mikes-elektronikseite.de" target="_blank">Mike</a>) please continue at <a href="mbhp_din_oldpcb.html">this page</a>.</p>
   <dd><table cellspacing="0" cellpadding="0">
     <tr>
-      <td><img src="mbhp/mbhp_din_r5_2.jpg" width="280" height="139" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_din_r5_2.jpg" width="280" height="139" border="0" alt="It's always a good idea to start with the smallest components to simplify mounting."></td>
       <td class="TABCOLOR2">It's always a good idea to start with the smallest components to simplify mounting.<br>
 So, start with the caps and resistor arrays:
 <ul>
@@ -207,15 +207,15 @@ So, start with the caps and resistor arrays:
 </li></ul>
     </td></tr>
     <tr>
-      <td><img src="mbhp/mbhp_din_r5_3.jpg" width="280" height="143" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_din_r5_3.jpg" width="280" height="143" border="0" alt="Continue with the 4 IC sockets."></td>
       <td class="TABCOLOR2">Continue with the 4 IC sockets.</td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_din_r5_4.jpg" width="280" height="136" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_din_r5_4.jpg" width="280" height="136" border="0" alt="Thereafter mount the 2x5 SIL headers."></td>
       <td class="TABCOLOR2">Thereafter mount the 2x5 SIL headers. As you can see, we are using "polarized" headers for J1 and J2, and DIL headers for J3-J6, so that the silkscreen (which shows the pin names) won't be hidden. It's your personal choice to use "polarized" headers for these connections as well.</td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_din_r5_5.jpg" width="280" height="130" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_din_r5_5.jpg" width="280" height="130" border="0" alt="Finally put the 74HC165 ICs into the sockets."></td>
       <td class="TABCOLOR2">Finally put the 74HC165 ICs into the sockets. Your module is now ready for use!</td>
     </tr>
     <tr>

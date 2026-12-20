@@ -6,7 +6,7 @@
 
 ### Erstellt im Januar 2000
 
-<center><img src="midibox/midibox_plus_foto.jpg" width="575"></center>
+<div><img src="midibox/midibox_plus_foto.jpg" width="575"></div>
 
 Die MIDIbox Plus ist ein komplettes Re-Design der ersten
 MIDIbox mit besserer Hardware (PIC16F874) und neuen Funktionen:
@@ -73,7 +73,7 @@ kann durch Doppelklick auf einer beliebigen Layertaste umgeschaltet werden.
 <tr>
    <td>
       <p class="INFO">Fader Mode</p>
-      <img src="midibox/midibox_plus_display1.jpg" width="250" height="75">
+      <img src="midibox/midibox_plus_display1.jpg" width="250" height="75" alt="Value Mode">
    </td>
    <td>
       <p class="INFO">Value Mode</p>
@@ -613,7 +613,7 @@ die im Superlayer 9 und 10 anzuw&auml;hlen sind:</p>
    <dt><h2>  Alternative Modi </h2></dt>
    <dd>
 <p class="DESC">Drei alternative Modi stehen zur Verf&uuml;gung, die speziell zur Ansteuerung von heutzutage g&auml;ngigen Sequenzern und Software-Synthesizern eingebaut wurden. Sie lassen sich w&auml;hrend des Einschaltvorgangs selektieren: MIDIbox ausschalten, entsprechende Taste dr&uuml;cken, MIDIbox wieder einschalten. Eine genaue Erkl&auml;rung der Modi befindet sich im <a href="old_midibox_intro_de.html">Tutorial</a>.
-</p><center>
+</p><div>
    <table align="CENTER" border cellspacing="2" cellpadding="3">
    <tr>
    <th> <p class="INFO">Taste</p> </th>
@@ -644,7 +644,7 @@ die im Superlayer 9 und 10 anzuw&auml;hlen sind:</p>
    <td> <p class="INFO">Snapper &amp; Direct Mode</p></td>
    </tr>
    </table>
-</center>
+</div>
    </dd>
 </dl>
 
@@ -652,7 +652,7 @@ die im Superlayer 9 und 10 anzuw&auml;hlen sind:</p>
    <dt><h2>  Demo-Song </h2></dt>
    <dd>
 <p class="DESC">Demo-Songs, die ich mit einer AWE64, SBLive Value und nat&uuml;rlich der MIDIbox erstellt habe, sind unter
-<a href="http://www.mp3.de/home/frequencies" target="_blank">http://www.mp3.de/home/frequencies</a>
+<a href="https://www.mp3.de/home/frequencies" target="_blank">https://www.mp3.de/home/frequencies</a>
 zu finden.
    </p></dd>
 </dl>

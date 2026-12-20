@@ -4,7 +4,7 @@
 
 ### Date de Cr&eacute;ation: 2002/2003
 
-<center><img src="midibox_sid/midibox_sid_cs2.jpg" height="502" width="575"></center>
+<div><img src="midibox_sid/midibox_sid_cs2.jpg" height="502" width="575"></div>
 
 **NOTE:** This design is expired! In 2007 MIDIbox SID V2 has been developed which replaced the old version. See [this page](midibox_sid.html) for more details.
 
@@ -27,16 +27,16 @@ SID permet de contr&ocirc;ler le chip SID via MIDI.
 L'id&eacute;e n'est pas nouvelle, et d'autres projets similaires
 pour redonner vie &agrave; ce chip ont d&eacute;j&agrave;
 vu le jour ces derni&egrave;res ann&eacute;es:
-- <a href="http://web.archive.org/web/20070309055445/http://stud1.tuwien.ac.at/~e9426444/index.html" target="_blank">SID Homepage</a> par Andreas Varga,
+- <a href="https://web.archive.org/web/20070309055445/http://stud1.tuwien.ac.at/~e9426444/index.html" target="_blank">SID Homepage</a> par Andreas Varga,
   avec quelques informations techniques int&eacute;ressantes
-- <a href="http://hct.ece.ubc.ca/research/sidgroove/indexold.html" target="_blank">SIDgroove</a> un
+- <a href="https://hct.ece.ubc.ca/research/sidgroove/indexold.html" target="_blank">SIDgroove</a> un
   synth&eacute;tiseur SID "DIY", con&ccedil;u autour de deux PICs
   Master/Slave, tr&eacute;s bien document&eacute;
 - <a href="http://www.buchi.de/" target="_blank">Parallel SID</a> -&nbsp;un autre
   synth&eacute;tiseur SID "DIY" - merci Buchi pour ces conseils
   concernant les sorties audio du SID!
-- <a href="http://catchpole.net/sidrack.html" target="_blank">SIDrack</a> par Christian Catchpole
-- <a href="http://www.funet.fi/pub/cbm/schematics/computers/c64/" target="_blank">C64 schematics</a> des informations
+- <a href="https://catchpole.net/sidrack.html" target="_blank">SIDrack</a> par Christian Catchpole
+- <a href="https://www.funet.fi/pub/cbm/schematics/computers/c64/" target="_blank">C64 schematics</a> des informations
   tr&eacute;s utiles pour le choix des condensateurs de filtrage et
   l'amplification de la sortie
 - <a href="http://www.sidstation.com" target="_blank">SidStation</a> - un produit commercial
@@ -156,7 +156,7 @@ des
 extensions analogiques et bien s&ucirc;r une surface de
 contr&ocirc;le
 compl&egrave;te.
-<center><img src="midibox_sid/midibox_sid.jpg" height="347" width="575"></center>
+<div><img src="midibox_sid/midibox_sid.jpg" height="347" width="575"></div>
 
 La photo ci-dessus montre la
 configuration
@@ -203,10 +203,10 @@ la version V1.2, la MIDIbox SID peut aussi inter-agir avec un
 fonctionner qous
 n'importe quel OS supportant java (Windows/Mac
 OS/Linux/Solaris/...):
-<center><a href="midibox_sid/mbsid_editor_preview2.gif"><img src="midibox_sid/mbsid_editor_preview2_pre.gif" height="323" width="540"></a></center>
+<div><a href="midibox_sid/mbsid_editor_preview2.gif"><img src="midibox_sid/mbsid_editor_preview2_pre.gif" height="323" width="540"></a></div>
 
-<center><a href="midibox_sid/mbsid_editor_preview2.gif">Cliquez ici
-pour agrandir l'image</a></center>
+<div><a href="midibox_sid/mbsid_editor_preview2.gif">Cliquez ici
+pour agrandir l'image</a></div>
 
 Bien s&ucirc;r, tout cela
 ne remplace pas une
@@ -265,7 +265,7 @@ le "Delta Theme" de Rob Hubbard,
 pass&eacute; dans un filtre "Moog" externe, ce filtre est
 contr&ocirc;l&eacute; via les soties CV du module
 AOUT&nbsp;. Voir
-aussi&nbsp; <a href="http://www.midibox.org/forum/index.php?topic=2821.0" target="_blank">cet article du forum</a> pour plus
+aussi&nbsp; <a href="https://www.midibox.org/forum/index.php?topic=2821.0" target="_blank">cet article du forum</a> pour plus
 d'informations et de samples.
                       </span></td>
                     </tr>
@@ -378,7 +378,7 @@ for MIDIbox SID in 303 (Bassline) mode</a> </td>
                     </tr>
                     <tr>
                       <td> <span class="NORM">Vous
-trouverez le titre 'Lovesong for my SIDs' sur <a href="http://mp3.de/frequencies">cette page</a> :-)</span>
+trouverez le titre 'Lovesong for my SIDs' sur <a href="https://mp3.de/frequencies">cette page</a> :-)</span>
                       </td>
                     </tr>
                     <tr>
@@ -407,12 +407,12 @@ SIDs.</p>
                 <table border="0" cellpadding="0" cellspacing="5" width="100%">
                   <tbody>
                     <tr>
-                      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>La Configuration Minimale</strong></font></td>
+                      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>La Configuration Minimale</strong></span></td>
                     </tr>
                     <tr>
-                      <td class="TABCOLOR1"><font size="2"><strong>PIC16F</strong></font></td>
-                      <td class="TABCOLOR1"><font size="2"><strong><a href="mios.html">PIC18F</a></strong></font></td>
-                      <td class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
+                      <td class="TABCOLOR1"><span class="fs-small"><strong>PIC16F</strong></span></td>
+                      <td class="TABCOLOR1"><span class="fs-small"><strong><a href="mios.html">PIC18F</a></strong></span></td>
+                      <td class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
                     </tr>
                     <tr>
                       <td class="TABCOLOR2"><img src="images/bullet.gif" alt=""></td>
@@ -445,7 +445,7 @@ les frais d'envoi.</li>
 environ 3 EUR, ou vous pouvez
 commander des PCBs pr&ecirc;ts &agrave; l'emploi (disponibles
 sur les
-sites <a href="http://www.mikes-elektronikseite.de/midiseite.htm" target="_blank">www.mikes-elektronikseite.de</a> et <a href="http://mbhp.coinoptech.com/" target="_blank">http://mbhp.coinoptech.com</a>):
+sites <a href="https://www.mikes-elektronikseite.de/midiseite.htm" target="_blank">www.mikes-elektronikseite.de</a> et <a href="http://mbhp.coinoptech.com/" target="_blank">http://mbhp.coinoptech.com</a>):
 12 EUR/US $14 + frais d'envoi.</li>
                         <li>Une alimentation (une alimentation de
 C64): environ 6 EUR</li>
@@ -477,13 +477,13 @@ et le num&eacute;ro du Patch, et le canal MIDI.</li>
                       </td>
                     </tr>
                     <tr>
-                      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Unit&eacute; de
-Contr&ocirc;le (Step A)</strong></font></td>
+                      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Unit&eacute; de
+Contr&ocirc;le (Step A)</strong></span></td>
                     </tr>
                     <tr>
-                      <td class="TABCOLOR1"><font size="2"><strong>PIC16F</strong></font></td>
-                      <td class="TABCOLOR1"><font size="2"><strong><a href="mios.html">PIC18F</a></strong></font></td>
-                      <td class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
+                      <td class="TABCOLOR1"><span class="fs-small"><strong>PIC16F</strong></span></td>
+                      <td class="TABCOLOR1"><span class="fs-small"><strong><a href="mios.html">PIC18F</a></strong></span></td>
+                      <td class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
                     </tr>
                     <tr>
                       <td class="TABCOLOR2">non</td>
@@ -516,12 +516,12 @@ l'encodeur rotatif,
 1..6 EUR pour tous les boutons (en fonction de la qualit&eacute;) </td>
                     </tr>
                     <tr>
-                      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Solution </strong></font><font size="3"><strong>Multi SID&nbsp; (Step B)</strong></font></td>
+                      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Solution </strong></span><span class="fs-medium"><strong>Multi SID&nbsp; (Step B)</strong></span></td>
                     </tr>
                     <tr>
-                      <td class="TABCOLOR1"><font size="2"><strong>PIC16F</strong></font></td>
-                      <td class="TABCOLOR1"><font size="2"><strong><a href="mios.html">PIC18F</a></strong></font></td>
-                      <td class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
+                      <td class="TABCOLOR1"><span class="fs-small"><strong>PIC16F</strong></span></td>
+                      <td class="TABCOLOR1"><span class="fs-small"><strong><a href="mios.html">PIC18F</a></strong></span></td>
+                      <td class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
                     </tr>
                     <tr>
                       <td class="TABCOLOR2">non</td>
@@ -545,13 +545,13 @@ elle dispose aussi d'un sortie +5V pour alimenter les modules CORE
                       </td>
                     </tr>
                     <tr>
-                      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Surface de Contr&ocirc;le
-Compl&egrave;te (Step C)</strong></font></td>
+                      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Surface de Contr&ocirc;le
+Compl&egrave;te (Step C)</strong></span></td>
                     </tr>
                     <tr>
-                      <td class="TABCOLOR1"><font size="2"><strong>PIC16F</strong></font></td>
-                      <td class="TABCOLOR1"><font size="2"><strong><a href="mios.html">PIC18F</a></strong></font></td>
-                      <td class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
+                      <td class="TABCOLOR1"><span class="fs-small"><strong>PIC16F</strong></span></td>
+                      <td class="TABCOLOR1"><span class="fs-small"><strong><a href="mios.html">PIC18F</a></strong></span></td>
+                      <td class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
                     </tr>
                     <tr>
                       <td class="TABCOLOR2">non</td>
@@ -578,7 +578,7 @@ de
 choisir ici des encodeurs "sans d&eacute;tente"
 (non-detented), mais des encodeurs avec d&eacute;tente
 fonctionneront
-aussi tr&eacute;s bien, par exemple les M-SW-ROT de <a href="http://www.voti.nl/winkel/producten.html#M-SW-ROT" target="_blank">Voti</a> ou les encodeurs Bourns de <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV's
+aussi tr&eacute;s bien, par exemple les M-SW-ROT de <a href="https://www.voti.nl/winkel/producten.html#M-SW-ROT" target="_blank">Voti</a> ou les encodeurs Bourns de <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV's
 Shop</a>)</li>
                         <li>32 boutons suppl&eacute;mentaires</li>
                         <li>99 LEDs</li>
@@ -604,7 +604,7 @@ EUR!) </td>
 Questions &amp; R&eacute;ponses </h2>
               <dd>
                 <p class="DESC">Cette partie a
-&eacute;t&eacute; transf&eacute;r&eacute;e sur le <a href="http://wiki.midibox.org" target="_blank">MIDIbox
+&eacute;t&eacute; transf&eacute;r&eacute;e sur le <a href="https://wiki.midibox.org" target="_blank">MIDIbox
 Wiki</a>. Vous y trouverez la MIDIboxSIDFAQ</p>
               </dd>
             </dl>
@@ -617,12 +617,12 @@ T&eacute;l&eacute;chargements </h2>
                 <table border="0" cellpadding="0" cellspacing="5" width="100%">
                   <tbody>
                     <tr>
-                      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Sch&eacute;ma &amp; PCBs</strong></font></td>
+                      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Sch&eacute;ma &amp; PCBs</strong></span></td>
                     </tr>
                     <tr>
-                      <td class="TABCOLOR1"><font size="2"><strong>Fichier</strong></font></td>
-                      <td class="TABCOLOR1"><font size="2"><strong>Taille</strong></font></td>
-                      <td class="TABCOLOR1" nowrap="nowrap"><font size="2"><strong>Description</strong></font></td>
+                      <td class="TABCOLOR1"><span class="fs-small"><strong>Fichier</strong></span></td>
+                      <td class="TABCOLOR1"><span class="fs-small"><strong>Taille</strong></span></td>
+                      <td class="TABCOLOR1" nowrap="nowrap"><span class="fs-small"><strong>Description</strong></span></td>
                     </tr>
                     <tr>
                       <td class="TABCOLOR2"><a href="mbhp.html">MBHP</a></td>
@@ -638,7 +638,7 @@ sont requis.</td>
 de Contr&ocirc;le</td>
                     </tr>
                     <tr>
-                      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Firmware</strong></font></td>
+                      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Firmware</strong></span></td>
                     </tr>
                     <tr>
                       <td class="TABCOLOR2"><a href="mios_download.html">MIOS Download</a></td>
@@ -672,10 +672,10 @@ SysEx du SID</td>
 du MIDIbox SID&nbsp;</td>
                     </tr>
                     <tr>
-                      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Patches</strong></font></td>
+                      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Patches</strong></span></td>
                     </tr>
                     <tr>
-                      <td class="TABCOLOR2"><a href="midibox_sid/preset_patches_20060227.zip">preset_patches_20060227.zip</a></td>
+                      <td class="TABCOLOR2"><a href="midibox_sid/preset_patches_20060820.zip">preset_patches_20060227.zip</a></td>
                       <td class="TABCOLOR2">400k</td>
                       <td class="TABCOLOR2">128+9
 Preset Patches pour le MIDIbox SID + 4096 Random Patches + le "Random
@@ -683,13 +683,13 @@ Generator". Consultez d'abord le fichier README.txt pr&eacute;sent
 dans l'archive.</td>
                     </tr>
                     <tr>
-                      <td class="TABCOLOR2"><a href="http://www.automatic-brain.de/midibox/" target="_blank">www.automatic-brain.de/midibox</a></td>
+                      <td class="TABCOLOR2"><a href="https://www.automatic-brain.de/midibox/" target="_blank">www.automatic-brain.de/midibox</a></td>
                       <td class="TABCOLOR2">LINK</td>
                       <td class="TABCOLOR2">Le "MIDIbox
 SID Patch Manager" de TL, pour Windows</td>
                     </tr>
                     <tr>
-                      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>SysEx Editor</strong></font></td>
+                      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>SysEx Editor</strong></span></td>
                     </tr>
                     <tr>
                       <td class="TABCOLOR2"><a href="jsynthlib.html">JSynthLib</a></td>
@@ -698,17 +698,17 @@ SID Patch Manager" de TL, pour Windows</td>
 based MIDIbox SID editor</td>
                     </tr>
                     <tr>
-                      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Misc.</strong></font></td>
+                      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Misc.</strong></span></td>
                     </tr>
                     <tr>
-                      <td class="TABCOLOR2"><a href="http://wiki.midibox.org" target="_blank">MIDIbox
+                      <td class="TABCOLOR2"><a href="https://wiki.midibox.org" target="_blank">MIDIbox
 Wiki</a></td>
                       <td class="TABCOLOR2">LINK</td>
                       <td class="TABCOLOR2">Des
 informations suppl&eacute;mentaires sur les MIDIbox et le MIOS</td>
                     </tr>
                     <tr>
-                      <td class="TABCOLOR2"><a href="http://forum.midibox.org">MIDIbox Forum</a></td>
+                      <td class="TABCOLOR2"><a href="https://forum.midibox.org">MIDIbox Forum</a></td>
                       <td class="TABCOLOR2">LINK</td>
                       <td class="TABCOLOR2">Le support du
 Forum MIDIbox&nbsp;</td>
@@ -738,27 +738,27 @@ Deux MIDIbox SID sans la Surface de Contr&ocirc;le - la solution
               <b>SID Crazy:</b> le sol de Ian Hurlock
 apr&eacute;s qu'il ait "cannibalis&eacute;" quelques vieux C64s
 ;-)</p>
-              <p class="INFO"><img src="thomas4.jpg" height="431" width="575"><br>
+              <p class="INFO"><img src="https://www.midibox.org/midibox_gallery/thomas4.jpg" height="431" width="575"><br>
 MIDIbox SID par Thomas </p>
-              <p class="INFO"><img src="arto1.jpg" height="431" width="575"><br>
+              <p class="INFO"><img src="https://www.midibox.org/midibox_gallery/arto1.jpg" height="431" width="575"><br>
 MIDIbox SID par Arto </p>
-              <p class="INFO"><img src="dan_sid1.jpg" height="240" width="320"><br>
+              <p class="INFO"><img src="https://www.midibox.org/midibox_gallery/dan_sid1.jpg" height="240" width="320"><br>
 MIDIbox SID par d2k </p>
-              <p class="INFO"><img src="pay_c9.jpg" height="431" width="575"><br>
+              <p class="INFO"><img src="https://www.midibox.org/midibox_gallery/pay_c9.jpg" height="431" width="575"><br>
 MIDIbox SID de PayC (c'est celle d'en haut!) ;-)</p>
-              <p class="INFO"><img src="paul1.jpg" height="431" width="575"><br>
+              <p class="INFO"><img src="https://www.midibox.org/midibox_gallery/paul1.jpg" height="431" width="575"><br>
 La MIDIbox SID de Trapstate</p>
-              <p class="INFO"><img src="michele1.jpg" height="316" width="575"><br>
+              <p class="INFO"><img src="https://www.midibox.org/midibox_gallery/michele1.jpg" height="316" width="575"><br>
 MIDIbox SID par Majo </p>
-              <p class="INFO"><img src="chriss2.jpg" height="431" width="575"><br>
+              <p class="INFO"><img src="https://www.midibox.org/midibox_gallery/chriss2.jpg" height="431" width="575"><br>
 MIDIbox SID par Chriss </p>
-              <p class="INFO"><img src="matteo9.jpg" height="375" width="575"><br>
+              <p class="INFO"><img src="https://www.midibox.org/midibox_gallery/matteo9.jpg" height="375" width="575"><br>
 &nbsp;MIDIbox SID de Matteo</p>
-              <p class="INFO"><img src="seppoman2.jpg" height="204" width="575"><br>
+              <p class="INFO"><img src="https://www.midibox.org/midibox_gallery/seppoman2.jpg" height="204" width="575"><br>
 MIDIbox SID par Seppoman </p>
-              <p class="INFO"><img src="steven1.jpg" height="431" width="575"><br>
+              <p class="INFO"><img src="https://www.midibox.org/midibox_gallery/steven1.jpg" height="431" width="575"><br>
 La MIDIbox SID de Steven</p>
-              <p class="INFO"><img src="jurbo2.jpg" height="431" width="575"><br>
+              <p class="INFO"><img src="https://www.midibox.org/midibox_gallery/jurbo2.jpg" height="431" width="575"><br>
 MIDIbox SID par Jurbo </p>
               <p class="INFO">Vous trouverez plus de
 photos dans la <a href="midibox_gallery.html">MIDIbox

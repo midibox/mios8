@@ -4,7 +4,7 @@
 
 ### Date de Cr&eacute;ation: F&eacute;vrier 2000
 
-<center><img src="midimon/midimon.jpg" width="575"></center>
+<div><img src="midimon/midimon.jpg" width="575"></div>
 
 Le MIDI Monitor permets de visualiser de mani&egrave;re
 lisible tous les &eacute;v&egrave;nements MIDI re&ccedil;us sur
@@ -29,7 +29,7 @@ En option, un &eacute;cran LED &agrave; 8 digits peut
 MIDI-Time-Code (ou la position de song). Si vous ne souhaitez utiliser
 ce circuit que comme MTC Monitor, il vous suffit de ne monter que
 l'&eacute;cran LED-digits.
-<center><img src="midimon/midimon_mtc.jpg" width="575"></center>
+<div><img src="midimon/midimon_mtc.jpg" width="575"></div>
 
 <table align="center" cellpadding="3" cellspacing="2">
   <tbody><tr>   
@@ -60,12 +60,12 @@ simultan&eacute;ment.</p></td>
   <dt></dt><h2>  T&eacute;l&eacute;chargements </h2>
   <dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
     <tbody><tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Sch&eacute;mas</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Sch&eacute;mas</strong></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Fichiers</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Taille</strong></font></td>
-      <td class="TABCOLOR1" nowrap="nowrap"><font size="2"><strong>Description</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Fichiers</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Taille</strong></span></td>
+      <td class="TABCOLOR1" nowrap="nowrap"><span class="fs-small"><strong>Description</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="midimon/midimon.pdf">midimon.pdf</a></td>
@@ -83,7 +83,7 @@ simultan&eacute;ment.</p></td>
       <td class="TABCOLOR2">Diagramme de connection au module <a href="mbhp_dout.html">DOUTX4</a>&nbsp;</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>PCBs</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>PCBs</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mbhp.html">MBHP</a></td>
@@ -91,7 +91,7 @@ simultan&eacute;ment.</p></td>
       <td class="TABCOLOR2">voir MIDIbox Hardware Platform</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Firmwares</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Firmwares</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mios_download.html">MIOS Download</a></td>
@@ -104,15 +104,15 @@ simultan&eacute;ment.</p></td>
       <td class="TABCOLOR2">Firmware pour les PIC16F877 (expir&eacute;, ne pas utiliser pour de nouvelle MIDIbox!)</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Misc.</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Misc.</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="midimon/midimon_resarray.jpg">midimon_resarray.jpg</a></td>
       <td class="TABCOLOR2">11k</td>
-      <td class="TABCOLOR2">Comment connecter une "resistor array" (r&eacute;sistances en ligne) (<a href="http://www.reichelt.de" target="_blank">Reichelt</a> part #SIL9-8 10k, EUR 0.12) au module <a href="mbhp_core.html">MBHP_CORE</a>&nbsp;</td>
+      <td class="TABCOLOR2">Comment connecter une "resistor array" (r&eacute;sistances en ligne) (<a href="https://www.reichelt.de" target="_blank">Reichelt</a> part #SIL9-8 10k, EUR 0.12) au module <a href="mbhp_core.html">MBHP_CORE</a>&nbsp;</td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://wiki.midibox.org" target="_blank">MIDIbox Wiki</a></td>
+      <td class="TABCOLOR2"><a href="https://wiki.midibox.org" target="_blank">MIDIbox Wiki</a></td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">Informations suppl&eacute;mentaires sur les MIDIbox et le MIOS</td>
     </tr>

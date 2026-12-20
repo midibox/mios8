@@ -8,6 +8,8 @@
 
 This chapter lists all configuration commands and parameters of the .NGC file. If this format is new to you, please read the [First Steps chapter](midibox_ng_manual_fs.html) first to get a basic understanding.
 
+<!-- TOC -->
+
 ## Syntax
 
 The syntax of the .NGC file is tailored around the need to express the processing of MIDI events in an extendable format, so that simple operations can be defined with a small number of parameters, and complex configurations are (hopefully) still human readable. Each parameter has a name which will cause a bit more writing effort, on the other hand this will allow to provide extensions in future firmware versions without compatibility issues.
@@ -95,7 +97,7 @@ Available controllers are:
 - *MF*: up to 4 [MBHP_MF_NG](mbhp_mf_ng.html) modules can be connected, which means that up to 32 motorfaders can be used as controllers. The modules are configured with the MF command which is described later in this chapter.\
   The faders of the first MBHP_MF_NG module are available as MF controller 1-8, the faders of the second module as MF controller 9-16, etc.\
   The *hw_id* ranges from 1..32
-- *CV*: up to 4 [MBHP_AOUT](mbhp_aout.html) or 4 [MBHP_AOUT_LC](mbhp_aout_lc.html) or 4 <a href="http://www.midibox.org/dokuwiki/aout_ng" target="_blank">MBHP_AOUT_NG</a> modules can be connected, which means that up to 32 CV channels can be controlled. The modules are configured with the AOUT command which is described later in this chapter.\
+- *CV*: up to 4 [MBHP_AOUT](mbhp_aout.html) or 4 [MBHP_AOUT_LC](mbhp_aout_lc.html) or 4 <a href="https://www.midibox.org/dokuwiki/aout_ng" target="_blank">MBHP_AOUT_NG</a> modules can be connected, which means that up to 32 CV channels can be controlled. The modules are configured with the AOUT command which is described later in this chapter.\
   The *hw_id* ranges from 1..32
 - *KB*: up to 2 [MIDI Keyboards with (or without) velocity](midibox_kb.html) can be scanned. The same driver as for MIDIbox KB is used.\
   The *hw_id* ranges from 1..2
@@ -248,7 +250,7 @@ The EVENT\_\* commands confgure "virtual control elements" which will act as a M
   </tr>
   <tr>
     <td class="TABCOLOR2" width="150"><i>EVENT_CV</i></td>
-    <td class="TABCOLOR2">A CV channel can receive a MIDI event and forward the value to the <a href="mbhp_aout.html">MBHP_AOUT</a>, <a href="mbhp_aout_lc.html">MBHP_AOUT_LC</a> or <a href="http://www.midibox.org/dokuwiki/aout_ng">MBHP_AOUT_NG</a> module(s). Up to 4 modules are supported, which means that up to 32 channels are available!<br><b>Note:</b> it isn't possible to mix the module types - so, either 4 MBHP_AOUT, or 4 MBHP_AOUT_LC, or 4 MBHP_AOUT_NG modules can be used!<br>There is a special handling for note events: they are processed through note stacks (each channel has its own) so that MBNG can also be used to play synths from a MIDI keyboard.
+    <td class="TABCOLOR2">A CV channel can receive a MIDI event and forward the value to the <a href="mbhp_aout.html">MBHP_AOUT</a>, <a href="mbhp_aout_lc.html">MBHP_AOUT_LC</a> or <a href="https://www.midibox.org/dokuwiki/aout_ng">MBHP_AOUT_NG</a> module(s). Up to 4 modules are supported, which means that up to 32 channels are available!<br><b>Note:</b> it isn't possible to mix the module types - so, either 4 MBHP_AOUT, or 4 MBHP_AOUT_LC, or 4 MBHP_AOUT_NG modules can be used!<br>There is a special handling for note events: they are processed through note stacks (each channel has its own) so that MBNG can also be used to play synths from a MIDI keyboard.
     </td>
   </tr>
   <tr>
@@ -1093,7 +1095,7 @@ The ENC command configures rotary encoders which are connected to a [MBHP_DIN](m
   <tr>
     <td class="TABCOLOR2" width="150"><i>type=&lt;name&gt;</i></td>
     <td class="TABCOLOR2">Sets the encoder type: <i>non_detented</i>, <i>detented1</i>, <i>detented2</i> or <i>detented3</i>.<br>
-      A documentation about these types can be found in <a href="http://www.midibox.org/dokuwiki/doku.php?id=encoders" target="_blank">this Wiki article</a>.
+      A documentation about these types can be found in <a href="https://www.midibox.org/dokuwiki/doku.php?id=encoders" target="_blank">this Wiki article</a>.
     </td>
   </tr>
 </table>
@@ -1505,7 +1507,7 @@ It spreads the deadband around the center position by +/- 40 (in 12bit resolutio
 ## MF
 
 The MF command configures the [MBHP_MF_NG](mbhp_mf_ng.html) module. The module has to be configured for "Motormix" emulation, because this protocol allows to send and receive fader movements over dedicated MIDI channels with 14bit resolution. It's allowed to connect multiple modules in a MIDI chain, in such a case the MIDI merger has to be configured as "MIDIbox Link Endpoint" for the last module, and as "MIDIbox Link Forwarding Point" for the remaining modules in the MBHP_MF_NG configuration tool which is part of [MIOS Studio](mios_studio.html):
-<center><img src="mios_studio/mios_studio_mbhp_mf_ng_tool.png" width="702" height="680"></center>
+<div><img src="mios_studio/mios_studio_mbhp_mf_ng_tool.png" width="702" height="680"></div>
 
 List of parameters:
 <table width="100%" border="0" cellspacing="5" cellpadding="0">
@@ -1560,7 +1562,7 @@ List of parameters:
         <li><i>type=none</i>: disables the AOUT modules -&gt; no CV channels available!
         </li><li><i>type=AOUT</i>: selects the <a href="mbhp_aout.html">MBHP_AOUT</a> module
         </li><li><i>type=AOUT_LC</i>: selects the <a href="mbhp_aout_lc.html">MBHP_AOUT_LC</a> module
-        </li><li><i>type=AOUT_NG</i>: selects the <a href="http://www.midibox.org/dokuwiki/aout_ng" target="_blank">MBHP_AOUT_NG</a> module
+        </li><li><i>type=AOUT_NG</i>: selects the <a href="https://www.midibox.org/dokuwiki/aout_ng" target="_blank">MBHP_AOUT_NG</a> module
       </li></ul>
   </td></tr>
   <tr>
@@ -1785,7 +1787,7 @@ Each OSC port has an individual remote IP, a remote port (to which OSC packets w
         </li><li><i>Int</i>: uses human readable pathes, values are in integer format
         </li><li><i>Flt</i>: uses human readable pathes, values are in float format
         </li><li><i>MPP</i>: selects format which is used by <a href="http://moocowmusic.com/PianistPro/index.html" target="_blank">Pianist Pro</a>
-        </li><li><i>TOSC</i>: selects format which is used by <a href="http://hexler.net/software/touchosc" target="_blank">TouchOSC</a>
+        </li><li><i>TOSC</i>: selects format which is used by <a href="https://hexler.net/software/touchosc" target="_blank">TouchOSC</a>
       </li></ul>
       Additional modes can be added in future on request:
       </td>

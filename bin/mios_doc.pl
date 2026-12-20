@@ -4,21 +4,31 @@
 # Thorsten Klose (2003-02-23)
 #
 # SYNTAX: mios_doc.pl <file(s)>
-# EXAMPLE: ./mios_doc.pl ../src/*.inc
+# EXAMPLE: cd mios; ../bin/mios_doc.pl *.inc
+#
+# Writes the ucapps.de source pages mios8_fun.md and cmios8_fun.md into
+# the ucapps directory of this repository (located relative to this script),
+# and the standalone pages mios_fun.html and cmios_fun.html into the current directory.
+
+use FindBin;
 
 
 %functions = ();
 @function_names = ();
 
-$outfile = "mios_fun.html.gen";
+$md_dir = "$FindBin::Bin/../ucapps";
+$outfile = "$md_dir/mios8_fun.md";
 $user_outfile = "./mios_fun.html";
-$c_outfile = "cmios_fun.html.gen";
+$c_outfile = "$md_dir/cmios8_fun.md";
 $c_user_outfile = "./cmios_fun.html";
 
 
 #$vectorsfile = "./mios_vectors.inc";
 $vectorsfile = 0;
-$vectorsfile2 = "./mios__vectors.inc";
+# disabled: mios__vectors.inc is maintained by hand now (the order of the entries must never change),
+# and with $vectorsfile = 0 only the org line would be written
+#$vectorsfile2 = "./mios__vectors.inc";
+$vectorsfile2 = 0;
 $vector_addr = 0x2c00;
 
 @classes = (
@@ -227,21 +237,8 @@ open(C_OUT, ">${c_outfile}") || die "ERROR: Cannot open ${c_outfile} for output!
 open(OUT_USER, ">${user_outfile}") || die "ERROR: Cannot open ${user_outfile} for output!\n";
 open(C_OUT_USER, ">${c_user_outfile}") || die "ERROR: Cannot open ${c_user_outfile} for output!\n";
 
-print OUT "HEADER 3 MIOS Functions Reference (ASM Version)\n";
-print OUT "<A NAME=\"top\">\n";
-print OUT "<CENTER><H1>MIOS Functions Reference (ASM Version)</H1></CENTER>\n";
-print OUT "<IMG SRC=\"images/1x1dot.gif\" height=20 ALT=\"\"><BR>\n";
-print OUT "<P CLASS=DESC><A HREF=\"" . substr($c_outfile, 0, -4) . "\">Click here for C version</A>\n";
-print OUT "<IMG SRC=\"images/1x1dot.gif\" height=20 ALT=\"\"><BR>\n";
-print OUT "<UL CLASS=CL>\n";
-
-print C_OUT "HEADER 3 MIOS Functions Reference (C Version)\n";
-print C_OUT "<A NAME=\"top\">\n";
-print C_OUT "<CENTER><H1>MIOS Functions Reference (C Version)</H1></CENTER>\n";
-print C_OUT "<IMG SRC=\"images/1x1dot.gif\" height=20 ALT=\"\"><BR>\n";
-print C_OUT "<P CLASS=DESC><A HREF=\"" . substr($outfile, 0, -4) . "\">Click here for ASM version</A>\n";
-print C_OUT "<IMG SRC=\"images/1x1dot.gif\" height=20 ALT=\"\"><BR>\n";
-print C_OUT "<UL CLASS=CL>\n";
+print OUT md_header("MIOS Functions Reference (ASM Version)", "cmios8_fun.html", "C version");
+print C_OUT md_header("MIOS Functions Reference (C Version)", "mios8_fun.html", "ASM version");
 
 
 print OUT_USER get_header("MIOS Functions Reference (ASM Version)");
@@ -262,11 +259,8 @@ my $c_fun_description_user = "";
 $processed = 0;
 foreach $class (@classes)
 {
-   print OUT "  <LI>Class: <B>${class}</B>\n";
-   print OUT "    <UL>\n";
-
-   print C_OUT "  <LI>Class: <B>${class}</B>\n";
-   print C_OUT "    <UL>\n";
+   print OUT "### Class ${class}\n\n";
+   print C_OUT "### Class ${class}\n\n";
 
    print OUT_USER "  <LI>Class: <B>${class}</B>\n";
    print OUT_USER "    <UL>\n";
@@ -278,8 +272,8 @@ foreach $class (@classes)
    {
       ++$processed;
 
-      print OUT "      <LI><A NAME=\"back_${funname}\"><A HREF=\"#${funname}\">${funname}</A></LI>\n";
-      print C_OUT "      <LI><A NAME=\"back_${funname}\"><A HREF=\"#${funname}\">${funname}</A></LI>\n";
+      print OUT "- <a id=\"back_${funname}\"></a>[${funname}](#${funname})\n";
+      print C_OUT "- <a id=\"back_${funname}\"></a>[${funname}](#${funname})\n";
       print OUT_USER "      <LI><A NAME=\"back_${funname}\"><A HREF=\"#${funname}\">${funname}</A></LI>\n";
       print C_OUT_USER "      <LI><A NAME=\"back_${funname}\"><A HREF=\"#${funname}\">${funname}</A></LI>\n";
 
@@ -290,42 +284,8 @@ foreach $class (@classes)
       $descriptions{$funname} = 1;
 
       ###################################################################################################################
-      $fun_description .= "<HR><A NAME=\"${funname}\"></A>\n";
-      $fun_description .= "<TABLE WIDTH=\"100%\" BORDER=0 CELLSPACING=5 CELLPADDING=0>\n";
-      $fun_description .= "  <TR>\n";
-      $fun_description .= "    <TD COLSPAN=2 CLASS=TABCOLOR1><FONT SIZE=3><STRONG>${funname}</STRONG></FONT></TD>\n";
-      $fun_description .= "  </TR>\n";
-
-      $fun_description .= function_entry($funname, "FUNCTION");
-      $fun_description .= function_entry($funname, "DESCRIPTION");
-      $fun_description .= function_entry($funname, "IN");
-      $fun_description .= function_entry($funname, "OUT");
-      $fun_description .= function_entry($funname, "USES");
-      $fun_description .= function_entry($funname, "ISR");
-      $fun_description .= function_entry($funname, "NOTE");
-      $fun_description .= function_entry($funname, "EXAMPLE");
-
-      $fun_description .= function_back_reference($funname);
-      $fun_description .= "</TABLE>\n";
-
-
-      ###################################################################################################################
-      $c_fun_description .= "<HR><A NAME=\"${funname}\"></A>\n";
-      $c_fun_description .= "<TABLE WIDTH=\"100%\" BORDER=0 CELLSPACING=5 CELLPADDING=0>\n";
-      $c_fun_description .= "  <TR>\n";
-      $c_fun_description .= "    <TD COLSPAN=2 CLASS=TABCOLOR1><FONT SIZE=3><STRONG>${funname}</STRONG></FONT></TD>\n";
-      $c_fun_description .= "  </TR>\n";
-
-      $c_fun_description .= function_entry($funname, "C_DECLARATION");
-      $c_fun_description .= function_entry($funname, "DESCRIPTION");
-      $c_fun_description .= function_entry($funname, "C_IN");
-      $c_fun_description .= function_entry($funname, "C_OUT");
-      $c_fun_description .= function_entry($funname, "ISR");
-      $c_fun_description .= function_entry($funname, "NOTE");
-      $c_fun_description .= function_entry($funname, "C_EXAMPLE");
-
-      $c_fun_description .= function_back_reference($funname);
-      $c_fun_description .= "</TABLE>\n";
+      $fun_description .= md_function_table($funname, "FUNCTION", "DESCRIPTION", "IN", "OUT", "USES", "ISR", "NOTE", "EXAMPLE");
+      $c_fun_description .= md_function_table($funname, "C_DECLARATION", "DESCRIPTION", "C_IN", "C_OUT", "ISR", "NOTE", "C_EXAMPLE");
 
 
       ###################################################################################################################
@@ -373,13 +333,8 @@ foreach $class (@classes)
       }
    }
 
-   print OUT "    </UL>\n";
-   print OUT "  </LI>\n";
-   print OUT "  <IMG SRC=\"images/1x1dot.gif\" height=20 ALT=\"\"><BR>\n";
-
-   print C_OUT "    </UL>\n";
-   print C_OUT "  </LI>\n";
-   print C_OUT "  <IMG SRC=\"images/1x1dot.gif\" height=20 ALT=\"\"><BR>\n";
+   print OUT "\n";
+   print C_OUT "\n";
 
    print OUT_USER "    </UL>\n";
    print OUT_USER "  </LI>\n";
@@ -390,13 +345,13 @@ foreach $class (@classes)
    print C_OUT_USER "  &nbsp;<BR>\n";
 }
 
-print OUT "</UL>\n";
+print OUT "## Function Descriptions\n\n";
 print OUT $fun_description;
-print OUT "FOOTER\n";
+print OUT "<!-- FOOTER -->\n";
 
-print C_OUT "</UL>\n";
+print C_OUT "## Function Descriptions\n\n";
 print C_OUT $c_fun_description;
-print C_OUT "FOOTER\n";
+print C_OUT "<!-- FOOTER -->\n";
 
 print OUT_USER "</UL>\n";
 print OUT_USER $fun_description_user;
@@ -447,6 +402,60 @@ sub function_entry
    }
 
    return $ret;
+}
+
+# header of a ucapps.de source page (Markdown, processed by gen_homepage)
+sub md_header
+{
+   my ($title, $other_page, $other_name) = @_;
+   my $ret = "";
+
+   $ret .= "<!-- HEADER 3 ${title} -->\n\n";
+   $ret .= "# ${title}\n\n";
+   $ret .= "**[Click here for ${other_name}](${other_page})**\n\n";
+   $ret .= "## Functions\n\n";
+
+   return $ret;
+}
+
+# description of one function as a raw HTML table of a Markdown page
+sub md_function_table
+{
+   my ($funname, @keys) = @_;
+   my $ret = "";
+
+   $ret .= "<table id=\"${funname}\" class=\"mios-fun\" width=\"100%\" border=\"0\" cellspacing=\"5\" cellpadding=\"0\">\n";
+   $ret .= "  <tr>\n";
+   $ret .= "    <td colspan=\"2\" class=\"TABCOLOR1\"><strong>${funname}</strong></td>\n";
+   $ret .= "  </tr>\n";
+
+   foreach my $key (@keys)
+   {
+      my $con = $functions{"${funname}_${key}"};
+      next if !$con;
+
+      if( $key eq "EXAMPLE" || $key eq "C_EXAMPLE" )
+      {
+	 $con =~ s/^(?:[ \t]*\n)+//;
+	 $con =~ s/\n+$//;
+	 $con = "<pre>${con}\n</pre>";
+      }
+
+      $ret .= "  <tr>\n";
+      $ret .= "    <td class=\"TABCOLOR2\" width=\"150\"><b>${key}</b></td>\n";
+      $ret .= "    <td class=\"TABCOLOR2\">${con}</td>\n";
+      $ret .= "  </tr>\n";
+   }
+
+   $ret .= "  <tr>\n";
+   $ret .= "    <td colspan=\"2\" class=\"TABCOLOR2\"><a href=\"#back_${funname}\">Back to the top</a></td>\n";
+   $ret .= "  </tr>\n";
+   $ret .= "</table>\n";
+
+   # a blank line would end the raw HTML block: mark empty lines of examples with an empty comment
+   $ret =~ s/^([ \t]*)$/$1<!---->/mg;
+
+   return "${ret}\n";
 }
 
 sub function_back_reference

@@ -6,11 +6,13 @@
 
 # User Manual --- Hardware Options
 
-MIDIbox SID V2 can be extended successively from the minimal configuration to the complete control surface with up to 8 SIDs. The overall hardware costs mainly depend on the quality of components, and on the availability of the SID chip. Costs can be reduced by organizing group orders in the <a href="http://forum.midibox.org" target="_blank">MIDIbox Forum</a>!
+MIDIbox SID V2 can be extended successively from the minimal configuration to the complete control surface with up to 8 SIDs. The overall hardware costs mainly depend on the quality of components, and on the availability of the SID chip. Costs can be reduced by organizing group orders in the <a href="https://forum.midibox.org" target="_blank">MIDIbox Forum</a>!
+
+<!-- TOC -->
 
 ## Minimal Setup
 
-<center><img src="midibox_sid/midibox_sid_minimal.jpg" width="280" height="313"></center>
+<div><img src="midibox_sid/midibox_sid_minimal.jpg" width="280" height="313"></div>
 
 The picture above shows the minimum hardware requirements to get the SID synthesizer running. In this low-cost configuration, the sound parameters are only accessible via SysEx **(\*)**. With an additional BankStick, 128 patches can be stored and recalled via Program Change (up to 7 BankSticks are supported for patch storage).
 
@@ -30,7 +32,7 @@ The same sequences have been recorded again with a Mono setup - direct download 
 Another advantage of the stereo setup: in multi mode 6 polyphonic voices/instruments can be played from a single core:\
 **MP3**"http://www.ucapps.de/mp3/midibox_sid/mbsidv2_multi.mp3"#ffffff**
 
-In following demo, one core controls two [basslines](midibox_sid_manual_b.html) - more infos can be found in <a href="http://www.midibox.org/forum/index.php?topic=9599.0" target="_blank">this forum posting</a>.\
+In following demo, one core controls two [basslines](midibox_sid_manual_b.html) - more infos can be found in <a href="https://www.midibox.org/forum/index.php?topic=9599.0" target="_blank">this forum posting</a>.\
 Warning: >8 MB, very repetive stuff!\
 **MP3**"http://www.ucapps.de/mp3/midibox_sid/mbsidv2_bassline_demo2.mp3"#ffffff**
 
@@ -83,26 +85,26 @@ MIDIbox SID V2 provides 8 analog inputs (5 currently used, 3 reserved for future
 
 The SID chip provides an audio input, which can be used to route external signals through the filter. So long no external source drives the audio input (J4 of the SID module), use a jumper to connect it to ground instead, otherwise you will notice some additional background noise!
 
-An inventive guy called AlphA found out, that by forwarding the Audio Out to the Audio In through a resistor the sonic characteristics of the SID can be dramatically changed (<a href="http://www.bigmech.com/misc/c64mods/feedbackloop.html" target="_blank">Link to the website</a>.
+An inventive guy called AlphA found out, that by forwarding the Audio Out to the Audio In through a resistor the sonic characteristics of the SID can be dramatically changed (<a href="https://www.bigmech.com/misc/c64mods/feedbackloop.html" target="_blank">Link to the website</a>.
 
-See also <a href="http://www.midibox.org/forum/index.php?topic=7662.msg64774#msg64774" target="_blank">this forum article</a> for additional infos.
+See also <a href="https://www.midibox.org/forum/index.php?topic=7662.msg64774#msg64774" target="_blank">this forum article</a> for additional infos.
 
 ## Control Surface
 
 ...is discussed in detail in the [Frontpanel chapter](midibox_sid_manual_fp.html).
-<center><img src="midibox_sid/mbsid_cs3.jpg" width="575" height="232"></center>
+<div><img src="midibox_sid/mbsid_cs3.jpg" width="575" height="232"></div>
 
 ## Detented and/or Non-Detented Encoders?
 
 It is recommended, to use a detented rotary encoder as menu controller (datawheel), and non-detented encoders for remaining parameters if a complete control surface is build.
 
-The detented encoder allows more exact control, whereas non-detented encoders are better for fast parameter sweeps. Note that the detents can be easily removed (see also <a href="http://www.midibox.org/dokuwiki/doku.php?id=encoder_specifications" target="_blank">this Wiki page</a> and [this forum posting](http://www.midibox.org/forum/index.php?topic=3140.0)).
+The detented encoder allows more exact control, whereas non-detented encoders are better for fast parameter sweeps. Note that the detents can be easily removed (see also <a href="https://www.midibox.org/dokuwiki/doku.php?id=encoder_specifications" target="_blank">this Wiki page</a> and [this forum posting](https://www.midibox.org/forum/index.php?topic=3140.0)).
 
 ## Modulation Matrix with transistor drivers
 
 The modulation matrix consists of 8x7 (optionally 8x8) LEDs, which are driven by a 74HC595. As this output current of this shift register is limited to 20 mA, low-current LEDs should be used, which are mostly not much more expensive than low-cost LEDs.
 
-Alternatively transistor drivers can be added to the 74HC595, which is used as common line driver. The DEFAULT_SRM_USE_SINKDRIVERS switch in your setup\_\*.asm file has to be enabled in this case, so that the outputs are inverted. See <a href="http://www.midibox.org/dokuwiki/doku.php?id=wilba_mb_6582" target="_blank">Wilba's Wiki page</a> for a schematic.
+Alternatively transistor drivers can be added to the 74HC595, which is used as common line driver. The DEFAULT_SRM_USE_SINKDRIVERS switch in your setup\_\*.asm file has to be enabled in this case, so that the outputs are inverted. See <a href="https://www.midibox.org/dokuwiki/doku.php?id=wilba_mb_6582" target="_blank">Wilba's Wiki page</a> for a schematic.
 
 ## BankSticks
 
@@ -116,21 +118,21 @@ Note that your MIDIbox SID will also work without BankSticks, but in this case o
 
 ## Hardware costs
 
-Premade PCBs can be purchased at <a href="http://www.mikes-elektronikseite.de/midiseite.htm" target="_blank">www.mikes-elektronikseite.de</a> or <a href="http://mbhp.coinoptech.com/" target="_blank">http://mbhp.coinoptech.com</a>. They also purchase complete kits for the modules and some of the other parts (like rotary encoders).
+Premade PCBs can be purchased at <a href="https://www.mikes-elektronikseite.de/midiseite.htm" target="_blank">www.mikes-elektronikseite.de</a> or <a href="http://mbhp.coinoptech.com/" target="_blank">http://mbhp.coinoptech.com</a>. They also purchase complete kits for the modules and some of the other parts (like rotary encoders).
 
-Prices and ordering numbers are from <a href="http://www.reichelt.de" target="_blank">Reichelt</a> if not specified. A list of alternative electronic shops outside germany can be found in the [Wiki](http://www.midibox.org/dokuwiki/doku.php?id=where_to_order_components)
+Prices and ordering numbers are from <a href="https://www.reichelt.de" target="_blank">Reichelt</a> if not specified. A list of alternative electronic shops outside germany can be found in the [Wiki](https://www.midibox.org/dokuwiki/doku.php?id=where_to_order_components)
 
 **Note:** The PIC18F4685 is a quite new microcontroller, which is unfortunately hard to find in common webshops yet.\
-<a href="http://mbhp.coinoptech.com" target="_blank">SmashTV</a> did a batch order and provides the PIC with preburned Bootloader and MIOS for an extremely fair price to the community (**$9.95 !!!** Compare it with stock listings under [findchips.com](http://www.findchips.com) and you won't find cheaper offerings for single parts!)\
-Doc is doing the distribution for Europe for those guys who want to save shipping costs - just contact him in the <a href="http://forum.midibox.org" target="_blank">MIDIbox Forum</a>
+<a href="http://mbhp.coinoptech.com" target="_blank">SmashTV</a> did a batch order and provides the PIC with preburned Bootloader and MIOS for an extremely fair price to the community (**$9.95 !!!** Compare it with stock listings under [findchips.com](https://www.findchips.com) and you won't find cheaper offerings for single parts!)\
+Doc is doing the distribution for Europe for those guys who want to save shipping costs - just contact him in the <a href="https://forum.midibox.org" target="_blank">MIDIbox Forum</a>
 <table width="100%" border="0" cellspacing="5" cellpadding="0">
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Minimal requirements</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Minimal requirements</strong></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Part</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
-      <td class="TABCOLOR1" width="120"><font size="2"><strong>Price</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Part</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
+      <td class="TABCOLOR1" width="120"><span class="fs-small"><strong>Price</strong></span></td>
     </tr>
     <tr>
     </tr><tr>
@@ -152,7 +154,7 @@ Doc is doing the distribution for Europe for those guys who want to save shippin
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mbhp_bankstick.html">BankStick</a></td>
-      <td class="TABCOLOR2">at least 1 x 24LC512-I/P, Part #4915665 from <a href="http://www.farnell.com" target="_blank">Farnell</a>, Part #579-24LC512-I/P from <a href="http://www.mouser.com" target="_blank">Mouser</a>, Part #24LC512 from <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV</a>.</td>
+      <td class="TABCOLOR2">at least 1 x 24LC512-I/P, Part #4915665 from <a href="https://www.farnell.com" target="_blank">Farnell</a>, Part #579-24LC512-I/P from <a href="https://www.mouser.com" target="_blank">Mouser</a>, Part #24LC512 from <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV</a>.</td>
       <td class="TABCOLOR2">ca. 3 EUR</td>
     </tr>
     <tr>
@@ -167,7 +169,7 @@ Doc is doing the distribution for Europe for those guys who want to save shippin
       <td class="TABCOLOR2">ca. 0..6 EUR</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Stereo SID</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Stereo SID</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mbhp_sid.html">+1 MBHP_SID</a><br>module</td>
@@ -181,16 +183,16 @@ Doc is doing the distribution for Europe for those guys who want to save shippin
       <td class="TABCOLOR2">0..20 EUR</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Minimal Control Unit</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Minimal Control Unit</strong></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Part</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
-      <td class="TABCOLOR1" width="120"><font size="2"><strong>Price</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Part</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
+      <td class="TABCOLOR1" width="120"><span class="fs-small"><strong>Price</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mbhp_lcd.html">2x20 LCD</a></td>
-      <td class="TABCOLOR2">e.g. Part #LCD 202A LED from <a href="http://www.reichelt.de" target="_blank">Reichelt</a></td>
+      <td class="TABCOLOR2">e.g. Part #LCD 202A LED from <a href="https://www.reichelt.de" target="_blank">Reichelt</a></td>
       <td class="TABCOLOR2">ca. 10..15 EUR</td>
     </tr>
     <tr>
@@ -201,7 +203,7 @@ Doc is doing the distribution for Europe for those guys who want to save shippin
     </tr>
     <tr>
       <td class="TABCOLOR2">1 encoder</td>
-      <td class="TABCOLOR2">A detented encoder is recommended for precise data entry, for example M-SW-ROT from <a href="http://www.voti.nl/winkel/producten.html#M-SW-ROT" target="_blank">Voti</a> or the Bourns encoders from <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV's Shop</a> </td>
+      <td class="TABCOLOR2">A detented encoder is recommended for precise data entry, for example M-SW-ROT from <a href="https://www.voti.nl/winkel/producten.html#M-SW-ROT" target="_blank">Voti</a> or the Bourns encoders from <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV's Shop</a> </td>
       <td class="TABCOLOR2">ca. 1..2 EUR</td>
     </tr>
     <tr>
@@ -211,14 +213,14 @@ Doc is doing the distribution for Europe for those guys who want to save shippin
     </tr>
     <tr>
       <td class="TABCOLOR2">Veroboard</td>
-      <td class="TABCOLOR2">buttons/encoders/LCD can be simply stuffed on a verboard, e.g. H25PR200 from <a href="http://www.reichelt.de" target="_blank">Reichelt</a></td>
+      <td class="TABCOLOR2">buttons/encoders/LCD can be simply stuffed on a verboard, e.g. H25PR200 from <a href="https://www.reichelt.de" target="_blank">Reichelt</a></td>
       <td class="TABCOLOR2">2.25 EUR</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Multi SID solution</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Multi SID solution</strong></span></td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
     </tr>
     <tr>
       <td colspan="3" class="TABCOLOR2">
@@ -236,10 +238,10 @@ Doc is doing the distribution for Europe for those guys who want to save shippin
       </td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Complete Control Surface (Step C)</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Complete Control Surface (Step C)</strong></span></td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
     </tr>
     <tr>
       <td colspan="3" class="TABCOLOR2">
@@ -251,7 +253,7 @@ Doc is doing the distribution for Europe for those guys who want to save shippin
         <li>an improved PSU (ca. 1A) - the C64 PSU should be preferred due to the separate +5V output for the core module(s)
         </li><li>3 <a href="mbhp_din.html">DINX4</a> modules</li>
         <li>2 <a href="mbhp_dout.html">DOUTX4</a> modules</li>
-        <li>14 additional rotary encoders (in difference to the datawheel, non-detented encoders are recommended here, but detented will also work fine, for example M-SW-ROT from <a href="http://www.voti.nl/winkel/producten.html#M-SW-ROT" target="_blank">Voti</a> or the Bourns encoders from <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV's Shop</a>)</li>
+        <li>14 additional rotary encoders (in difference to the datawheel, non-detented encoders are recommended here, but detented will also work fine, for example M-SW-ROT from <a href="https://www.voti.nl/winkel/producten.html#M-SW-ROT" target="_blank">Voti</a> or the Bourns encoders from <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV's Shop</a>)</li>
         <li>32 additional buttons</li>
         <li>99 LEDs</li>
         <li>ca. 2-3 veroboards for mounting the buttons/encoders/LEDs</li>
@@ -266,18 +268,18 @@ Doc is doing the distribution for Europe for those guys who want to save shippin
 
 The modular approach used in [MBHP](mbhp.html) has the high advantage of improved exchangeability and testability. On the other hand, MIDIbox SID V2 has reached a level, where up to 20 modules are involved, which doesn't make it easy to bring everything into a case. Not for forget, that a single PCB saves costs and makes the hardware more robust.
 
-Wilba has created a customized PCB for his MB-6582, that he has introduced in the <a href="http://www.midibox.org/dokuwiki/doku.php?id=wilba_mb_6582" target="_blank">Wiki</a>. A batch order of these PCBs has been started for those people who are interested in an all-in-one solution - details can be found in the Wiki.
+Wilba has created a customized PCB for his MB-6582, that he has introduced in the <a href="https://www.midibox.org/dokuwiki/doku.php?id=wilba_mb_6582" target="_blank">Wiki</a>. A batch order of these PCBs has been started for those people who are interested in an all-in-one solution - details can be found in the Wiki.
 
-**Update:** Wilba has created another project called "sammichSID", details in the <a href="http://www.midibox.org/dokuwiki/sammichsid" target="_blank">Wiki</a>
+**Update:** Wilba has created another project called "sammichSID", details in the <a href="https://www.midibox.org/dokuwiki/sammichsid" target="_blank">Wiki</a>
 
 ## Resources
 
-- **Firmware**: see <a href="http://www.midibox.org/forum/index.php?topic=9457.0" target="_blank">this forum article</a>
+- **Firmware**: see <a href="https://www.midibox.org/forum/index.php?topic=9457.0" target="_blank">this forum article</a>
 - **Connection diagram for buttons & encoders**: [mbsid_v2_din_default.pdf](midibox_sid_cs/mbsid_v2_din_default.pdf)
 - **Connection diagram for LEDs**: [mbsid_v2_dout_default.pdf](midibox_sid_cs/mbsid_v2_dout_default.pdf)
 - **Connection diagram for the power wiring**: [mbhp_8xsid_c64_psu_optimized.pdf](mbhp/mbhp_8xsid_c64_psu_optimized.pdf)
 - **Interconnection diagram for MBNet and MIDI interconnections**: [mbsid_v2_communication.pdf](midibox_sid/mbsid_v2_communication.pdf)
-- **More Photos**: <a href="http://www.midibox.org/midibox_sid_photos/" target="_blank">midibox_sid_photos/</a>
+- **More Photos**: <a href="https://www.midibox.org/midibox_sid_photos/" target="_blank">midibox_sid_photos/</a>
 - **Frontpanel template**: [mbsidv2_front.fpd](midibox_sid/mbsidv2_front.fpd) - can be edited with Frontpanel Designer, available at <a href="http://www.schaeffer-apparatebau.de" target="_blank">Schaeffer Apparatebau</a> (\*)
 
 <!-- FOOTER -->

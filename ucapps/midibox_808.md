@@ -1,22 +1,13 @@
 <!-- HEADER 3 MIDIbox 808 -->
 
-<table width="100%" border="0" cellpadding="0" cellspacing="0">
-<tr><td width="600">
 <h1>MIDIbox 808</h1>
 <h1>Specification</h1>
-</td><td></td></tr>
-<tr><td width="600">
-<a href="http://www.synthfrog.com" target="_blank"><img src="midibox_808/mb808_1.jpg" width="550"></a>
-</td><td></td></tr>
-<tr><td width="600">
-<img src="images/1x1dot.gif" height="20" alt=""><br>
-</td></tr><tr><td width="600">
-<img src="images/1x1dot.gif" height="20" alt=""><br>
+<p><a href="http://www.synthfrog.com" target="_blank"><img src="midibox_808/mb808_1.jpg" width="550" style="display:block;width:100%;height:auto"></a></p>
+
 <h2>  Introduction </h2>
 <p class="DESC">MIDIbox 808 is a variant of <a href="midibox_seq.html">MIDIbox SEQ V3</a> and is mainly intended as drum sequencer for Jeff Farr's <a href="http://www.eight-oh-eight.org" target="_blank">MB808</a> project. But it is possible to use the firmware for other "analog drums" projects as well, or as MIDI drum sequencer.</p>
 <iframe width="600" height="450" src="https://www.youtube.com/embed/Z3d6U9ahh_E" frameborder="0" allowfullscreen></iframe>
-<br><span class="INFO">MIDIbox 808 Introduction Video (<a href="http://www.youtube.com/watch?v=Z3d6U9ahh_E" target="_blank">YouTube</a>)</span>
-<img src="images/1x1dot.gif" height="20" alt=""><br>
+<br><span class="INFO">MIDIbox 808 Introduction Video (<a href="https://www.youtube.com/watch?v=Z3d6U9ahh_E" target="_blank">YouTube</a>)</span>
 <p class="DESC">Differences in comparison to <a href="midibox_seq.html">MIDIbox SEQ V3</a>:
 </p><ul class="CL">
   <li>Minimal (=inexpensive) control surface with 33 buttons, 35 LEDs and 1 rotary encoder. Additional control elements (e.g. 4x16 Button/Duo-LED matrix, Instrument selection encoder, BPM LED digit display, 2x16 LCD or two 2x40 LCD, etc...) are supported as well, but they are not required to experience the full potential of the firmware!</li>
@@ -30,9 +21,6 @@
 </ul>
 <p class="DESC">It is possible to run the firmware on the original <a href="midibox_seq.html">MIDIbox SEQ V3</a> hardware, but not all control elements will be used. The 16 GP rotary encoders are used to select the instrument (they don't change values), the two 2x40 LCD will be enabled to show the correlating button functions, but the messages won't be so selfexplaining like known from MBSEQ (many abbreviations...) to allow easy re-use between 2x40 and 2x80 output functions.</p>
 <p class="DESC">In other words: the option to install MIDIbox 808 firmware on MIDIbox SEQ V3 is provided for people who want to evaluate this alternative solution, or just want to spend some nice hours with a dedicated drum sequencer. BankSticks won't be re-formatted while switching the firmware - but because of the changed data structure, patterns will output "random data" when played with a different firmware!</p>
-</td><td></td></tr>
-<tr><td width="600">
-<img src="images/1x1dot.gif" height="20" alt=""><br>
 <h2>  Hardware Requirements </h2>
 <p class="DESC">Either the <a href="http://www.eight-oh-eight.org" target="_blank">MB808 PCB</a>, or following modules:</p>
 <ul class="CL">
@@ -43,9 +31,6 @@
   <li>33 buttons</li>
   <li>35 LEDs (33 could be integrated into buttons, 2 additional LEDs to display selected layer and record mode)</li>
 </ul>
-</td><td></td></tr>
-<tr><td width="600">
-<img src="images/1x1dot.gif" height="20" alt=""><br>
 <h2>  Optional Hardware </h2>
 <ul class="CL">
   <li>An "Instrument selection" encoder as alternative possibility to select a single track, or all tracks together.</li>
@@ -60,24 +45,17 @@
   <li>4 "group select" buttons + LEDs (only required if 4x16 Button/Duo-LED matrix used)</li>
   <li>MBHP_AOUT, MBHP_AOUT_LC or MBHP_AOUT_NG to output velocity. Please note, that each track has only two velocity values defined (accented and not accented). It isn't possible to set individual velocities for each step.</li>
 </ul>
-</td><td></td></tr>
-<tr><td width="600">
   <img src="midibox_808/808_front_v1_0.png" width="575">
-</td><td></td></tr>
-<tr><td width="600">
-<img src="images/1x1dot.gif" height="20" alt=""><br>
 <h2>  Button Functions </h2>
-<p class="DESC">When you look on the <a href="midibox_808/808_front_v0_9.gif">Frontpanel</a> again, you will notice a SHIFT and ALT button. They are used to select different button layers, labeled with red and green font. It would be possible to combine SHIFT+ALT to a new layer in future.</p>
+<p class="DESC">When you look on the <a href="midibox_808/808_front_v1_0.png">Frontpanel</a> again, you will notice a SHIFT and ALT button. They are used to select different button layers, labeled with red and green font. It would be possible to combine SHIFT+ALT to a new layer in future.</p>
 <p class="DESC">Please note, that the frontpanel labeling is not intended "for production", but only to visualize the layers. The final frontpanel has to be discussed in the <a href="http://www.eight-oh-eight.org/phpbb2/index.php" target="_blank">MB808 forum</a>.</p>
 <p class="DESC"><i><b>Menu Page Selection</b></i><br>
 </p><p class="DESC">By pressing the ALT button, the GP LEDs will display the currently selected menu page. The page can be changed by pressing the appr. GP button above the green labels.</p>
-</td><td></td></tr>
-<tr><td colspan="2">
 <img src="midibox_808/808_menu.png" width="760" height="94">
 <table width="100%" border="0" cellspacing="1" cellpadding="1">
   <tr>
-    <td class="TABCOLOR1"><font size="2"><strong>Page</strong></font></td>
-    <td class="TABCOLOR1" colspan="16"><font size="2"><strong>Functions</strong></font></td>
+    <td class="TABCOLOR1"><span class="fs-small"><strong>Page</strong></span></td>
+    <td class="TABCOLOR1" colspan="16"><span class="fs-small"><strong>Functions</strong></span></td>
   </tr>
   <tr>
     <td class="TABCOLOR2">Edit</td>
@@ -296,9 +274,6 @@
     <td class="TABCOLOR2" colspan="16">Allows to send a SysEx dump of current pattern or whole Bank for embedding into a DAW based project. The button number correlates to the device ID of the dump.</td>
   </tr>
 </table>
-</td></tr>
-<img src="images/1x1dot.gif" height="10" alt=""><br>
-<tr><td width="600">
 <p class="DESC"><i><b>Mode Selection</b></i><br>
 <img src="midibox_808/808_modesel.gif" width="388" height="207">
 </p><ul class="CL">
@@ -326,9 +301,6 @@
   <li><b>SHIFT+Gate:</b> temporary forces accent on all selected tracks (+the global accent trigger)</li>
   <li><b>SHIFT+Aux:</b> temporary forces the aux trigger on all selected tracks</li>
 </ul>
-</td><td></td></tr>
-<img src="images/1x1dot.gif" height="10" alt=""><br>
-<tr><td width="600">
 <p class="DESC"><i><b>Entering a pattern chain</b></i><br>
 </p><p class="DESC">The pattern selection page provides a chain function, which allows you to enter a chain of pattern changes. The chain will be automatically looped until a single pattern is entered without pressing the SHIFT button, or it will be processed only once (and not loop) if the "oneshot" option is enabled in ALT-Options menu.<br>
 Usage example:<br>
@@ -346,9 +318,6 @@ Usage example:<br>
       The chain will be automatically cleared in oneshot mode, after the last pattern has been selected.</li>
 </ul>
 <p class="DESC"><b>Note:</b> Up to 64 pattern chains can be stored in the "Save Song" page (SHIFT+Song), and restored in the Song page (Song button). This function requires an additional BankStick</p>
-</td><td></td></tr>
-<img src="images/1x1dot.gif" height="10" alt=""><br>
-<tr><td width="600">
 <p class="DESC"><i><b>Track selection</b></i><br>
 </p><p class="DESC">Tracks can be selected the following ways:</p>
 <ul class="CL">
@@ -358,8 +327,6 @@ Usage example:<br>
      Especially the multi selection is very useful, because they allow changes on the OH/CH or LT/MT/HT track parameters at the same time (especially important when timebase or progression is modified while sequencer is running)</li>
   <li><b>Live play mode:</b> if live play mode is activated, the last "tapped" track will be automatically selected. This allows you to quickly search for the track of a certain instrument (you will hear it while tapping the GP button...)</li>
 </ul>
-</td><td></td></tr>
-<tr><td width="600">
 <p class="DESC"><i><b>A/B/C/D buttons and LEDs</b></i><br>
 <img src="midibox_808/808_stepsel.gif" width="411" height="156">
 </p><ul class="CL">
@@ -376,9 +343,6 @@ Usage example:<br>
 </ul>
 <p class="DESC">By pressing SHIFT+Section button, it is possible to edit a section, while the sequencer plays another one (e.g. edit B, while section A is played).</p>
 <p class="DESC">Please note: if the track length is &gt;16 steps, AB and CD section will be automatically combined. If track length is &gt;32 steps, ABCD will be combined.</p>
-</td><td></td></tr>
-<tr><td width="600">
-<img src="images/1x1dot.gif" height="10" alt=""><br>
 <p class="DESC"><i><b>Transport</b></i><br>
 <img src="midibox_808/808_transport.gif" width="524" height="184">
 </p><ul class="CL">
@@ -395,18 +359,13 @@ Usage example:<br>
   <li><b>Tap (SHIFT+Play):</b> "tap tempo" function: tap it at least four times to define the BPM tempo<br>
   If the sequencer is currently stopped, it will start automatically with the 5th tap</li>
 </ul>
-</td><td></td></tr>
-<tr><td width="600">
-<img src="images/1x1dot.gif" height="20" alt=""><br>
 <h2>  Encoder/Pot Functions </h2>
 <p class="DESC"></p><ul class="CL">
 <li><b>Inst(rument) Encoder:</b> allows to select the track that should be edited. While this encoder is moved, one of 16 GP LEDs will flash for a short time to notify the selected track. The last position of the encoder activates all tracks together. This is especially useful, when global changes should be made (e.g. selecting groove mode)<br>
 Note that alternatively one or more tracks can be selected with the GP buttons while EDIT button is pressed&amp;held - accordingly, this encoder is only an optional feature (I must admit, that I only find it useful to select all tracks with a single turn).</li>
 <li><b>Swing Pot:</b> this pot (= absolute values) allows to change the "swing intensity" if one of the groove functions is activated.</li>
 <li><b>Tempo:</b> allows to change the BPM</li>
-</ul></td><td></td></tr>
-<tr><td width="600">
-<img src="images/1x1dot.gif" height="20" alt=""><br>
+</ul>
 <h2>  Mapped button functions of MIDIbox SEQ V3 hardware </h2>
 <ul class="CL">
   <li>Track 1/2/3/4 are mapped to the A/B/C/D buttons</li>
@@ -418,9 +377,6 @@ Note that alternatively one or more tracks can be selected with the GP buttons w
   <li>Datawheel is mapped to tempo encoder</li>
   <li>GP encoders are used to select a track</li>
 </ul>
-</td><td></td></tr>
-<tr><td width="600">
-<img src="images/1x1dot.gif" height="20" alt=""><br>
 <h2>  Current State </h2>
 <p class="DESC">The firmware has reached the release candidate state. All documented functions are implemented.</p>
 <p class="DESC">Planned features for future releases:</p>
@@ -429,18 +385,11 @@ Note that alternatively one or more tracks can be selected with the GP buttons w
   <li> more random generator options</li>
   <li> alternative view on the 4x16 LED matrix to display all 64 steps of a track</li>
 </ul>
-</td><td></td></tr>
-<tr><td width="600">
-<img src="images/1x1dot.gif" height="20" alt=""><br>
 <h2>  Firmware Download </h2>
 <p class="DESC">The firmware (midibox_808) is available in the <a href="mios_download.html">MIOS Download section</a>.</p>
 <p class="DESC">Before uploading the new firmware, please update to <a href="mios_download.html">MIOS V1.9g</a> first if this hasn't been done yet, otherwise the Tap Tempo function and the encoders won't work.</p>
 <p class="DESC">The release package contains a prepared .hex file for MIDIbox SEQ V3 hardware (-> setup_808_mbseqv3_hardware.hex) and for the MB808 hardware (-> setup_808_default.hex or setup_808_with_swingpot.hex)</p>
-<p class="DESC">MB808 users: please note, that the data structure is not compatible to Moogah's MBSEQ V2 based version! The BankStick will be reformatted after the new firmware has been uploaded!! So, please remove the BankStick (or create a <a href="mios/mios_backup.txt">backup</a>. If somebody is interested, I could write a pattern converter for the new format.</p>
-</td></tr>
-<tr><td width="600">
+<p class="DESC">MB808 users: please note, that the data structure is not compatible to Moogah's MBSEQ V2 based version! The BankStick will be reformatted after the new firmware has been uploaded!! So, please remove the BankStick (or create a <a href="https://github.com/midibox/mios8/blob/master/doc/mios/mios_backup.txt">backup</a>. If somebody is interested, I could write a pattern converter for the new format.</p>
 <a href="http://www.synthfrog.com" target="_blank"><img src="midibox_808/mb808_2.jpg" width="550"></a>
-</td><td></td></tr>
-</table>
 
 <!-- FOOTER -->

@@ -9,7 +9,7 @@
 The MIDIO128 interface enables you to drive up to 128 digital
 output pins and to react on up to 128 digital input pins via MIDI.
 
-The main intention of MIDIO128 was to midify an very old orchestrion called Frati. Find a brief description from the owner <a href="http://mmd.foxtail.com/Archives/Digests/199910/1999.10.24.02.html" target="_blank">here</a> and especially <a href="http://mmd.foxtail.com/Tech/mvdReijden.html" target="_blank">here</a>. Someday Willy asked me for assistance because he wanted to build an interface between the orchestrion and his PC in order to record and replay the playrolls via MIDI. It wasn't much effort for me to modify my existing MIDIbox64 design for this purpose, so I just did it. :) Maybe other people are also interested in controlling instruments or electronical devices like lights, motors or just a coffee machine, so I suppose it is a good idea to publish the design.
+The main intention of MIDIO128 was to midify an very old orchestrion called Frati. Find a brief description from the owner <a href="https://mmd.foxtail.com/Archives/Digests/199910/1999.10.24.02.html" target="_blank">here</a> and especially <a href="https://mmd.foxtail.com/Tech/mvdReijden.html" target="_blank">here</a>. Someday Willy asked me for assistance because he wanted to build an interface between the orchestrion and his PC in order to record and replay the playrolls via MIDI. It wasn't much effort for me to modify my existing MIDIbox64 design for this purpose, so I just did it. :) Maybe other people are also interested in controlling instruments or electronical devices like lights, motors or just a coffee machine, so I suppose it is a good idea to publish the design.
 <dl>
    <dt><h2>  The Hardware </h2></dt>
    <dd>
@@ -85,7 +85,7 @@ The main intention of MIDIO128 was to midify an very old orchestrion called Frat
 <p class="DESC">The MIDI Events for all IO pins can be configured with the mk_midio128_syx.pl script, which converts a .ini file into a SysEx Dump file. The SysEx dump has to be transfered to the MIDIO128 device via MIDI. On this way you are able to redefine the IOs every time you want without much effort and especially without re-programming the PIC. :)</p>
 <p class="DESC"><i>Note that also the polarity of the input and output pins (negative or positive logic) can be configured in the midio128.ini file.</i></p>
 <p class="INFO">Alternatively, the configuration can be done with <a href="mios_studio.html">MIOS Studio 2</a>:
-</p><center><img src="mios_studio/mios_studio_midio128.png" width="862" height="528"></center>
+</p><div><img src="mios_studio/mios_studio_midio128.png" width="862" height="528"></div>
    </dd>
 </dl>
 
@@ -108,12 +108,12 @@ The main intention of MIDIO128 was to midify an very old orchestrion called Frat
   <dt><h2>  Download </h2></dt>
   <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Schematics &amp; PCBs</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Schematics &amp; PCBs</strong></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>File</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Size</strong></font></td>
-      <td nowrap class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>File</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Size</strong></span></td>
+      <td nowrap class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mbhp.html">MBHP</a></td>
@@ -121,7 +121,7 @@ The main intention of MIDIO128 was to midify an very old orchestrion called Frat
       <td class="TABCOLOR2">see MIDIbox Hardware Platform</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Firmware</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Firmware</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mios_download.html">MIOS Download</a></td>
@@ -139,7 +139,7 @@ The main intention of MIDIO128 was to midify an very old orchestrion called Frat
       <td class="TABCOLOR2">MIDIO128 ChangeLog</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>.syx File Generator</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>.syx File Generator</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="midio128/midio128_sysex_implementation.txt">sysex_implementation.txt</a></td>
@@ -147,7 +147,7 @@ The main intention of MIDIO128 was to midify an very old orchestrion called Frat
       <td class="TABCOLOR2">Regarding the SysEx format</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Alternative PCBs (see also <a href="mbhp.html">MBHP</a>)</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Alternative PCBs (see also <a href="mbhp.html">MBHP</a>)</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="midio128/midio128_pcb_rasmus.zip">midio128_pcb_rasmus.zip</a></td>
@@ -160,7 +160,7 @@ The main intention of MIDIO128 was to midify an very old orchestrion called Frat
       <td class="TABCOLOR2">PCB Layout by <a href="mailto:roman.krause@online-club.de">Roman Krause</a></td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Misc.</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Misc.</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="http://forum.ucapps.de">MIDIbox Forum</a></td>
@@ -168,7 +168,7 @@ The main intention of MIDIO128 was to midify an very old orchestrion called Frat
       <td class="TABCOLOR2">Support at the MIDIbox Forum</td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://wiki.midibox.org" target="_blank">MIDIbox Wiki</a></td>
+      <td class="TABCOLOR2"><a href="https://wiki.midibox.org" target="_blank">MIDIbox Wiki</a></td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">A lot of additional informations on MIDIbox, MIOS and MIDIO128</td>
     </tr>
@@ -198,7 +198,7 @@ The main intention of MIDIO128 was to midify an very old orchestrion called Frat
       <td class="TABCOLOR2">A picture of the Frati MIDI Interface</td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://mmd.foxtail.com/Tech/mvdReijden.html">mvdReijden.html</a></td>
+      <td class="TABCOLOR2"><a href="https://mmd.foxtail.com/Tech/mvdReijden.html">mvdReijden.html</a></td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">An article about the MIDIO128 project by Willy van Reijden</td>
     </tr>

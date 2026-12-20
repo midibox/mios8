@@ -22,7 +22,7 @@ Nach und nach probierte ich verschiedene Soundkarten aus, wie die SoundGalaxy Pr
 Mittlerweile musiziere ich mit folgendem Equipment: Athlon 1.4GHz, RME Hammerfall DSP + Multiface, Logic Audio 5, NI Reaktor, Yamaha AN1x, Yamaha RM1x, 2 \* MIDIbox SID.\
 Einige Songs, die im Rahmen des [MIDIbox-Projekts](midibox.html) entstanden sind, habe ich unter:
 <dl>
-   <dd> <img src="images/bullet.gif" alt=""> <a href="http://mp3.de/frequencies" target="_blank">http://mp3.de/frequencies</a>
+   <dd> <img src="images/bullet.gif" alt=""> <a href="https://mp3.de/frequencies" target="_blank">https://mp3.de/frequencies</a>
 </dd></dl>
 
 ver&ouml;ffentlicht.

@@ -4,7 +4,7 @@
 
 *This guide has been written for troubleshooting the MIDI connections between a PIC based [MBHP_CORE](mbhp_core.html) module and your Windows/Linux PC or Mac. It is a collection of issues reported by users in the past years, and has been overworked with the launch of MIOS Studio MkII to consider the improved debugging capabilities of this tool.*
 
-Please be aware that previous troubleshooting tips which were mentioned in the <a href="http://forum.midibox.org" target="_blank">MIDIbox Forum</a> are partly obsolete (like trying the expired hex2syx.pl script) or won't work anymore (such as Java based MIOS Studio under newer MacOS versions w/o commercial MIDI driver).
+Please be aware that previous troubleshooting tips which were mentioned in the <a href="https://forum.midibox.org" target="_blank">MIDIbox Forum</a> are partly obsolete (like trying the expired hex2syx.pl script) or won't work anymore (such as Java based MIOS Studio under newer MacOS versions w/o commercial MIDI driver).
 
 Also the different steps of the test procedure have been rearranged based on experiences in the past. Now we are starting with the most simple checks to ensure that the basic infrastructure is working before going deeper into details like voltage checks, which are mostly not required anymore if you found the error in your MIDI cabling or PC/Mac setup.
 
@@ -17,7 +17,7 @@ A proper MIDI link to your computer is essential for a successful upload of MIOS
 In any case, you have to ensure that MIOS is running before uploading a MIOS application. MIOS Studio helps you to test this via MIDI even if no LCD is connected.
 
 Start MIOS Studio and select the IN (1) and OUT (2) port of the MIDI interface to which you core module is connected:
-<center><img src="mios_studio/mios_studio_pic_bl.png" width="803" height="359"></center>
+<div><img src="mios_studio/mios_studio_pic_bl.png" width="803" height="359" alt="Start MIOS Studio and select the IN (1) and OUT (2) port of the MIDI interface to which you core module is connected"></div>
 
 MIOS Studio will automatically try to contact the PIC whenever a new MIDI port has been selected, and determine the run state.
 
@@ -26,7 +26,7 @@ You can repeat this check by pressing the Query button.
 In the snapshot above, MIOS hasn't been installed yet (or if the core has been queried within 3 seconds after power-on) - the bootloader will be detected. (3)
 
 After a successful MIOS installation, the application should be detected instead:
-<center><img src="mios_studio/mios_studio_pic_app_running.png" width="325" height="162"></center>
+<div><img src="mios_studio/mios_studio_pic_app_running.png" width="325" height="162" alt="After a successful MIOS installation, the application should be detected instead"></div>
 
 Next steps:
 - **Application is up & running:** congratulations! MIOS has been installed successfully and the bidirectional MIDI communication is working. Stop reading here, and start to upload the .hex file of an application (e.g. downloaded from the [MIOS Download](mios_download.html) page).
@@ -43,7 +43,7 @@ Next steps:
 
 Next steps:
 - **Loopback not working at all:** there seems to be a problem with your MIDI cable, with the MIDI interface or your the MIDI interface driver (google for solutions).
-- **MIDI Notes are received, but no MIOS Terminal messages:** it seems that your MIDI interface doesn't handle SysEx messages correctly. See also the <a href="http://www.midibox.org/dokuwiki/doku.php?id=midi_interface_blacklist" target="_blank">Blacklist</a>. Sometimes it helps to update the driver.
+- **MIDI Notes are received, but no MIOS Terminal messages:** it seems that your MIDI interface doesn't handle SysEx messages correctly. See also the <a href="https://www.midibox.org/dokuwiki/doku.php?id=midi_interface_blacklist" target="_blank">Blacklist</a>. Sometimes it helps to update the driver.
 - **Loopback is working in all cases:** it seems that your MIDI interface works reliable, continue with the next chapter
 
 ## Checking MIDI Connections between Computer and Core

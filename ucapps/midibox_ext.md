@@ -10,7 +10,7 @@ This page is a tray for all those circuits, invented by the MIDIbox Users. Get i
 
 ## MIDI Drums by [Admir Salahovic](mailto:admir@iname.com)
 
-Converting drum pad signals to MIDI events requires a lot of additional programming effort, but Admir Salahovic did it. Find his frequently updated homepage under <a href="http://edrum.info" target="_blank">http://edrum.info</a>
+Converting drum pad signals to MIDI events requires a lot of additional programming effort, but Admir Salahovic did it. Find his frequently updated homepage under <a href="https://edrum.info" target="_blank">https://edrum.info</a>
 
 ---
 
@@ -22,7 +22,7 @@ This circuit illustrates how to connect an Expression Pedal to the MIDIbox: [exp
 
 ## A Breath Controller circuit, also made by [Matteo Bosi](mailto:matteo@alchemystudio.it)
 
-Design by Matteo Bosi (2002) [matteo@alchemystudio.it](mailto:matteo@alchemystudio.it) - Visit my site and listen to my music at <a href="http://www.alchemystudio.it" target="_blank">http://www.alchemystudio.it</a>
+Design by Matteo Bosi (2002) [matteo@alchemystudio.it](mailto:matteo@alchemystudio.it) - Visit my site and listen to my music at <a href="https://www.alchemystudio.it" target="_blank">https://www.alchemystudio.it</a>
 
 NOTE: I take NO responsibility for any damage that can occur to you or to your
 instrumentation while you are building or using this addon (even if it is due
@@ -61,7 +61,7 @@ you add, just like in real life. If you search on web about resources and tips
 about BC, you'll learn in how many different way you can use it, both in sequencing
 and in live playing. The main part of this design is the pressur sensor SDX01G2,
 built by Sensym (you can find infos at <a href="http://www.sensortechnics.com" target="_blank">www.sensortechnics.com</a>
-or by typing SDX01G2 in <a href="http://www.google.com" target="_blank">google</a>
+or by typing SDX01G2 in <a href="https://www.google.com" target="_blank">google</a>
 for example). It measure a gage pressure in the range of 0-1 psi (0-60 mbar)
 and output a signal that go from 0 to 18 mV. You can view its specification
 by [downloading the datasheet file](midibox_ext/breath/sdx01g2.pdf). This sensor works
@@ -155,15 +155,15 @@ This is primary a learning example that demonstrates how to connect circuits wit
 Note that the sound itself is not comming from the LFOs, but from a MIDI synthesizer. The LFOs are used to modulate the sound parameters like VCO Frequency, CutOff Frequency, Resonance, Sync., Effect parameters of the synth. This is achieved by connecting the LFOs to one of the 8/16/64 analog inputs of the MIDIbox. The box samples the curve comming from the LFOs and sends out a continuous MIDI controller stream to the synthesizer. It's like you are twisting the knobs by yourself, but the LFOs are faster than your fingers and they are working full automatically.\
 A word to Example #6: it demonstrates that this extension can be used as a nice "random rhythm- and scratching machine" ;-)
 <dl>
-   <dt> <img src="images/bullet.gif" alt=""> <a href="midibox_ext/lfo/lfo_schematic.pdf" target="_blank">lfo_schematic.pdf</a> <font size="-1"> <i>(14 k)</i> Schematic of the LFO extension (+Mixer and Interface Unit) </font></dt>
-   <dt> <img src="images/bullet.gif" alt=""> <a href="midibox_ext/lfo/lfo_powersupply.pdf" target="_blank">lfo_powersupply.pdf</a> <font size="-1"> <i>(6 k)</i> +/- 12 V Power Supply </font></dt>
-      <dt> <img src="images/bullet.gif" alt=""> <a href="midibox_ext/lfo/lfo_indicator.gif">lfo_indicator.gif</a> <font size="-1"> <i>(5k)</i> simple LED indicator for the LFOs by </font><a href="mailto:groovejet@freenet.de">Peter</a></dt>
-      <dt> <img src="images/bullet.gif" alt=""> <a href="midibox_ext/lfo/lfo_pcb.zip">lfo_pcb.zip</a> <font size="-1"> <i>(8k)</i> PCB Layout by </font><a href="mailto:mirolaf@planet.nl">Olaf van Kampen</a></dt>
-   <dt> <img src="images/bullet.gif" alt=""> <font size="-1">Using one LFO:</font> <a href="http://www.ucapps.de/mp3/midibox_ext/lfo/lfodemo1.mp3">1</a> <font size="-1"> <i>(567 k)</i> </font></dt>
-   <dt> <img src="images/bullet.gif" alt=""> <font size="-1">Using three LFOs:</font> <a href="http://www.ucapps.de/mp3/midibox_ext/lfo/lfodemo2.mp3">2</a> <font size="-1"> <i>(485 k)</i> </font> <a href="http://www.ucapps.de/mp3/midibox_ext/lfo/lfodemo3.mp3">3</a> <font size="-1"> <i>(113 k)</i> </font> <a href="http://www.ucapps.de/mp3/midibox_ext/lfo/lfodemo4.mp3">4</a> <font size="-1"> <i>(98 k)</i> </font> <a href="http://www.ucapps.de/mp3/midibox_ext/lfo/lfodemo5.mp3">5</a> <font size="-1"> <i>(102 k)</i> </font> <a href="http://www.ucapps.de/mp3/midibox_ext/lfo/lfodemo6.mp3">6</a> <font size="-1"> <i>(1065 k)</i></font></dt>
-   <dt> <img src="images/bullet.gif" alt=""> <a href="midibox_ext/lfo/breadboard.jpg">breadboard.jpg</a> <font size="-1"> <i>(31 k)</i> The circuit on a breadboard</font></dt>
-   <dt> <img src="images/bullet.gif" alt=""> <a href="http://www.intersil.com/design/parametric/productinfo.asp?pn=ICL8038CCPD" target="_blank">ICL8038</a> <font size="-1"> Datasheet </font></dt>
-   <dt> <img src="images/bullet.gif" alt=""> <a href="http://www.national.com/pf/LM/LM324.html" target="_blank">LM324</a> <font size="-1"> Datasheet </font></dt>
+   <dt> <img src="images/bullet.gif" alt=""> <a href="midibox_ext/lfo/lfo_schematic.pdf" target="_blank">lfo_schematic.pdf</a> <span class="fs-smaller"> <i>(14 k)</i> Schematic of the LFO extension (+Mixer and Interface Unit) </span></dt>
+   <dt> <img src="images/bullet.gif" alt=""> <a href="midibox_ext/lfo/lfo_powersupply.pdf" target="_blank">lfo_powersupply.pdf</a> <span class="fs-smaller"> <i>(6 k)</i> +/- 12 V Power Supply </span></dt>
+      <dt> <img src="images/bullet.gif" alt=""> <a href="midibox_ext/lfo/lfo_indicator.gif">lfo_indicator.gif</a> <span class="fs-smaller"> <i>(5k)</i> simple LED indicator for the LFOs by </span><a href="mailto:groovejet@freenet.de">Peter</a></dt>
+      <dt> <img src="images/bullet.gif" alt=""> <a href="midibox_ext/lfo/lfo_pcb.zip">lfo_pcb.zip</a> <span class="fs-smaller"> <i>(8k)</i> PCB Layout by </span><a href="mailto:mirolaf@planet.nl">Olaf van Kampen</a></dt>
+   <dt> <img src="images/bullet.gif" alt=""> <span class="fs-smaller">Using one LFO:</span> <a href="http://www.ucapps.de/mp3/midibox_ext/lfo/lfodemo1.mp3">1</a> <span class="fs-smaller"> <i>(567 k)</i> </span></dt>
+   <dt> <img src="images/bullet.gif" alt=""> <span class="fs-smaller">Using three LFOs:</span> <a href="http://www.ucapps.de/mp3/midibox_ext/lfo/lfodemo2.mp3">2</a> <span class="fs-smaller"> <i>(485 k)</i> </span> <a href="http://www.ucapps.de/mp3/midibox_ext/lfo/lfodemo3.mp3">3</a> <span class="fs-smaller"> <i>(113 k)</i> </span> <a href="http://www.ucapps.de/mp3/midibox_ext/lfo/lfodemo4.mp3">4</a> <span class="fs-smaller"> <i>(98 k)</i> </span> <a href="http://www.ucapps.de/mp3/midibox_ext/lfo/lfodemo5.mp3">5</a> <span class="fs-smaller"> <i>(102 k)</i> </span> <a href="http://www.ucapps.de/mp3/midibox_ext/lfo/lfodemo6.mp3">6</a> <span class="fs-smaller"> <i>(1065 k)</i></span></dt>
+   <dt> <img src="images/bullet.gif" alt=""> <a href="midibox_ext/lfo/breadboard.jpg">breadboard.jpg</a> <span class="fs-smaller"> <i>(31 k)</i> The circuit on a breadboard</span></dt>
+   <dt> <img src="images/bullet.gif" alt=""> <a href="https://www.intersil.com/design/parametric/productinfo.asp?pn=ICL8038CCPD" target="_blank">ICL8038</a> <span class="fs-smaller"> Datasheet </span></dt>
+   <dt> <img src="images/bullet.gif" alt=""> <a href="http://www.national.com/pf/LM/LM324.html" target="_blank">LM324</a> <span class="fs-smaller"> Datasheet </span></dt>
 </dl>
 
 <!-- FOOTER -->

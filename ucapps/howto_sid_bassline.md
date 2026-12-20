@@ -46,21 +46,21 @@ The most important sound parameters in 303 mode are:
 ## Creating Patterns with JSynthLib
 
 In JSynthLib, the sound engine (SE) option #0 has to be enabled for 303 mode, and #2 for constant time glide:
-<center><img src="midibox_sid/jsynthlib/tb303_option.gif" width="334" height="141"></center>
+<div><img src="midibox_sid/jsynthlib/tb303_option.gif" width="334" height="141" alt="In JSynthLib, the sound engine (SE) option #0 has to be enabled for 303 mode, and #2 for constant time glide"></div>
 
 Portamento mode should be set to "Fingered" (SusKey).\
 The Play mode should be set to "WT Seq only" if the WT sequencer is used, or to "Legato" if notes are played from an external keyboard or sequencer.
 
 The WT parameters: Track 1 should not be assigned to any CC, since it controls slide/gate/accent. Track 2 should be assigned to CC#9 (Voice 1 Note) - different CCs make no change, this is just for compatibility with normal mode. Track 3 can control any parameter, e.g. Filter CutOff (CC#46):
-<center><img src="midibox_sid/jsynthlib/wt3.gif" width="363" height="299"></center>
+<div><img src="midibox_sid/jsynthlib/wt3.gif" width="363" height="299" alt="Filter CutOff (CC#46)"></div>
 
 ## Creating Patterns on the Control Surface
 
 The Control Surface has a special menu page for sound engine parameters: SEO. Within this page, the 303 and E2P (Envelope-to-Pitch) flags should be enabled:
-<center><img src="midibox_sid_cs/seo1.gif" width="242" height="38"></center>
+<div><img src="midibox_sid_cs/seo1.gif" width="242" height="38" alt="Within this page, the 303 and E2P (Envelope-to-Pitch) flags should be enabled"></div>
 
 And there is another special page for 303 mode, which provides the most important parameters:
-<center><img src="midibox_sid_cs/303_1.gif" width="578" height="38"></center>
+<div><img src="midibox_sid_cs/303_1.gif" width="578" height="38" alt="And there is another special page for 303 mode, which provides the most important parameters"></div>
 
 - **Pos:** Sequencer position, same as in WT menu
 - **Mod:** Step mode (-/Ply/Jmp/End), same as in WT menu

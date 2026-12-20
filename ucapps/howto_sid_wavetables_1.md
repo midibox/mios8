@@ -14,7 +14,7 @@ The term "wavetable" is used by the C64 community for a synthesis method, where 
 
 The creation of wavetables might look like high alchemy, but the usage is very easy and opens a high potential for new sounds once you know the basics. They can be learned from existing SID tunes. In this tutorial, I will take the bass drum of "Auf Wiedersehen Monty" from Rob Hubbard as an example (this tune impressed me so much in the 80s, that I was never be able to forget those groove drums). So, why not having a look into the audio sample of this tune played by a original SID? Well, it's difficult to extract the bass drum itself, since other sounds are played at the same time. This makes it difficult to locate the waveform and to differ it from the audio sum.
 
-But there is help: today SID tunes can be played with emulators on the PC. <a href="http://www.geocities.com/SiliconValley/Lakes/5147/sidplay/download.html" target="_blank">SIDPLAY</a> is an older one, but in distance to sidplay2 it allows to mute voice channels of the SID (View->Mixer). The soloed channel can either be played with an emulated SID, or with <a href="http://www.midibox.org/forum/index.php?topic=2038.0" target="_blank">the MIDIbox</a>. But the easiest method is just to write the emulated SID output into a .wav file ("File->Save as", select filetype ".wav")
+But there is help: today SID tunes can be played with emulators on the PC. <a href="http://www.geocities.com/SiliconValley/Lakes/5147/sidplay/download.html" target="_blank">SIDPLAY</a> is an older one, but in distance to sidplay2 it allows to mute voice channels of the SID (View->Mixer). The soloed channel can either be played with an emulated SID, or with <a href="https://www.midibox.org/forum/index.php?topic=2038.0" target="_blank">the MIDIbox</a>. But the easiest method is just to write the emulated SID output into a .wav file ("File->Save as", select filetype ".wav")
 
 Here finally a view on the emulated bass drum, which starts at 0:38, channel #2:
 <img src="howto_sid_wavetables/mbsid-d_bassdrum_emulated.gif" width="609" height="130">
@@ -150,7 +150,7 @@ Are you missing something? Yes, the triangle waveform is not visible! This is du
 
 This delay can be completely eliminated by setting the ADSR release rate to 0. But in this case, the sound is not faded anymore (-> less dynamic):
 
-<img src="howto_sid_wavetables/mbsid-d_bassdrum_sid_rel0.gif" width="502" height="130">
+<img src="howto_sid_wavetables/mbsid-d_bassdrum_sid_rel0.gif" width="502" height="130" alt="But in this case, the sound is not faded anymore (-> less dynamic)">
 
 This is also the explanation, why most preset sounds of the "common" MIDIbox SID don't use release - it adds an unexaptable latency, which can only be compensated by playing the MIDI notes 30 mS earlier (no problem with todays host sequencers, but difficult if played live), or by cutting the initial delay from the recorded sample.
 
@@ -160,17 +160,17 @@ In the MIDIbox SID-D presets, this delay is accepted (drums are played by a sequ
 
 With the common MIDIbox SID firmware, only one patch can be played per core/SID pair. There is only one 3-track wavetable per patch, and switching between patches takes some time, which is not wanted when playing a sequence of different drum sounds. In other words: the common firmware is nice if you want to create single C64ish drum sounds, record and playback them with a sampler, but it is not adequate for playing a drum sequence directly from a single SID. Such a limitation is suboptimal if a whole drumset should be tuned for the song, therefore I've implemented an alternative firmware which is optimized for drums: MIDIbox SID-D.
 
-Some more informations about MIDIbox SID-D can only be found in <a href="http://www.midibox.org/forum/index.php?topic=5703.0" target="_blank">this forum article</a>. I will create a separate webpage once the firmware is final.
+Some more informations about MIDIbox SID-D can only be found in <a href="https://www.midibox.org/forum/index.php?topic=5703.0" target="_blank">this forum article</a>. I will create a separate webpage once the firmware is final.
 
 In this sound demo I've used the ripped drum sounds of Rob Hubbard's "Auf Wiedersehen Monty". The patches are also part of the MBSID-D preset library (TK folder, first drumkit)\
 **MP3**"http://www.ucapps.de/mp3/midibox_sid/mbsid-d_demo2.mp3"#ffffff**
 
 ## Related Links
 
-- <a href="http://hvsc.c64.org/" target="_blank">The High Voltage SID Collection (HVSC)</a>
+- <a href="https://hvsc.c64.org/" target="_blank">The High Voltage SID Collection (HVSC)</a>
 - <a href="http://www.geocities.com/SiliconValley/Lakes/5147/sidplay/download.html" target="_blank">SIDPLAY and SIDPLAY 2</a>
 - <a href="http://covertbitops.c64.org" target="_blank">SIDdump</a>
 - [siddump_convert](midibox_sid/siddump_convert_v1.zip)
-- <a href="http://www.perl.com" target="_blank">Perl</a>, <a href="http://www.activestate.com/Products/Download/Register.plex?id=ActivePerl" target="_blank">Active Perl (Windows)</a>
+- <a href="https://www.perl.com" target="_blank">Perl</a>, <a href="https://www.activestate.com/products/perl/" target="_blank">Active Perl (Windows)</a>
 
 <!-- FOOTER -->

@@ -8,10 +8,10 @@ The MIDIbox Network concept is the basis for linking multiple [Core Modules](mbh
 
 The High Level Protocol (HLP) has been prepared for communication with other MIDIbox applications over the same network. It is multimaster capable. Up to 128 network nodes are supported. 8 nodes can act as a master, and all nodes can operate as slaves.
 
-Note that it isn't the intention to define an universal protocol for multiple purposes. The scope is on exchanging control informations and RAM buffer contents, similar to [MIDI](http://www.midibox.org/dokuwiki/doku.php?id=midi_specification), but much faster and especially bidirectional without the need for point-to-point connections (MIDI Out->MIDI In).
+Note that it isn't the intention to define an universal protocol for multiple purposes. The scope is on exchanging control informations and RAM buffer contents, similar to [MIDI](https://www.midibox.org/dokuwiki/doku.php?id=midi_specification), but much faster and especially bidirectional without the need for point-to-point connections (MIDI Out->MIDI In).
 <dl>
   <dt><h2>  Physical/Transfer Layer </h2></dt>
-  <dd><p class="DESC">For the physical/transfer layer the <a href="http://en.wikipedia.org/wiki/Controller_Area_Network" target="_blank">CAN (Controller Area Network)</a> standard has been selected, since many inexpensive microcontrollers are available in the meantime, which include an integrated CAN controller. The PIC18F4685 is predestinated for <a href="mios.html">MIOS</a>, as it not only contains an ECAN peripheral, but also enough RAM (no compatibility issues) and more than enough flash memory (96k) for upcoming MIDIbox applications.</p>
+  <dd><p class="DESC">For the physical/transfer layer the <a href="https://en.wikipedia.org/wiki/Controller_Area_Network" target="_blank">CAN (Controller Area Network)</a> standard has been selected, since many inexpensive microcontrollers are available in the meantime, which include an integrated CAN controller. The PIC18F4685 is predestinated for <a href="mios.html">MIOS</a>, as it not only contains an ECAN peripheral, but also enough RAM (no compatibility issues) and more than enough flash memory (96k) for upcoming MIDIbox applications.</p>
   </dd>
 </dl>
 
@@ -20,15 +20,15 @@ Note that it isn't the intention to define an universal protocol for multiple pu
   <dd><p class="DESC">The HLP uses a simple request-acknowledge scheme. A master sends a message to the slave and waits for a response, before the next message is sent. There is no stack-based implementation allowed like known from TCP. The software based flow control throttles the bandwidth, but also reduces the memory and data managing requirements for the slaves. The CPU load is low compared to other bidirectional interfaces like IIC or SPI, the bitrate is higher (1 MBit/s), accordingly CAN is a good selection for performance critical applications.</p>
 <p class="DESC">The ECAN peripheral is configured in Mode 1 (Enhanced Legacy Mode) with 1 transmit buffer for sending commands, 7 receive buffers for receiving commands from different masters, and a dedicated transmit and receive buffer for handling the acknowledge messages.</p>
 <p class="DESC">CAN frames are sent in extended format with 29 bit identifier. Parts of the identifier contain control or address informations. The acceptance mask only filters the bitfield 10:3 (8 bits). 7 bits for addressing the node, and another for seperating acknowledge messages:</p>
-<p></p><center><img src="mbnet/mbnet_id.gif" width="500" height="74"></center>
+<p></p><div><img src="mbnet/mbnet_id.gif" width="500" height="74"></div>
 <p class="DESC">The 2-bit wide TOS (Type-Of-Service) field qualifies the CAN message for different purposes. Together with the A (acknowledge) flag, 8 different types are available:</p><p>
 </p><p></p><table width="100%" border="0" cellspacing="1" cellpadding="1">
   <tr>
-    <td class="TABCOLOR1" width="20"><font size="2"><strong>A</strong></font></td>
-    <td class="TABCOLOR1" width="20"><font size="2"><strong>TOS</strong></font></td>
-    <td class="TABCOLOR1"><font size="2"><strong>Purpose</strong></font></td>
-    <td class="TABCOLOR1"><font size="2"><strong>Control Field</strong></font></td>
-    <td class="TABCOLOR1"><font size="2"><strong>Payload</strong></font></td>
+    <td class="TABCOLOR1" width="20"><span class="fs-small"><strong>A</strong></span></td>
+    <td class="TABCOLOR1" width="20"><span class="fs-small"><strong>TOS</strong></span></td>
+    <td class="TABCOLOR1"><span class="fs-small"><strong>Purpose</strong></span></td>
+    <td class="TABCOLOR1"><span class="fs-small"><strong>Control Field</strong></span></td>
+    <td class="TABCOLOR1"><span class="fs-small"><strong>Payload</strong></span></td>
   </tr>
   <tr>
     <td class="TABCOLOR2">0</td>
@@ -59,11 +59,11 @@ Note that it isn't the intention to define an universal protocol for multiple pu
     <td class="TABCOLOR2">unused</td>
   </tr><tr>
   </tr><tr>
-    <td class="TABCOLOR1" width="20"><font size="2"><strong>A</strong></font></td>
-    <td class="TABCOLOR1" width="20"><font size="2"><strong>TOS</strong></font></td>
-    <td class="TABCOLOR1"><font size="2"><strong>Purpose</strong></font></td>
-    <td class="TABCOLOR1"><font size="2"><strong>Control Field</strong></font></td>
-    <td class="TABCOLOR1"><font size="2"><strong>Payload</strong></font></td>
+    <td class="TABCOLOR1" width="20"><span class="fs-small"><strong>A</strong></span></td>
+    <td class="TABCOLOR1" width="20"><span class="fs-small"><strong>TOS</strong></span></td>
+    <td class="TABCOLOR1"><span class="fs-small"><strong>Purpose</strong></span></td>
+    <td class="TABCOLOR1"><span class="fs-small"><strong>Control Field</strong></span></td>
+    <td class="TABCOLOR1"><span class="fs-small"><strong>Payload</strong></span></td>
   </tr>
   <tr>
     <td class="TABCOLOR2">1</td>
@@ -105,8 +105,8 @@ Note that it isn't the intention to define an universal protocol for multiple pu
   <dd><p class="DESC">The Ping Response ("Pong") contains an 8 byte identifier which allows the master to determine the compatibility of the detected slave.</p>
 <p></p><table width="100%" border="0" cellspacing="1" cellpadding="1">
   <tr>
-    <td class="TABCOLOR1" width="40"><font size="2"><strong>Byte #</strong></font></td>
-    <td class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
+    <td class="TABCOLOR1" width="40"><span class="fs-small"><strong>Byte #</strong></span></td>
+    <td class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
   </tr>
   <tr>
     <td class="TABCOLOR2">0</td>
@@ -135,8 +135,8 @@ Note that it isn't the intention to define an universal protocol for multiple pu
   <dd><p class="DESC">The Special Service TOS (0) can be seen as a TOS extension with up to 256 additional commands to a slave. Command 0-15 is reserved for the HLP and MIOS, whereas Command 16-127 is application specific.</p>
 <p></p><table width="100%" border="0" cellspacing="1" cellpadding="1">
   <tr>
-    <td class="TABCOLOR1" width="40"><font size="2"><strong>Service</strong></font></td>
-    <td class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
+    <td class="TABCOLOR1" width="40"><span class="fs-small"><strong>Service</strong></span></td>
+    <td class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
   </tr>
   <tr>
     <td class="TABCOLOR2">0</td>

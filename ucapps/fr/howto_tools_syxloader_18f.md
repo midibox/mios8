@@ -9,11 +9,11 @@ tenir compte des d&eacute;lais et timings , chargez simplement le
 fichier ".syx" et cliquez sur "Send SysEx" (ou "Store SysEx" , pour
 sauvegarder une bank).\
 :-)
-<center><img src="howto_tools/sysexbox_18f.gif" alt="Serge's SysEx Loader" height="451" width="576"></center>
+<div><img src="howto_tools/sysexbox_18f.gif" alt="Serge's SysEx Loader" height="451" width="576"></div>
 
 ## T&eacute;l&eacute;chargement
 
-<a href="http://miostools.midibox.org/" target="_blank">Ce programme est disponible sur la page :
+<a href="https://miostools.midibox.org/" target="_blank">Ce programme est disponible sur la page :
 miostools.midibox.org</a>.
 
 ## Upload du fichier SysEx

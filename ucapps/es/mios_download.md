@@ -30,7 +30,7 @@ a menudo. Me limito precisar &nbsp;un poco su contenido:
 - La parte "Tools" contiene los programas que te permitir&aacute;n cargar MIOS y tus aplicaciones, y su configuraci&oacute;n. [MIOS Studio](mios_studio.html)
   es la aplicaci&oacute;n m&aacute;s simple para la carga, a la vez que
   un &uacute;til MIDI muy completo. En caso de duda, consulte igualmente
-  las p&aacute;ginas "[MIDI Troubleshooting](http://www.ucapps.de/howto_debug_midi_fr.html)" y "[Bootstrap Loader](http://www.ucapps.de/mios_bootstrap.html)".
+  las p&aacute;ginas "[MIDI Troubleshooting](http://www.ucapps.de/howto_debug_midi.html)" y "[Bootstrap Loader](http://www.ucapps.de/mios_bootstrap.html)".
 - La
   parte "Troubleshooting" contiene diversas aplicaciones
   destinadas a ayudarte a resolver problemas que puedes encontrarte a lo
@@ -61,6 +61,6 @@ a menudo. Me limito precisar &nbsp;un poco su contenido:
   cargar en el PIC. Recuerda que debes cargar MIOS antes de poder cargar
   una aplicaci&oacute;n.
 
-&nbsp;No dudes en plantear tus dudas en el&nbsp;[Foro MIDIbox](http://www.midibox.org/forum/index.php) .
+&nbsp;No dudes en plantear tus dudas en el&nbsp;[Foro MIDIbox](https://www.midibox.org/forum/index.php) .
 
 <!-- FOOTER -->

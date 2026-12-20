@@ -2,9 +2,9 @@
 
 # MIDIbox Hardware Platform, IIC MIDI Module
 
-<center><img src="mbhp/mbhp_iic_midi_sideview.jpg" width="550" height="464"></center>
+<div><img src="mbhp/mbhp_iic_midi_sideview.jpg" width="550" height="464"></div>
 
-The IIC MIDI module provides a bridge between IIC and MIDI, and mainly consists of a PIC16F88 microcontroller from <a href="http://www.microchip.com" target="_blank">Microchip</a>, which runs with a special firmware (not MIOS!).
+The IIC MIDI module provides a bridge between IIC and MIDI, and mainly consists of a PIC16F88 microcontroller from <a href="https://www.microchip.com" target="_blank">Microchip</a>, which runs with a special firmware (not MIOS!).
 
 IIC and MIDI are both serial interfaces:
 - IIC (Inter-IC, the abbreviation "I2C" is oftenly used as well) is qualified for fast data exchange between multiple devices via a single clock and data line
@@ -13,17 +13,20 @@ IIC and MIDI are both serial interfaces:
 Combining these two interfaces opens the possibility to access multiple MIDI In and Out ports from a single [microcontroller](mbhp_core.html). In addition, the IIC MIDI "slaves" are doing some high level MIDI protocol handling in order to relieve the "master" core from time and memory intensive tasks. This improves the overall performance.
 
 The firmware has been prepared for up to 4 IIC MIDI slaves connected via the IIC bus to a single master:
-<center><img src="mbhp/mbhp_iic_midi_bus.gif" width="550" height="250"></center>
+<div><img src="mbhp/mbhp_iic_midi_bus.gif" width="550" height="250" alt="The firmware has been prepared for up to 4 IIC MIDI slaves connected via the IIC bus to a single master"></div>
 
 Each slave needs an unique address, which has to be be selected with two jumpers (binary coded). In theory up to 127 slaves could be attached to the bus by altering the base address within the firmware, but in practice the bus load could increase to a level, where buffers overflow and data get lost. Performance considerations are a complex topic, and I don't know if I will ever find the time to explain all the aspects in detail here, but I can say, that there shouldn't be performance issues with up to 4 IIC_MIDI slaves - this is the configuration I'm using for my own [MIDI Router](midi_router.html), which will be heavily tested under reallife conditions in the next years :)
 
 As a sidenote it should be mentioned, that not only MBHP_IIC_MIDI modules can be attached to the IIC bus, but also [BankSticks](mbhp_bankstick.html) (IIC EEPROMs), IIC LCDs or even other microcontrollers with IIC slave interface - the MBHP_IIC_MIDI firmware can be used as template for such "gadgets", like special sensors, analog/digital IO extensions, bridges to RS232, PS2 ports or... how about ethernet, a wireless link or a modem? ;-)
+
+<!-- TOC -->
+
 <dl>
   <dt><h2>  Use Cases </h2></dt>
   <dd>
   <p class="DESC">The module has been developed with following use cases in mind:
   </p><ul class="CL">
-    <li>as "workaround" for the annoying <a href="http://www.midibox.org/dokuwiki/eusart_bug">EUSART bug</a>, which exists in PIC18F4620 A3 and A4 (64k flash device) and PIC18F4550 A3 (USB device), and which affects the reliability of the MIDI Out port.<br>
+    <li>as "workaround" for the annoying <a href="https://www.midibox.org/dokuwiki/eusart_bug">EUSART bug</a>, which exists in PIC18F4620 A3 and A4 (64k flash device) and PIC18F4550 A3 (USB device), and which affects the reliability of the MIDI Out port.<br>
     Note that this silicon bug doesn't exist in newer chip revisions anymore</li>
     <li>as basis for a flexible <a href="midi_router.html">MIDI Router</a></li>
     <li>as simple possibility to get additional, independent MIDI In and Out ports for projects like <a href="midibox_seq.html">MIDIbox SEQ</a> and <a href="midibox_sid.html">MIDIbox SID</a></li>
@@ -38,12 +41,12 @@ As a sidenote it should be mentioned, that not only MBHP_IIC_MIDI modules can be
     <p class="DESC">The <a href="mbhp/mbhp_iic_midi.pdf">MBHP_IIC_MIDI</a> schematic contains a superset of all components which are supported by the firmware.</p>
     <p class="DESC">There is also a reduced <a href="mbhp/mbhp_iic_midi_out_only.pdf">"OUT only"</a> version available, which only contains the parts that are required for a single MIDI Out port - this version is especially interesting for people, who want to use the module as workaround for the EUSART bug. Note that this circuit could be downstripped even more by removing the Power and Tx LED, but in this case debugging could get difficult. Assumed, that this minimal circuit is built on a vector- or stripeboard, the costs for the PIC16F88, 20 MHz crystal, 4 caps, 4 resistors and 2 LEDs are just only ca. 5 EUR in total!</p>
 <p class="DESC">Back to the complete version: the MBHP_IIC_MIDI address needs to be selected with jumpers at the J3 port. By default, both jumpers should be stuffed in order to select address 0x10. By removing jumpers, address 0x12, 0x14 or 0x16 can be selected. <b>Each slave module needs an unique address at the IIC bus, therefore never use the same configuration for more than one module!</b><br>
-</p><center><img src="mbhp/mbhp_iic_midi_jumpers.gif" width="551" height="204"></center>
+</p><div><img src="mbhp/mbhp_iic_midi_jumpers.gif" width="551" height="204"></div>
 <p class="DESC">Port J4 is a "MIDIbox Link" port, which provides MIDI IN/OUT at TTL level. It can be connected to a <a href="mbhp_ltc.html">MBHP_LTC</a> module in order to duplicate the MIDI OUT, and to get a MIDI THRU. J4 can also be used for a direct connection to another core module without using optocouplers.</p>
 <p class="DESC">Port J1 is currently not used, it's free for customizations in the firmware.</p>
 <p class="DESC">Last not least J2: this is the IIC port which is realized as a DIL header in order to simplify the 1:1 bus wiring between slaves and master. 4 of these pins (Vs/Vd for power, SC/SD for IIC) have to be connected to the <b>pins with the same name</b> at CORE::J4 and to IIC_MIDI::J2 of the other slaves. The RI# output is a special signal which identicates, that the receive buffer has been filled. It will only be used by a small number of applications and need to be connected to the core module, further details can be found at the appr. project pages. If no special hint is given, let this pin open. Never connect the RI# lines of the slaves together, because this will cause a short circuit!</p>
 <p class="DESC">A simplified interconnection diagram:<br>
-</p><center><img src="mbhp/mbhp_iic_midi_interconnections.gif" width="550" height="429"></center>
+</p><div><img src="mbhp/mbhp_iic_midi_interconnections.gif" width="550" height="429"></div>
 <p class="DESC"><b>Imortant note for MBHP_CORE_V2 users:</b> an additional 1k pull-up resistor is required between the Vd and SC line, it has to be directly soldered at CORE::J4 in order to allow "clock stretching". Thats a method to delay serial transfers when a slave cannot response immediately on a master request. The pull-up resistor for the SD line is already available at the core module (CORE::R2).<br>
 MBHP_CORE_V3 users will notice, that both pull-up resistors are already available - no additional resistor needs to be added!</p>
   </dd>
@@ -55,8 +58,8 @@ MBHP_CORE_V3 users will notice, that both pull-up resistors are already availabl
 <p class="DESC">Propably SmashTV and Mike will provide pre-programmed PIC16F88 in future, but so long this service is not available, you need to "burn" the firmware into the PIC16F88 by yourself (alternatively you could ask somebody in the forum) by using a PIC programmer like <a href="mbhp_burner.html">MBHP_BURNER</a>.</p>
 <p class="DESC">For 40 pin programmers an adapter to 18 pin is required, the schematic is located <a href="mbhp/mbhp_burner_16f88_adapter.pdf">here</a>.
 </p><p class="DESC">Pictures of the programming adapter:<br>
-</p><center><img src="mbhp/mbhp_burner_16f88_adapter.jpg" width="345" height="200"></center>
-<p class="DESC">The programming voltage is 13.1V (PIC16F device!), the programming software <a href="http://www.sprut.de/electronic/soft/pbrenner.htm" target="_blank">PBrenner</a> has to be used.</p>
+</p><div><img src="mbhp/mbhp_burner_16f88_adapter.jpg" width="345" height="200"></div>
+<p class="DESC">The programming voltage is 13.1V (PIC16F device!), the programming software <a href="https://www.sprut.de/electronic/soft/pbrenner.htm" target="_blank">PBrenner</a> has to be used.</p>
   </dd>
 </dl>
 
@@ -67,7 +70,7 @@ MBHP_CORE_V3 users will notice, that both pull-up resistors are already availabl
     <p class="DESC"><b>Slave address:</b> the address could be confusing, therefore it will be mentioned first, that the MBHP_IIC_MIDI address is the IIC slave address leftshifted one (multiplied by two). Example: IIC address 0x08 is MBHP_IIC_MIDI address 0x10. This is to simplify the programming when appending the R/W# bit to the address. Thats also the reason, why MBHP_IIC_MIDI addresses are always even numbers.</p>
     <p class="DESC">If 0x10 is sent after a Start condition, we are starting a write operation on the first MBHP_IIC_MIDI module, when 0x11 is sent, we are starting a read operation.</p>
     <p class="DESC"><b>Transfers to MIDI OUT:</b> Transfers to the OUT port are "Master Write" operations. After the master has sent the Start condition and the address, it continues with the data bytes, which are directly forwarded to the MIDI Tx buffer of the MBHP_IIC_MIDI module. After the last byte a Stop condition has to be sent in order to release the bus:<br>
-</p><center><img src="mbhp/mbhp_iic_midi_tx.gif" width="548" height="57"></center>
+</p><div><img src="mbhp/mbhp_iic_midi_tx.gif" width="548" height="57"></div>
     <p class="DESC">The Tx buffer has a size of 96 bytes. Once the buffer is full, the slave will respond with a NAK (not acknoweledge, A bit=1). In this case, the master needs to send a Stop condition, thereafter it can retry.<br>
 A Restart condition (start without Stop condition) is not allowed due to a silicon bug in the SSP module of most PIC16F derivatives.</p>
     <p class="DESC">The data value "0xff" (255 decimal) has a special purpose, because it is used as command mode token. The command mode has been prepared for future expansions of the firmware. Following sequences are currently supported:<br>
@@ -78,15 +81,15 @@ A Restart condition (start without Stop condition) is not allowed due to a silic
 </ul>
 <p class="DESC">The command mode leads to following requirement: if 0xff ("MIDI Reset") should be forwarded to the MIDI OUT port, the master has to sent it twice via IIC.</p>
     <p class="DESC"><b>Transfers from MIDI IN:</b> the master can either poll the receive state via IIC, or it can check the low-active RI# output of the MBHP_IIC_MIDI module (fastest solution, but requires an additional signal connection to the master). In case of polling via IIC, a Start condition and the address has to be sent. The R/W# flag must be 1 (Master Read operation). Thereafter the master can read the first byte which contains the "package type". If it is 0, the master can abort the transaction by sending NAK and a Stop condition:<br>
-</p><center><img src="mbhp/mbhp_iic_midi_rx_type0.gif" width="554" height="53"></center>
+</p><div><img src="mbhp/mbhp_iic_midi_rx_type0.gif" width="554" height="53"></div>
     <p class="DESC">If the package type is not zero, the master has to read up to three additional bytes:<br>
-</p><center><img src="mbhp/mbhp_iic_midi_rx_type_ne_0.gif" width="550" height="101"></center>
-    <p class="DESC">The coding of a "package" is inspired from the <a href="http://www.usb.org/developers/devclass_docs" target="_blank">USB MIDI</a> specification. Using this format has the advantage, that a MIDI-&gt;IIC-&gt;USB router just only needs to forward the package to the IN pipe of the USB host (the package type is the CIN, and the cable number can be ORed to the high-nibble). It also simplifies the implementation of a MIDI merger, because for all packages beside of SysEx, the forwarding streams don't need to be locked - MBHP_IIC_MIDI transmits the complete MIDI event:<br>
+</p><div><img src="mbhp/mbhp_iic_midi_rx_type_ne_0.gif" width="550" height="101"></div>
+    <p class="DESC">The coding of a "package" is inspired from the <a href="https://www.usb.org/documents" target="_blank">USB MIDI</a> specification. Using this format has the advantage, that a MIDI-&gt;IIC-&gt;USB router just only needs to forward the package to the IN pipe of the USB host (the package type is the CIN, and the cable number can be ORed to the high-nibble). It also simplifies the implementation of a MIDI merger, because for all packages beside of SysEx, the forwarding streams don't need to be locked - MBHP_IIC_MIDI transmits the complete MIDI event:<br>
 </p><table width="100%" border="0" cellspacing="1" cellpadding="1">
   <tr>
-    <td class="TABCOLOR1"><font size="2"><strong>Type</strong></font></td>
-    <td class="TABCOLOR1"><font size="2"><strong>Size</strong></font></td>
-    <td class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
+    <td class="TABCOLOR1"><span class="fs-small"><strong>Type</strong></span></td>
+    <td class="TABCOLOR1"><span class="fs-small"><strong>Size</strong></span></td>
+    <td class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
   </tr>
   <tr>
     <td class="TABCOLOR2">0x00</td>
@@ -340,13 +343,13 @@ void Tick(void) __wparam
    <dd>
    <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
     <tr>
-      <td colspan="4" class="TABCOLOR1">PCB data, can be viewed, modified and converted with <a href="http://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a>. The .pdf based schematic has been created with <a href="http://opencircuitdesign.com/xcircuit" target="_blank">xcircuit</a>. There are no special eagle schematics available, since components have been netlisted in the .brd file directly!</td>
+      <td colspan="4" class="TABCOLOR1">PCB data, can be viewed, modified and converted with <a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a>. The .pdf based schematic has been created with <a href="https://opencircuitdesign.com/xcircuit" target="_blank">xcircuit</a>. There are no special eagle schematics available, since components have been netlisted in the .brd file directly!</td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Module</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Schematic</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Layout Data</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Quick-view</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Module</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Schematic</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Layout Data</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Quick-view</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><i>MBHP_IIC_MIDI</i></td>
@@ -363,12 +366,12 @@ void Tick(void) __wparam
   </table></dd>
   <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
     <tr>
-      <td colspan="4" class="TABCOLOR1"><font size="3">Firmware</font></td>
+      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">Firmware</span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>File</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Size</strong></font></td>
-      <td nowrap class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>File</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Size</strong></span></td>
+      <td nowrap class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mbhp/mbhp_iic_midi_v1_0c.zip">mbhp_iic_midi_v1_0c.zip</a></td>
@@ -378,17 +381,17 @@ void Tick(void) __wparam
   </table></dd>
   <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
     <tr>
-      <td colspan="4" class="TABCOLOR1"><font size="3">Additional informations</font></td>
+      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">Additional informations</span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>File</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Size</strong></font></td>
-      <td nowrap class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>File</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Size</strong></span></td>
+      <td nowrap class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mbhp/mbhp_iic_midi_orderlist.txt">mbhp_iic_midi_orderlist.txt</a></td>
       <td class="TABCOLOR2">1k</td>
-      <td class="TABCOLOR2"><a href="http://www.reichelt.de/" target="_blank">Reichelt</a> orderlist</td>
+      <td class="TABCOLOR2"><a href="https://www.reichelt.de/" target="_blank">Reichelt</a> orderlist</td>
     </tr>
   </table></dd>
   </dd>

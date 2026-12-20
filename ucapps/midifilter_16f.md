@@ -1,10 +1,10 @@
-<!-- HEADER 3 MIDIfilter/Processor -->
+<!-- HEADER 3 MIDIfilter/Processor (PIC16F) -->
 
 # MIDIfilter/Processor
 
 ### Created in April 2002
 
-<center><img src="midifilter/midifilter.jpg" width="575"></center>
+<div><img src="midifilter/midifilter.jpg" width="575"></div>
 
 ---
 
@@ -38,7 +38,7 @@ In fact, this project is a MIDI processing environment. The MIDI handler which a
   <dt><h2>  How to change the Software </h2></dt>
   <ul class="CLBIG" type="DISC">
     <li> Download and unzip the source code </li>
-    <li> Download the free available MPLAB environment from the <a href="http://www.microchip.com" target="_blank">Microchip</a> site </li>
+    <li> Download the free available MPLAB environment from the <a href="https://www.microchip.com" target="_blank">Microchip</a> site </li>
     <li> Start MPLAB after the installation </li>
     <li> Open the filter.pjt project </li>
     <li> Open the proc.inc file </li>
@@ -46,7 +46,7 @@ In fact, this project is a MIDI processing environment. The MIDI handler which a
     <li> Start "make project" or just press the F10 button </li>
     <li> After that, a new main.hex file has been created </li>
     <li> Burn the new code into the PIC (see the <a href="howtoprog.html">HowToProg</a> page) </li>
-    <li> Test the program with <a href="http://www.midiox.com" target="_blank">MIDI-OX</a> or your MIDI gear </li>
+    <li> Test the program with <a href="https://www.midiox.com" target="_blank">MIDI-OX</a> or your MIDI gear </li>
     <li> See the <a href="http://www.piclist.com" target="_blank">PIClist</a> for some further coding examples </li>
   </ul>
 </dl>
@@ -56,12 +56,12 @@ In fact, this project is a MIDI processing environment. The MIDI handler which a
   <dt><h2>  Download </h2></dt>
   <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Schematic</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Schematic</strong></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>File</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Size</strong></font></td>
-      <td nowrap class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>File</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Size</strong></span></td>
+      <td nowrap class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="midifilter/midifilter.pdf">midifilter.pdf</a></td>
@@ -74,7 +74,7 @@ In fact, this project is a MIDI processing environment. The MIDI handler which a
       <td class="TABCOLOR2">see also the MIDIbox Hardware Platform</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Source Code</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Source Code</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="midifilter/filter_v1.4.zip">filter_v1.4.zip</a></td>

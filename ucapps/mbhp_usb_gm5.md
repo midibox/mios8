@@ -2,15 +2,15 @@
 
 # MIDIbox Hardware Platform, USB GM5 Module
 
-<center><img src="mbhp/mbhp_usb_gm5_v1_1.jpg" width="500" height="380"></center>
+<div><img src="mbhp/mbhp_usb_gm5_v1_1.jpg" width="500" height="380"></div>
 
 <dl>
    <dt><h2>  Background Infos </h2></dt>
    <dd>
 <ul class="CL">
-  <li><a href="http://www.midibox.org/forum/index.php/topic,11387.msg90225.html#msg90225" target="_blank">Forum Article</a></li>
-  <li><a href="http://www.midibox.org/dokuwiki/tk_gm5_bulkorder" target="_blank">Wiki Page for GM5 and "Small PCB" order</a></li>
-  <li><a href="http://www.midibox.org/dokuwiki/gm5x5x5" target="_blank">Wiki Page for order of fully featured GM5 Expansion Board</a></li>
+  <li><a href="https://www.midibox.org/forum/index.php/topic,11387.msg90225.html#msg90225" target="_blank">Forum Article</a></li>
+  <li><a href="https://www.midibox.org/dokuwiki/tk_gm5_bulkorder" target="_blank">Wiki Page for GM5 and "Small PCB" order</a></li>
+  <li><a href="https://www.midibox.org/dokuwiki/gm5x5x5" target="_blank">Wiki Page for order of fully featured GM5 Expansion Board</a></li>
 </ul>
   </dd>
 </dl>
@@ -20,13 +20,13 @@
    <dd>
    <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
     <tr>
-      <td colspan="4" class="TABCOLOR1">PCB data, can be viewed, modified and converted with <a href="http://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a>. The .pdf based schematic has been created with <a href="http://opencircuitdesign.com/xcircuit" target="_blank">xcircuit</a>. There are no special eagle schematics available, since components have been netlisted in the .brd file directly!</td>
+      <td colspan="4" class="TABCOLOR1">PCB data, can be viewed, modified and converted with <a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a>. The .pdf based schematic has been created with <a href="https://opencircuitdesign.com/xcircuit" target="_blank">xcircuit</a>. There are no special eagle schematics available, since components have been netlisted in the .brd file directly!</td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Module</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Schematic</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Layout Data</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Quick-view</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Module</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Schematic</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Layout Data</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Quick-view</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><i>MBHP_USB_GM5_V1_1</i></td>
@@ -37,17 +37,17 @@
   </table></dd>
   <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
     <tr>
-      <td colspan="4" class="TABCOLOR1"><font size="3">Additional informations</font></td>
+      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">Additional informations</span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>File</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Size</strong></font></td>
-      <td nowrap class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>File</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Size</strong></span></td>
+      <td nowrap class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mbhp/mbhp_usb_gm5_orderlist.txt">mbhp_usb_gm5_orderlist.txt</a></td>
       <td class="TABCOLOR2">1k</td>
-      <td class="TABCOLOR2"><a href="http://www.reichelt.de/" target="_blank">Reichelt</a> orderlist</td>
+      <td class="TABCOLOR2"><a href="https://www.reichelt.de/" target="_blank">Reichelt</a> orderlist</td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mbhp/mbhp_usb_gm5_4io_board.pdf">mbhp_usb_gm5_4io_board.pdf</a></td>
@@ -64,9 +64,9 @@
 <p class="DESC">Following interfaces are provided by the USB GM5 module:</p>
   <dd><table class="BOX" width="100%" border="1" cellspacing="5" cellpadding="0">
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Name</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>No. of pins</strong></font></td>
-      <td nowrap class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Name</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>No. of pins</strong></span></td>
+      <td nowrap class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2">J1, J2, J3</td>
@@ -104,7 +104,7 @@ This port can also be used to power a breakout board for 4 additional MIDI IOs +
   <dt><h2>  Windows Driver </h2></dt>
   <dd>
 <p class="DESC">All major platforms (Windows/Linux/MacOS) natively support the USB MIDI protocol, so that the 5 MIDI IO ports of GM5 will be available without additional driver installation. However, the Microsoft driver has some flaws (e.g. no multi client capability, corrupted SysEx transfers when large blocks are transfered, 1 mS latency between each event when they are sent over multiple ports) which can only be solved with a dedicated driver.</p>
-<p class="DESC"><a href="http://www.ploytec.de" target="_blank">Ploytec</a> (the makers of the GM5 chip) provide a Windows driver, which overcomes all these limitations. The performance is great, and the best: for GM5 buyers it's free!<br>
+<p class="DESC"><a href="https://www.ploytec.de" target="_blank">Ploytec</a> (the makers of the GM5 chip) provide a Windows driver, which overcomes all these limitations. The performance is great, and the best: for GM5 buyers it's free!<br>
 <b>Download:</b>
   </p><ul class="CL">
     <li><a href="gm5/midibox.org_gm5_WIN32_1.0.10.zip">midibox.org_gm5_WIN32_1.0.10.zip from 2009-11-27</a> (32bit version)
@@ -120,7 +120,7 @@ WDM.MIDI_4.szPname="MIDIbox Stribe (4)"
 WDM.MIDI_5.szPname="Keyboard (5)"
 </pre>
 <p class="INFO">This helps you to organize your MIDI ports, so that they are easier to find:
-</p><center><img src="gm5/gm5_multi_port.gif" width="658" height="168"></center>
+</p><div><img src="gm5/gm5_multi_port.gif" width="658" height="168"></div>
   </dd>
 </dl>
 

@@ -2,16 +2,16 @@
 
 # MIDIbox Hardware Platform, LINE_DRIVER Module
 
-<center><img src="mbhp/mbhp_line_driver_transmitter_v1.png" width="250" height="210">
-           <img src="mbhp/mbhp_line_driver_receiver_v1.png" width="250" height="210"></center>
+<div><img src="mbhp/mbhp_line_driver_transmitter_v1.png" width="250" height="210">
+           <img src="mbhp/mbhp_line_driver_receiver_v1.png" width="250" height="210"></div>
 
-<center><img src="mbhp/mbhp_line_driver_aout_ng.jpg" width="550" height="348"></center>
+<div><img src="mbhp/mbhp_line_driver_aout_ng.jpg" width="550" height="348"></div>
 
 The line driver modules have been designed to connect SPI devices and serial shift registers (DINs/DOUTs) to a MIDIbox over long distances. For this purpose two MC3487 are used as transmitter, and two MC3486 as receiver ICs to transfer the serial signals with bidirectional voltages according to ANSI TIA/EIA-422-B (also known as RS-422). With the given hardware connections up to 5m are possible at 1 MBit/s. Even longer cables could work, but haven't been tested at my side. They might require special twisted pair cables at the right impedance (100 Ohm) - however, the given solution works properly with cheap 25pin male-to-male "parallel cables" as known from the PC world which are also used to connect printers (before the USB era).
 
 Two SPI ports are provided. A SPI port can be used to
 - extend serial shift register chains (SRIO) such as [MBHP_DIN](mbhp_din.html), [MBHP_DOUT](mbhp_dout.html) and [MBHP_DIO_MATRIX](mbhp_dio_matrix.html)
-- connect SPI devices such as [MBHP_AOUT](mbhp_aout.html), [MBHP_AOUT_NG](http://www.midibox.org/dokuwiki/aout_ng), [MBHP_AINSER64](mbhp_ainser64.html), [MBHP_AINSER8](mbhp_ainser8.html)
+- connect SPI devices such as [MBHP_AOUT](mbhp_aout.html), [MBHP_AOUT_NG](https://www.midibox.org/dokuwiki/aout_ng), [MBHP_AINSER64](mbhp_ainser64.html), [MBHP_AINSER8](mbhp_ainser8.html)
 
 The first SPI port (J2) is usually connected to the end of the SRIO chain (DIN/DOUT modules) or directly to J8/9 of the core module at the MIDIbox side, and allows to connect additional DIN/DOUT modules at the receiver side.
 
@@ -21,7 +21,7 @@ Note that both SPI ports can handle two devices: a separate DIN and DOUT chain c
 <dl>
   <dt><h2>  Typical Use Cases </h2></dt>
   <p class="DESC">Here some wiring examples for typical use cases:</p>
-  <p></p><center><img src="mbhp/mbhp_line_driver_usecase_direct.png" width="550" height="523"></center>
+  <p></p><div><img src="mbhp/mbhp_line_driver_usecase_direct.png" width="550" height="523"></div>
   <ul class="CL">
     <li>J8/9 (the SRIO port) of the core module is directly connected to J2 of the transmitter module
     </li><li>The J2_SI jumper is mounted, so that the J2:SI pin is directly routed to the transmitter port
@@ -32,7 +32,7 @@ Note that both SPI ports can handle two devices: a separate DIN and DOUT chain c
     </li><li>one or two SPI devices connected to J19 of the receiver module
   </li></ul>
   <p class="DESC">Following diagram shows how DIN/DOUT connections could be extended:</p>
-  <p></p><center><img src="mbhp/mbhp_line_driver_usecase_srio_ext1.png" width="550" height="749"></center>
+  <p></p><div><img src="mbhp/mbhp_line_driver_usecase_srio_ext1.png" width="550" height="749"></div>
   <ul class="CL">
     <li>One or more DINX4/DOUTX4 modules are connected to J8/9 of the core module with a <a href="mbhp/mbhp_dindout_r5_chain.jpg">Y cable</a>
     </li><li>J2 of the MBHP_DOUTX4 module connected to J2 of the transmitter module
@@ -44,7 +44,7 @@ Note that both SPI ports can handle two devices: a separate DIN and DOUT chain c
     </li><li>one or two SPI devices connected to J19 of the receiver module
   </li></ul>
   <p class="DESC"><a href="midibox_seq.html">MIDIbox SEQ</a> users will prefer this wiring:</p>
-  <p></p><center><img src="mbhp/mbhp_line_driver_usecase_mbseq.png" width="550" height="590"></center>
+  <p></p><div><img src="mbhp/mbhp_line_driver_usecase_mbseq.png" width="550" height="590"></div>
   <ul class="CL">
     <li>J8/9 (the SRIO port) of the core module connected to J1 of the MBSEQ Frontpanel PCB
     </li><li>J2 of the Frontpanel PCB connected to J2 of the transmitter module
@@ -65,13 +65,13 @@ Note that both SPI ports can handle two devices: a separate DIN and DOUT chain c
    <dd>
    <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
     <tr>
-      <td colspan="4" class="TABCOLOR1">PCB data, can be viewed, modified and converted with <a href="http://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a>. The .pdf based schematic has been created with <a href="http://opencircuitdesign.com/xcircuit" target="_blank">xcircuit</a>. There are no special eagle schematics available, since components have been netlisted in the .brd file directly!</td>
+      <td colspan="4" class="TABCOLOR1">PCB data, can be viewed, modified and converted with <a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a>. The .pdf based schematic has been created with <a href="https://opencircuitdesign.com/xcircuit" target="_blank">xcircuit</a>. There are no special eagle schematics available, since components have been netlisted in the .brd file directly!</td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Module</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Schematic</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Layout Data</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Quick-view</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Module</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Schematic</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Layout Data</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Quick-view</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><i>Transmitter</i></td>
@@ -88,17 +88,17 @@ Note that both SPI ports can handle two devices: a separate DIN and DOUT chain c
   </table></dd>
   <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
     <tr>
-      <td colspan="4" class="TABCOLOR1"><font size="3">Additional informations</font></td>
+      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">Additional informations</span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>File</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Size</strong></font></td>
-      <td nowrap class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>File</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Size</strong></span></td>
+      <td nowrap class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mbhp/mbhp_line_driver_orderlist.txt">mbhp_line_driver_orderlist.txt</a></td>
       <td class="TABCOLOR2">1k</td>
-      <td class="TABCOLOR2"><a href="http://www.reichelt.de/" target="_blank">Reichelt</a> orderlist for both modules</td>
+      <td class="TABCOLOR2"><a href="https://www.reichelt.de/" target="_blank">Reichelt</a> orderlist for both modules</td>
     </tr>
   </table></dd>
   </dd>
@@ -106,12 +106,12 @@ Note that both SPI ports can handle two devices: a separate DIN and DOUT chain c
 
 <dl>
    <dt><h2>  Forum Thread</h2></dt>
-   <p class="INFO">The line driver modules are discussed in <a href="http://midibox.org/forums/topic/19127-revised-25-pin-breakout-port/" target="_blank">this forum thread</a>.</p>
+   <p class="INFO">The line driver modules are discussed in <a href="https://forum.midibox.org/t/revised-25-pin-breakout-port/18658" target="_blank">this forum thread</a>.</p>
 </dl>
 
 <dl>
    <dt><h2>  Premade PCB </h2></dt>
-   <p class="INFO">Premade PCBs are currently not available in SmashTV's shop, but the .brd files could be produced at <a href="https://oshpark.com" target="_blank">OSH Park</a>. Ca. US $24 for 3 PCBs, makes ca. US $50 for 3 transmitter and 3 receiver PCBs. Only 1 transmitter and 1 receiver PCB is required, so that it makes sense to combine orders (come together in the <a href="http://forum.midibox.org" target="_blank">MIDIbox Forum</a>).
+   <p class="INFO">Premade PCBs are currently not available in SmashTV's shop, but the .brd files could be produced at <a href="https://oshpark.com" target="_blank">OSH Park</a>. Ca. US $24 for 3 PCBs, makes ca. US $50 for 3 transmitter and 3 receiver PCBs. Only 1 transmitter and 1 receiver PCB is required, so that it makes sense to combine orders (come together in the <a href="https://forum.midibox.org" target="_blank">MIDIbox Forum</a>).
 </p></dl>
 
 <!-- FOOTER -->

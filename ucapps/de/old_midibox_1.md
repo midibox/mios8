@@ -8,14 +8,14 @@
 
 ### Erstellt im Juni 1998, Ver&ouml;ffentlicht in Elektor 2/2000
 
-<center><img src="midibox/midibox_foto.jpg" width="575"></center>
+<div><img src="midibox/midibox_foto.jpg" width="575"></div>
 
 <a name="Hardware"></a>
 <dl>
    <dt><h2>  Die Hardware </h2></dt>
    <dd>
 <p class="DESC">Das Herzst&uuml;ck der MIDIbox besteht aus einem PIC 16F84 von
-<a href="http://www.microchip.com" target="_blank">Microchip</a>, der mit 10 MHz getaktet ist
+<a href="https://www.microchip.com" target="_blank">Microchip</a>, der mit 10 MHz getaktet ist
 und somit eine ausreichend hohe Performance zum Handling der Potentiomenter
 und zum Versenden der MIDI-Messages bietet.</p>
 <p class="DESC">Als AD-Umsetzer kommt ein MAX 186 von <a href="http://www.maxim-ic.com" target="_blank">Maxim</a>
@@ -179,9 +179,9 @@ aus einer AWE64 herausholen kann, ohne irgendwelche Samples zu klauen.<br>
 Drei kleine H&ouml;rbeispiele sollen belegen, welche Sounds meine AWE64 nach l&auml;ngeren
 Schrauborgien pl&ouml;tzlich ausspuckte:</p>
    <dl>
-      <dt> <img src="images/bullet.gif" alt=""> <a href="http://www.ucapps.de/mp3/midibox/bsp1.mp3">bsp1.mp3</a> <font size="-1"> <i>(140k)</i> LFO-Spielereien </font></dt>
-      <dt> <img src="images/bullet.gif" alt=""> <a href="http://www.ucapps.de/mp3/midibox/bsp2.mp3">bsp2.mp3</a> <font size="-1"> <i>(154k)</i> Drum-Jam </font></dt>
-      <dt> <img src="images/bullet.gif" alt=""> <a href="http://www.ucapps.de/mp3/midibox/bsp3.mp3">bsp3.mp3</a> <font size="-1"> <i>(119k)</i> Techno-Sequenz (habe ich mal aus dem Radio aufgeschnappt... ;) </font></dt>
+      <dt> <img src="images/bullet.gif" alt=""> <a href="http://www.ucapps.de/mp3/midibox/bsp1.mp3">bsp1.mp3</a> <span class="fs-smaller"> <i>(140k)</i> LFO-Spielereien </span></dt>
+      <dt> <img src="images/bullet.gif" alt=""> <a href="http://www.ucapps.de/mp3/midibox/bsp2.mp3">bsp2.mp3</a> <span class="fs-smaller"> <i>(154k)</i> Drum-Jam </span></dt>
+      <dt> <img src="images/bullet.gif" alt=""> <a href="http://www.ucapps.de/mp3/midibox/bsp3.mp3">bsp3.mp3</a> <span class="fs-smaller"> <i>(119k)</i> Techno-Sequenz (habe ich mal aus dem Radio aufgeschnappt... ;) </span></dt>
    </dl>
    </dd>
 </dl>

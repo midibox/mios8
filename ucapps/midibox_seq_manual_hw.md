@@ -6,23 +6,25 @@
 
 # User Manual --- Hardware Options
 
+<!-- TOC -->
+
 ## Hardware Variants
 
-We mainly differ between a [MIDIbox SEQ V4](midibox_seq.html) which is based on <a href="http://www.midibox.org/dokuwiki/doku.php?id=wilba_mb_seq" target="_blank">Wilba's frontpanel</a>, <a href="http://www.midibox.org/dokuwiki/doku.php?id=seq_v4_plus" target="_blank">midiphy frontpanel</a>, and the "traditional" variant which is based on the [MIDIbox SEQ V3](midibox_seq_v3.html) hardware with a replaced core module. Both are running with the same firmware, so that you won't miss any software feature!
+We mainly differ between a [MIDIbox SEQ V4](midibox_seq.html) which is based on <a href="https://www.midibox.org/dokuwiki/doku.php?id=wilba_mb_seq" target="_blank">Wilba's frontpanel</a>, <a href="https://www.midibox.org/dokuwiki/doku.php?id=seq_v4_plus" target="_blank">midiphy frontpanel</a>, and the "traditional" variant which is based on the [MIDIbox SEQ V3](midibox_seq_v3.html) hardware with a replaced core module. Both are running with the same firmware, so that you won't miss any software feature!
 
 Wilba's frontpanel greatly reduces the complexity of the hardware, and the midiphy frontpanel provides many new buttons. Therefore they are the prefered choice. The traditional variant is still interesting if you want to create a fully customized version of the sequencer, with a different layout and dedicated buttons/LEDs.
 
-Complete kits for the midiphy variant can be purchased from <a href="http://midiphy.com" target="_blank">midiphy.com</a>.\
+Complete kits for the midiphy variant can be purchased from <a href="https://midiphy.com" target="_blank">midiphy.com</a>.\
 Nothing more to say here ;-) Please stop reading this page and follow their comprehensive documentation!
 
-Premade PCBs for <a href="http://www.midibox.org/dokuwiki/doku.php?id=wilba_mb_seq" target="_blank">Wilba's frontpanel</a> can be purchased at <a href="https://modularaddict.com/manufacturer/midibox" target="_blank">Modular Addict's MIDIbox Shop</a>. Kits are not available for this frontpanel anymore, the remaining parts have to be sourced from an electronic shop like <a href="http://www.reichelt.de" target="_blank">Reichelt</a> or <a href="http://www.mouser.com" target="_blank">Mouser</a>! Alternative electronic shops can be found in the [Wiki](http://www.midibox.org/dokuwiki/doku.php?id=where_to_order_components)
+Premade PCBs for <a href="https://www.midibox.org/dokuwiki/doku.php?id=wilba_mb_seq" target="_blank">Wilba's frontpanel</a> can be purchased at <a href="https://modularaddict.com/manufacturer/midibox" target="_blank">Modular Addict's MIDIbox Shop</a>. Kits are not available for this frontpanel anymore, the remaining parts have to be sourced from an electronic shop like <a href="https://www.reichelt.de" target="_blank">Reichelt</a> or <a href="https://www.mouser.com" target="_blank">Mouser</a>! Alternative electronic shops can be found in the [Wiki](https://www.midibox.org/dokuwiki/doku.php?id=where_to_order_components)
 
 Here a list of components which are required to build a MIDIbox SEQ V4 based on Wilba's frontpanel:
 <table width="575" border="0" cellspacing="5" cellpadding="0">
   <tr>
-    <td class="TABCOLOR1"><font size="2"><strong>Part</strong></font></td>
-    <td class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
-    <td class="TABCOLOR1"><font size="2"><strong>Price</strong></font></td>
+    <td class="TABCOLOR1"><span class="fs-small"><strong>Part</strong></span></td>
+    <td class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
+    <td class="TABCOLOR1"><span class="fs-small"><strong>Price</strong></span></td>
   </tr>
   <tr>
     <td class="TABCOLOR2"><a href="mbhp_core_stm32f4.html">MBHP_CORE_STM32F4</a><br><a href="mbhp_midi_io.html">MBHP_MIDI_IO</a></td>
@@ -48,28 +50,28 @@ Here the part list: <a href="mbhp/mbhp_midi_io_orderlist.txt">mbhp_midi_io_order
     <td class="TABCOLOR2">ca. 3 EUR</td>
   </tr>
   <tr>
-    <td class="TABCOLOR2"><a href="http://www.midibox.org/dokuwiki/doku.php?id=wilba_mb_seq" target="_blank">Frontpanel PCB</a></td>
+    <td class="TABCOLOR2"><a href="https://www.midibox.org/dokuwiki/doku.php?id=wilba_mb_seq" target="_blank">Frontpanel PCB</a></td>
     <td class="TABCOLOR2">PCB only without parts</td>
     <td class="TABCOLOR2">available in <a href="https://modularaddict.com/manufacturer/midibox" target="_blank">Modular Addict's MIDIbox Shop</a>: ca. 30 EUR</td>
   </tr>
   <tr>
-    <td class="TABCOLOR2"><a href="http://www.midibox.org/dokuwiki/doku.php?id=wilba_mb_seq" target="_blank">Frontpanel Parts</a></td>
-    <td class="TABCOLOR2">As listed at <a href="http://www.midibox.org/dokuwiki/doku.php?id=wilba_mb_seq_pcb_bulk_order" target="_blank">this Wiki page</a></td>
+    <td class="TABCOLOR2"><a href="https://www.midibox.org/dokuwiki/doku.php?id=wilba_mb_seq" target="_blank">Frontpanel Parts</a></td>
+    <td class="TABCOLOR2">As listed at <a href="https://www.midibox.org/dokuwiki/doku.php?id=wilba_mb_seq_pcb_bulk_order" target="_blank">this Wiki page</a></td>
     <td class="TABCOLOR2">ca. 100 EUR</td>
   </tr>
   <tr>
     <td class="TABCOLOR2">Aluminium Panel</td>
-    <td class="TABCOLOR2">Can be ordered from <a href="http://www.schaeffer-apparatebau.de" target="_blank">Schaeffer Apparatebau</a>, the .fpd file is available at <a href="http://www.midibox.org/dokuwiki/doku.php?id=wilba_mb_seq" target="_blank">Wilba's page</a></td>
+    <td class="TABCOLOR2">Can be ordered from <a href="http://www.schaeffer-apparatebau.de" target="_blank">Schaeffer Apparatebau</a>, the .fpd file is available at <a href="https://www.midibox.org/dokuwiki/doku.php?id=wilba_mb_seq" target="_blank">Wilba's page</a></td>
     <td class="TABCOLOR2">ca. 120 EUR</td>
   </tr>
   <tr>
     <td class="TABCOLOR2">LCDs</td>
-    <td class="TABCOLOR2">two 2x40 Displaytech "LCD 402A LED"<br><i>Hot tip: such displays are mostly available at <a href="http://www.ebay.com" target="_blank">EBay</a> for less than 10 EUR!</i></td>
+    <td class="TABCOLOR2">two 2x40 Displaytech "LCD 402A LED"<br><i>Hot tip: such displays are mostly available at <a href="https://www.ebay.com" target="_blank">EBay</a> for less than 10 EUR!</i></td>
     <td class="TABCOLOR2">ca. 50 EUR</td>
   </tr>
   <tr>
     <td class="TABCOLOR2">Case</td>
-    <td class="TABCOLOR2">currently no standard case - take a wooden box! ;-) Or search/ask in the <a href="http://forum.midibox.org" target="_blank">MIDIbox forum</a> for options.</td>
+    <td class="TABCOLOR2">currently no standard case - take a wooden box! ;-) Or search/ask in the <a href="https://forum.midibox.org" target="_blank">MIDIbox forum</a> for options.</td>
     <td class="TABCOLOR2">ca. 10..100 EUR</td>
   </tr>
 </table>
@@ -77,9 +79,9 @@ Here the part list: <a href="mbhp/mbhp_midi_io_orderlist.txt">mbhp_midi_io_order
 Here a list of components which are required to build a MIDIbox SEQ V4 based on Antilog's frontpanel:
 <table width="575" border="0" cellspacing="5" cellpadding="0">
   <tr>
-    <td class="TABCOLOR1"><font size="2"><strong>Part</strong></font></td>
-    <td class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
-    <td class="TABCOLOR1"><font size="2"><strong>Price</strong></font></td>
+    <td class="TABCOLOR1"><span class="fs-small"><strong>Part</strong></span></td>
+    <td class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
+    <td class="TABCOLOR1"><span class="fs-small"><strong>Price</strong></span></td>
   </tr>
   <tr>
     <td class="TABCOLOR2" colspan="3"><i>TODO - will be available in Spring 2018</i></td>
@@ -88,7 +90,7 @@ Here a list of components which are required to build a MIDIbox SEQ V4 based on 
 
 ## USB MIDI
 
-Thanks to the integrated USB peripheral of the MIOS32 cores, USB MIDI is natively supported by the firmware. This simplifies the upload of new firmwares, and speeds up MIDI transfers to your DAW and/or virtual synthesizers up to 100 times and more - see also <a href="http://midibox.org/forums/topic/12644-mbseq-v4-midi-out-performance/" target="_blank">this forum article</a>.
+Thanks to the integrated USB peripheral of the MIOS32 cores, USB MIDI is natively supported by the firmware. This simplifies the upload of new firmwares, and speeds up MIDI transfers to your DAW and/or virtual synthesizers up to 100 times and more - see also <a href="https://forum.midibox.org/t/mbseq-v4-midi-out-performance/12675" target="_blank">this forum article</a>.
 
 The sequencer will also run without USB of course. Up to four MIDI IN and MIDI OUT ports are provided by the [MBHP_CORE_STM32F4](mbhp_core_stm32f4.html) module in conjunction with two [MBHP_MIDI_IO](mbhp_midi_io.html) modules for connecting MIDI devices such as synthesizers, drum machines, Fx gear, keyboards, etc.
 
@@ -108,7 +110,7 @@ The modules will be detected by the MIDIbox SEQ application automatically during
 
 The power consumption of a common MIDIbox SEQ V4 configuration is about 400..1000 mA depending on the used LCDs and LEDs. Especially blue backlights and LEDs can increase the consumption dramatically!
 
-Today it's common practice to supply the MIDIbox SEQ from a "selfpowered" USB Hub like <a href="http://www.reichelt.de/USB-Hubs/MAXXTRO-MX-UAP/index.html?;ACTION=3;LA=444;GROUP=EU3;GROUPID=4831;ARTICLE=99781;START=0;SORT=artnr;OFFSET=16;SID=11TVLbZ38AAAIAAG9MIgIec1e46ae3eb4fc2fe4e011f269170227" target="_blank">this one from Reichelt</a>. Advantage: it has a power-switch!
+Today it's common practice to supply the MIDIbox SEQ from a "selfpowered" USB Hub like <a href="https://www.reichelt.de/USB-Hubs/MAXXTRO-MX-UAP/index.html?;ACTION=3;LA=444;GROUP=EU3;GROUPID=4831;ARTICLE=99781;START=0;SORT=artnr;OFFSET=16;SID=11TVLbZ38AAAIAAG9MIgIec1e46ae3eb4fc2fe4e011f269170227" target="_blank">this one from Reichelt</a>. Advantage: it has a power-switch!
 
 Alternatively the core module can be directly supplied from an external PSU (e.g. a wall adapter) connected to J1. Jumper J17 (USB Power Option) has to be disconnected in this case!
 
@@ -142,7 +144,7 @@ If you are planning a new frontpanel, it even could make sense to consider both 
 
 In difference to suggestions for MIOS based MIDI controllers, for MIDIbox SEQ I strongly recomment **detented rotary encoders**! Of course, MIOS provides three types, and all are working. But for a sequencer, where you want to select the notes exactly and not "smoothly", detented encoders are really the preferred ones.
 
-Note that there are three different types of detented rotary encoders (see also [this Wiki page](http://www.midibox.org/dokuwiki/doku.php?id=encoders)). The MBSEQ_HW.V4 file (stored on SD Card) has been preconfigured for "DETENTED3", which is the most commonly used (encoders provided by Voti/SmashTV). If you notice, that your encoders only work in one direction, please change the type to DETENTED2, DETENTED2, DETENTED3 (default), DETENTED4 (works better for some encoders) or DETENTED5 at the bottom of the setup file.
+Note that there are three different types of detented rotary encoders (see also [this Wiki page](https://www.midibox.org/dokuwiki/doku.php?id=encoders)). The MBSEQ_HW.V4 file (stored on SD Card) has been preconfigured for "DETENTED3", which is the most commonly used (encoders provided by Voti/SmashTV). If you notice, that your encoders only work in one direction, please change the type to DETENTED2, DETENTED2, DETENTED3 (default), DETENTED4 (works better for some encoders) or DETENTED5 at the bottom of the setup file.
 
 Here a configuration example for the [standard](midibox_seq/mbseq_v4_din.pdf) layout:
 <div><tt><pre style="margin-left:20px">
@@ -213,7 +215,7 @@ BUTTON_LOOP    0   0
 BUTTON_FOLLOW  0   0
 </pre></div>
 
-Note that there is also a [MIDI Remote](midibox_seq/mbseqv4_remote_functions.pdf) feature available which allows you to trigger button functions with a MIDI keyboard. However, the handling isn't so perfect like with dedicated buttons (especially since the LEDs are missing on a master keyboard), but it works!
+Note that there is also a MIDI Remote feature available which allows you to trigger button functions with a MIDI keyboard. However, the handling isn't so perfect like with dedicated buttons (especially since the LEDs are missing on a master keyboard), but it works!
 
 It isn't required that the buttons are assigned to the same DIN input pins like predefined in the MBSEQ_HW.V4 file (stored on SD Card). You are able to change the pinning for your (existing) hardware. But if you want to keep it compatible, then use exactly the same pinning like me.
 
@@ -265,7 +267,7 @@ LED_TRACK4   1   3
 
 ## Reduced DIN/DOUT Option
 
-For <a href="http://www.midibox.org/dokuwiki/doku.php?id=wilba_mb_seq" target="_blank">Wilba's frontpanel</a> a feature has been built into the firmware which reduces the number of required DIN/DOUT shift registers. This is achieved by connecting the buttons and LEDs to a 8x8 matrix.
+For <a href="https://www.midibox.org/dokuwiki/doku.php?id=wilba_mb_seq" target="_blank">Wilba's frontpanel</a> a feature has been built into the firmware which reduces the number of required DIN/DOUT shift registers. This is achieved by connecting the buttons and LEDs to a 8x8 matrix.
 
 The so called BLM8x8 mode will be activated with:
 <div><pre style="margin-left:20px">
@@ -327,7 +329,7 @@ Another hardware option allows to use 64 instead of 16 GP buttons, or, to use th
 
 All possible options, and the appr. settings are described in the MBSEQ_HW.V4 file of the release package.
 
-Meanwhile Ilmenator created a PCB for the 4x16 BLM. More informations can be found at <a href="http://www.midibox.org/dokuwiki/doku.php?id=16x4blm_pcb" target="_blank">this Wiki page</a>.
+Meanwhile Ilmenator created a PCB for the 4x16 BLM. More informations can be found at <a href="https://www.midibox.org/dokuwiki/doku.php?id=16x4blm_pcb" target="_blank">this Wiki page</a>.
 
 ## Giant 16x16+X Button/LED matrix
 
@@ -407,11 +409,11 @@ STEP_DIGITS_COMMON3_PIN   4   6
 ## Track Position Display
 
 For those who are searching for more blink on their box, the Track Position Display, created by Hawkeye and Ilmenator, could be for interest!\
-Ilmenator created a special PCB which combines BPM, Step and TPD + encoder + four buttons on a small PCB. More informations <a href="http://www.midibox.org/dokuwiki/doku.php?id=tpd_pcb" target="_blank">on this Wiki page</a>.
+Ilmenator created a special PCB which combines BPM, Step and TPD + encoder + four buttons on a small PCB. More informations <a href="https://www.midibox.org/dokuwiki/doku.php?id=tpd_pcb" target="_blank">on this Wiki page</a>.
 
 ## CV Outputs
 
-MIDIbox SEQ V4 can control up to 32 analog outputs by connecting up to 4 [MBHP_AOUT](mbhp_aout.html) or [MBHP_AOUT_NG](http://www.midibox.org/dokuwiki/aout_ng) modules, or up to 16 [MBHP_AOUT_LC](mbhp_aout_lc.html) modules to the core.
+MIDIbox SEQ V4 can control up to 32 analog outputs by connecting up to 4 [MBHP_AOUT](mbhp_aout.html) or [MBHP_AOUT_NG](https://www.midibox.org/dokuwiki/aout_ng) modules, or up to 16 [MBHP_AOUT_LC](mbhp_aout_lc.html) modules to the core.
 
 In addition, 32 digital triggers (gates) and 8 freely configurable clock triggers (which can also be used as Start/Stop) are available on two dedicated DOUT shift registers which have to be configured in the MBSEQ_HW.V4 file (search for CV_GATE_SR1 and CLK_SR).\
 *Note: these outputs are also available at J5 and J10B of the core module, but only at 3V level, and unprotected from the microcontroller IO pins. A 74HC541 based level shifter would be required for a proper output signal to analog synths, but this is also given by the DOUT based solution. Therefore the "direct connection" option is not recommended anymore!*
@@ -431,16 +433,16 @@ Another problem was the limited cable length to the AOUT module! Cables with a l
 Due to these problems, the breakout port has been revised:
 
 **The "new" CV Breakout Port**
-<center><img src="mbhp/mbhp_line_driver_usecase_mbseq.png" width="550" height="590"></center>
+<div><img src="mbhp/mbhp_line_driver_usecase_mbseq.png" width="550" height="590"></div>
 
 The revised version provides two SPI connections via bipolar (RS422-like) MC3487/MC3486 based line drivers. This extends the cable length to (at least) 2m!
 - Transmitter Side (inside MBSEQ case): [mbhp_line_driver_transmitter.pdf](mbhp/mbhp_line_driver_transmitter.pdf)
 - Receiver Side (inside Breakout Box): [mbhp_line_driver_receiver.pdf](mbhp/mbhp_line_driver_receiver.pdf)
 
-The line driver can also extends J19 (for AOUT module) + J8/9 (for additional DOUT and DIN modules), so that not only DOUT based gates, drum triggers and clock outputs can be made remotely available, but also for external modules such as the <a href="http://www.midibox.org/dokuwiki/doku.php?id=tpd_pcb" target="_blank">TPD</a>. Two additional pins are reserved for a DIN Sync clock and start/stop input (not implemented yet!).
+The line driver can also extends J19 (for AOUT module) + J8/9 (for additional DOUT and DIN modules), so that not only DOUT based gates, drum triggers and clock outputs can be made remotely available, but also for external modules such as the <a href="https://www.midibox.org/dokuwiki/doku.php?id=tpd_pcb" target="_blank">TPD</a>. Two additional pins are reserved for a DIN Sync clock and start/stop input (not implemented yet!).
 
 See the [MBHP_LINE_DRIVER](mbhp_line_driver.html) page for additional information.
-<center><img src="mbhp/mbhp_line_driver_aout_ng.jpg" width="550" height="348"></center>
+<div><img src="mbhp/mbhp_line_driver_aout_ng.jpg" width="550" height="348"></div>
 
 Here a MBSEQ_HW.V4 configuration example which works with the MBSEQ Frontpanel PCB:
 <div><pre style="margin-left:20px">

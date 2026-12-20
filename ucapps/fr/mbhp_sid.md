@@ -2,7 +2,7 @@
 
 <h1 style="text-align: center;">MIDIbox Hardware Platform, le Module SID</h1>
 
-<center><img src="mbhp/mbhp_sid_v3.jpg" height="388" width="550"></center>
+<div><img src="mbhp/mbhp_sid_v3.jpg" height="388" width="550"></div>
 
 Vous trouverez plus d'informations sur le module SID sur la page consacr&eacute;e &agrave; la [MIDIbox SID](midibox_sid.html)&nbsp;,&nbsp;ici sont juste regroup&eacute;es les informations techniques.
 
@@ -42,7 +42,7 @@ fonctionne &agrave; une fr&eacute;quence de 1 MHz. Vous devez utiliser comme sou
 L'utilisation d'un quartz telle que d&eacute;crite dans les anciens
 sch&eacute;ma est maintenant d&eacute;conseill&eacute;e, car cette
 configuration peut poser probl&egrave;me (vous trouverez plus de
-d&eacute;tails dans <a href="http://www.midibox.org/forum/index.php?topic=5748.0" target="_blank">cet article du forum</a>).\
+d&eacute;tails dans <a href="https://www.midibox.org/forum/index.php?topic=5748.0" target="_blank">cet article du forum</a>).\
 Notez que seul le nouveau layout du module MBHP_SID dispose de pads
 pour cette connection. si vous avez assembl&eacute; un module
 bas&eacute; sur la version&nbsp; \_v2 du layout,&nbsp;vous devez souder
@@ -101,13 +101,13 @@ version du circuit &agrave; monter, une<span style="text-decoration: underline;"
                 <table border="0" cellpadding="0" cellspacing="5" width="100%">
     <tbody>
                     <tr>
-      <td colspan="4" class="TABCOLOR1"><font size="3">les mod&egrave;les de PCB peuvent &ecirc;tre ouverts, modifi&eacute;s et convertis avec</font><font size="3">&nbsp;<a href="http://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a></font></td>
+      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">les mod&egrave;les de PCB peuvent &ecirc;tre ouverts, modifi&eacute;s et convertis avec</span><span class="fs-medium">&nbsp;<a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Module</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Sch&eacute;mas</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Layout</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Aper&ccedil;u</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Module</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Sch&eacute;mas</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Layout</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Aper&ccedil;u</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><i>MBHP_SID_V3</i></td>
@@ -122,17 +122,17 @@ version du circuit &agrave; monter, une<span style="text-decoration: underline;"
                 <table border="0" cellpadding="0" cellspacing="5" width="100%">
     <tbody>
                     <tr>
-      <td colspan="4" class="TABCOLOR1"><font size="3">Informations compl&eacute;mentaires</font></td>
+      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">Informations compl&eacute;mentaires</span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Fichiers</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Taille</strong></font></td>
-      <td class="TABCOLOR1" nowrap="nowrap"><font size="2"><strong>Description</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Fichiers</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Taille</strong></span></td>
+      <td class="TABCOLOR1" nowrap="nowrap"><span class="fs-small"><strong>Description</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mbhp/mbhp_sid_orderlist.txt">mbhp_sid_orderlist.txt</a></td>
       <td class="TABCOLOR2">1k</td>
-      <td class="TABCOLOR2"><a href="http://www.reichelt.de/" target="_blank">liste de commande chez </a><a href="http://www.reichelt.de/" target="_blank">Reichelt</a>&nbsp;</td>
+      <td class="TABCOLOR2"><a href="https://www.reichelt.de/" target="_blank">liste de commande chez </a><a href="https://www.reichelt.de/" target="_blank">Reichelt</a>&nbsp;</td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mbhp/mbhp_sid_c64_psu.pdf">mbhp_sid_c64_psu.pdf</a></td>
@@ -167,9 +167,9 @@ version du circuit &agrave; monter, une<span style="text-decoration: underline;"
                 <table class="BOX" border="1" cellpadding="0" cellspacing="5" width="100%">
     <tbody>
                     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Nom</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Nbre de pins</strong></font></td>
-      <td class="TABCOLOR1" nowrap="nowrap"><font size="2"><strong>Description</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Nom</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Nbre de pins</strong></span></td>
+      <td class="TABCOLOR1" nowrap="nowrap"><span class="fs-small"><strong>Description</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2">J1</td>
@@ -209,7 +209,7 @@ sur J2 du module CORE, comme expliqu&eacute; ici: <a href="mbhp/mbhp_sid_c64_psu
    <dt></dt>
               <h2>  Composants Utilis&eacute;s </h2>
    <dd>
-                <p class="DESC">Voici la liste des composants utilis&eacute;s. Une liste de commande compl&egrave;te chez&nbsp;<a href="http://www.reichelt.de/" target="_blank">Reichelt</a>&nbsp;est disponible <a href="mbhp/mbhp_sid_orderlist.txt">ici</a>,&nbsp;pour les U.S.A. une liste de commande chez MOUSER est disponible sur le site de <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV</a>,&nbsp;et si vous avez fait une liste pour un fournisseur dans votre pays,
+                <p class="DESC">Voici la liste des composants utilis&eacute;s. Une liste de commande compl&egrave;te chez&nbsp;<a href="https://www.reichelt.de/" target="_blank">Reichelt</a>&nbsp;est disponible <a href="mbhp/mbhp_sid_orderlist.txt">ici</a>,&nbsp;pour les U.S.A. une liste de commande chez MOUSER est disponible sur le site de <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV</a>,&nbsp;et si vous avez fait une liste pour un fournisseur dans votre pays,
 n'h&eacute;sitez pas &agrave; me la faire parvenir, elle sera
 publi&eacute;e ici.</p>
   </dd>
@@ -217,9 +217,9 @@ publi&eacute;e ici.</p>
                 <table class="BOX" border="1" cellpadding="0" cellspacing="5" width="100%">
     <tbody>
                     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Nom</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Valeur</strong></font></td>
-      <td class="TABCOLOR1" nowrap="nowrap"><font size="2"><strong>Description</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Nom</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Valeur</strong></span></td>
+      <td class="TABCOLOR1" nowrap="nowrap"><span class="fs-small"><strong>Description</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2">IC1</td>
@@ -228,7 +228,7 @@ publi&eacute;e ici.</p>
 malheureusement &eacute;t&eacute; arr&ecirc;t&eacute;e, mais il peut
 &ecirc;tre "cannibalis&eacute;" sur n'importe quel C64. Si vous ne
 disposez pas d&eacute;j&agrave; d'un ordinateur C64, vous pourrez en
-trouver&nbsp;d'occasion aux puces ou sur <a href="http://www.ebay.com" target="_blank">EBay</a>&nbsp;pour pas grand chose :-)<br>
+trouver&nbsp;d'occasion aux puces ou sur <a href="https://www.ebay.com" target="_blank">EBay</a>&nbsp;pour pas grand chose :-)<br>
 Personnelement, je pr&eacute;f&egrave;re le 8580 pour la meilleure qualit&eacute; de son filtre!</td>
     </tr>
     <tr>
@@ -269,7 +269,7 @@ Personnelement, je pr&eacute;f&egrave;re le 8580 pour la meilleure qualit&eacute
                 <table cellpadding="0" cellspacing="0">
     <tbody>
                     <tr>
-      <td><img src="mbhp/mbhp_sid_v3_1.jpg" alt="" border="0" height="368" width="280"></td>
+      <td><img src="mbhp/mbhp_sid_v3_1.jpg" border="0" height="368" width="280" alt="Commencez par souder les&nbsp;3&nbsp;ponts, ces derniers vous &eacute;vitent d'avoir &agrave; r&eacute;aliser un pcb..."></td>
       <td class="TABCOLOR2">Commencez par souder les&nbsp;3&nbsp;ponts, ces derniers
 vous &eacute;vitent d'avoir &agrave; r&eacute;aliser un pcb double-face
 (2-layer). Utilisez pour cela le reste des pattes de vos
@@ -278,14 +278,14 @@ mont&eacute;s, et attendez d'avoir fini tous vos modules avant de les
 jeter! :-)</td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_sid_v3_2.jpg" alt="" border="0" height="270" width="280"></td>
+      <td><img src="mbhp/mbhp_sid_v3_2.jpg" border="0" height="270" width="280" alt="Montez tous les autres composants &agrave; l'exception des trois ICs."></td>
       <td class="TABCOLOR2">Montez tous les autres composants &agrave;
 l'exception des trois ICs. Alimentez le module et v&eacute;rifiez les
 tensions entre les pins IC1:Vdd(28) et
 IC1:Vss(14) - vous devez avoir 12V pour le SID 6581, 9V pour leSID 8580&nbsp;.</td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_sid_v3_3.jpg" alt="" border="0" height="313" width="280"></td>
+      <td><img src="mbhp/mbhp_sid_v3_3.jpg" border="0" height="313" width="280" alt="Connectez maintenant le port J2 du module SID&nbsp;au port J10 du module CORE comme d&eacute;crit ici..."></td>
       <td class="TABCOLOR2">Connectez maintenant le port J2 du module SID&nbsp;au port J10 du module CORE comme d&eacute;crit ici:<br>
 &nbsp;<a href="mbhp/mbhp_sid_c64_psu.pdf">mbhp_sid_c64_psu.pdf</a> et <a href="mbhp/mbhp_4xsid_c64_psu_optimized.pdf">mbhp_4xsid_c64_psu_optimized.pdf</a><br>
 Assurez-vous de la valeur des tensions suivantes:<br>

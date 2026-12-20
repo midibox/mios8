@@ -18,7 +18,7 @@ transmises environ 20% plus rapidement que via MIDI.
 remplac&eacute;e par une interface RS232. Le chip MAX232 effectue cette
 t&acirc;che, il transpose simplement les niveaux des tension TTL du PIC
 vers les niveaux de tension de -12/+12 V du port RS232.</p>
-    <center><a href="midibox/midibox_com_schematic.gif"><img src="midibox/midibox_com_schematic.gif" alt="midibox_com_schematic.gif" width="500"></a></center>
+    <div><a href="midibox/midibox_com_schematic.gif"><img src="midibox/midibox_com_schematic.gif" width="500"></a></div>
    </dd>
 </dl>
 
@@ -26,7 +26,7 @@ vers les niveaux de tension de -12/+12 V du port RS232.</p>
 <dl>
    <dt></dt><h2>  Pilotes requis </h2>
    <dd>
-<p class="DESC">J'ai test&eacute; l'interface RS232 avec le <a href="http://www.yamaha.co.uk/xg/html/software/s_serial.htm" target="_blank">pilote CBX serial port</a> de Yamaha et je n'ai rencontr&eacute; aucun probl&egrave;me. :)<br>Le <a href="http://www.edirol.com/index.php?option=com_content&task=view&id=67&Itemid=394" target="_blank">pilote Roland</a> fonctionne aussi tr&eacute;s bien (chercher "serial MIDI driver")!<br>Et il existe un troisi&egrave;me pilote, fournit par <a href="http://www.kawaius.com/archive/download_archive.html">Kawai pour les </a><a href="http://www.kawai.de/downloads_en.htm">workstation</a><a href="http://www.kawaius-tsd.com/"> K5000</a>.
+<p class="DESC">J'ai test&eacute; l'interface RS232 avec le <a href="http://www.yamaha.co.uk/xg/html/software/s_serial.htm" target="_blank">pilote CBX serial port</a> de Yamaha et je n'ai rencontr&eacute; aucun probl&egrave;me. :)<br>Le <a href="http://www.edirol.com/index.php?option=com_content&task=view&id=67&Itemid=394" target="_blank">pilote Roland</a> fonctionne aussi tr&eacute;s bien (chercher "serial MIDI driver")!<br>Et il existe un troisi&egrave;me pilote, fournit par <a href="https://www.kawaius.com/archive/download_archive.html">Kawai pour les </a><a href="https://www.kawai.de/downloads_en.htm">workstation</a><a href="http://www.kawaius-tsd.com/"> K5000</a>.
 Nenad nous a rapport&eacute; que les deux premiers pilotes n'ont pas
 fonctionn&eacute; sur son ordinateur, mais que le pilote Kawai (le plus
 simple) lui fonctionne tr&eacute;s bien.</p>
@@ -67,12 +67,12 @@ simplement les lignes suivantes dans le code-source du MIDI Merger:</p>
   <dt></dt><h2>  T&eacute;l&eacute;chargements </h2>
   <dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
     <tbody><tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Sch&eacute;mas/PCB</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Sch&eacute;mas/PCB</strong></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Fichier</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Taille</strong></font></td>
-      <td class="TABCOLOR1" nowrap="nowrap"><font size="2"><strong>Description</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Fichier</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Taille</strong></span></td>
+      <td class="TABCOLOR1" nowrap="nowrap"><span class="fs-small"><strong>Description</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="midibox/midibox_com_schematic.gif">midibox_com_schematic.gif</a></td>
@@ -85,7 +85,7 @@ simplement les lignes suivantes dans le code-source du MIDI Merger:</p>
       <td class="TABCOLOR2">Ce PCB fournit un port MIDIbox-to-COM</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Test de l'interface RS232</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Test de l'interface RS232</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="howto_debug_midi.html">PIC16F MIDI Troubleshooting</a></td>

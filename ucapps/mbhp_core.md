@@ -2,15 +2,15 @@
 
 # MIDIbox Hardware Platform, PIC based Core Module
 
-<center><img src="mbhp/mbhp_core_v3.jpg" width="550" height="400"></center>
+<div><img src="mbhp/mbhp_core_v3.jpg" width="550" height="400"></div>
 
 The core module is the brain of most projects which are based on the MIDIbox hardware platform. Upcoming applications (which are currently under development) will use the [32bit version](mbhp_core_lpc17.html).
 
-Main part of this module is the PIC18F452, a microcontroller manufactured by <a href="http://www.microchip.com" target="_blank">Microchip</a>. It is clocked at 40 MHz (externaly with a 10 MHz crystal) and offers enough performance to handle analog and digital modules with latencies below 1ms. The PIC is a "system on chip" (SoC), this means, it contains not only a CPU, but also an integrated 32k flash program memory, 1536 bytes data memory, 256 bytes data EEPROM, and a lot of usefull peripherals like AD-converter and UART (for MIDI). I decided to use PIC controllers for my MIDI applications many years ago, and I stayed by this product family because of the low prices and worldwide availability for hobbyists. In distance to other (more modern) microcontrollers, the PIC is easy to program, requires no external memories, is almost non-destroyable and comes in a handy DIP package, so that also electronic beginners can work with this chip without the danger of damaging small SMD pins within some seconds with their soldering iron.
+Main part of this module is the PIC18F452, a microcontroller manufactured by <a href="https://www.microchip.com" target="_blank">Microchip</a>. It is clocked at 40 MHz (externaly with a 10 MHz crystal) and offers enough performance to handle analog and digital modules with latencies below 1ms. The PIC is a "system on chip" (SoC), this means, it contains not only a CPU, but also an integrated 32k flash program memory, 1536 bytes data memory, 256 bytes data EEPROM, and a lot of usefull peripherals like AD-converter and UART (for MIDI). I decided to use PIC controllers for my MIDI applications many years ago, and I stayed by this product family because of the low prices and worldwide availability for hobbyists. In distance to other (more modern) microcontrollers, the PIC is easy to program, requires no external memories, is almost non-destroyable and comes in a handy DIP package, so that also electronic beginners can work with this chip without the danger of damaging small SMD pins within some seconds with their soldering iron.
 
 Please note that the memory intensive projects [MIDIbox SEQ V3](midibox_seq.html)/[MIDIbox 808](midibox_808.html) require a PIC18F4620, and [MIDIbox SID V2](midibox_sid.html) a PIC18F4685 instead of PIC18F452. These are pin compatible devices.
 
-If you are planning to program your own application, it's recommended to use a PIC18F452 for highest compatibility with existing MIDIboxes, a <a href="http://www.midibox.org/dokuwiki/doku.php?id=mios_pic18f4620" target="_blank">PIC18F4620</a> for RAM intensive projects (64k flash, 1k EEPROM, 3968 bytes RAM), or a <a href="http://www.midibox.org/dokuwiki/doku.php?id=mios_pic18f4685" target="_blank">PIC18F4685</a> for code intensive projects (96k flash, 1k EEPROM, but only 3328 bytes RAM - provides CAN interface), or to go for the brand new [MBHP_CORE_LPC17](mbhp_core_lpc17.html) module, which gets use of a LPC1769 microcontroller (512k flash, 64k RAM - provides integrated USB interface, Ethernet and much more!).
+If you are planning to program your own application, it's recommended to use a PIC18F452 for highest compatibility with existing MIDIboxes, a <a href="https://www.midibox.org/dokuwiki/doku.php?id=mios_pic18f4620" target="_blank">PIC18F4620</a> for RAM intensive projects (64k flash, 1k EEPROM, 3968 bytes RAM), or a <a href="https://www.midibox.org/dokuwiki/doku.php?id=mios_pic18f4685" target="_blank">PIC18F4685</a> for code intensive projects (96k flash, 1k EEPROM, but only 3328 bytes RAM - provides CAN interface), or to go for the brand new [MBHP_CORE_LPC17](mbhp_core_lpc17.html) module, which gets use of a LPC1769 microcontroller (512k flash, 64k RAM - provides integrated USB interface, Ethernet and much more!).
 <dl>
    <dt><h2>  MBHP_CORE_V3 </h2></dt>
    <dd>
@@ -23,13 +23,13 @@ If you are planning to program your own application, it's recommended to use a P
    <dd>
    <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
     <tr>
-      <td colspan="4" class="TABCOLOR1">PCB data, can be viewed, modified and converted with <a href="http://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a>. The .pdf based schematic has been created with <a href="http://opencircuitdesign.com/xcircuit" target="_blank">xcircuit</a>. There are no special eagle schematics available, since components have been netlisted in the .brd file directly!</td>
+      <td colspan="4" class="TABCOLOR1">PCB data, can be viewed, modified and converted with <a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a>. The .pdf based schematic has been created with <a href="https://opencircuitdesign.com/xcircuit" target="_blank">xcircuit</a>. There are no special eagle schematics available, since components have been netlisted in the .brd file directly!</td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Module</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Schematic</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Layout Data</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Quick-view</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Module</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Schematic</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Layout Data</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Quick-view</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><i>MBHP_CORE_V3</i></td>
@@ -40,17 +40,17 @@ If you are planning to program your own application, it's recommended to use a P
   </table></dd>
   <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
     <tr>
-      <td colspan="4" class="TABCOLOR1"><font size="3">Additional informations</font></td>
+      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">Additional informations</span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>File</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Size</strong></font></td>
-      <td nowrap class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>File</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Size</strong></span></td>
+      <td nowrap class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mbhp/mbhp_core_orderlist.txt">mbhp_core_orderlist.txt</a></td>
       <td class="TABCOLOR2">1k</td>
-      <td class="TABCOLOR2"><a href="http://www.reichelt.de/" target="_blank">Reichelt</a> orderlist</td>
+      <td class="TABCOLOR2"><a href="https://www.reichelt.de/" target="_blank">Reichelt</a> orderlist</td>
     </tr>
   </table></dd>
   </dd>
@@ -62,9 +62,9 @@ If you are planning to program your own application, it's recommended to use a P
 <p class="DESC">Following interfaces are provided by the core module:</p>
   <dd><table class="BOX" width="100%" border="1" cellspacing="5" cellpadding="0">
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Name</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>No. of pins</strong></font></td>
-      <td nowrap class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Name</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>No. of pins</strong></span></td>
+      <td nowrap class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2">J1</td>
@@ -150,12 +150,12 @@ Examples for J2 wiring can be found in the <a href="mbhp/mbhp_4xsid_c64_psu_opti
 <dl>
    <dt><h2>  Used Components </h2></dt>
    <dd>
-<p class="DESC">Here a list of the used components. A complete orderlist for <a href="http://www.reichelt.de" target="_blank">Reichelt</a> can be found <a href="mbhp/mbhp_core_orderlist.txt">here</a>, Mouser partlist for the US: see <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV's Website</a>, if you have a orderlist for a distributor on your country, feel free publish it on this page!</p>
+<p class="DESC">Here a list of the used components. A complete orderlist for <a href="https://www.reichelt.de" target="_blank">Reichelt</a> can be found <a href="mbhp/mbhp_core_orderlist.txt">here</a>, Mouser partlist for the US: see <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV's Website</a>, if you have a orderlist for a distributor on your country, feel free publish it on this page!</p>
   <dd><table class="BOX" width="100%" border="1" cellspacing="5" cellpadding="0">
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Part Name</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Value</strong></font></td>
-      <td nowrap class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Part Name</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Value</strong></span></td>
+      <td nowrap class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2">IC1</td>
@@ -283,12 +283,12 @@ Examples for J2 wiring can be found in the <a href="mbhp/mbhp_4xsid_c64_psu_opti
 <p class="DESC">Today (anno 2015) it became difficult to DIY a PIC programming device, since historic programmer solutions rely on a RS232 (such as <a href="mbhp_jdm.html">MBHP_JDM</a>) or LPT port (such as <a href="mbhp_burner.html">MBHP_BURNER</a>), which isn't available on modern PCs anymore. There are USB based solutions, but they are not straightforward to build and error prone.</p>
 <p class="DESC">Therefore here an updated list of recommended options:
 </p><ul class="CL">
-  <li>buy a pre-programmed PIC from <a href="http://midibox-shop.com" target="_blank">SmashTV</a> or <a href="http://www.mikes-elektronikseite.de/" target="_blank">Mike</a>
-  </li><li>contact TK (the author of this page) in the <a href="http://forum.midibox.org" target="_blank">MIDIbox Forum via PM</a> (higher lead time of up to 1 month, but can program the PIC + install MIOS and the application)
+  <li>buy a pre-programmed PIC from <a href="http://midibox-shop.com" target="_blank">SmashTV</a> or <a href="https://www.mikes-elektronikseite.de/" target="_blank">Mike</a>
+  </li><li>contact TK (the author of this page) in the <a href="https://forum.midibox.org" target="_blank">MIDIbox Forum via PM</a> (higher lead time of up to 1 month, but can program the PIC + install MIOS and the application)
   </li><li>buy a PICkist2 (clone). See also <a href="mios_bootstrap_experts.html" target="_blank">this page</a>. But this option only makes sense if you plan to program multiple PICs in future.
 </li></ul>
-<p class="DESC">Typically the bootloader will be programmed into the PIC. Thereafter MIOS and the MIOS application have to be installed via <a href="mios_studio.html">MIOS Studio</a>. See also <a href="mios_bootstrap_newbies.html">this page</a> for more informations. This requires a reliable MIDI interface, in best case one of the interfaces listed <a href="http://www.midibox.org/dokuwiki/doku.php?id=midi_interface_whitelist" target="_blank">Whitelist</a> and none of the <a href="http://www.midibox.org/dokuwiki/doku.php?id=midi_interface_blacklist" target="_blank">Blacklist</a>!</p>
-<p class="DESC">For those who find this too scary: consider to build one of the more modern core modules (such as <a href="mbhp_core_stm32f4.html">MBHP_CORE_STM32F4</a>) which come with an integrated programmer, and can be updated via USB MIDI. Or contact TK in the <a href="http://forum.midibox.org" target="_blank">MIDIbox Forum via PM</a> (higher lead time of up to 1 month, but can program the PIC + install MIOS and the application based on your request).
+<p class="DESC">Typically the bootloader will be programmed into the PIC. Thereafter MIOS and the MIOS application have to be installed via <a href="mios_studio.html">MIOS Studio</a>. See also <a href="mios_bootstrap_newbies.html">this page</a> for more informations. This requires a reliable MIDI interface, in best case one of the interfaces listed <a href="https://www.midibox.org/dokuwiki/doku.php?id=midi_interface_whitelist" target="_blank">Whitelist</a> and none of the <a href="https://www.midibox.org/dokuwiki/doku.php?id=midi_interface_blacklist" target="_blank">Blacklist</a>!</p>
+<p class="DESC">For those who find this too scary: consider to build one of the more modern core modules (such as <a href="mbhp_core_stm32f4.html">MBHP_CORE_STM32F4</a>) which come with an integrated programmer, and can be updated via USB MIDI. Or contact TK in the <a href="https://forum.midibox.org" target="_blank">MIDIbox Forum via PM</a> (higher lead time of up to 1 month, but can program the PIC + install MIOS and the application based on your request).
   </p></dd>
 </dl>
 
@@ -297,23 +297,23 @@ Examples for J2 wiring can be found in the <a href="mbhp/mbhp_4xsid_c64_psu_opti
   <dd>
   <dd><table cellspacing="2" cellpadding="2">
     <tr>
-      <td><img src="mbhp/mbhp_core_v3_1.jpg" width="280" height="358" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_core_v3_1.jpg" width="280" height="358" border="0" alt="Start with soldering the 4 bridges which save you from creating a 2-layer board."></td>
       <td class="TABCOLOR2">Start with soldering the 4 bridges which save you from creating a 2-layer board. You can use the cutted legs of caps and resistors, before you throw them away after you finished all the modules! :-)<br>The 1k resistor R12 should also be soldered very early, because it will be covered by the 40 pin socket later.</td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_core_v3_2.jpg" width="280" height="366" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_core_v3_2.jpg" width="280" height="366" border="0" alt="Start with mounting the parts."></td>
       <td class="TABCOLOR2">Start with mounting the parts.<br>Please keep in mind, that for the electrolytic caps C5 and C4, for the diode D1, for the transistor T1 and for the two ICs (PIC and optocoupler) you have to take the polarity into account. If you are unsure, just compare the schematic, or open the .brd file with Eagle.</td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_core_v3_3.jpg" width="280" height="341" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_core_v3_3.jpg" width="280" height="341" border="0" alt="The 7805 can be bended a little like shown at this picture."></td>
       <td class="TABCOLOR2">The 7805 can be bended a little like shown at this picture. This is required, if you are using a DIL plug for the LCD socket J8</td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_core_v3_4.jpg" width="280" height="353" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_core_v3_4.jpg" width="280" height="353" border="0" alt="Two isolated cables have to be added at the bottom of the PCB (see also quickview)."></td>
       <td class="TABCOLOR2">Two isolated cables have to be added at the bottom of the PCB (see also <a href="mbhp/mbhp_core_v3.gif">quickview</a>). They are only required by special modules (e.g. IIC devices, SID module). So long you are sure, that the uploaded programs will never access such devices, then you can left these bridges out.</td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_core_v3_5.jpg" width="280" height="288" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_core_v3_5.jpg" width="280" height="288" border="0" alt="Apply power to the module after all parts except the PIC and the optocoupler are mounted."></td>
       <td class="TABCOLOR2">Apply power to the module after all parts except the PIC and the optocoupler are mounted. Check the voltage levels between the most important pins with a multimeter (analog or digital doesn't matter) before plugging the PIC and the 6N138 into the socket:<br>
 IC1:MCLR(1) - IC1:Vss(12) = 5V<br>
 IC1:Vdd(11) - IC1:Vss(12) = 5V<br>
@@ -321,7 +321,7 @@ IC1:Vdd(32) - IC1:Vss(31) = 5V<br>
 IC2(8) - IC2:(5) = 5V</td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_core_v3_6.jpg" width="280" height="363" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_core_v3_6.jpg" width="280" height="363" border="0" alt="A picture of a finished board - you will notice some differences between this and the other core modules at my website, this..."></td>
       <td class="TABCOLOR2">A picture of a finished board - you will notice some differences between this and the other core modules at my website, this is because I've built a lot of variations in the meantime.<br>The picture shows the latest version.<br>
       The next step is to <a href="mios_bootstrap.html">upload MIOS</a>, and if this doesn't work, to <a href="howto_debug_midi.html">troubleshoot your MIDI connections</a>.</td>
     </tr>
@@ -334,19 +334,19 @@ IC2(8) - IC2:(5) = 5V</td>
   <dd>
   <dd><table cellspacing="2" cellpadding="2">
     <tr>
-      <td><img src="mbhp/cable_soldering1.jpg" width="320" height="250" border="0" alt=""></td>
+      <td><img src="mbhp/cable_soldering1.jpg" width="320" height="250" border="0" alt="first cut the cable ends with a cutter"></td>
       <td class="TABCOLOR2">first cut the cable ends with a cutter</td>
     </tr>
     <tr>
-      <td><img src="mbhp/cable_soldering2.jpg" width="320" height="250" border="0" alt=""></td>
+      <td><img src="mbhp/cable_soldering2.jpg" width="320" height="250" border="0" alt="the cable ends should be tinned to ensure proper junctions"></td>
       <td class="TABCOLOR2">the cable ends should be tinned to ensure proper junctions</td>
     </tr>
     <tr>
-      <td><img src="mbhp/cable_soldering3.jpg" width="320" height="250" border="0" alt=""></td>
+      <td><img src="mbhp/cable_soldering3.jpg" width="320" height="250" border="0" alt="also the connectors should be tinned"></td>
       <td class="TABCOLOR2">also the connectors should be tinned</td>
     </tr>
     <tr>
-      <td><img src="mbhp/cable_soldering4.jpg" width="320" height="250" border="0" alt=""></td>
+      <td><img src="mbhp/cable_soldering4.jpg" width="320" height="250" border="0" alt="now you can solder the cables to the connectors very easily without additional tin"></td>
       <td class="TABCOLOR2"> now you can solder the cables to the connectors very easily without additional tin</td>
     </tr>
   </table></dd>

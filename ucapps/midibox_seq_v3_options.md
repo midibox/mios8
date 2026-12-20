@@ -4,9 +4,12 @@
 
 # Hardware Options
 
-<center><a href="midibox_seq/mbseq_v3_interconnections.pdf"><img src="midibox_seq/mbseq_v3_interconnections.gif" width="575" height="600"></a></center>
+<div><a href="midibox_seq/mbseq_v3_interconnections.pdf"><img src="midibox_seq/mbseq_v3_interconnections.gif" width="575" height="600"></a></div>
 
 This page discusses various hardware options which are provided by [MIDIbox SEQ V3](midibox_seq.html). Most of these settings can be adapted in the setup_mbseq_v3.asm if they are not enabled by default. Once you've changed an option, you have to reassemble and upload the code to your MIDIbox like described in the [GPASM](howto_tools_gpasm.html) tutorial
+
+<!-- TOC -->
+
 <dl>
   <dt><h2>  setup_*.asm </h2></dt>
   <dd>
@@ -35,7 +38,7 @@ This page discusses various hardware options which are provided by [MIDIbox SEQ 
   <dt><h2>  Detented or Non-Detented Encoders? </h2></dt>
   <dd>
    <p class="DESC">In difference to suggestions for MIOS based MIDI controllers, for MIDIbox SEQ I strongly recomment <b>detented rotary encoders</b>! Of course, MIOS provides three types, and all are working. But for a sequencer, where you want to select the notes exactly and not "smoothly", detented encoders are really the preferred ones.</p>
-   <p class="DESC">Note that there are two different types of detented rotary encoders (see also <a href="http://www.midibox.org/dokuwiki/doku.php?id=encoders">this Wiki page</a>). The setup_mbseq_v3.asm file has been preconfigured for "MIOS_ENC_MODE_DETENTED2", which is the most commonly used (encoders provided by Voti/SmashTV). If you notice, that your encoders only work in one direction, please change the type to "MIOS_ENC_MODE_DETENTED" at the bottom of the setup file.</p>
+   <p class="DESC">Note that there are two different types of detented rotary encoders (see also <a href="https://www.midibox.org/dokuwiki/doku.php?id=encoders">this Wiki page</a>). The setup_mbseq_v3.asm file has been preconfigured for "MIOS_ENC_MODE_DETENTED2", which is the most commonly used (encoders provided by Voti/SmashTV). If you notice, that your encoders only work in one direction, please change the type to "MIOS_ENC_MODE_DETENTED" at the bottom of the setup file.</p>
   </dd>
 </dl>
 
@@ -83,7 +86,7 @@ This page discusses various hardware options which are provided by [MIDIbox SEQ 
    <p class="DESC">Another hardware option allows to use 64 instead of 16 GP buttons, or, to use the 64 buttons in addition to the 16 GP buttons.</p>
    <p class="DESC">All possible options, and the appr. settings are described in the CHANGELOG.txt, and setup_mbseq_v3.asm file of the release package.</p>
    <p class="DESC"><a href="mbhp/button_duoled_matrix.pdf">Pinning of Button/Duo-LED matrix</a> <i>(Note: circuit needs to be improved for high-current LEDs!)</i></p>
-   <p class="DESC">I built such a Button/Duo-LED matrix as some kind of "breakout box" for my MIDIbox SEQ, which sits on top of the sequencer - <a href="http://www.midibox.org/midibox_seq_blm_ext/">pictures</a>. <b>WARNING:</b> there is no premade PCB available - design not recommended for beginners!</p>
+   <p class="DESC">I built such a Button/Duo-LED matrix as some kind of "breakout box" for my MIDIbox SEQ, which sits on top of the sequencer - <a href="https://www.midibox.org/midibox_seq_blm_ext/">pictures</a>. <b>WARNING:</b> there is no premade PCB available - design not recommended for beginners!</p>
   </dd>
 </dl>
 
@@ -104,7 +107,7 @@ This page discusses various hardware options which are provided by [MIDIbox SEQ 
 
 <dl>
   <dt><h2>  MBHP_IIC_MIDI modules </h2></dt>
-  <dd><p class="DESC">Older PIC18F4620 were affected by the <a href="http://www.midibox.org/dokuwiki/eusart_bug">EUSART bug</a>, so that at least one <a href="mbhp_iic_midi.html">MBHP_IIC_MIDI</a> module was recommended for a stable MIDI output.</p>
+  <dd><p class="DESC">Older PIC18F4620 were affected by the <a href="https://www.midibox.org/dokuwiki/eusart_bug">EUSART bug</a>, so that at least one <a href="mbhp_iic_midi.html">MBHP_IIC_MIDI</a> module was recommended for a stable MIDI output.</p>
 <p class="DESC">For newer chip revisions (PIC18F4620 B4 and higher), this workaround is not required anymore. But using MBHP_IIC_MIDI still has advantages!</p>
 <p class="DESC">Main advantage of multiple MIDI ports is reduced latency (as MIDI events can be sent in parallel), and relaxed MIDI channel handling (for 4 synths you don't need to take care about the MIDI channel at all)</p>
   <p class="DESC">For the first MBHP_IIC_MIDI module the MIDI OUT and IN port is supported. The MIDI IN is intended as <b>alternative</b> input to connect a MIDI keyboard if the core based MIDI IN is already allocated by a connection to a MIDI clock master device. Incoming data can also be routed to the MIDI OUT and AOUT ports. But: this MIDI input neither supports receiving MIDI clock, nor forwarding SysEx data (this possibility would affect the overall performance of the application).</p>
@@ -145,7 +148,7 @@ This page discusses various hardware options which are provided by [MIDIbox SEQ 
 <dl>
   <dt><h2>  CV outputs </h2></dt>
   <dd>
-   <p class="DESC">MIDIbox SEQ V4 can control up to 8 analog outputs by connecting an <a href="mbhp_aout.html">MBHP_AOUT</a> or <a href="http://www.midibox.org/dokuwiki/aout_ng">MBHP_AOUT_NG</a> module, or up to 4 <a href="mbhp_aout_lc.html">MBHP_AOUT_LC</a> modules to the core.</p>
+   <p class="DESC">MIDIbox SEQ V4 can control up to 8 analog outputs by connecting an <a href="mbhp_aout.html">MBHP_AOUT</a> or <a href="https://www.midibox.org/dokuwiki/aout_ng">MBHP_AOUT_NG</a> module, or up to 4 <a href="mbhp_aout_lc.html">MBHP_AOUT_LC</a> modules to the core.</p>
    <p class="DESC">Up to 8 digital triggers (gates) are available at J5 of the core module. They have to be enabled in the setup_mbseq_v3.asm file (this is to avoid a short circuit for the case that somebody uploads the .hex file on a MIDIbox where pots are connected to J5)</p>
    <p class="DESC">For those who cannot get enough, 48 additional drum triggers are available in the DOUT chain. They can be controlled with individual key numbers and trigger a pulse of 1 mS. The used DOUT shift registers have to be defined in the setup_mbseq_v3.asm file (DEFAULT_ENABLE_DOUT_GATE_*)</p>
    <p class="DESC">Tracks can be assigned to the outputs in the MIDI event menu. It's also possible to route incoming MIDI events to the AOUT/gate triggers in addition (this replaces a CV interface completely). The AOUT channel and trigger routing is described in the <a href="midibox_seq_manual.html">User Manual</a>.</p>
@@ -156,14 +159,14 @@ This page discusses various hardware options which are provided by [MIDIbox SEQ 
 <dl>
    <dt><h2>  Hardware costs </h2></dt>
    <dd>
-   <p class="INFO">Here a list of a common "MIDIbox SEQ V3" setup - you can reduce the costs by choosing cheaper buttons, a cheaper case/panel and by organizing collective orders in the <a href="http://forum.midibox.org" target="_blank">MIDIbox Forum</a>!</p>
-   <p class="INFO">Note that premade PCBs can be purchased at <a href="http://www.mikes-elektronikseite.de" target="_blank">www.mikes-elektronikseite.de</a> or <a href="http://mbhp.avishowtech.com" target="_blank">http://mbhp.avishowtech.com (SmashTV)</a>. They also purchase complete kits for the modules and some of the other parts (like rotary encoders).</p>
-   <p class="INFO">Prices and ordering numbers are from <a href="http://www.reichelt.de" target="_blank">Reichelt</a> if not specified. A list of alternative electronic shops outside germany can be found in the <a href="http://www.midibox.org/dokuwiki/doku.php?id=where_to_order_components">Wiki</a></p>
+   <p class="INFO">Here a list of a common "MIDIbox SEQ V3" setup - you can reduce the costs by choosing cheaper buttons, a cheaper case/panel and by organizing collective orders in the <a href="https://forum.midibox.org" target="_blank">MIDIbox Forum</a>!</p>
+   <p class="INFO">Note that premade PCBs can be purchased at <a href="https://www.mikes-elektronikseite.de" target="_blank">www.mikes-elektronikseite.de</a> or <a href="http://mbhp.avishowtech.com" target="_blank">http://mbhp.avishowtech.com (SmashTV)</a>. They also purchase complete kits for the modules and some of the other parts (like rotary encoders).</p>
+   <p class="INFO">Prices and ordering numbers are from <a href="https://www.reichelt.de" target="_blank">Reichelt</a> if not specified. A list of alternative electronic shops outside germany can be found in the <a href="https://www.midibox.org/dokuwiki/doku.php?id=where_to_order_components">Wiki</a></p>
    <dd><table width="550" border="0" cellspacing="5" cellpadding="0">
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Part</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Price</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Part</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Price</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mbhp_core.html">1 MBHP_CORE</a><br>module</td>
@@ -191,12 +194,12 @@ This page discusses various hardware options which are provided by [MIDIbox SEQ 
     </tr>
     <tr>
       <td class="TABCOLOR2">LCDs</td>
-      <td class="TABCOLOR2">two 2x40 Displaytech "LCD 402A LED"<br><i>Hot tip: such displays are mostly available at <a href="http://www.ebay.com" target="_blank">EBay</a> for less than 10 EUR!</i></td>
+      <td class="TABCOLOR2">two 2x40 Displaytech "LCD 402A LED"<br><i>Hot tip: such displays are mostly available at <a href="https://www.ebay.com" target="_blank">EBay</a> for less than 10 EUR!</i></td>
       <td class="TABCOLOR2">ca. 50 EUR</td>
     </tr>
     <tr>
       <td class="TABCOLOR2">BankSticks</td>
-      <td class="TABCOLOR2">at least 3 x 24LC512-I/P for Patterns/Song/Mixer Map, Part #4915665 from <a href="http://www.farnell.com" target="_blank">Farnell</a>, Part #579-24LC512-I/P from <a href="http://www.mouser.com" target="_blank">Mouser</a></td>
+      <td class="TABCOLOR2">at least 3 x 24LC512-I/P for Patterns/Song/Mixer Map, Part #4915665 from <a href="https://www.farnell.com" target="_blank">Farnell</a>, Part #579-24LC512-I/P from <a href="https://www.mouser.com" target="_blank">Mouser</a></td>
       <td class="TABCOLOR2">ca. 9 EUR</td>
     </tr>
     <tr>
@@ -211,12 +214,12 @@ This page discusses various hardware options which are provided by [MIDIbox SEQ 
     </tr>
     <tr>
       <td class="TABCOLOR2">17 encoders</td>
-      <td class="TABCOLOR2">for example M-SW-ROT from <a href="http://www.voti.nl/winkel/producten.html#M-SW-ROT" target="_blank">Voti</a> or the Bourns encoders from <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV's Shop</a> </td>
+      <td class="TABCOLOR2">for example M-SW-ROT from <a href="https://www.voti.nl/winkel/producten.html#M-SW-ROT" target="_blank">Voti</a> or the Bourns encoders from <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV's Shop</a> </td>
       <td class="TABCOLOR2">ca. 20 EUR</td>
     </tr>
     <tr>
       <td class="TABCOLOR2">16 Knobs<br>1 datawheel</td>
-      <td class="TABCOLOR2">12 x "DK13-164 black-soft", 4 x "DK13-164 gray-soft", 1 x "DK38-144" from <a href="http://www.albs.de" target="_blank">Albs</a></td>
+      <td class="TABCOLOR2">12 x "DK13-164 black-soft", 4 x "DK13-164 gray-soft", 1 x "DK38-144" from <a href="https://www.albs.de" target="_blank">Albs</a></td>
       <td class="TABCOLOR2">ca. 12 EUR</td>
     </tr>
     <tr>
@@ -231,7 +234,7 @@ This page discusses various hardware options which are provided by [MIDIbox SEQ 
     </tr>
     <tr>
       <td class="TABCOLOR2">Case</td>
-      <td class="TABCOLOR2">19" 3U rack #460 019 from <a href="http://www.pollin.de" target="_blank">Pollin</a></td>
+      <td class="TABCOLOR2">19" 3U rack #460 019 from <a href="https://www.pollin.de" target="_blank">Pollin</a></td>
       <td class="TABCOLOR2">ca. 33 EUR</td>
     </tr>
     <tr>

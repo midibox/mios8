@@ -316,7 +316,7 @@
 
 ## MIDIbox64 V0.026
 
-- support for optional motor extension (see [midibox64_mf.pdf](http://www.ucapps.de/midibox/midibox64_mf.pdf)). More informations regarding this extension which enables you to drive up to 64 Motorfader/Motorpots are available [here](http://www.ucapps.de/midibox64_mf.html).\
+- support for optional motor extension (see [midibox64_mf.pdf](http://www.ucapps.de/midibox/midibox64_mf.pdf)). More informations regarding this extension which enables you to drive up to 64 Motorfader/Motorpots are available in this document.\
   Up to 64 motordevices can be connected, the number has to be set in the .ini file (see [mk_syx.zip](http://www.ucapps.de/midibox/mk_syx.zip)).
 
 - the LED driver has been improved: every LED can be switched on/off via MIDI with the same event which is triggered by the appropriate button.

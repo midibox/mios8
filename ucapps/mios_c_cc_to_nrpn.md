@@ -1,4 +1,4 @@
-<!-- HEADER 3 MIOS C Example -->
+<!-- HEADER 3 MIOS C Example: Convert CC#0 to NRPN Cutoff for MC303 and CC#1 to NRPN resonance -->
 
 ### Convert CC#0 to NRPN Cutoff for MC303 and CC#1 to NRPN resonance
 

@@ -4,7 +4,7 @@
 
 MIDIbox is built, the power supply is switched on, the MIDI cable is connected - and now? This lesson shows you, how to operate with the Box.
 
-For a first test you should get a MIDI monitor with MIDI Thru function for the PC to look for the incoming MIDI signals. Most MIDI monitors provide the possibility to forward MIDI data to another MIDI device like your soundcard or software synthesizer. I recommend the <a href="http://www.midiox.com" target="_blank">MIDI-OX</a> tool from Jamie O'Connell and Jerry Jorgenrud which is really great!
+For a first test you should get a MIDI monitor with MIDI Thru function for the PC to look for the incoming MIDI signals. Most MIDI monitors provide the possibility to forward MIDI data to another MIDI device like your soundcard or software synthesizer. I recommend the <a href="https://www.midiox.com" target="_blank">MIDI-OX</a> tool from Jamie O'Connell and Jerry Jorgenrud which is really great!
 <table class="BOX" width="100%" align="CENTER" border cellspacing="2" cellpadding="3">
 <tr>
 <th rowspan="13"> <img src="midibox/midibox_plus_intro.jpg" width="320" height="631"> 
@@ -175,7 +175,7 @@ Below an introduction of the different submenus:
 <tr>
   <td><p><img src="midibox_tutor/mb_m_sysex.jpg" width="161" height="47" alt="SysEx"></p><p class="INFO">Save and Restore of Bank Setups via SysEx Dump</p></td>
   <td>
-    <p class="DESC">See the <a href="howtosysex.html">SysEx HowTo</a> for further informations. Note that some functions like Min/Max values for the pots can only be configured via SysEx.
+    <p class="DESC">See the <a href="howto_tools_mbsyx.html">SysEx HowTo</a> for further informations. Note that some functions like Min/Max values for the pots can only be configured via SysEx.
     </p>
   </td>
 </tr>
@@ -220,10 +220,10 @@ Below an introduction of the different submenus:
 ## Controlling MIDI units with NRPN or SysEx controllers
 
 Older versions of MIDIbox Plus offered the possibility to control AWE/SBLive, XG and GM synthesizer directly. The conversion of the poti values to NRPN and SysEx controllers was handled internaly. These routines allocated a lot of program memory and made it impossible to add new features (note that RAM-Extensions are not available for PICs... ;-)\
-But with the MIDI Mapping function of <a href="http://www.midiox.com" target="_blank">MIDI-OX</a> everything changed. The MIDI Mapper allows to translate any controller values to any MIDI events. With the help of this powerfull tool, everyone is able to control synthesizers and soundcards which were not provided by me, and for me it opened the possibility to use the free memory for functions that are hard to find on commercial controllers. :)
+But with the MIDI Mapping function of <a href="https://www.midiox.com" target="_blank">MIDI-OX</a> everything changed. The MIDI Mapper allows to translate any controller values to any MIDI events. With the help of this powerfull tool, everyone is able to control synthesizers and soundcards which were not provided by me, and for me it opened the possibility to use the free memory for functions that are hard to find on commercial controllers. :)
 
 ## FAQ, Tips & Tricks
 
-Please find the collected knowledge in the [MIDIbox Wiki](http://wiki.midibox.org) and at the [MIDIbox Forum](http://forum.ucapps.de).
+Please find the collected knowledge in the [MIDIbox Wiki](https://wiki.midibox.org) and at the [MIDIbox Forum](http://forum.ucapps.de).
 
 <!-- FOOTER -->

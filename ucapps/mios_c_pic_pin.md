@@ -1,4 +1,4 @@
-<!-- HEADER 3 MIOS C Example -->
+<!-- HEADER 3 MIOS C Example: Output Note Number on PortB, and set gate on Pin C.0 -->
 
 ### Output Note Number on PortB, and set gate on Pin C.0
 
@@ -47,7 +47,7 @@ void Init(void) __wparam
   TRISB = 0x00; // enable drivers of port B
   // for more details about the available SFRs, just have a look into
   // the PIC18F452 datasheet, which is available at the Microchip
-  // homepage: http://www.microchip.com
+  // homepage: https://www.microchip.com
 }
 </pre></tt></div>
 

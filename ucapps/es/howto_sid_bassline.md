@@ -92,7 +92,7 @@ Los par&aacute;metros de sonido m&aacute;s importantes en el modo 303 son:
 ## Creando Patrones con JSynthLib
 
 En JSynthLib, debe activarse&nbsp; la opci&oacute;n #0 de Motor de Sonido (SE) para el modo 303, y la opci&oacute;n #2 para deslizamiento constante:
-<center><img src="midibox_sid/jsynthlib/tb303_option.gif" height="141" width="334"></center>
+<div><img src="midibox_sid/jsynthlib/tb303_option.gif" height="141" width="334" alt="En JSynthLib, debe activarse&nbsp; la opci&oacute;n #0 de Motor de Sonido (SE) para el modo 303, y la opci&oacute;n #2 para..."></div>
 
 El modo Portamento debe establecerse en&nbsp;"Fingered" (SusKey).\
 El modo Play debe establecerse en "WT Seq only" si se est&aacute;
@@ -105,7 +105,7 @@ pista 2 debe asignarse a CC#9 (Voz 1 Nota) - CCs diferentes no hacen
 ninguna diferencia, esto es solo para la compatibilidad con el modo
 normal. La Pista 3 puede controlar cualquier par&aacute;metro, por ej.
 Filter CutOff (CC#46):
-<center><img src="midibox_sid/jsynthlib/wt3.gif" height="299" width="363"></center>
+<div><img src="midibox_sid/jsynthlib/wt3.gif" height="299" width="363" alt="Filter CutOff (CC#46)"></div>
 
 ## Creando Patrones en la Superficie de Control
 
@@ -113,11 +113,11 @@ La Superficie de control (Control Surface) tiene una
 p&aacute;gina de men&uacute; especial para los par&aacute;metros de
 motor de sonido: SEO. Es en esta p&aacute;gina donde deben activarse
 las etiqyetas de 303 y E2P (Envelope-to-Pitch)&nbsp;:
-<center><img src="midibox_sid_cs/seo1.gif" height="38" width="242"></center>
+<div><img src="midibox_sid_cs/seo1.gif" height="38" width="242" alt="Es en esta p&aacute;gina donde deben activarse las etiqyetas de 303 y E2P (Envelope-to-Pitch)&nbsp;"></div>
 
 Y hay otra p&aacute;gina especial para el modo 303, que provee los par&aacute;metros m&aacute;s importantes:\
 :
-<center><img src="midibox_sid_cs/303_1.gif" height="38" width="578"></center>
+<div><img src="midibox_sid_cs/303_1.gif" height="38" width="578" alt="Y hay otra p&aacute;gina especial para el modo 303, que provee los par&aacute;metros m&aacute;s importantes:"></div>
 
 - **Pos:** Posici&oacute;n de secuenciador, igual que en el men&uacute; WT
 - **Mod:** Modo Step (-/Ply/Jmp/End), igual que en el men&uacute; WT
@@ -184,7 +184,7 @@ distorsi&oacute;n) no se pueden hacer con la misma calidad con un solo
 SID. Pero hay una soluci&oacute;n que abre un amplio rango de nuevas
 posibilidades: &nbsp;puedes a&ntilde;adir un filtro anal&oacute;gico
 externo, y controlar el CutOff y Resonance directamente desde el
-motor&nbsp;</span><span class="NORM">SID</span><span class="NORM"> MIDIbox&nbsp;!<br>Una soluci&oacute;n barata y suficientemente eficiente para generar controles de voltaje es el m&oacute;dulo <a href="mbhp_aout_lc.html">MBHP_AOUT_LC</a>&nbsp;. Para filtros no es necesaria la m&aacute;s alta exactitud y mucho m&aacute;s alto precio del <a href="mbhp_aout.html">MBHP_AOUT</a> .<br>He probado un filtro latter Moog&nbsp;(<a href="http://www.euronet.nl/%7Erja/Emusic/Moog/" target="_blank">Esquema de Rick Jansen</a>)
+motor&nbsp;</span><span class="NORM">SID</span><span class="NORM"> MIDIbox&nbsp;!<br>Una soluci&oacute;n barata y suficientemente eficiente para generar controles de voltaje es el m&oacute;dulo <a href="mbhp_aout_lc.html">MBHP_AOUT_LC</a>&nbsp;. Para filtros no es necesaria la m&aacute;s alta exactitud y mucho m&aacute;s alto precio del <a href="mbhp_aout.html">MBHP_AOUT</a> .<br>He probado un filtro latter Moog&nbsp;(<a href="https://www.euronet.nl/%7Erja/Emusic/Moog/" target="_blank">Esquema de Rick Jansen</a>)
 y un filtro low-pass CEM3378 integrado, como mucho.&iexcl;Funciona
 fenomenal! Supongo que sonar&iacute;a incluso mejor con un circuito de
 filtro original del TB-303 - esto es algo que quiero probar.<br> Las

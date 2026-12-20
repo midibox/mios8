@@ -8,7 +8,7 @@
 
 ### Date de Cr&eacute;ation: 2003-2007
 
-<center><img src="midibox_seq/mbseq_v3_final.jpg" height="270" width="575"></center>
+<div><img src="midibox_seq/mbseq_v3_final.jpg" height="270" width="575"></div>
 
 <a name="features"></a>
 <dl>
@@ -148,7 +148,7 @@ nis&eacute; &agrave; la mesure</li>
 sync pour le contr&ocirc;le des s&eacute;quenceurs vintages</li>
  <li>r&eacute;solution: 4x MIDI
 clock&nbsp;(96 ppqn)</li>
- <li>Diff&eacute;rentes <a href="midibox_seq_options.html">options mat&eacute;rielles</a> (par ex. matrice 64 Boutons/Duo-LEDs)</li>
+ <li>Diff&eacute;rentes <a href="midibox_seq_v3_options.html">options mat&eacute;rielles</a> (par ex. matrice 64 Boutons/Duo-LEDs)</li>
  <li>D&eacute;tails et D&eacute;mos dans&nbsp;<a href="midibox_seq_manual.html">le Manuel Utilisateur</a></li>
  <li> <i>DIY ONLY!!!</i>
 (pas de version commerciale pr&eacute;vue, exploitation commerciale prohib&eacute;e!)</li>
@@ -308,23 +308,23 @@ omnubil&eacute; de l'algorythme qu'un artiste! ;-)</p>
                 <table class="BOX" align="center" border="1" cellpadding="3" cellspacing="2" width="100%">
  <tbody>
                     <tr>
-                      <td><a href="http://www.youtube.com/watch?v=bgjET6dNA14" target="_blank">YouTube</a> </td>
+                      <td><a href="https://www.youtube.com/watch?v=bgjET6dNA14" target="_blank">YouTube</a> </td>
  <td> <span class="NORM">session Live avec la MIDIbox SEQ V3 (la version st&eacute;r&eacute;o du
 MP3 est&nbsp;<a href="http://www.ucapps.de/mp3/midibox_seq/mbseq_v3_demo3.mp3">ici</a>):<br>
-<object width="425" height="350"><param name="movie" value="http://www.youtube.com/v/bgjET6dNA14"><embed src="http://www.youtube.com/v/bgjET6dNA14" type="application/x-shockwave-flash" width="425" height="350"></embed></object></span></td>
+<iframe width="425" height="350" src="https://www.youtube.com/embed/bgjET6dNA14" frameborder="0" allowfullscreen></iframe></span></td>
   </tr>
                     <tr>
- <td><a href="http://www.youtube.com/watch?v=gyffClGnFN4" target="_blank">YouTube</a> </td>
+ <td><a href="https://www.youtube.com/watch?v=gyffClGnFN4" target="_blank">YouTube</a> </td>
  <td> <span class="NORM">Et une autre session avec la MIDIbox SEQ V3 (</span><span class="NORM">la version st&eacute;r&eacute;o du
 MP3 est</span><span class="NORM"><span style="text-decoration: underline;"> </span><a href="http://www.ucapps.de/mp3/midibox_seq/mbseq_v3_demo1.mp3">ici</a>):<br>
-<object width="425" height="350"><param name="movie" value="http://www.youtube.com/v/gyffClGnFN4"><embed src="http://www.youtube.com/v/gyffClGnFN4" type="application/x-shockwave-flash" width="425" height="350"></embed></object></span></td>
+<iframe width="425" height="350" src="https://www.youtube.com/embed/gyffClGnFN4" frameborder="0" allowfullscreen></iframe></span></td>
   </tr>
                     <tr>
- <td><a href="http://www.youtube.com/watch?v=UtnUMpykQLc" target="_blank">YouTube</a> </td>
+ <td><a href="https://www.youtube.com/watch?v=UtnUMpykQLc" target="_blank">YouTube</a> </td>
  <td> <span class="NORM">D&eacute;mo de la nouvelle matrice de Boutons/Duo-LED,
 support&eacute;e par la MIDIbox SEQ V3 (</span><span class="NORM">la version st&eacute;r&eacute;o du
 MP3 est</span><span class="NORM">&nbsp;<a href="http://www.ucapps.de/mp3/midibox_seq/mbseq_v3_demo4.mp3">ici</a>):<br>
-<object width="425" height="350"><param name="movie" value="http://www.youtube.com/v/UtnUMpykQLc"><embed src="http://www.youtube.com/v/UtnUMpykQLc" width="425" height="350" type="application/x-shockwave-flash" movie="http://www.youtube.com/v/UtnUMpykQLc"></embed></object></span></td>
+<iframe width="425" height="350" src="https://www.youtube.com/embed/UtnUMpykQLc" frameborder="0" allowfullscreen></iframe></span></td>
   </tr>
                 </tbody></table>
               </dl>
@@ -338,13 +338,13 @@ MP3 est</span><span class="NORM">&nbsp;<a href="http://www.ucapps.de/mp3/midibox
                 <table border="0" cellpadding="0" cellspacing="5" width="550">
  <tbody>
                     <tr>
-                      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Sch&eacute;mas
-&amp; PCBs</strong></font></td>
+                      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Sch&eacute;mas
+&amp; PCBs</strong></span></td>
  </tr>
  <tr>
-                      <td class="TABCOLOR1"><font size="2"><strong>Fichier</strong></font></td>
-                      <td class="TABCOLOR1"><font size="2"><strong>Taille</strong></font></td>
-                      <td class="TABCOLOR1" nowrap="nowrap"><font size="2"><strong>Description</strong></font></td>
+                      <td class="TABCOLOR1"><span class="fs-small"><strong>Fichier</strong></span></td>
+                      <td class="TABCOLOR1"><span class="fs-small"><strong>Taille</strong></span></td>
+                      <td class="TABCOLOR1" nowrap="nowrap"><span class="fs-small"><strong>Description</strong></span></td>
                     </tr>
  <tr>
  <td class="TABCOLOR2"><a href="mbhp.html">MBHP</a></td>
@@ -368,13 +368,13 @@ setup_mbseq_v3</td>
  <td class="TABCOLOR2">assignement par d&eacute;faut des pins DOUT pour l'option setup_mbseq_v3</td>
  </tr>
  <tr>
- <td class="TABCOLOR2"><a href="http://www.midibox.org/midibox_seq_photos/">Pictures</a></td>
+ <td class="TABCOLOR2"><a href="https://www.midibox.org/midibox_seq_photos/">Pictures</a></td>
                       <td class="TABCOLOR2">LINK</td>
  <td class="TABCOLOR2">Quelques photos des entrailles de la MIDIbox
 SEQ</td>
  </tr>
  <tr>
- <td class="TABCOLOR2"><a href="http://www.midibox.org/midibox_seq_blm_ext/">Pictures</a></td>
+ <td class="TABCOLOR2"><a href="https://www.midibox.org/midibox_seq_blm_ext/">Pictures</a></td>
                       <td class="TABCOLOR2">LINK</td>
  <td class="TABCOLOR2">Quelques photos de l'extension optionnelle de 64
 Boutons/Duo-LED&nbsp;</td>
@@ -385,7 +385,7 @@ Boutons/Duo-LED&nbsp;</td>
  <td class="TABCOLOR2">Projet de fa&ccedil;ade &eacute;ditable avec Front Panel Designer de <a href="http://www.schaeffer-apparatebau.de" target="_blank">Schaeffer Apparatebau</a></td>
  </tr>
                     <tr>
- <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Firmware</strong></font></td>
+ <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Firmware</strong></span></td>
                     </tr>
  <tr>
  <td class="TABCOLOR2"><a href="mios_download.html">MIOS Download</a></td>
@@ -393,10 +393,10 @@ Boutons/Duo-LED&nbsp;</td>
  <td class="TABCOLOR2">Le firmware PIC18F4620</td>
  </tr>
                     <tr>
- <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Documentation</strong></font></td>
+ <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Documentation</strong></span></td>
                     </tr>
  <tr>
- <td class="TABCOLOR2"><a href="midibox_seq_options.html">Options</a></td>
+ <td class="TABCOLOR2"><a href="midibox_seq_v3_options.html">Options</a></td>
                       <td class="TABCOLOR2">LINK</td>
  <td class="TABCOLOR2">Description des diverses options mat&eacute;rielles</td>
                     </tr>
@@ -433,16 +433,16 @@ mod&eacute;le de document papier pour prendre des notes &agrave; propos
 de vos pistes sauvegard&eacute;es - Pratique pour organiser vos sets!</td>
  </tr>
  <tr>
- <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Misc.</strong></font></td>
+ <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Misc.</strong></span></td>
                     </tr>
  <tr>
- <td class="TABCOLOR2"><a href="http://forum.midibox.org" target="_blank">MIDIbox
+ <td class="TABCOLOR2"><a href="https://forum.midibox.org" target="_blank">MIDIbox
 Forum</a></td>
  <td class="TABCOLOR2">LINK</td>
                       <td class="TABCOLOR2">Support sur le Forum MIDIbox</td>
                     </tr>
  <tr>
- <td class="TABCOLOR2"><a href="http://wiki.midibox.org" target="_blank">MIDIbox
+ <td class="TABCOLOR2"><a href="https://wiki.midibox.org" target="_blank">MIDIbox
 Wiki</a></td>
  <td class="TABCOLOR2">LINK</td>
                       <td class="TABCOLOR2">Pleins d'infos compl&eacute;mentaires sur les MIDIbox et le MIOS</td>

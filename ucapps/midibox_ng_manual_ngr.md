@@ -15,6 +15,8 @@ The [MBHP_CORE_LPC17](mbhp_core_lpc17.html) module only allows direct execution 
 
 The .NGR file has the same name like the .NGC file. After power-on MIDIbox NG will load DEFAULT.NGC, and therefore also DEFAULT.NGR (if available).
 
+<!-- TOC -->
+
 ## Usecases
 
 Here a list of intended usecases:
@@ -562,7 +564,7 @@ For the case, that you (unintentionally) created an endless loop, it's possible 
 ## Limitations
 
 The capabilities are still limited, mainly caused by RAM size limitations of the [MBHP_CORE_LPC17](mbhp_core_lpc17.html). Following limitations have to be considered:
-- please don't expect a script language which is so powerful like for example <a href="http://www.eluaproject.net" target="_blank">eLua</a>! Although it would be possible to run eLua on a LPC1769, the available RAM isn't sufficient to satisfy the needs for MIDIbox NG in parallel!
+- please don't expect a script language which is so powerful like for example <a href="https://www.eluaproject.net" target="_blank">eLua</a>! Although it would be possible to run eLua on a LPC1769, the available RAM isn't sufficient to satisfy the needs for MIDIbox NG in parallel!
 - It's currently not possible to declare and set customized variables. Limited capabilities could be available in future, but they will consume some RAM!
 - It's not possible to combine conditions in an IF statement (e.g. with && or ||) because this would blow up the parser too much. If this is desired, use nested IF statements on an AND condition, or multiple IF statements on an OR condition.
 

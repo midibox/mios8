@@ -40,13 +40,13 @@ transmission suivantes:</p>
                     <table border="0" cellpadding="0" cellspacing="5" width="100%">
     <tbody>
                         <tr>
-      <td colspan="4" class="TABCOLOR1"><font size="3">Les mod&egrave;les de PCB peuvent &ecirc;tre ouverts, modifi&eacute;s et convertis avec</font><font size="3">&nbsp;<a href="http://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a></font></td>
+      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">Les mod&egrave;les de PCB peuvent &ecirc;tre ouverts, modifi&eacute;s et convertis avec</span><span class="fs-medium">&nbsp;<a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Module</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Sch&eacute;ma</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Layout</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>aper&ccedil;u</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Module</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Sch&eacute;ma</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Layout</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>aper&ccedil;u</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><i>MBHP_IIC_SPEAKJET</i></td>
@@ -61,12 +61,12 @@ transmission suivantes:</p>
                     <table border="0" cellpadding="0" cellspacing="5" width="100%">
     <tbody>
                         <tr>
-      <td colspan="4" class="TABCOLOR1"><font size="3">Firmware</font></td>
+      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">Firmware</span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Fichier</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>taille</strong></font></td>
-      <td class="TABCOLOR1" nowrap="nowrap"><font size="2"><strong>Description</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Fichier</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>taille</strong></span></td>
+      <td class="TABCOLOR1" nowrap="nowrap"><span class="fs-small"><strong>Description</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mbhp/mbhp_iic_speakjet_v1_0b.zip">mbhp_iic_speakjet_v1_0b.zip</a></td>

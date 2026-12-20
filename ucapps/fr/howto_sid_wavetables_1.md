@@ -56,7 +56,7 @@ Mais ceci va nous aider: il est aujourd'hui possible de jouer des titres SID sur
 est un des plus ancien de ces simulateurs, mais &agrave; la
 diff&eacute;rence de sidplay2, il permet de muter les voix du SID
 (View-&gt;Mixer). La voix mise en solo peut aussi bien &ecirc;tre
-jou&eacute;e avec l'&eacute;mulateur qu'avec la&nbsp;<a href="http://www.midibox.org/forum/index.php?topic=2038.0" target="_blank">MIDIbox</a>.
+jou&eacute;e avec l'&eacute;mulateur qu'avec la&nbsp;<a href="https://www.midibox.org/forum/index.php?topic=2038.0" target="_blank">MIDIbox</a>.
 Mais la m&eacute;thode la plus simple consiste &agrave; enregistrer la
 sortie du SID dans un fichier ("File-&gt;Save as", s&eacute;lectionnez
 filetype ".wav")
@@ -257,7 +257,7 @@ de se terminer correctement, quelques lignes vides ont
 hick-ups" de l'ADSR, qui peuvent survenir en raisonb d'un bug sillicone du chip SID.*
 
 Et voici &agrave; quoi ressemble la forme d'onde, jou&eacute;e par un SID hardware:
-<img src="howto_sid_wavetables/mbsid-d_bassdrum_sid.gif" height="133" width="650">
+<img src="howto_sid_wavetables/mbsid-d_bassdrum_sid.gif" height="133" width="650" alt="Et voici &agrave; quoi ressemble la forme d'onde, jou&eacute;e par un SID hardware">
 
 Il manque quelque chose? Oui, la forme
 d'onde
@@ -310,7 +310,7 @@ doit &ecirc;tre mis en place pour une song, de fait, j'ai
 impl&eacute;ment&eacute; un firmware alternatif optimis&eacute; pour
 les Drums: MIDIbox SID-D.
 
-Des informations suppl&eacute;mentaires sur la MIDIbox SID-D sont disponibles uniquement dans cet&nbsp;<a href="http://www.midibox.org/forum/index.php?topic=5703.0" target="_blank">article du </a><a href="http://www.midibox.org/forum/index.php?topic=5703.0" target="_blank">forum</a>. Je r&eacute;aliserais une page sp&eacute;ciale s&eacute;par&eacute;e une fois que le firmware serat finalis&eacute;.
+Des informations suppl&eacute;mentaires sur la MIDIbox SID-D sont disponibles uniquement dans cet&nbsp;<a href="https://www.midibox.org/forum/index.php?topic=5703.0" target="_blank">article du </a><a href="https://www.midibox.org/forum/index.php?topic=5703.0" target="_blank">forum</a>. Je r&eacute;aliserais une page sp&eacute;ciale s&eacute;par&eacute;e une fois que le firmware serat finalis&eacute;.
 
 Dans la d&eacute;mo suivante, j'ai
 utilis&eacute; le son de drum extrait du titre de Rob Hubbard's "Auf
@@ -320,10 +320,10 @@ Wiedersehen Monty". Les Patches font partie &eacute;galement de la librairie de 
 
 ## Liens
 
-- <a href="http://hvsc.c64.org/" target="_blank">The High Voltage SID Collection (HVSC)</a>
+- <a href="https://hvsc.c64.org/" target="_blank">The High Voltage SID Collection (HVSC)</a>
 - <a href="http://www.geocities.com/SiliconValley/Lakes/5147/sidplay/download.html" target="_blank">SIDPLAY and SIDPLAY 2</a>
 - <a href="http://covertbitops.c64.org" target="_blank">SIDdump</a>
 - [siddump_convert](midibox_sid/siddump_convert_v1.zip)
-- <a href="http://www.perl.com" target="_blank">Perl</a>, <a href="http://www.activestate.com/Products/Download/Register.plex?id=ActivePerl" target="_blank">Active Perl (Windows)</a>
+- <a href="https://www.perl.com" target="_blank">Perl</a>, <a href="https://www.activestate.com/products/perl/" target="_blank">Active Perl (Windows)</a>
 
 <!-- FOOTER -->

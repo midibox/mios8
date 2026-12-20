@@ -6,7 +6,7 @@
 
 ### Created 2003-2007
 
-<center><img src="midibox_seq/mbseq_v3_final.jpg" width="575" height="270"></center>
+<p><img src="midibox_seq/mbseq_v3_final.jpg" width="575" height="270" style="display:block;width:100%;height:auto"></p>
 
 **NOTE:** This design is expired! In 2009 MIDIbox SEQ V4 has been developed which replaced the old version. See [this page](midibox_seq.html) for more details.
 
@@ -126,17 +126,17 @@
 <p class="DESC">During the development phase of MIDIbox SEQ V3 I created some videos to demonstrate the new possibilities to the community. I think that they give a nice impression about what you can expect from the project, but please note: my musical skills are limited! I'm more a slave of my algorithms than an artist! ;-)</p>
 <table class="BOX" width="100%" align="CENTER" border cellspacing="2" cellpadding="3">
   <tr>
-    <td><a href="http://www.youtube.com/watch?v=bgjET6dNA14" target="_blank">YouTube</a> </td>
+    <td><a href="https://www.youtube.com/watch?v=bgjET6dNA14" target="_blank">YouTube</a> </td>
     <td> <span class="NORM">Live session with MIDIbox SEQ V3 (the stereo MP3 version is <a href="http://www.ucapps.de/mp3/midibox_seq/mbseq_v3_demo3.mp3">here</a>):<br>
 <iframe width="420" height="315" src="https://www.youtube.com/embed/bgjET6dNA14" frameborder="0" allowfullscreen></iframe></span></td>
   </tr>                                                             
   <tr>
-    <td><a href="http://www.youtube.com/watch?v=gyffClGnFN4" target="_blank">YouTube</a> </td>
+    <td><a href="https://www.youtube.com/watch?v=gyffClGnFN4" target="_blank">YouTube</a> </td>
     <td> <span class="NORM">And another session with MIDIbox SEQ V3 (the stereo MP3 version is <a href="http://www.ucapps.de/mp3/midibox_seq/mbseq_v3_demo1.mp3">here</a>):<br>
 <iframe width="420" height="315" src="https://www.youtube.com/embed/gyffClGnFN4" frameborder="0" allowfullscreen></iframe></span></td>
   </tr>                                                             
   <tr>
-    <td><a href="http://www.youtube.com/watch?v=UtnUMpykQLc" target="_blank">YouTube</a> </td>
+    <td><a href="https://www.youtube.com/watch?v=UtnUMpykQLc" target="_blank">YouTube</a> </td>
     <td> <span class="NORM">Demo of the new Button/Duo-LED switch matrix, supported by MIDIbox SEQ V3 (the stereo MP3 version is <a href="http://www.ucapps.de/mp3/midibox_seq/mbseq_v3_demo4.mp3">here</a>):<br>
 <iframe width="420" height="315" src="https://www.youtube.com/embed/UtnUMpykQLc" frameborder="0" allowfullscreen></iframe></span></td>
   </tr>                                                             
@@ -158,12 +158,12 @@
   <dt><h2>  Download </h2></dt>
   <dd><table width="550" border="0" cellspacing="5" cellpadding="0">
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Schematics &amp; PCBs</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Schematics &amp; PCBs</strong></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>File</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Size</strong></font></td>
-      <td nowrap class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>File</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Size</strong></span></td>
+      <td nowrap class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mbhp.html">MBHP</a></td>
@@ -186,12 +186,12 @@
       <td class="TABCOLOR2">default DOUT pin assignments for the setup_mbseq_v3 option</td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://www.midibox.org/midibox_seq_photos/">Pictures</a></td>
+      <td class="TABCOLOR2"><a href="https://www.midibox.org/midibox_seq_photos/">Pictures</a></td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">Some pictures of the inner life of MIDIbox SEQ</td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://www.midibox.org/midibox_seq_blm_ext/">Pictures</a></td>
+      <td class="TABCOLOR2"><a href="https://www.midibox.org/midibox_seq_blm_ext/">Pictures</a></td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">Some pictures of the optional 64 Button/Duo-LED extension</td>
     </tr>
@@ -201,7 +201,7 @@
       <td class="TABCOLOR2">Panel which can be edited with the Frontpanel Designer of <a href="http://www.schaeffer-apparatebau.de" target="_blank">Schaeffer Apparatebau</a></td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Firmware</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Firmware</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mios_download.html">MIOS Download</a></td>
@@ -209,7 +209,7 @@
       <td class="TABCOLOR2">The PIC18F4620 firmware</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Documentation</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Documentation</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="midibox_seq_v3_options.html">Options</a></td>
@@ -247,15 +247,15 @@
       <td class="TABCOLOR2">Matteo Bosi has created a useful sheet template where you can write down some notes about the saved tracks - it improves the overview a lot!</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Misc.</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Misc.</strong></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://forum.midibox.org" target="_blank">MIDIbox Forum</a></td>
+      <td class="TABCOLOR2"><a href="https://forum.midibox.org" target="_blank">MIDIbox Forum</a></td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">Support at the MIDIbox Forum</td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://wiki.midibox.org" target="_blank">MIDIbox Wiki</a></td>
+      <td class="TABCOLOR2"><a href="https://wiki.midibox.org" target="_blank">MIDIbox Wiki</a></td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">A lot of additional informations on MIDIbox and MIOS</td>
     </tr>

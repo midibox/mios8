@@ -6,9 +6,11 @@
 
 ### Erstellt 2003-2004
 
-<center><a href="midibox_seq/mbseq_panel_proto_final.gif"><img src="midibox_seq/mbseq_final1.jpg" width="574" height="285"></a></center>
+<div><a href="midibox_seq/mbseq_panel_proto_final.gif"><img src="midibox_seq/mbseq_final1.jpg" width="574" height="285"></a></div>
 
 **ACHTUNG:** Dieses Design ist veraltet! Im Jahre 2006 habe ich MIDIbox SEQ V3 entwickelt, welche die alte Version ersetzt. Siehe [diese Seite](midibox_seq.html) f&uuml;r weitere Details.
+
+<!-- TOC -->
 
 <a name="features"></a>
 <dl>
@@ -48,7 +50,7 @@
     <li> 48-255 BPM (MIDI-Clock Master)</li>
     <li> Synchronisation zu anderen MIDI-Geräten (MIDI-Clock Slave)</li>
     <li> Betrieb mit vierfacher MIDI-Clock-Auflösung (96 ppqn)</li>
-    <li> Mehrere <a href="midibox_seq_options.html">Hardware-Optionen</a> (vom "Vintage Design" mit 64 Potis bis zum ergonomischen Design mit zwei 2x40 LCDs und 17 Endlosdrehreglern)</li>
+    <li> Mehrere <a href="midibox_seq_v3_options.html">Hardware-Optionen</a> (vom "Vintage Design" mit 64 Potis bis zum ergonomischen Design mit zwei 2x40 LCDs und 17 Endlosdrehreglern)</li>
   </ul>
 </dl>
 
@@ -94,15 +96,15 @@
    <dt><h2>  Hardware-Kosten </h2></dt>
    <dd>
    <p class="INFO">Der MIDIbox SEQ kann schrittweise von der Minimalkonfiguration bis zur kompletten Kontrolloberfläche ausgebaut werden.<br>
-   Bitte beachtet auch die <a href="midibox_seq_options.html">Diskussion bezüglich der unterschiedlichen Hardware-Optionen</a> bevor ihr die Bauteile aussucht!</p>
-   <p class="INFO">Hier eine Liste für die komplette "MIDIbox SEQ V2"-Option - durch die Auswahl billigerer Knöpfe, eines billigeren Gehäuses/Bedienpanels oder über organisierte Sammelbestellungen im <a href="http://forum.midibox.org" target="_blank">MIDIbox Forum</a> kann man hier Kosten einsparen!</p>
-   <p class="INFO">Vorgefertigte Platinen könnt ihr bei <a href="http://www.mikes-elektronikseite.de/midiseite.htm" target="_blank">www.mikes-elektronikseite.de</a> oder <a href="http://mbhp.coinoptech.com/" target="_blank">http://mbhp.coinoptech.com</a> bekommen. SmashTV verkauft ausserdem komplette Bausätze der CORE/DINX4- und DOUTX4-Module!!!</p>
-   <p class="INFO">Preise und Bestellnummern beziehen sich auf <a href="http://www.reichelt.de" target="_blank">Reichelt</a>, wenn nicht anders angegeben. Eine Liste alternativer Elektronikshops findet ihr auf der <a href="wheretoorder.html">Bezugsquellen</a>-Seite.</p>
+   Bitte beachtet auch die <a href="midibox_seq_v3_options.html">Diskussion bezüglich der unterschiedlichen Hardware-Optionen</a> bevor ihr die Bauteile aussucht!</p>
+   <p class="INFO">Hier eine Liste für die komplette "MIDIbox SEQ V2"-Option - durch die Auswahl billigerer Knöpfe, eines billigeren Gehäuses/Bedienpanels oder über organisierte Sammelbestellungen im <a href="https://forum.midibox.org" target="_blank">MIDIbox Forum</a> kann man hier Kosten einsparen!</p>
+   <p class="INFO">Vorgefertigte Platinen könnt ihr bei <a href="https://www.mikes-elektronikseite.de/midiseite.htm" target="_blank">www.mikes-elektronikseite.de</a> oder <a href="http://mbhp.coinoptech.com/" target="_blank">http://mbhp.coinoptech.com</a> bekommen. SmashTV verkauft ausserdem komplette Bausätze der CORE/DINX4- und DOUTX4-Module!!!</p>
+   <p class="INFO">Preise und Bestellnummern beziehen sich auf <a href="https://www.reichelt.de" target="_blank">Reichelt</a>, wenn nicht anders angegeben. Eine Liste alternativer Elektronikshops findet ihr auf der Bezugsquellen-Seite.</p>
    <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Part</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Beschreibung</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Preis</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Part</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Beschreibung</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Preis</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mbhp_core.html">1 MBHP_CORE</a><br>Modul</td>
@@ -130,8 +132,8 @@
     </tr>
     <tr>
       <td class="TABCOLOR2">BankSticks</td>
-      <td class="TABCOLOR2">2 x 24C256, Bestellnr. #ST 24C256 BN6 von <a href="http://www.reichelt.de" target="_blank">Reichelt</a><br>
-                          oder 1 x 24LC512 I/P, Part #579-24LC512-I/P von <a href="http://www.mouser.com" target="_blank">Mouser</a></td>
+      <td class="TABCOLOR2">2 x 24C256, Bestellnr. #ST 24C256 BN6 von <a href="https://www.reichelt.de" target="_blank">Reichelt</a><br>
+                          oder 1 x 24LC512 I/P, Part #579-24LC512-I/P von <a href="https://www.mouser.com" target="_blank">Mouser</a></td>
       <td class="TABCOLOR2">ca. 4 EUR</td>
     </tr>
     <tr>
@@ -146,12 +148,12 @@
     </tr>
     <tr>
       <td class="TABCOLOR2">17 Encoder (Drehgeber)</td>
-      <td class="TABCOLOR2">z.B. M-SW-ROT von <a href="http://www.voti.nl/winkel/producten.html#M-SW-ROT" target="_blank">Voti</a> oder der Bourns-Encoder von <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV's Shop</a> </td>
+      <td class="TABCOLOR2">z.B. M-SW-ROT von <a href="https://www.voti.nl/winkel/producten.html#M-SW-ROT" target="_blank">Voti</a> oder der Bourns-Encoder von <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV's Shop</a> </td>
       <td class="TABCOLOR2">ca. 20 EUR</td>
     </tr>
     <tr>
       <td class="TABCOLOR2">16 Knöpfe/Kappen<br>1 Datenrad (Jog-Dial)</td>
-      <td class="TABCOLOR2">12 x "DK13-164 black-soft", 4 x "DK13-164 gray-soft", 1 x "DK38-144" von <a href="http://www.albs.de" target="_blank">Albs</a></td>
+      <td class="TABCOLOR2">12 x "DK13-164 black-soft", 4 x "DK13-164 gray-soft", 1 x "DK38-144" von <a href="https://www.albs.de" target="_blank">Albs</a></td>
       <td class="TABCOLOR2">ca. 12 EUR</td>
     </tr>
     <tr>
@@ -166,7 +168,7 @@
     </tr>
     <tr>
       <td class="TABCOLOR2">Gehäuse</td>
-      <td class="TABCOLOR2">19" 3HE Rackgehäuse #460 019 von <a href="http://www.pollin.de" target="_blank">Pollin</a></td>
+      <td class="TABCOLOR2">19" 3HE Rackgehäuse #460 019 von <a href="https://www.pollin.de" target="_blank">Pollin</a></td>
       <td class="TABCOLOR2">ca. 33 EUR</td>
     </tr>
     <tr>
@@ -182,12 +184,12 @@
   <dt><h2>  Download </h2></dt>
   <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Schaltpläne &amp; PCBs</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Schaltpläne &amp; PCBs</strong></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Datei</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Grösse</strong></font></td>
-      <td nowrap class="TABCOLOR1"><font size="2"><strong>Beschreibung</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Datei</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Grösse</strong></span></td>
+      <td nowrap class="TABCOLOR1"><span class="fs-small"><strong>Beschreibung</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mbhp.html">MBHP</a></td>
@@ -215,7 +217,7 @@
       <td class="TABCOLOR2">Standard-DOUT-Pinzuweisung für die "setup_mbseq_vintage"-Option</td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://www.midibox.org/midibox_seq_photos/">Bilder</a></td>
+      <td class="TABCOLOR2"><a href="https://www.midibox.org/midibox_seq_photos/">Bilder</a></td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">Einige Bilder vom Innenleben eines MIDIbox SEQ</td>
     </tr>
@@ -225,7 +227,7 @@
       <td class="TABCOLOR2">Frontplattenlayout für den Frontplattendesigner von <a href="http://www.schaeffer-apparatebau.de" target="_blank">Schaeffer Apparatebau</a></td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Firmware</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Firmware</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mios_download.html">MIOS Download</a></td>
@@ -233,10 +235,10 @@
       <td class="TABCOLOR2">MIOS basierende firmware f&uuml;r PIC18F mit Quellcode</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Dokumentation</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Dokumentation</strong></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="midibox_seq_options.html">Optionen</a></td>
+      <td class="TABCOLOR2"><a href="midibox_seq_v3_options.html">Optionen</a></td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">Beschreibung der verschiedenen Hardwareoptionen</td>
     </tr>
@@ -286,7 +288,7 @@
       <td class="TABCOLOR2">SysEx-Implementation des MIDIbox SEQ</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Verschiedenes</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Verschiedenes</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="http://forum.ucapps.de">MIDIbox Forum</a></td>
@@ -294,7 +296,7 @@
       <td class="TABCOLOR2">Support im MIDIbox Forum</td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://wiki.midibox.org" target="_blank">MIDIbox Wiki</a></td>
+      <td class="TABCOLOR2"><a href="https://wiki.midibox.org" target="_blank">MIDIbox Wiki</a></td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">Jede Menge Zusatzinformationen zu MIDIbox und MIOS.</td>
     </tr>
@@ -304,7 +306,7 @@
 <a name="features"></a>
 <dl>
   <dt><h2>  Zukünftige Features</h2></dt>
-  <p class="DESC">Die neue V3 Firmware ist bereits in Arbeit: <a href="midibox_seq_v3_wishlist.html">MIDIbox SEQ V3 Wishlist</a>.
+  <p class="DESC">Die neue V3 Firmware ist bereits in Arbeit: <a href="midibox_seq_v3.html">MIDIbox SEQ V3 Wishlist</a>.
 </p></dl>
 
 <a name="alternative_apps"></a>

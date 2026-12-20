@@ -162,7 +162,7 @@ Les versions pr&eacute;c&eacute;dentes du firmware sont disponibles ici :&nbsp;[
     param&egrave;tres Fr&eacute;quences/Pulsewidths/Filtre.\
     Ces entr&eacute;es analogiques peuvent &ecirc;tre pilot&eacute;es par des&nbsp;joysticks, des sorties CV, ...
   - quelques corrections de bugs, quelques am&eacute;liorations
-  - [128 patches sont d&eacute;sormais disponibles](midibox_sid/preset_patches_v1.zip)
+  - 128 patches sont d&eacute;sormais disponibles
 
 - *V1.6 final*
   - une fonction "Split" a &eacute;t&eacute;
@@ -343,7 +343,7 @@ Les versions pr&eacute;c&eacute;dentes du firmware sont disponibles ici :&nbsp;[
   - Prise en charge d'un affichage LCD - nom de
     patch, num&eacute;ro de programme, canal MIDI et num&eacute;ro de
     machine sont affichables.
-  - Notez que les commandes SysEx ont [chang&eacute;es](midibox_sid/midibox_sid_sysex_implementation.txt). En compl&eacute;ment du firmware, le nouvel &eacute;diteur&nbsp;[JSynthLib editor](midibox_sid/jsynth_017_with_mbsid_rel4.zip) est requis.
+  - Notez que les commandes SysEx ont [chang&eacute;es](midibox_sid/midibox_sid_sysex_implementation.txt). En compl&eacute;ment du firmware, le nouvel &eacute;diteur&nbsp;JSynthLib editor est requis.
   - 50 presets de sons sont disponibles&nbsp;[ici](midibox_sid/example_patches_v4.zip)
 
 - *V1.3*
@@ -355,7 +355,7 @@ Les versions pr&eacute;c&eacute;dentes du firmware sont disponibles ici :&nbsp;[
     :) . Vous trouverez &eacute;galement un nouveau morceau de d&eacute;mo ([mbsid_demo8.mp3](http://members.tripod.de/ucapps/midibox_sid/mbsid_demo8.mp3)) donnant un aper&ccedil;u du potentiel de cette fonction (note:&nbsp;**tous**
     les sons ont &eacute;t&eacute;s cr&eacute;&eacute;s avec la MIDIbox
     SID! Ils ont &eacute;t&eacute;s pass&eacute;s dans des effets externes).\
-    Le nouveau [JSynthLib editor](midibox_sid/jsynth_017_with_mbsid_rel3.zip) est requiq pour &eacute;diter les tables. Voici quelques [Exemples de Patches](midibox_sid/example_patches_v3.zip)
+    Le nouveau JSynthLib editor est requiq pour &eacute;diter les tables. Voici quelques Exemples de Patches
 
 - *V1.2*
   - Interactions possibles via SysEx avec le nouvel &eacute;diteur JSynthLib&nbsp;

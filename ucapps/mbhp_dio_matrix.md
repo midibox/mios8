@@ -2,7 +2,7 @@
 
 # MIDIbox Hardware Platform, DIO_MATRIX Module
 
-<center><img src="mbhp/mbhp_dio_matrix.jpg" width="550" height="265"></center>
+<div><img src="mbhp/mbhp_dio_matrix.jpg" width="550" height="265"></div>
 
 The MBHP_DIO_MATRIX module has been initially be designed for the [MIDIO128](midio128.html) and [MIDIbox KB](midibox_kb.html) project to simplify connections to keyboard matrices. It's compatible to the [MBHP_DIN](mbhp_din.html) and [MBHP_DOUT](mbhp_dout.html) module, which means that it's for example possible to use it as a replacement when only two DIN and two DOUT shift registers are needed for a project, or when the special pinout of the digital in- and output pins lead to a better wiring to the frontpanel.
 
@@ -25,13 +25,13 @@ It's even possible to connect buttons (or encoders) and LEDs directly to the MBH
    <dd>
    <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
     <tr>
-      <td colspan="4" class="TABCOLOR1">PCB data, can be viewed, modified and converted with <a href="http://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a>. The .pdf based schematic has been created with <a href="http://opencircuitdesign.com/xcircuit" target="_blank">xcircuit</a>. There are no special eagle schematics available, since components have been netlisted in the .brd file directly!</td>
+      <td colspan="4" class="TABCOLOR1">PCB data, can be viewed, modified and converted with <a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a>. The .pdf based schematic has been created with <a href="https://opencircuitdesign.com/xcircuit" target="_blank">xcircuit</a>. There are no special eagle schematics available, since components have been netlisted in the .brd file directly!</td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Module</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Schematic</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Layout Data</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Quick-view</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Module</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Schematic</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Layout Data</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Quick-view</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><i>MBHP_DIO_MATRIX_V1</i></td>
@@ -42,17 +42,17 @@ It's even possible to connect buttons (or encoders) and LEDs directly to the MBH
   </table></dd>
   <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
     <tr>
-      <td colspan="4" class="TABCOLOR1"><font size="3">Additional informations</font></td>
+      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">Additional informations</span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>File</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Size</strong></font></td>
-      <td nowrap class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>File</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Size</strong></span></td>
+      <td nowrap class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mbhp/mbhp_dio_matrix_orderlist.txt">mbhp_dio_matrix_orderlist.txt</a></td>
       <td class="TABCOLOR2">1k</td>
-      <td class="TABCOLOR2"><a href="http://www.reichelt.de/" target="_blank">Reichelt</a> orderlist</td>
+      <td class="TABCOLOR2"><a href="https://www.reichelt.de/" target="_blank">Reichelt</a> orderlist</td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mbhp/mbhp_dio_matrix_8x8buttons.pdf">mbhp_dio_matrix_8x8buttons.pdf</a></td>
@@ -84,9 +84,9 @@ It's even possible to connect buttons (or encoders) and LEDs directly to the MBH
 <p class="DESC">Following interfaces are provided by the DIO_MATRIX module:
   <dd></dd></p><table class="BOX" width="100%" border="1" cellspacing="5" cellpadding="0">
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Name</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>No. of pins</strong></font></td>
-      <td nowrap class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Name</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>No. of pins</strong></span></td>
+      <td nowrap class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2">J1</td>
@@ -122,7 +122,7 @@ It's even possible to connect buttons (or encoders) and LEDs directly to the MBH
   <dd>
   <dd><table cellspacing="2" cellpadding="2">
     <tr>
-      <td><img src="mbhp/mbhp_dio_matrix_1.jpg" width="280" height="139" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_dio_matrix_1.jpg" width="280" height="139" border="0" alt="It's always a good idea to start with the smallest components to simplify mounting."></td>
       <td class="TABCOLOR2">It's always a good idea to start with the smallest components to simplify mounting.<br>
 So, start with the resistor networks and caps:
 <ul class="CL">
@@ -133,18 +133,18 @@ So, start with the resistor networks and caps:
       </td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_dio_matrix_2.jpg" width="280" height="140" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_dio_matrix_2.jpg" width="280" height="140" border="0" alt="Continue with the IC sockets"></td>
       <td class="TABCOLOR2">Continue with the IC sockets
       </td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_dio_matrix_4.jpg" width="280" height="195" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_dio_matrix_4.jpg" width="280" height="195" border="0" alt="Thereafter mount the connectors J1..J6."></td>
       <td class="TABCOLOR2">Thereafter mount the connectors J1..J6.<br>
 You could already stuff the pull selection jumper at J6, because it's essential! For "normal" projects the Pull-Up option has to be selected.
       </td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_dio_matrix_5.jpg" width="280" height="135" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_dio_matrix_5.jpg" width="280" height="135" border="0" alt="Put the ICs into the sockets: IC3 and IC4 = 74HC165 (&quot;DINs&quot;) IC1 and IC2 = 74HC595 (&quot;DOUTs&quot;)"></td>
       <td class="TABCOLOR2">Put the ICs into the sockets:
 <ul class="CL">
 <li>IC3 and IC4 = 74HC165 ("DINs")
@@ -153,22 +153,22 @@ You could already stuff the pull selection jumper at J6, because it's essential!
       </td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_dio_matrix_6.jpg" width="280" height="222" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_dio_matrix_6.jpg" width="280" height="222" border="0" alt="Prepare the 1:1 ribbon cable to the core module (resp. to the output of another DIO_MATRIX, DIN or DOUT module)"></td>
       <td class="TABCOLOR2">Prepare the 1:1 ribbon cable to the core module (resp. to the output of another DIO_MATRIX, DIN or DOUT module)
       </td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_dio_matrix_7.jpg" width="280" height="144" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_dio_matrix_7.jpg" width="280" height="144" border="0" alt="Please note that it's intended that the cable is somehow twisted by 180 degree!"></td>
       <td class="TABCOLOR2">Please note that it's intended that the cable is somehow twisted by 180 degree!
       </td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_dio_matrix_8.jpg" width="280" height="212" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_dio_matrix_8.jpg" width="280" height="212" border="0" alt="When you turn the module at the side of the MBHP_CORE_LPC17 module, you will see the plan! ;-)"></td>
       <td class="TABCOLOR2">When you turn the module at the side of the <a href="mbhp_core_lpc17.html">MBHP_CORE_LPC17</a> module, you will see the plan! ;-)
       </td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_dio_matrix_9.jpg" width="280" height="189" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_dio_matrix_9.jpg" width="280" height="189" border="0" alt="This picture shows a setup where a DINX4 and DOUTX4 module by SmashTV are connected after a MBHP_DIO_MATRIX module."></td>
       <td class="TABCOLOR2">This picture shows a setup where a DINX4 and DOUTX4 module by <a href="https://modularaddict.com/manufacturer/midibox" target="_blank">SmashTV</a> are connected after a MBHP_DIO_MATRIX module. The same 1:1 ribbon cable can be used here! :-)
       </td>
     </tr>

@@ -4,7 +4,7 @@
 
 ## NOTA: ESTE M&Oacute;DULO SE HA REEMPLAZADO POR EL [MBHP_BURNER](mbhp_burner.html)!
 
-<center><img src="mbhp/mbhp_jdm.jpg" height="620" width="500"></center>
+<div><img src="mbhp/mbhp_jdm.jpg" height="620" width="500"></div>
 
 El programador JDM es una soluci&oacute;n de bajo coste
 para la introducci&oacute;n de un programa en la memoria flash interna
@@ -23,15 +23,15 @@ y PIC18F452 (Nota: si no puedes encontrar un zener de 8,7V, coge uno de
 IC-Prog por [Bonny Gijzen](mailto:bgijzen@ic-prog.com)
 parece ser el software de quemado m&aacute;s flexible, ya que no solo
 soporta el JDM, sino muchos otros programadores. Se puede descargar
-aqu&iacute;: <a href="http://www.ic-prog.com" target="_blank">http://www.ic-prog.com</a>.
+aqu&iacute;: <a href="https://www.ic-prog.com" target="_blank">https://www.ic-prog.com</a>.
 Configura IC-Prog como se describe en el archivo de ayuda y carga el
 archivo .hex de MIDIbox. Este archivo incluye el volcado de memoria del
 firmware y todas las configuraciones necesarias:
-<center><a href="howtoprog/icprog_conf2.gif"><img src="howtoprog/icprog_conf2.gif" width="575"></a></center>
+<div><a href="howtoprog/icprog_conf2.gif"><img src="howtoprog/icprog_conf2.gif" width="575" alt="Este archivo incluye el volcado de memoria del firmware y todas las configuraciones necesarias"></a></div>
 
 [Pulsa aqu&iacute; para verlo en
 tama&ntilde;o completo - Recuerda que los datos y&nbsp; checksum
-dependen del firmware (archivo .hex&nbsp;)que hayas cargado](howtoprog/icprog_conf.gif)
+dependen del firmware (archivo .hex&nbsp;)que hayas cargado](howtoprog/icprog_conf2.gif)
 
 Antes de empezar a programar el chip, por favor, revisa
 tu circuito de programaci&oacute;n en el men&uacute; Hardware
@@ -45,7 +45,7 @@ Usa un mult&iacute;metro con bater&iacute;a. Sigue estas instrucciones:
   selecciona el Puerto (COM1, COM2, ...?), Selecciona Interface Direct
   I/O (bueno para Windows 9x) o API (Windows ME/NT/2000/XP). Comienza
   con&nbsp;I/O Delay 0, No inviertas ninguna se&ntilde;al:
-  <center><img src="howtoprog/icprog_conf3.gif" height="304" width="363"></center>
+  <div><img src="howtoprog/icprog_conf3.gif" height="304" width="363" alt="Comienza con&nbsp;I/O Delay 0, No inviertas ninguna se&ntilde;al"></div>
 - Ahora selecciona el dispositivo correcto:: Settings-&gt;Device-&gt;Microchip PIC-&gt;**PIC18F452** (o **PIC16F874** o **PIC16F877** para MIDIboxes PIC16F&nbsp;)
 - Start Settings-&gt;Options, ve al sub-men&uacute; "Programming"&nbsp;
 - Habilita "Verfiy after programming" y "Verify during programming".
@@ -54,9 +54,9 @@ Usa un mult&iacute;metro con bater&iacute;a. Sigue estas instrucciones:
   opci&oacute;n es especialmente necesaria para los derivados de
   PIC16F87xA, ya que&nbsp;IC-Prog no verifica estos chips durante la
   programaci&oacute;n.
-  <center><img src="howtoprog/icprog_conf5.gif" height="319" width="383"></center>
+  <div><img src="howtoprog/icprog_conf5.gif" height="319" width="383"></div>
 - Ve al submen&uacute; "Misc", habilita "Vcc control for JDM" y selecciona "Realtime" en Process Priority
-  <center><img src="howtoprog/icprog_conf6.gif" height="319" width="383"></center>
+  <div><img src="howtoprog/icprog_conf6.gif" height="319" width="383"></div>
 - Ve a&nbsp;Settings-&gt;men&uacute; Hardware Check
 - Prepara tu mult&iacute;metro y revisa los voltajes de tu programador.\
   **Nota:** cuando se deshabilita una se&ntilde;al, el voltaje cae
@@ -119,13 +119,13 @@ Despu&eacute;s de que la programaci&oacute;n est&eacute; hecha, tu PIC estar&aac
    <dd>
    </dd><dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
     <tbody><tr>
-      <td colspan="4" class="TABCOLOR1"><font size="3">los datos PCB se pueden visionar, modificar y convertir con&nbsp;<a href="http://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a></font></td>
+      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">los datos PCB se pueden visionar, modificar y convertir con&nbsp;<a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>M&oacute;dulo&nbsp;</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Esquema</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Datos de Base</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Vista r&aacute;pida</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>M&oacute;dulo&nbsp;</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Esquema</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Datos de Base</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Vista r&aacute;pida</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><i>MBHP_JDM_V2</i></td>
@@ -136,13 +136,13 @@ Despu&eacute;s de que la programaci&oacute;n est&eacute; hecha, tu PIC estar&aac
   </tbody></table></dd>
   <dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
     <tbody><tr>
-      <td colspan="4" class="TABCOLOR1"><font size="3">Informaci&oacute;n adicional</font></td>
+      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">Informaci&oacute;n adicional</span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Archivo</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Tama&ntilde;o</strong></font></td><td class="TABCOLOR1" nowrap="nowrap"><font size="2"><strong><span style="text-decoration: underline;">Descripci&oacute;n</span></strong></font></td></tr><tr><td class="TABCOLOR2"><a href="mbhp/mbhp_jdm_orderlist.txt">mbhp_jdm_orderlist.txt</a></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Archivo</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Tama&ntilde;o</strong></span></td><td class="TABCOLOR1" nowrap="nowrap"><span class="fs-small"><strong><span style="text-decoration: underline;">Descripci&oacute;n</span></strong></span></td></tr><tr><td class="TABCOLOR2"><a href="mbhp/mbhp_jdm_orderlist.txt">mbhp_jdm_orderlist.txt</a></td>
       <td class="TABCOLOR2">1k</td>
-      <td class="TABCOLOR2"><a href="http://www.reichelt.de/" target="_blank">Lista de pedido para Reichelt</a></td>
+      <td class="TABCOLOR2"><a href="https://www.reichelt.de/" target="_blank">Lista de pedido para Reichelt</a></td>
     </tr>
   </tbody></table></dd>
 </dl>
@@ -158,9 +158,9 @@ Despu&eacute;s de que la programaci&oacute;n est&eacute; hecha, tu PIC estar&aac
 <p class="DESC">El m&oacute;dulo JDM proporciona las siguientes interfaces:</p>
   </dd><dd><table class="BOX" border="1" cellpadding="0" cellspacing="5" width="100%">
     <tbody><tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Nombre</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>N&ordm;. de pins</strong></font></td>
-      <td class="TABCOLOR1" nowrap="nowrap"><font size="2"><strong>Descripci&oacute;n</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Nombre</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>N&ordm;. de pins</strong></span></td>
+      <td class="TABCOLOR1" nowrap="nowrap"><span class="fs-small"><strong>Descripci&oacute;n</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2">J1</td>
@@ -178,7 +178,7 @@ Despu&eacute;s de que la programaci&oacute;n est&eacute; hecha, tu PIC estar&aac
 <dl>
    <dt></dt><h2>  Componentes Utilizados </h2>
    <dd>
-<p class="DESC"><a href="mbhp/mbhp_jdm_orderlist.txt">Aqu&iacute;</a> hay una lista de los componentes utilizados. Puedes encontrar una lista de pedido completa para <a href="http://www.reichelt.de" target="_blank">Reichelt</a> y <a href="http://www.mouser.com" target="_blank">Mouser</a> en <a href="mbhp/mbhp_jdm_orderlist.txt">este sitio</a>, la lista de partes Mouser para US: ver <a href="http://mbhp.coinoptech.com" target="_blank">Web de SmashTV</a>,
+<p class="DESC"><a href="mbhp/mbhp_jdm_orderlist.txt">Aqu&iacute;</a> hay una lista de los componentes utilizados. Puedes encontrar una lista de pedido completa para <a href="https://www.reichelt.de" target="_blank">Reichelt</a> y <a href="https://www.mouser.com" target="_blank">Mouser</a> en <a href="mbhp/mbhp_jdm_orderlist.txt">este sitio</a>, la lista de partes Mouser para US: ver <a href="http://mbhp.coinoptech.com" target="_blank">Web de SmashTV</a>,
 si tienes una lista de pedido para un distribuidor de tu pa&iacute;s,
 si&eacute;ntete libre de publicarlo en esta p&aacute;gina!</p>
   </dd>
@@ -189,42 +189,42 @@ si&eacute;ntete libre de publicarlo en esta p&aacute;gina!</p>
   <dd>
   </dd><dd><table cellpadding="0" cellspacing="0" width="100%">
     <tbody><tr>
-      <td><img src="mbhp/mbhp_jdm_1.jpg" alt="" border="0" height="146" width="280"></td>
+      <td><img src="mbhp/mbhp_jdm_1.jpg" border="0" height="146" width="280" alt="Empieza soldando los dos puentes que te evitar&aacute;n tener que hacer una placa de dos capas."></td>
       <td class="TABCOLOR2">Empieza
 soldando los dos puentes que te evitar&aacute;n tener que hacer una
 placa de dos capas. Puedes usar las patillas cortadas de capacitadores
 y resistencias antes de tirarlas! :-)</td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_jdm_2.jpg" alt="" border="0" height="142" width="280"></td>
+      <td><img src="mbhp/mbhp_jdm_2.jpg" border="0" height="142" width="280" alt="Coloca los componentes: socket-IC, Resistencias, Capacitadores, Diodos, Transistores, Conectores..."></td>
       <td class="TABCOLOR2">Coloca los componentes: socket-IC, Resistencias, Capacitadores, Diodos, Transistores, Conectores...</td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_jdm_3.jpg" alt="" border="0" height="116" width="280"></td>
+      <td><img src="mbhp/mbhp_jdm_3.jpg" border="0" height="116" width="280" alt="Esta imagen muestra los dos puentes adicionales en el conector de programaci&oacute;n en-circuito , hecho con cables..."></td>
       <td class="TABCOLOR2">Esta imagen muestra los dos puentes adicionales en el conector de programaci&oacute;n en-circuito , hecho con cables aislados.</td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_jdm_4.jpg" alt="" border="0" height="267" width="280"></td>
+      <td><img src="mbhp/mbhp_jdm_4.jpg" border="0" height="267" width="280" alt="Conecta el programador a tu PC y mide los voltajes como se describe arriba."></td>
       <td class="TABCOLOR2">Conecta el programador a tu PC y mide los voltajes como se describe arriba.</td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_jdm_5.jpg" alt="" border="0" height="295" width="280"></td>
+      <td><img src="mbhp/mbhp_jdm_5.jpg" border="0" height="295" width="280" alt="Despu&eacute;s, enchufa el PIC en el socket e intenta programar el chip."></td>
       <td class="TABCOLOR2">Despu&eacute;s, enchufa el PIC en el socket e intenta programar el chip.</td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_jdm_6.jpg" alt="" border="0" height="193" width="280"></td>
+      <td><img src="mbhp/mbhp_jdm_6.jpg" border="0" height="193" width="280" alt="Tambi&eacute;n puedes programar el PIC con un Adaptador de Programaci&oacute;n En- Circuito."></td>
       <td class="TABCOLOR2">Tambi&eacute;n puedes programar el PIC con un Adaptador de Programaci&oacute;n En- Circuito.</td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_jdm_7.jpg" alt="" border="0" height="206" width="280"></td>
+      <td><img src="mbhp/mbhp_jdm_7.jpg" border="0" height="206" width="280" alt="Esto es un conector PCB 1:1 2-filas de fabricaci&oacute;n propia , como los componentes de PC."></td>
       <td class="TABCOLOR2">Esto es un conector PCB 1:1 2-filas de fabricaci&oacute;n propia , como los componentes de PC.</td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_jdm_8.jpg" alt="" border="0" height="98" width="280"></td>
+      <td><img src="mbhp/mbhp_jdm_8.jpg" border="0" height="98" width="280" alt="Otra vista del conector casero."></td>
       <td class="TABCOLOR2">Otra vista del conector casero. Mira la p&aacute;gina <a href="mbhp_lcd.html">LCD</a>, para ver c&oacute;mo se hace este conector.</td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_jdm_9.jpg" alt="" border="0" height="76" width="280"></td>
+      <td><img src="mbhp/mbhp_jdm_9.jpg" border="0" height="76" width="280" alt="El mismo circuito en una placa de vectores."></td>
       <td class="TABCOLOR2">El mismo circuito en una placa de vectores.</td>
     </tr>
   </tbody></table></dd>
@@ -244,15 +244,15 @@ opci&oacute;n bajo circonstancias desconocidas (por ej. el retraso I/O
 y el n&uacute;mero de puerto COM&nbsp;). As&iacute; que si falla el
 proceso de quemado, aseg&uacute;rate de tu configuraci&oacute;n no se
 ha cambiado.</li>
-      <li>Prueba diferentes valores de retraso I/O - ver tambi&eacute;n <a href="http://www.midibox.org/cgi-bin/yabb/YaBB.cgi?board=troubleshooting;action=display;num=1072037312">este post</a>.</li>
-      <li><a href="http://www.midibox.org/cgi-bin/yabb/YaBB.cgi?board=troubleshooting;action=display;num=1054103454">Sigue este enlace</a> si eres usuario de WinXP (&iexcl;gracias Rowan!)</li>
+      <li>Prueba diferentes valores de retraso I/O - ver tambi&eacute;n <a href="https://www.midibox.org/cgi-bin/yabb/YaBB.cgi?board=troubleshooting;action=display;num=1072037312">este post</a>.</li>
+      <li><a href="https://www.midibox.org/cgi-bin/yabb/YaBB.cgi?board=troubleshooting;action=display;num=1054103454">Sigue este enlace</a> si eres usuario de WinXP (&iexcl;gracias Rowan!)</li>
       <li>Usa
 la funci&oacute;n de verificaci&oacute;n de IC-Prog para asegurar que
 el firmware se haya quemado correctamente si ves que el PIC no funciona.</li>
       <li>No quemes un firmare de PIC16F877 en el PIC18F452 - el PIC18F no tiene c&oacute;digo compatible!<br>Todos
 los firmwares&nbsp;PIC16F (usados en los anteriores proyectos)
 est&aacute;n publicados como un archivo .hex file, para el PIC18F solo
-tienes que quemar el&nbsp; <a href="mios_bootstrap.html">Bootloader</a>, as&iacute; el sistema operativo y las aplicaciones ser&aacute;n programadas v&iacute;a MIDI.</li><li>Aqu&iacute; hay algunas historias de &eacute;xito (problemas raros que han sido resueltos) <a href="http://www.midibox.org/cgi-bin/yabb/YaBB.cgi?board=troubleshooting;action=display;num=1040106004;start=2#2" target="_blank">Historia #1</a> <a href="http://www.midibox.org/cgi-bin/yabb/YaBB.cgi?board=troubleshooting;action=display;num=1042977205;start=2#2" target="_blank">Historia #2</a> <a href="http://www.midibox.org/cgi-bin/yabb/YaBB.cgi?board=troubleshooting;action=display;num=1040106004;start=10#10" target="_blank">Historia #3</a>&nbsp;<a href="http://www.midibox.org/cgi-bin/yabb/YaBB.cgi?board=troubleshooting;action=display;num=1056027618;start=1#1" target="_blank"> Historia #4</a>
+tienes que quemar el&nbsp; <a href="mios_bootstrap.html">Bootloader</a>, as&iacute; el sistema operativo y las aplicaciones ser&aacute;n programadas v&iacute;a MIDI.</li><li>Aqu&iacute; hay algunas historias de &eacute;xito (problemas raros que han sido resueltos) <a href="https://www.midibox.org/cgi-bin/yabb/YaBB.cgi?board=troubleshooting;action=display;num=1040106004;start=2#2" target="_blank">Historia #1</a> <a href="https://www.midibox.org/cgi-bin/yabb/YaBB.cgi?board=troubleshooting;action=display;num=1042977205;start=2#2" target="_blank">Historia #2</a> <a href="https://www.midibox.org/cgi-bin/yabb/YaBB.cgi?board=troubleshooting;action=display;num=1040106004;start=10#10" target="_blank">Historia #3</a>&nbsp;<a href="https://www.midibox.org/cgi-bin/yabb/YaBB.cgi?board=troubleshooting;action=display;num=1056027618;start=1#1" target="_blank"> Historia #4</a>
 </li>
     <li>Si el voltaje MCLR# no fuera suficientemente alto (este
 problema se ha visto en port&aacute;tiles, pero tambi&eacute;n en PCs
@@ -270,7 +270,7 @@ modo de programaci&oacute;n de bajo voltaje:<br><img src="mbhp/mbhp_jdm_lvp_fix.
       <li><a href="http://perso.wanadoo.es/siscobf/descargas/WinPic800.zip" target="_blank">WinPic800</a>
 es un software de programaci&oacute;n alternativo -merece la pena
 probarlo si falla IC-Prog. Tambi&eacute;n soporta PICs m&aacute;s
-nuevos como el PIC18F4620.<br>MTE ha escrito alguna informaci&oacute;n en el <a href="http://www.midibox.org/dokuwiki/doku.php?id=jdm_with_winpic800">Wiki</a>.</li>
+nuevos como el PIC18F4620.<br>MTE ha escrito alguna informaci&oacute;n en el <a href="https://www.midibox.org/dokuwiki/doku.php?id=jdm_with_winpic800">Wiki</a>.</li>
     </ul>
   </dd>
 </dl>

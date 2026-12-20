@@ -1,4 +1,4 @@
-<!-- HEADER 3 MIOS C Example -->
+<!-- HEADER 3 MIOS C Example: Send CC Events on pot movements within specific range (Scaling) -->
 
 ### Send CC Events on pot movements within specific range (Scaling)
 
@@ -14,7 +14,7 @@ Copy the SDCC skeleton into a new directory, open the main.c file and enhance th
 //   o the minimum value
 //   o the maximum value
 // The meaning of the bytes can be found in the MIDI spec
-// (-> http://www.borg.com/~jglatt/tech/midispec.htm)
+// (-> https://www.borg.com/~jglatt/tech/midispec.htm)
 <!---->
 const unsigned char pot_event_map[8][4] = {
 // evt0  evt1   min   max

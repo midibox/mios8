@@ -1,4 +1,4 @@
-<!-- HEADER 3 MIOS C Example -->
+<!-- HEADER 3 MIOS C Example: Printing values on a LCD -->
 
 ### Printing values on a LCD
 

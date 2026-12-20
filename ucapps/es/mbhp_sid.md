@@ -2,7 +2,7 @@
 
 # Plataforma de Hardware MIDIbox, M&oacute;dulo SID&nbsp;
 
-<center><img src="mbhp/mbhp_sid_v3.jpg" height="388" width="550"></center>
+<div><img src="mbhp/mbhp_sid_v3.jpg" height="388" width="550"></div>
 
 Se puede leer m&aacute;s acerca del m&oacute;dulo SID en la p&aacute;gina [MIDIbox SID](midibox_sid.html) . Aqu&iacute; solo se lista la informaci&oacute;n t&eacute;cnica.
 
@@ -32,7 +32,7 @@ AC (!!!antes!!! de la unidad de regulaci&oacute;n)&nbsp;.
 
 Hay que registrar el SID a 1 MHz. Hay que usar la **salida PWM del PIC como fuente de reloj (Core::J7:SO/PIC Pin #17)**.
 El uso del oscilador que se muestra en fotos antiguas ya no se
-recomienda porque puede dar problemas (se describen los detalles en <a href="http://www.midibox.org/forum/index.php?topic=5748.0" target="_blank">este art&iacute;culo del foro</a>).\
+recomienda porque puede dar problemas (se describen los detalles en <a href="https://www.midibox.org/forum/index.php?topic=5748.0" target="_blank">este art&iacute;culo del foro</a>).\
 Recuerda que s&oacute;lo la base redise&ntilde;ada del m&oacute;dulo
 MBHP_SID tiene una terminal para esta conexi&oacute;n. Si has
 constru&iacute;do el m&oacute;dulo basado en la base&nbsp; \_v2, tienes
@@ -80,11 +80,11 @@ En cualquier caso, se pueden seguir usando los m&oacute;dulos viejos. Se ha crea
   <dd>
   </dd><dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
     <tbody><tr>
-      <td colspan="4" class="TABCOLOR1"><font size="3">Los datos PCB se pueden ver, modificar y convertir con <a href="http://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a></font></td>
+      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">Los datos PCB se pueden ver, modificar y convertir con <a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>M&oacute;dulo</strong></font></td><td class="TABCOLOR1"><font size="2"><strong>Esquema</strong></font></td><td class="TABCOLOR1"><font size="2"><strong>Datos de Base</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Vista r&aacute;pida</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>M&oacute;dulo</strong></span></td><td class="TABCOLOR1"><span class="fs-small"><strong>Esquema</strong></span></td><td class="TABCOLOR1"><span class="fs-small"><strong>Datos de Base</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Vista r&aacute;pida</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><i>MBHP_SID_V3</i></td>
@@ -95,9 +95,9 @@ En cualquier caso, se pueden seguir usando los m&oacute;dulos viejos. Se ha crea
   </tbody></table></dd>
   <dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
     <tbody><tr>
-      <td colspan="4" class="TABCOLOR1"><font size="3">Informaci&oacute;n adicional</font></td></tr><tr><td class="TABCOLOR1"><font size="2"><strong>Archivo</strong></font></td><td class="TABCOLOR1"><font size="2"><strong>Tama&ntilde;o</strong></font></td><td class="TABCOLOR1" nowrap="nowrap"><font size="2"><strong><span style="text-decoration: underline;">Descripci&oacute;n</span></strong></font></td></tr><tr><td class="TABCOLOR2"><a href="mbhp/mbhp_sid_orderlist.txt">mbhp_sid_orderlist.txt</a></td>
+      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">Informaci&oacute;n adicional</span></td></tr><tr><td class="TABCOLOR1"><span class="fs-small"><strong>Archivo</strong></span></td><td class="TABCOLOR1"><span class="fs-small"><strong>Tama&ntilde;o</strong></span></td><td class="TABCOLOR1" nowrap="nowrap"><span class="fs-small"><strong><span style="text-decoration: underline;">Descripci&oacute;n</span></strong></span></td></tr><tr><td class="TABCOLOR2"><a href="mbhp/mbhp_sid_orderlist.txt">mbhp_sid_orderlist.txt</a></td>
       <td class="TABCOLOR2">1k</td>
-      <td class="TABCOLOR2"><a href="http://www.reichelt.de/" target="_blank">Lista de pedido para Reichelt</a></td></tr><tr><td class="TABCOLOR2"><a href="mbhp/mbhp_sid_c64_psu.pdf">mbhp_sid_c64_psu.pdf</a></td>
+      <td class="TABCOLOR2"><a href="https://www.reichelt.de/" target="_blank">Lista de pedido para Reichelt</a></td></tr><tr><td class="TABCOLOR2"><a href="mbhp/mbhp_sid_c64_psu.pdf">mbhp_sid_c64_psu.pdf</a></td>
       <td class="TABCOLOR2">5k</td>
       <td class="TABCOLOR2">C&oacute;mo conectar la unidad de alimentaci&oacute;n C64 con el core y el m&oacute;dulo SID</td></tr><tr><td class="TABCOLOR2"><a href="mbhp/mbhp_4xsid_c64_psu_optimized.pdf">mbhp_4xsid_c64_psu_optimized.pdf</a></td>
       <td class="TABCOLOR2">5k</td>
@@ -112,9 +112,9 @@ En cualquier caso, se pueden seguir usando los m&oacute;dulos viejos. Se ha crea
 <p class="DESC">El m&oacute;dulo SID da las siguientes interfaces:</p>
   </dd><dd><table class="BOX" border="1" cellpadding="0" cellspacing="5" width="100%">
     <tbody><tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Nombre</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>No.de pins</strong></font></td>
-      <td class="TABCOLOR1" nowrap="nowrap"><font size="2"><strong>Descripci&oacute;n</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Nombre</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>No.de pins</strong></span></td>
+      <td class="TABCOLOR1" nowrap="nowrap"><span class="fs-small"><strong>Descripci&oacute;n</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2">J1</td>
@@ -152,16 +152,16 @@ esquemas: <a href="mbhp/mbhp_sid_c64_psu.pdf">mbhp_sid_c64_psu.pdf</a> y <a href
 <dl>
    <dt></dt><h2>  Componentes utilizados </h2>
    <dd>
-<p class="DESC">Aqu&iacute; hay una lista de los componentes utilizados. Puedes encontrar una lista de pedido completa para <a href="http://www.reichelt.de" target="_blank">Reichelt</a> pulsando <a href="mbhp/mbhp_sid_orderlist.txt">aqu&iacute;</a>, lista de partes Mouser para US: ver <a href="http://mbhp.coinoptech.com" target="_blank">Website de SmashTV</a>, si tienes una lista de pedido para un distribuidor de tu pa&iacute;s, si&eacute;ntete libre de publicarlo en esta web!</p>
+<p class="DESC">Aqu&iacute; hay una lista de los componentes utilizados. Puedes encontrar una lista de pedido completa para <a href="https://www.reichelt.de" target="_blank">Reichelt</a> pulsando <a href="mbhp/mbhp_sid_orderlist.txt">aqu&iacute;</a>, lista de partes Mouser para US: ver <a href="http://mbhp.coinoptech.com" target="_blank">Website de SmashTV</a>, si tienes una lista de pedido para un distribuidor de tu pa&iacute;s, si&eacute;ntete libre de publicarlo en esta web!</p>
   </dd><dd><table class="BOX" border="1" cellpadding="0" cellspacing="5" width="100%">
     <tbody><tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Nombre de Parte</strong></font></td><td class="TABCOLOR1"><font size="2"><strong>Valor</strong></font></td>
-      <td class="TABCOLOR1" nowrap="nowrap"><font size="2"><strong>Descripci&oacute;n</strong></font></td></tr><tr><td class="TABCOLOR2">IC1</td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Nombre de Parte</strong></span></td><td class="TABCOLOR1"><span class="fs-small"><strong>Valor</strong></span></td>
+      <td class="TABCOLOR1" nowrap="nowrap"><span class="fs-small"><strong>Descripci&oacute;n</strong></span></td></tr><tr><td class="TABCOLOR2">IC1</td>
       <td class="TABCOLOR2">6581 o 8580</td>
       <td class="TABCOLOR2">El
 famoso SID, que ha sido desafortunadamente descontinuado, pero se puede
 sacar de cualquier C64. Si no tienes una computadora personal C64, es
-posible que puedas encontrar alguna en alg&uacute;n mercadillo o en <a href="http://www.ebay.com" target="_blank">EBay</a> &nbsp;por poco dinero&nbsp; :-)<br>Personalmente prefiero el&nbsp;8580 por sus mejores caracter&iacute;sticas de filtro.</td></tr><tr><td class="TABCOLOR2">IC2/IC3</td>
+posible que puedas encontrar alguna en alg&uacute;n mercadillo o en <a href="https://www.ebay.com" target="_blank">EBay</a> &nbsp;por poco dinero&nbsp; :-)<br>Personalmente prefiero el&nbsp;8580 por sus mejores caracter&iacute;sticas de filtro.</td></tr><tr><td class="TABCOLOR2">IC2/IC3</td>
       <td class="TABCOLOR2">74HC595</td>
       <td class="TABCOLOR2">Registros de la salida serial para el reset, direcci&oacute;n y entradas de datos del SID</td>
     </tr>
@@ -185,21 +185,21 @@ posible que puedas encontrar alguna en alg&uacute;n mercadillo o en <a href="htt
   <dd>
   </dd><dd><table cellpadding="0" cellspacing="0">
     <tbody><tr>
-      <td><img src="mbhp/mbhp_sid_v3_1.jpg" alt="" border="0" height="368" width="280"></td>
+      <td><img src="mbhp/mbhp_sid_v3_1.jpg" border="0" height="368" width="280" alt="Empieza soldando los 3 puentes que te evitar&aacute;n tener que hacer una placa de dos capas."></td>
       <td class="TABCOLOR2">Empieza
 soldando los 3 puentes que te evitar&aacute;n tener que hacer una placa
 de dos capas. Puedes usar patillas cortadas de resistencias y
 capacitadores, antes de tirarlas :-)</td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_sid_v3_2.jpg" alt="" border="0" height="270" width="280"></td>
+      <td><img src="mbhp/mbhp_sid_v3_2.jpg" border="0" height="270" width="280" alt="Monta todas las partes excepto los tres ICs."></td>
       <td class="TABCOLOR2">Monta
 todas las partes excepto los tres ICs. Dale energ&iacute;a al
 m&oacute;dulo y comprueba el voltaje entre los pines&nbsp;IC1:Vdd(28) y
 IC1:Vss(14) - deben ser 12V en el 6581 SID y 9V en el 8580 SID.</td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_sid_v3_3.jpg" alt="" border="0" height="313" width="280"></td>
+      <td><img src="mbhp/mbhp_sid_v3_3.jpg" border="0" height="313" width="280" alt="Ahora conecta el puerto J2 del m&oacute;dulo SID con el puerto J10 del m&oacute;dulo core, como se describe en..."></td>
       <td class="TABCOLOR2">Ahora conecta el puerto J2 del m&oacute;dulo SID con el puerto J10 del m&oacute;dulo core, como se describe en <a href="mbhp/mbhp_sid_c64_psu.pdf">mbhp_sid_c64_psu.pdf</a> y <a href="mbhp/mbhp_4xsid_c64_psu_optimized.pdf">mbhp_4xsid_c64_psu_optimized.pdf</a><br>Asegura los siguientes niveles de voltaje:<br>
 IC1:Vcc(25) - IC1:Vss(14) = 5V<br>
 IC2:Vdd(16) - IC2:Vss(8) = 5V<br>

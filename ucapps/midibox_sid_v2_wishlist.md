@@ -4,7 +4,7 @@
 
 The aim of this page is to collect all thoughts I had on a redesigned MIDbox SID firmware so far. This is a living document and will be modified/enhanced in future without prewarning (please don't translate to avoid inconsistencies!).
 
-If you have further suggestions for features, feel free to discuss them in <a href="http://www.midibox.org/forum/index.php?topic=6564.0" target="_blank">this forum article.</a>.
+If you have further suggestions for features, feel free to discuss them in <a href="https://www.midibox.org/forum/index.php?topic=6564.0" target="_blank">this forum article.</a>.
 
 The MIDIbox SID project was started 2002 on a PIC16F877 controller, a compatible version for PIC18F452 and MIOS was released 2 years later. The firmware has been continuously enhanced, always with full patch compatibility in mind. Unfortunately this sometimes lead to compromises of which I'm not very happy about. E.g., a patch is divided in two parts: 128 bytes for sound parameters, and 128 bytes for wavetable data. The 128 byte parameter space is completely allocated in the meantime, partly with time consuming "packed bitfields" - it cannot be extented anymore. Another point is, that due to performance considerations for the small PIC16F877 some parameters are working with low resolutions, e.g. LFO/ENV depth works with 6bit + 1 bit for polarity. This leads to a stepiness, which could be easily avoided by using 8bit or higher resolutions. I also don't really like the overloaded menu structure, which makes it difficult to create specific sounds.
 
@@ -19,7 +19,7 @@ I don't want to throw away my existing case, therefore it can be considered, tha
 **Update:** the LINK/CC/EDIT buttons got a new/modified function! The LINK button has the purpose of a SHIFT button (the MIDI link is obsolete, since MIDIbox Link has been replaced by [MBNet](midibox_network.html)). In addition, it displays a special configuration page, which for example allows you to switch between left and right SID channel. The CC button is used for "Page Up" (increments OSC/LFO/ENV/MOD/TRG/KNB), and the Edit button is used for "Page Down" (decrements OSC/LFO/ENV/MOD/TRG/KNB). SHIFT+CC and SHIFT+EDIT still switch the CC/Edit function like before (means: the two LED labels are still valid).\
 This changed behaviour should be considered when labling a new front panel
 
-The microcontroller (PIC18F452) has to be replaced by a newer PIC18F4685. This chip contains more code memory (96k instead of 32k) and more RAM (3328 instead of 1536 bytes). In addition it provides a ECAN interface for direct communication with the slaves - this will open **a lot** of new possibilities! See also <a href="http://www.midibox.org/forum/index.php?topic=8328.0" target="_blank">this forum article</a>.
+The microcontroller (PIC18F452) has to be replaced by a newer PIC18F4685. This chip contains more code memory (96k instead of 32k) and more RAM (3328 instead of 1536 bytes). In addition it provides a ECAN interface for direct communication with the slaves - this will open **a lot** of new possibilities! See also <a href="https://www.midibox.org/forum/index.php?topic=8328.0" target="_blank">this forum article</a>.
 
 ## Features
 
@@ -91,7 +91,7 @@ Finally a loose list of planned features:
 
 - the information, which SID and caps have been used should be stored in the patch. SIDs: 0=no definition, 1=6581, 2=6582, 3=8580; caps: 0=470pF, 1=1nF, 2=2.2nF, 3=4.7nF, 4=6.8nF, 5=10nF, 6=22nF, 7=47nF, 8=100nF
 
-- **MBSID Control Extension:** as discussed in <a href="http://www.midibox.org/forum/index.php?topic=5680.0" target="_blank">this article</a>, but I think that I will overwork the concept so that it is also useful for the other subsystems.\
+- **MBSID Control Extension:** as discussed in <a href="https://www.midibox.org/forum/index.php?topic=5680.0" target="_blank">this article</a>, but I think that I will overwork the concept so that it is also useful for the other subsystems.\
   This control extension is something like a "breakout box", which is dedicated for easy editing of bass- and drumline sequences. For the MBSID-Lead and MBSID-Multi subsystem it could be used as simple keyboard, for mutes/solo or for quick patch changes. We will see. I propably won't start with this extension before next year - first I want to see MBSID V2 completely working.
 
 ## Work in Progress

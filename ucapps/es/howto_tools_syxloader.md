@@ -7,9 +7,9 @@ carga y descarga del contenido del banco. A diferencia de MIDI-Ox, no
 tienes que ocuparte de los tiempos, sino solo cargar el archivo .syx
 file y pulsar el bot&oacute;n.\
 :-)
-<center><img src="howto_tools/serge1.gif" alt="Serge's SysEx Loader"></center>
+<div><img src="howto_tools/serge1.gif" alt="Serge's SysEx Loader"></div>
 
-Se puede descargar la versi&oacute;n PIC16F del cargador de <a href="http://serge.midibox.org" target="_blank">serge.midibox.org</a>.
+Se puede descargar la versi&oacute;n PIC16F del cargador de <a href="https://serge.midibox.org" target="_blank">serge.midibox.org</a>.
 
 **NOTA:** &iexcl;este cargador no da ninguna funci&oacute;n para cargar el c&oacute;digo MIOS! Solo se puede usar en conjunto con las MIDIbox64, MIDIbox64E, MIDIbox MF, MIDIO128 y MIDIbox Plus **basadas en PIC16F** para subir los datos de configuraci&oacute;n.
 

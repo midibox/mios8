@@ -39,7 +39,7 @@ So far we only noticed a minor issue when an app changes the number of USB MIDI 
 - connect the core module to USB again
 
 Thereafter you should see an interface with the new names and the right number of USB MIDI Ports:
-<a href="mios32/macos_midi_setup.png"><img src="mios32/macos_midi_setup.png" width="550"></a>
+<a href="mios32/macos_midi_setup.png"><img src="mios32/macos_midi_setup.png" width="550" alt="Thereafter you should see an interface with the new names and the right number of USB MIDI Ports"></a>
 
 ## Getting SD Card ready for next steps
 
@@ -59,10 +59,10 @@ Some premade configuration files are located in the [hwcfg/ directory](https://g
 
 As long as no SD Card is connected, or the file cannot be found, the standard V4 definitions will be used as documented in [hwcfg/standard_v4/MBSEQ_HW.V4](https://github.com/midibox/mios32/blob/master/apps/sequencers/midibox_seq_v4/hwcfg/standard_v4/MBSEQ_HW.V4).
 
-If your MIDIbox is based on <a href="http://www.midibox.org/dokuwiki/doku.php?id=wilba_mb_seq" target="_blank">Wilba's frontpanel</a>, please use [hwcfg/wilba/MBSEQ_HW.V4](https://github.com/midibox/mios32/blob/master/apps/sequencers/midibox_seq_v4/hwcfg/wilba/MBSEQ_HW.V4), otherwise the dedicated button and LED assignments won't work (see also special chapter below)!
+If your MIDIbox is based on <a href="https://www.midibox.org/dokuwiki/doku.php?id=wilba_mb_seq" target="_blank">Wilba's frontpanel</a>, please use [hwcfg/wilba/MBSEQ_HW.V4](https://github.com/midibox/mios32/blob/master/apps/sequencers/midibox_seq_v4/hwcfg/wilba/MBSEQ_HW.V4), otherwise the dedicated button and LED assignments won't work (see also special chapter below)!
 
 A matching file can be uploaded with the Filebrowser which is integrated into [MIOS Studio](mios_studio.html).
-<center><img src="mios_studio/mios_studio_filebrowser.png" width="952" height="550"></center>
+<div><img src="mios_studio/mios_studio_filebrowser.png" width="952" height="550"></div>
 
 The "Update" button retrieves the directory structure. Once it has been read, files and directories can be selected in the directory tree.\
 Existing files can be downloaded to your computer at a speed of ca. 40..50 kb/s.\
@@ -78,7 +78,7 @@ Alternatively - and this is the preferred method - just enter *reset* in the MIO
 
 ## Initial setup for Wilba's Frontpanel
 
-<a href="http://www.midibox.org/dokuwiki/doku.php?id=wilba_mb_seq" target="_blank">Wilba's Frontpanel</a> uses a special button/LED layout which is not compatible to the standard frontpanel. Accordingly, you won't be able to access the intended button functions as long as the standard assignments are active (e.g. no SD Card connected).
+<a href="https://www.midibox.org/dokuwiki/doku.php?id=wilba_mb_seq" target="_blank">Wilba's Frontpanel</a> uses a special button/LED layout which is not compatible to the standard frontpanel. Accordingly, you won't be able to access the intended button functions as long as the standard assignments are active (e.g. no SD Card connected).
 
 In order to get the frontpanel working correctly, please copy the prepared configuration file [hwcfg/wilba/MBSEQ_HW.V4](https://github.com/midibox/mios32/blob/master/apps/sequencers/midibox_seq_v4/hwcfg/wilba/MBSEQ_HW.V4) into the root directory of the SD Card by using the [Filebrowser](mios_studio.html).
 

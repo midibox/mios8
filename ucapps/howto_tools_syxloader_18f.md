@@ -1,14 +1,14 @@
-<!-- HEADER 3 Serge's SysEx Loader -->
+<!-- HEADER 3 Serge's SysEx Loader (PIC18F) -->
 
 # Serge's SysEx Loader, PIC18F Version
 
 Serge's comfortable SysEx Loader simplifies the up- and download of MIOS code and configuration data. In difference to MIDI-Ox, you don't have to take care for timings, but only need to load the .syx file and push the button.\
 :-)
-<center><img src="howto_tools/sysexbox_18f.gif" alt="Serge's SysEx Loader" width="576" height="451"></center>
+<div><img src="howto_tools/sysexbox_18f.gif" alt="Serge's SysEx Loader" width="576" height="451"></div>
 
 ## Download
 
-<a href="http://miostools.midibox.org" target="_blank">The program can be downloaded from miostools.midibox.org</a>.
+<a href="https://miostools.midibox.org" target="_blank">The program can be downloaded from miostools.midibox.org</a>.
 
 ## Uploading a SysEx file
 

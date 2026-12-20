@@ -21,7 +21,7 @@ version de la MIDIbox en juin 1998. Les temps &eacute;taient
 difficiles: les contr&ocirc;leurs MIDI &eacute;taient encore rares et
 chers. Ma machine offrait seulement 8 potars et 8 boutons&nbsp;, mais
 c'&eacute;tait d&eacute;j&agrave; assez pour piloter des synth&eacute;s
-comme <a href="http://www.propellerheads.se" target="_blank">Rebirth</a> de Propellerhead ou <a href="http://www.native-instruments.de/" target="_blank">Generator</a> de Native Instruments. Les cartes son de types AWE et XG &eacute;t&eacute; aussi support&eacute;es.\
+comme <a href="https://www.propellerheads.se" target="_blank">Rebirth</a> de Propellerhead ou <a href="https://www.native-instruments.de/" target="_blank">Generator</a> de Native Instruments. Les cartes son de types AWE et XG &eacute;t&eacute; aussi support&eacute;es.\
 Le magazine <a href="http://www.elektor-electronics.co.uk" target="_blank">Elektor Magazine</a> publia cette version en F&eacute;vrier 2000.
 
 Les r&eacute;actions positives &agrave; ce

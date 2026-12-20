@@ -1,4 +1,4 @@
-<!-- HEADER 3 MIOS C Example -->
+<!-- HEADER 3 MIOS C Example: Convert NRPN to CC -->
 
 ### Convert NRPN to CC
 

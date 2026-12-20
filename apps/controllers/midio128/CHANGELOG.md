@@ -67,8 +67,7 @@
   http://www.uCApps.de/howto_tools_mbsyx.html
 
 - the mk_midio128_syx.pl script has been updated to support the
-  new upload format. It can be downloaded from here:
-  http://www.uCApps.de/midio128/mk_midio128_syx.zip
+  new upload format.
 
 ## MIDIO128 V2.0 - MIOS based version
 
@@ -83,7 +82,7 @@
 
 - three different modes can now be selected for all 128 inputs separately:
   OnOff, OnOnly, Toggle. The updated
-  [mk_midio128_syx](http://www.ucapps.de/midio128/mk_midio128_syx.zip)
+  mk_midio128_syx
   script is required for the configuration.
 
 ## MIDIO128 V1.004

@@ -6,18 +6,18 @@
 
 <table width="100%" border="0" cellspacing="5" cellpadding="0">
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Operating System</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Operating System</strong></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>File</strong></font></td>
-      <td nowrap class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>File</strong></span></td>
+      <td nowrap class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mios/mios_v1_9h.zip">mios_v1_9h.zip</a></td>
       <td class="TABCOLOR2">MIOS V1.9h and Bootloader V1.2 (<a href="mios_changelog.html">ChangeLog</a>)<br><b>Please read the README.TXT carefully before uploading any .hex file of this package!</b><br>Source code for MIOS and Bootloader is available in the <a href="https://github.com/midibox/mios8/tree/master/mios" target="_blank">GIT Repository</a>. Please note that commercial use is not allowed without my permission!</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Tools</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Tools</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mios_studio.html" target="_blank">LINK</a></td>
@@ -32,7 +32,7 @@
       <td class="TABCOLOR2">Upload Guide for Experts (MIOS8 version)</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Documentation</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Documentation</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="cmios_fun.html">cmios_fun.html</a></td>
@@ -63,11 +63,11 @@
       <td class="TABCOLOR2">Table of DIN/DOUT pin numbers</td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://wiki.midibox.org">MIDIbox Wiki</a></td>
+      <td class="TABCOLOR2"><a href="https://wiki.midibox.org">MIDIbox Wiki</a></td>
       <td class="TABCOLOR2">The MIDIbox Wiki</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Complete Applications</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Complete Applications</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mios/midibox_lc_v1_6g.zip">midibox_lc_v1_6g.zip</a></td>
@@ -75,15 +75,15 @@
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mios/magic_midi_delay_v1c.zip">magic_midi_delay_v1c.zip</a></td>
-      <td class="TABCOLOR2">see <a href="http://www.midibox.org/forum/index.php?topic=587.0">this forum article</a></td>
+      <td class="TABCOLOR2">see <a href="https://www.midibox.org/forum/index.php?topic=587.0">this forum article</a></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mios/midibox_tc_v1c.zip">midibox_tc_v1c.zip</a></td>
-      <td class="TABCOLOR2">see <a href="http://www.midibox.org/forum/index.php?topic=611.0">this forum article</a></td>
+      <td class="TABCOLOR2">see <a href="https://www.midibox.org/forum/index.php?topic=611.0">this forum article</a></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mios/mbhp_tv_v1c.zip">mbhp_tv_v1c.zip</a></td>
-      <td class="TABCOLOR2">see <a href="http://www.midibox.org/forum/index.php?topic=1533.0">this forum article</a></td>
+      <td class="TABCOLOR2">see <a href="https://www.midibox.org/forum/index.php?topic=1533.0">this forum article</a></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mios/midibox_sid_v1_7303e.zip">midibox_sid_v1_7303e.zip</a></td>
@@ -103,7 +103,7 @@
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mios/midibox_mf_v2_2c.zip">midibox_mf_v2_2c.zip</a></td>
-      <td class="TABCOLOR2">The complete PIC18F port of <a href="midibox_mf.html">MIDIbox MF</a></td>
+      <td class="TABCOLOR2">The complete PIC18F port of <a href="midibox_mf_changelog.html">MIDIbox MF</a></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mios/midio128_v2_2c.zip">midio128_v2_2c.zip</a></td>
@@ -115,7 +115,7 @@
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mios/midi_benchmark_v1c.zip">midi_benchmark_v1c.zip</a></td>
-      <td class="TABCOLOR2">a benchmark which allows you to measure the performance of your MIDI connection - see also <a href="http://www.midibox.org/forum/index.php?topic=2342.0">this forum article</a></td>
+      <td class="TABCOLOR2">a benchmark which allows you to measure the performance of your MIDI connection - see also <a href="https://www.midibox.org/forum/index.php?topic=2342.0">this forum article</a></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mios/midibox_cv_v1_3.zip">midibox_cv_v1_3.zip</a></td>
@@ -138,19 +138,19 @@
       <td class="TABCOLOR2"><a href="midibox_fm.html">MIDIbox FM</a> (PIC18F452 and PIC18F4685 based firmware)<br>A FM synthesizer based on the Yamaha YMF262</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>C Applications</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>C Applications</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mios/midibox_mm_v2_0e.zip">midibox_mm_v2_0e.zip</a></td>
-      <td class="TABCOLOR2">Emulation of CM Motormix (see also <a href="http://www.midibox.org/forum/index.php?topic=4839.0" target="_blank">this forum article</a>)</td>
+      <td class="TABCOLOR2">Emulation of CM Motormix (see also <a href="https://www.midibox.org/forum/index.php?topic=4839.0" target="_blank">this forum article</a>)</td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mios/analog_toolbox_v1_1e.zip">analog_toolbox_v1_1e.zip</a></td>
-      <td class="TABCOLOR2">Allows digital processing of analog signals (see also <a href="http://www.midibox.org/forum/index.php?topic=5080.0" target="_blank">this forum article</a>)</td>
+      <td class="TABCOLOR2">Allows digital processing of analog signals (see also <a href="https://www.midibox.org/forum/index.php?topic=5080.0" target="_blank">this forum article</a>)</td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mios/clockbox_enhanced_v1c.zip">clockbox_enhanced_v1c.zip</a></td>
-      <td class="TABCOLOR2">Outputs up to 9 MIDI clocks and 24ppqn signal (see also <a href="http://www.midibox.org/forum/index.php?topic=5691.0" target="_blank">this forum article</a>)</td>
+      <td class="TABCOLOR2">Outputs up to 9 MIDI clocks and 24ppqn signal (see also <a href="https://www.midibox.org/forum/index.php?topic=5691.0" target="_blank">this forum article</a>)</td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mios/clockbox_simple_v1c.zip">clockbox_simple_v1c.zip</a></td>
@@ -162,7 +162,7 @@
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mios/din_velocity_unmuxed_v1c.zip">din_velocity_unmuxed_v1c.zip</a></td>
-      <td class="TABCOLOR2">Simple program to realize velocity buttons (e.g. for drumpads) - see also <a href="http://www.midibox.org/forum/index.php?topic=5835.0" target="_blank">this forum article</a></td>
+      <td class="TABCOLOR2">Simple program to realize velocity buttons (e.g. for drumpads) - see also <a href="https://www.midibox.org/forum/index.php?topic=5835.0" target="_blank">this forum article</a></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mios/sm_c_example1_v1c.zip">sm_c_example1_v1c.zip</a></td>
@@ -173,19 +173,19 @@
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mios/button_duoled_matrix_v1_2c.zip">button_duoled_matrix_v1_2c.zip</a></td>
-      <td class="TABCOLOR2">How to handle a 4x16 (or 8x8) Button/Duo-LED matrix - see also <a href="http://www.midibox.org/forum/index.php/topic,10476.msg79411.html" target="_blank">this forum article</a></td>
+      <td class="TABCOLOR2">How to handle a 4x16 (or 8x8) Button/Duo-LED matrix - see also <a href="https://www.midibox.org/forum/index.php/topic,10476.msg79411.html" target="_blank">this forum article</a></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mios/sid_random_v1c.zip">sid_random_v1c.zip</a></td>
-      <td class="TABCOLOR2">A random patch generator for MIDIbox SID - see also <a href="http://www.midibox.org/forum/index.php?topic=5864.0" target="_blank">this forum article</a></td>
+      <td class="TABCOLOR2">A random patch generator for MIDIbox SID - see also <a href="https://www.midibox.org/forum/index.php?topic=5864.0" target="_blank">this forum article</a></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mios/midi_router_v1_1c.zip">midi_router_v1_1c.zip</a></td>
       <td class="TABCOLOR2">The <a href="midi_router.html">MIDI Router</a> project</td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="mios/stribe_v1_0b.zip">stribe_v1_0c.zip</a></td>
-      <td class="TABCOLOR2">MIDIbox based firmware for the <a href="http://www.stribe.org" target="_blank">Stribe</a> project (see also <a href="http://www.midibox.org/forum/index.php/topic,11130.0.html" target="_blank">this forum article</a>)</td>
+      <td class="TABCOLOR2"><a href="mios/stribe_v1_0c.zip">stribe_v1_0c.zip</a></td>
+      <td class="TABCOLOR2">MIDIbox based firmware for the <a href="https://www.stribe.org" target="_blank">Stribe</a> project (see also <a href="https://www.midibox.org/forum/index.php/topic,11130.0.html" target="_blank">this forum article</a>)</td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mios/blm_scalar_v1_1.zip">blm_scalar_v1_1.zip</a></td>
@@ -193,10 +193,10 @@
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mios/midi_force_to_scale_v1_1.zip">midi_force_to_scale_v1_1.zip</a></td>
-      <td class="TABCOLOR2">see <a href="http://midibox.org/forums/topic/15717-midi-force-to-scale/" target="_blank">this forum article</a></td>
+      <td class="TABCOLOR2">see <a href="https://forum.midibox.org/t/midi-force-to-scale/15486" target="_blank">this forum article</a></td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Troubleshooting</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Troubleshooting</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mios/change_id_v1_9g.zip">change_id_v1_9g.zip</a></td>
@@ -215,7 +215,7 @@
       <td class="TABCOLOR2">same like the dout_enc application but with inc/dec button</td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="mios/enc_speed_v1b.zip">enc_speed_v1c.zip</a></td>
+      <td class="TABCOLOR2"><a href="mios/enc_speed_v1c.zip">enc_speed_v1c.zip</a></td>
       <td class="TABCOLOR2">Utility to test the various rotary encoder speed modes</td>
     </tr>
     <tr>
@@ -263,7 +263,7 @@
       <td class="TABCOLOR2">This program displays the revision ID of the PIC you are using, and sends it via MIDI (for the case that no LCD is connected). Useful to determine, if you got a PIC18F4620 B4 step or higher w/o the EUSART bug (see README.txt)</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Example Applications (read the README.txt for more infos)</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Example Applications (read the README.txt for more infos)</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mios/j5_dout_v1e.zip">j5_dout_v1e.zip</a></td>
@@ -290,7 +290,7 @@
       <td class="TABCOLOR2">MIDI clock receiver example (displays the MIDI clock on the LCD and on <a href="mios/leddigits_8.pdf">8 LED digits</a>).</td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="mios/bs_xfer_v1b.zip">bs_xfer_v1c.zip</a></td>
+      <td class="TABCOLOR2"><a href="mios/bs_xfer_v1c.zip">bs_xfer_v1c.zip</a></td>
       <td class="TABCOLOR2">How to upload/download and convert BankStick data via MIDI. This package contains also a syx2asm.pl and bin2asm.pl script to convert MIOS .syx files or plain binary files to assembler format</td>
     </tr>
     <tr>
@@ -301,7 +301,7 @@
       <td class="TABCOLOR2">How to handle a button matrix of 8x8 = 64 buttons superfast (within 80 uS) and with debouncing.</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Custom LCD drivers (for LCDs which are not natively supported by MIOS)</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Custom LCD drivers (for LCDs which are not natively supported by MIOS)</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mios/lcd7_t6963c_h_v2a.zip">lcd7_t6963c_h_v2a.zip</a></td>
@@ -341,14 +341,14 @@
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mios/lcd_benchmark_v1c.zip">lcd_benchmark_v1c.zip</a></td>
-      <td class="TABCOLOR2">a benchmark which allows you to measure the performance of a display - see also <a href="http://www.midibox.org/forum/index.php?topic=2169.0">this forum article</a></td>
+      <td class="TABCOLOR2">a benchmark which allows you to measure the performance of a display - see also <a href="https://www.midibox.org/forum/index.php?topic=2169.0">this forum article</a></td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>MIOS Base Package and Skeletons</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>MIOS Base Package and Skeletons</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mios/mios_base_v1_1.zip">mios_base_v1_1.zip</a></td>
-      <td class="TABCOLOR2">Required for programmers only!<br>See also <a href="http://www.midibox.org/forum/index.php/topic,11882.0.html" target="_blank">this forum article</a><br>Release from 2009-10-04<br>Change Logs are available in the <a href="https://github.com/midibox/mios8" target="_blank">GIT repository</a>.</td>
+      <td class="TABCOLOR2">Required for programmers only!<br>See also <a href="https://www.midibox.org/forum/index.php/topic,11882.0.html" target="_blank">this forum article</a><br>Release from 2009-10-04<br>Change Logs are available in the <a href="https://github.com/midibox/mios8" target="_blank">GIT repository</a>.</td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mios/sdcc_skeleton_v1_1.zip">sdcc_skeleton_v1_1.zip</a></td>

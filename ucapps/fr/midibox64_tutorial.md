@@ -14,7 +14,7 @@ v&eacute;rifier quels &eacute;v&egrave;nements MIDI
 "sortent" de votre MIDIBOX. La plupart des moniteurs MIDI vous
 permettent de renvoyer (en interne) les donn&eacute;es MIDI sur le
 MIDI in de votre carte son ou de votre synth&eacute;tiseur logiciel.
-Je vous recommande <a href="http://www.midiox.com" target="_blank">MIDI-OX</a>
+Je vous recommande <a href="https://www.midiox.com" target="_blank">MIDI-OX</a>
 de Jamie O'Connell et Jerry Jorgenrud qui est tr&eacute;s complet,
 et bien s&ucirc;r MIOS Studio qui dispose aussi d'une
 fen&ecirc;tre de monitoring MIDI et de possibilit&eacute; de
@@ -115,7 +115,7 @@ Apr&eacute;s avoir mis votre MIDIbox sous tension, le moniteur MIDI devrait affi
 v&eacute;rifiez le circuit, le c&acirc;ble, votre
 installation Wintendo&nbsp;. Si &ccedil;a ne vous aide pas,
 maudissez Wintendo et votre carte son!\
-**Un guide pour la r&eacute;solution des probl&egrave;mes est disponible [ici](http://www.ucapps.de/howto_debug_midi_fr.html).**
+**Un guide pour la r&eacute;solution des probl&egrave;mes est disponible [ici](http://www.ucapps.de/howto_debug_midi.html).**
 
 ## Gestion des MENUS
 
@@ -595,7 +595,7 @@ trouverez plus d'information sur cette page: <a href="midibox_to_com.html">MIDIb
 <p class="DESC">Ce menu vous permet de s&eacute;lectionner l' ID de
 votre MIDIbox, et vous pouvez lancer un Dump SysEx manuellement en
 pressant sur la touche Snapshot.<br>
-<img src="midibox64_tutor/cs60.gif" alt="SysEx menu" height="38" width="194"><br>Voir aussi le <a href="howtosysex.html">SysEx HowTo</a> pour de plus amples informations.
+<img src="midibox64_tutor/cs60.gif" alt="SysEx menu" height="38" width="194"><br>Voir aussi le <a href="howto_tools_mbsyx.html">SysEx HowTo</a> pour de plus amples informations.
 </p>
 </td>
 </tr>
@@ -622,7 +622,7 @@ int&eacute;gr&eacute; de la MIDIbox&nbsp;pour &eacute;viter de cr&eacute;er une 
 
 ## FAQ, Tips & Tricks
 
-Vous trouverez r&eacute;unies sur le [MIDIbox Wiki](http://wiki.midibox.org) et le [Forum](http://forum.ucapps.de/) [MIDIbox](http://forum.ucapps.de)
+Vous trouverez r&eacute;unies sur le [MIDIbox Wiki](https://wiki.midibox.org) et le [Forum](http://forum.ucapps.de/) [MIDIbox](http://forum.ucapps.de)
 toutes les informations et exp&eacute;riences accumul&eacute;es par les
 utilisateurs des MIDIbox, et n'oubliez pas de jeter un oeil sur le
 superbe <a href="http://midibox64.mystifistisk.net/" target="_blank">Pas-&agrave;-pas</a> de Tor Arne&nbsp;

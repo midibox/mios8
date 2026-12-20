@@ -1,8 +1,8 @@
-<!-- HEADER 3 MBHP_CORE_STM32F4 Module -->
+<!-- HEADER 3 MBHP MIDI_IO Module -->
 
 # MIDIbox Hardware Platform, MIDI_IO Module
 
-<center><img src="mbhp/mbhp_midi_io.jpg" width="550" height="241"></center>
+<div><img src="mbhp/mbhp_midi_io.jpg" width="550" height="241"></div>
 
 MBHP_MIDI_IO is a MIDI breakout board for the [MBHP_CORE_STM32F4](mbhp_core_stm32f4.html) module.
 
@@ -18,10 +18,10 @@ Note that the MIDI activity indicators are only an optional feature. The circuit
    <dd>
    <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Module</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Schematic</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Layout Data</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Quick-view</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Module</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Schematic</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Layout Data</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Quick-view</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><i>MBHP_MIDI_IO_V1</i></td>
@@ -32,17 +32,17 @@ Note that the MIDI activity indicators are only an optional feature. The circuit
   </table></dd>
   <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
     <tr>
-      <td colspan="4" class="TABCOLOR1"><font size="3">Additional informations</font></td>
+      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">Additional informations</span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>File</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Size</strong></font></td>
-      <td nowrap class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>File</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Size</strong></span></td>
+      <td nowrap class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mbhp/mbhp_midi_io_orderlist.txt">mbhp_midi_io_orderlist.txt</a></td>
       <td class="TABCOLOR2">1k</td>
-      <td class="TABCOLOR2"><a href="http://www.reichelt.de/" target="_blank">Reichelt</a> orderlist</td>
+      <td class="TABCOLOR2"><a href="https://www.reichelt.de/" target="_blank">Reichelt</a> orderlist</td>
     </tr>
   </table></dd>
   </dd>
@@ -54,9 +54,9 @@ Note that the MIDI activity indicators are only an optional feature. The circuit
 <p class="DESC">Following interfaces are provided by the MBHP_MIDI_IO module:
   <dd></dd></p><table class="BOX" width="100%" border="1" cellspacing="5" cellpadding="0">
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Name</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>No. of pins</strong></font></td>
-      <td nowrap class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Name</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>No. of pins</strong></span></td>
+      <td nowrap class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2">J1</td>
@@ -81,7 +81,7 @@ Note that the MIDI activity indicators are only an optional feature. The circuit
   <dd>
   <dd><table cellspacing="2" cellpadding="2">
     <tr>
-      <td><img src="mbhp/mbhp_midi_io_1.jpg" width="280" height="124" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_midi_io_1.jpg" width="280" height="124" border="0" alt="It's always a good idea to start with the smallest components to simplify mounting."></td>
       <td class="TABCOLOR2">It's always a good idea to start with the smallest components to simplify mounting.<br>
 So, start with the resistors and diodes:
 <ul class="CL">
@@ -94,7 +94,7 @@ So, start with the resistors and diodes:
       </ul></li></ul></td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_midi_io_2.jpg" width="280" height="124" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_midi_io_2.jpg" width="280" height="124" border="0" alt="Continue with caps and LEDs: C1, C2 = 100 nF C3, C4, C5, C6 = 10 uF (El.Caps - polarity!"></td>
       <td class="TABCOLOR2">Continue with caps and LEDs:
 <ul class="CL">
 <li>C1, C2 = 100 nF
@@ -105,17 +105,17 @@ Take care for the polarity! Anode (the long leg) shows to the right side!
       </td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_midi_io_3.jpg" width="280" height="123" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_midi_io_3.jpg" width="280" height="123" border="0" alt="Mount the IC sockets"></td>
       <td class="TABCOLOR2">Mount the IC sockets
       </td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_midi_io_4.jpg" width="280" height="131" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_midi_io_4.jpg" width="280" height="131" border="0" alt="And then the DIL Headers and MIDI Sockets"></td>
       <td class="TABCOLOR2">And then the DIL Headers and MIDI Sockets
       </td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_midi_io_5.jpg" width="280" height="132" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_midi_io_5.jpg" width="280" height="132" border="0" alt="And finally put the ICs into the sockets: IC1, IC2 = 6N138 IC3, IC4 = 74HC00"></td>
       <td class="TABCOLOR2">And finally put the ICs into the sockets:
 <ul class="CL">
 <li>IC1, IC2 = 6N138
@@ -127,7 +127,7 @@ Take care for the polarity! Anode (the long leg) shows to the right side!
   </dd>
 </dl>
 
-<center><img src="mbhp/mbhp_midi_io_chain.jpg" width="550" height="174"></center>
+<div><img src="mbhp/mbhp_midi_io_chain.jpg" width="550" height="174"></div>
 
 Two MBHP_MIDI_IO modules connected to J11E of the [MBHP_CORE_STM32F4](mbhp_core_stm32f4.html) module in a chain.
 <dl>

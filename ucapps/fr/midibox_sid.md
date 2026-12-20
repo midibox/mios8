@@ -4,48 +4,36 @@
 
 ### Date de Cr&eacute;ation: 2002-2007
 
-<center><img src="midibox_sid/midibox_sid_cs2.jpg" height="502" width="575"></center>
+<div><img src="midibox_sid/midibox_sid_cs2.jpg" height="502" width="575"></div>
 
 **Cette page de
 pr&eacute;sentation est en cours de construction!**
-- <div><script language="JavaScript" src="http://www.ucapps.de/audio_player/audio-player.js"></script></div>
 
-  <div><object type="application/x-shockwave-flash" data="http://www.ucapps.de/audio_player/player.swf" id="audioplayer1" height="24" width="290"> <param name="movie" value="http://www.ucapps.de/audio_player/player.swf"> <param name="FlashVars" value="playerID=1&bg=0xffffff&soundFile=http://www.ucapps.de/mp3/midibox_sid/mbsidv2_demo1.mp3">
-                  <param name="quality" value="high">
-                  <param name="menu" value="false"> <param name="bgcolor" value="#ffffff"> <param name="wmode" value="transparent"> </object></div>
+  <div>**MP3**"http://www.ucapps.de/mp3/midibox_sid/mbsidv2_demo1.mp3"#ffffff**</div>
 
   <span class="LI"><a href="midibox_sid_manual_l.html"><b>Lead
   Engine</b></a></span>
-- <div><object type="application/x-shockwave-flash" data="http://www.ucapps.de/audio_player/player.swf" id="audioplayer2" height="24" width="290"> <param name="movie" value="http://www.ucapps.de/audio_player/player.swf"> <param name="FlashVars" value="playerID=2&bg=0xffffff&soundFile=http://www.ucapps.de/mp3/midibox_sid/mbsidv2_bassline_demo2.mp3">
-                  <param name="quality" value="high">
-                  <param name="menu" value="false"> <param name="bgcolor" value="#ffffff"> <param name="wmode" value="transparent"> </object></div>
+- <div>**MP3**"http://www.ucapps.de/mp3/midibox_sid/mbsidv2_bassline_demo2.mp3"#ffffff**</div>
 
   <span class="LI"><a href="midibox_sid_manual_b.html"><b>Bassline
   Engine</b></a></span>
-- <div><object type="application/x-shockwave-flash" data="http://www.ucapps.de/audio_player/player.swf" id="audioplayer2" height="24" width="290"> <param name="movie" value="http://www.ucapps.de/audio_player/player.swf"> <param name="FlashVars" value="playerID=3&bg=0xffffff&soundFile=http://www.ucapps.de/mp3/midibox_sid/mbsidv2_drums_preset_a034.mp3">
-                  <param name="quality" value="high">
-                  <param name="menu" value="false"> <param name="bgcolor" value="#ffffff"> <param name="wmode" value="transparent"> </object></div>
+- <div>**MP3**"http://www.ucapps.de/mp3/midibox_sid/mbsidv2_drums_preset_a034.mp3"#ffffff**</div>
 
   <span class="LI"><a href="midibox_sid_manual_d.html"><b>Drum
   Engine</b></a></span>
-- <div><object type="application/x-shockwave-flash" data="http://www.ucapps.de/audio_player/player.swf" id="audioplayer2" height="24" width="290"> <param name="movie" value="http://www.ucapps.de/audio_player/player.swf"> <param name="FlashVars" value="playerID=4&bg=0xffffff&soundFile=http://www.ucapps.de/mp3/midibox_sid/mbsidv2_cv_out2.mp3">
-                  <param name="quality" value="high">
-                  <param name="menu" value="false"> <param name="bgcolor" value="#ffffff"> <param name="wmode" value="transparent"> </object></div>
+- <div>**MP3**"http://www.ucapps.de/mp3/midibox_sid/mbsidv2_cv_out2.mp3"#ffffff**</div>
 
   <span class="LI"><a href="midibox_sid_manual_m.html"><b>Multi
   Engine (w/ external analog filters)</b></a></span>
-- <div><object type="application/x-shockwave-flash" data="http://www.ucapps.de/audio_player/player.swf" id="audioplayer2" height="24" width="290"> <param name="movie" value="http://www.ucapps.de/audio_player/player.swf"> <param name="FlashVars" value="playerID=5&bg=0xffffff&soundFile=http://www.ucapps.de/mp3/midibox_sid/mbsidv2_superpoly_experiment.mp3">
-                  <param name="quality" value="high">
-                  <param name="menu" value="false"> <param name="bgcolor" value="#ffffff"> <param name="wmode" value="transparent"> </object></div>
+- <div>**MP3**"http://www.ucapps.de/mp3/midibox_sid/mbsidv2_superpoly_experiment.mp3"#ffffff**</div>
 
   <span class="LI"><a href="midibox_sid_manual_e.html"><b>Superpoly</b></a></span>
 - **MP3**"http://www.ucapps.de/mp3/midibox_sid/j00lz-MB_6582_Test3.mp3"#ffffff** <span class="LI">Demo by j00lz</span>
 
-<center><object height="350" width="425"><param name="movie" value="http://www.youtube.com/v/FrgdErwTJ5o">
-            <embed src="http://www.youtube.com/v/FrgdErwTJ5o" type="application/x-shockwave-flash" height="350" width="425"></embed></object><br>
+<div><iframe width="425" height="350" src="https://www.youtube.com/embed/FrgdErwTJ5o" frameborder="0" allowfullscreen></iframe><br>
             <span class="INFO">D&eacute;mo Bassline </span><span class="INFO">#3</span><span class="INFO">:
             </span><span class="INFO">La
-vid&eacute;o</span><span class="INFO"> (<a href="http://www.youtube.com/watch?v=FrgdErwTJ5o" target="_blank">YouTube</a>)</span></center>
+vid&eacute;o</span><span class="INFO"> (<a href="https://www.youtube.com/watch?v=FrgdErwTJ5o" target="_blank">YouTube</a>)</span></div>
 
 [Manuel Utilisateur de la
 MIDIbox SID V2](midibox_sid_manual.html) (avec plus de d&eacute;tails et quelques
@@ -53,8 +41,8 @@ d&eacute;mos audio suppl&eacute;mentaires)
 
 [Lien vers la page de l'ancienne
 MIDIbox SID V1](midibox_sid_v1.html)
-<center><img src="midibox_sid/midibox_sid_v2_inside.jpg" height="431" width="575"><br>
-            <i>La boite pour 4xPIC18F4685 et 8xSIDs</i></center>
+<div><img src="midibox_sid/midibox_sid_v2_inside.jpg" height="431" width="575"><br>
+            <i>La boite pour 4xPIC18F4685 et 8xSIDs</i></div>
 
 La MIDIbox SID est un projet
 non-commercial
@@ -271,11 +259,11 @@ Sp&eacute;ciales:**
 - contr&ocirc;lez vos synth&eacute;s
   analogiques via un&nbsp;[incroyable
   moteur sonore](midibox_sid_manual_cv.html)!
-- impl&eacute;mentations mat&eacute;rielles &agrave; base d'un ensemble [Modulaire](mbhp.html)&nbsp;de PCBs ou avec un&nbsp;<a href="http://www.midibox.org/dokuwiki/wilba_mb_6582" target="_blank">PCB int&eacute;grant tous les modules</a>&nbsp;
+- impl&eacute;mentations mat&eacute;rielles &agrave; base d'un ensemble [Modulaire](mbhp.html)&nbsp;de PCBs ou avec un&nbsp;<a href="https://www.midibox.org/dokuwiki/wilba_mb_6582" target="_blank">PCB int&eacute;grant tous les modules</a>&nbsp;
 - compl&eacute;tez le code-source par vos propres impl&eacute;mentations
-- une&nbsp;<a href="http://forum.midibox.org" target="_blank">communaut&eacute; DIY conviviale</a>
+- une&nbsp;<a href="https://forum.midibox.org" target="_blank">communaut&eacute; DIY conviviale</a>
 
-Ce projet (au m&ecirc;me titre que tous les autres <a href="http://www.midibox.org" target="_blank">projets MIDIbox</a>)
+Ce projet (au m&ecirc;me titre que tous les autres <a href="https://www.midibox.org" target="_blank">projets MIDIbox</a>)
 est propos&eacute; sous licence uniquement pour un usage priv&eacute;
 et NON-COMMERCIAL. Tout autre type d'exploitation est prohib&eacute;.
 Notez que cette licence prohibe &eacute;galement toute distribution par

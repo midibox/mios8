@@ -6,7 +6,7 @@
 
 This page summarizes the steps which are required to successfully build a [MIDIbox SID V1](midibox_sid_v1.html). It lists especially all those pitfalls which where noticed in the last years by people who are not familar with MIDIbox projects.
 
-If a certain hint is missing, then please let me know. I will try to collect all related informations here, which are normaly scattered over the <a href="http://www.ucapps.de" target="_blank">Homepage</a>, the <a href="http://wiki.midibox.org" target="_blank">MIDIbox Wiki</a> and the <a href="http://forum.midibox.org" target="_blank">Forum</a>.
+If a certain hint is missing, then please let me know. I will try to collect all related informations here, which are normaly scattered over the <a href="http://www.ucapps.de" target="_blank">Homepage</a>, the <a href="https://wiki.midibox.org" target="_blank">MIDIbox Wiki</a> and the <a href="https://forum.midibox.org" target="_blank">Forum</a>.
 <dl>
   <dt><h2>  Planning the construction </h2></dt>
   <dd>
@@ -15,8 +15,8 @@ If a certain hint is missing, then please let me know. I will try to collect all
       <li>You should also consider to purchase a 2x20 LCD, it's very helpful for debugging</li>
       <li>Even a MIDIbox SID can run without a <a href="mbhp_bankstick.html">BankStick</a>, you should consider to buy at least one, otherwise you are not able to store more than one sound patch.</li>
       <li>The <a href="midibox_sid_cs.html">Step A control surface</a> isn't that expensive, it requires only one 74HC165, 8*10k resistors, 6 buttons and a rotary encoder. It allows you to edit all SID parameters without a computer.</li>
-      <li>The <a href="midibox_sid_v1.html">MIDIbox SID V1</a> page lists some hardware options. This list also contains references to PCB layouts and part lists, plus a rough estimation of the costs. The simplest solution is just to order the PCBs and the parts in form of "kits" at <a href="http://mbhp.coinoptech.com/" target="_blank">http://mbhp.coinoptech.com</a> or <a href="http://www.mikes-elektronikseite.de" target="_blank">www.mikes-elektronikseite.de</a></li>
-      <li>If you are planning to hunt for the parts by yourself, check the <a href="http://www.midibox.org/dokuwiki/where_to_order_components" target="_blank">WhereToOrder</a> page, which contains links to some advisable mailorder companies.</li>
+      <li>The <a href="midibox_sid_v1.html">MIDIbox SID V1</a> page lists some hardware options. This list also contains references to PCB layouts and part lists, plus a rough estimation of the costs. The simplest solution is just to order the PCBs and the parts in form of "kits" at <a href="http://mbhp.coinoptech.com/" target="_blank">http://mbhp.coinoptech.com</a> or <a href="https://www.mikes-elektronikseite.de" target="_blank">www.mikes-elektronikseite.de</a></li>
+      <li>If you are planning to hunt for the parts by yourself, check the <a href="https://www.midibox.org/dokuwiki/where_to_order_components" target="_blank">WhereToOrder</a> page, which contains links to some advisable mailorder companies.</li>
       <li>sometimes it's cheaper in longterm to order more pieces of electronic components than listed in the order lists. For example, ordering 20 * 10k resistors two times can cost much more than just ordering a 100 pieces pack one time.</li>
       <li>Parts which are frequently used in the <a href="mbhp.html">MIDIbox Hardware Platform</a>: 
          <ul class="CL">
@@ -46,11 +46,11 @@ If a certain hint is missing, then please let me know. I will try to collect all
       <li>Complete and test the core module before continuing with the SID module - this makes the debugging process easier!</li>
       <li>After it has been built, you should check the voltages first before putting the ICs into the socket (see <a href="mbhp_core.html">MBHP_CORE</a>)</li>
       <li>If you've purchased an preburned PIC with MIOS Bootstrap loader, you are ready to continue, otherwise you have to program the Loader into the PIC first - see also <a href="mios_bootstrap.html">this page</a>.
-      </li><li>Connect the MIDI In and Out with your computer, open a MIDI Monitor like <a href="http://www.midiox.com" target="_blank">MIDI-Ox</a> and check if the core sends the so called "upload request"</li><li>
+      </li><li>Connect the MIDI In and Out with your computer, open a MIDI Monitor like <a href="https://www.midiox.com" target="_blank">MIDI-Ox</a> and check if the core sends the so called "upload request"</li><li>
       </li><li>Now you need to upload MIOS (the operating system). I suggest the use of <a href="mios_studio.html" target="_blank">MIOS Studio</a>, since the usage is very easy compared to SysEx tools.</li>
       <li>MIOS as well as all MIOS applications are available at the <a href="mios_download.html">MIOS Download page</a>.
       </li><li>If you are not able to upload MIOS, then please continue at the <a href="howto_debug_midi.html">MIDI troubleshooting guide</a> before asking for help in the forum. Most frequent reasons for failures: Short circuits on core module, MIDI In/Out connected wrong, two pins of the MIDI socket swapped, MIDI interface not running or bugs in MIDI driver</li>
-      <li>Note that the LCD (if connected) won't show any text so long MIOS hasn't been uploaded. The LCD should show black bars at the upper bar so long it is not initialized. If you don't see anything, check the connections again, and check especially the contrast pot. More infos also in the <a href="http://www.midibox.org/dokuwiki/howto_connect_a_lcd" target="_blank">MIDIbox Wiki - HowToConnectLCD page</a>.
+      <li>Note that the LCD (if connected) won't show any text so long MIOS hasn't been uploaded. The LCD should show black bars at the upper bar so long it is not initialized. If you don't see anything, check the connections again, and check especially the contrast pot. More infos also in the <a href="https://www.midibox.org/dokuwiki/howto_connect_a_lcd" target="_blank">MIDIbox Wiki - HowToConnectLCD page</a>.
       </li><li>Test if the MIOS was uploaded successfully: the LCD will show a copyright message after power-on, thereafter you should see "READY." at the upper line.</li>
       <li>If no LCD is connected, you could upload the crc utility. It will send a checksum over MIDI, which can be displayed with a MIDI Monitor.<br>
           <b>NOTE:</b> if your MIDI interface is not multi client capable, you need to close MIOS-Studio before starting the MIDI Monitor. Or you can just use the internal MIDI Monitor of MIOS Studio (details see <a href="mios_studio.html" target="_blank">MIOS Studio page</a></li>
@@ -65,7 +65,7 @@ If a certain hint is missing, then please let me know. I will try to collect all
     <ul class="CL">
       <li>The <a href="mbhp_sid.html">MBHP_SID</a> page contains a soldering guide, which gives you an overview about how to build the module.</li>
       <li>Don't plug the SID and the two 74HC595 into the sockets before the initial voltage checks. Connect the SID to the CORE like described in one of the following schematics: <a href="mbhp/mbhp_sid_c64_psu.pdf">mbhp_sid_c64_psu.pdf</a>, <a href="mbhp/mbhp_4xsid_c64_psu_optimized.pdf">mbhp_4xsid_c64_psu_optimized.pdf</a>. All of them refer to the C64 PSU, but they are also informative if you are using a different PSU
-      </li><li><b>Note</b> that there are differences between the CORE->SID interconnections of an "old" and an "current" MBHP_SID layout. Older boards need a different wiring like described <a href="mbhp_sid_old.html.gen">here</a>.</li>
+      </li><li><b>Note</b> that there are differences between the CORE->SID interconnections of an "old" and an "current" MBHP_SID layout. Older boards need a different wiring like described <a href="mbhp_sid_old.html">here</a>.</li>
       <li>Always use the latest midibox_sid release which is available at the <a href="mios_download.html">download</a> page. Older releases could be incompatible with your hardware. Newer versions are mostly in beta state, and only intended for experts who've read the appr. threads in the forum.</li>
       <li>Now you could just upload the MIDIbox SID application. You will notice several .hex (and .syx) files in the .zip package. If you are using MIOS Studio, only the .hex files are relevant. The .syx files are converted .hex files for direct upload with other SysEx tools.</li>
       <li>Search the .hex file which fits for your needs: <i>main.hex</i> is the setup that I'm using for my own MIDIbox SID with Step C control surface and 8580 SID. There are several prepared setups for 8580 and 6581 SIDs, for master and slave modules. 
@@ -97,7 +97,7 @@ If a certain hint is missing, then please let me know. I will try to collect all
           <li>ENABLE_AIN_LFO_WAVEFORM: allows you to use 6 analog inputs at J5 of the core module as 6th waveform of the LFOs - by doing so, pot or joystick movements can be routed through the modulation matrix to Pitch, Pulsewidth and Filter.</li>
           <li>all other switches were mostly requested by users - if you don't understand the reason for these parameter, then just don't change them!</li>
         </ul>
-      </li><li>Preset patches: they are available in a .zip package from the <a href="midibox_sid.html">MIDIbox SID</a> page and require at least one <a href="bankstick.html">BankStick</a>. You can use the JSynthLib editor or <a href="http://www.automatic-brain.de/midibox/" target="_blank">TL's Patch Manager</a>.
+      </li><li>Preset patches: they are available in a .zip package from the <a href="midibox_sid.html">MIDIbox SID</a> page and require at least one <a href="mbhp_bankstick.html">BankStick</a>. You can use the JSynthLib editor or <a href="https://www.automatic-brain.de/midibox/" target="_blank">TL's Patch Manager</a>.
       </li><li>Editing sound patches: there are several possibilities
         <ul class="CL">
           <li>Using a MIDI Controller or the capabilities of your host sequencer - CC numbers are listed in <a href="midibox_sid/sid_cc_implementation_chart.txt">sid_cc_implementation_chart.txt</a></li>
@@ -120,7 +120,7 @@ If a certain hint is missing, then please let me know. I will try to collect all
           <li>2x16 LCD: only 4 menu items are displayed, but sometimes 5 are desired, e.g. for the ENV section. This means, that you need to scroll the menu to the right in order to see the 5th parameter, which normaly belongs to the same parameter set.</li><li>
           </li><li>2x40 LCD: better overview, in most menu pages you don't need to scroll anymore, but in the mainpage (where the patch is displayed) only the left half is used, which doesn't look very aesthetical</li>
         </ul></li>
-      <li>Wisefire has started a great <a href="http://www.midibox.org/forum/index.php?topic=5277.0" target="_blank">Blog</a>. I will add some more infos on this topic if required.</li>
+      <li>Wisefire has started a great <a href="https://www.midibox.org/forum/index.php?topic=5277.0" target="_blank">Blog</a>. I will add some more infos on this topic if required.</li>
     </ul>
   </dd>
 </dl>
@@ -151,7 +151,7 @@ If a certain hint is missing, then please let me know. I will try to collect all
 
 <dl>
   <dt><h2>  Additional Hints... </h2></dt>
-  <dd><p class="DESC">...can be found in the <a href="http://www.midibox.org/dokuwiki/midibox_sid_faq" target="_blank">MIDIbox SID FAQ</a> and in the <a href="http://www.midibox.org/forum/index.php?board=26.0" target="_blank">Forum</a> (use the search function!)</p>
+  <dd><p class="DESC">...can be found in the <a href="https://www.midibox.org/dokuwiki/midibox_sid_faq" target="_blank">MIDIbox SID FAQ</a> and in the <a href="https://www.midibox.org/forum/index.php?board=26.0" target="_blank">Forum</a> (use the search function!)</p>
   </dd>
 </dl>
 

@@ -1,4 +1,4 @@
-<!-- HEADER 3 MIOS C Example -->
+<!-- HEADER 3 MIOS C Example: A simple handler for Motorfaders -->
 
 ### A simple handler for Motorfaders
 

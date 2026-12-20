@@ -7,7 +7,9 @@
 # User Manual --- Standard Control Surface
 
 The optional Standard Control Surface (SCS) allows to edit some (but not all) configuration values without the need of a computer.
-<center><img src="midio128/midio128_v3_cs.jpg" width="550" height="554"></center>
+<div><img src="midio128/midio128_v3_cs.jpg" width="550" height="554"></div>
+
+<!-- TOC -->
 
 ## Hardware: the original SCS
 
@@ -19,7 +21,7 @@ In addition a LCD is required. The recommended size is at least 2x20! Graphical 
 
 The [MIDIO128 project](midio128.html) uses the same control surface, which means that users who built a MIDIO128 can upload the MIDIbox NG firmware and control it with their existing hardware, and vice versa!
 
-Meanwhile also a PCB is available which has been created by Ilmentator - see <a href="http://www.midibox.org/dokuwiki/doku.php?id=scs_pcb&#midibox_scs_standard_control_surface_module" target="_blank">this Wiki page</a>.
+Meanwhile also a PCB is available which has been created by Ilmentator - see <a href="https://www.midibox.org/dokuwiki/doku.php?id=scs_pcb&#midibox_scs_standard_control_surface_module" target="_blank">this Wiki page</a>.
 
 In the main page (which is active after power-on) it's possible to emulate [BUTTON and ENC](midibox_ng_manual_ngc.html) functions, which means that a very basic MIDI controller with a rotary encoder + 6 buttons could be created without the need to attach a [MBHP_DIN](mbhp_din.html) module to the core!
 
@@ -155,7 +157,7 @@ Each OSC port has an individual remote IP, a remote port (to which OSC packets w
   - **Text Msg (Integer):** uses human readable pathes, values are in integer format
   - **Text Msg (Float):** uses human readable pathes, values are in float format
   - **MPP (Pianist Pro):** selects format which is used by <a href="http://moocowmusic.com/PianistPro/index.html" target="_blank">Pianist Pro</a>
-  - **TOSC (TouchOSC):** selects format which is used by <a href="http://hexler.net/software/touchosc" target="_blank">TouchOSC</a>
+  - **TOSC (TouchOSC):** selects format which is used by <a href="https://hexler.net/software/touchosc" target="_blank">TouchOSC</a>
 
 See the [MIDIbox OSC chapter](midibox_osc.html) for more details about the OSC protocol.
 

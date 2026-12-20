@@ -6,10 +6,12 @@
 
 # User Manual --- Lead Engine
 
+<!-- TOC -->
+
 ## Main Screen
 
 This is the main screen which is visible after startup. You can always go back to this screen by pressing the MENU button one or two times (depending on the current hierarchy level).
-<center><img src="midibox_sid/cs2/main1.gif" width="242" height="38" alt="Main Screen"></center>
+<div><img src="midibox_sid/cs2/main1.gif" width="242" height="38" alt="Main Screen"></div>
 
 The screen shows the activated SID (corresponds to SID1/2/3/4 LED) and Ensemble (E001..E128), the bank and patch number, the MIDI channel, and the patch name of the selected SID.
 
@@ -20,14 +22,14 @@ By moving the datawheel, the patch can be changed within the current bank. The b
 ## Root Menu
 
 Within the main screen, press one of the **RIGHT SELECT BUTTONS** (#2, #3, #4 or #5) to enter the root menu. The leftmost select button will enter the ensemble menu, which is described [here](midibox_sid_manual_e.html).
-<center><img src="midibox_sid/cs2/root1.gif" width="337" height="19" alt="Root"></center>
+<div><img class="lcd" src="midibox_sid/cs2/root1.gif" width="674" height="38" alt="Root"></div>
 
 It gives you quick access the submenus, which are described below.
 
 ## "Shift" Menu
 
 By pressing the SHIFT (formerly LINK) button, a special menu will be displayed which gives you quick access to following functions:
-<center><img src="midibox_sid/cs2/shift1.gif" width="242" height="38" alt="Shift"></center>
+<div><img src="midibox_sid/cs2/shift1.gif" width="242" height="38" alt="Shift"></div>
 
 - **SIDn:** toggles between LR, L- and -R. Here you can specify, if OSC, FIL and MOD parameter modifications should affect only the left, the right, or both SID channels. The SID number (SID1, SID2, SID3, SID4) has to be selected with the deticated SID buttons.
 - **Engine:** currently only Ld for Lead. Later you can select between Lead/Multi/Bassline/Drums
@@ -38,7 +40,7 @@ By pressing the SHIFT (formerly LINK) button, a special menu will be displayed w
 ## OSCillator menu
 
 Within the oscillator menu you can control the parameters of the 2\*3 SID oscillators. Note that by default changes will take place for the left and right channel. By selecting a single channel within the "Shift" menu, you can do modifications for the six oscillators separately.
-<center><img src="midibox_sid/cs2/osc1.gif" width="433" height="19" alt="Oscillator"></center>
+<div><img class="lcd" src="midibox_sid/cs2/osc1.gif" width="866" height="38" alt="Oscillator"></div>
 
 - **OSC (Oscillator):** selects a single oscillator (1--, -2-, --3) or multiple oscillators (e.g. -23 or 123)
 - **Wav (Waveform):** selects the waveform:
@@ -104,8 +106,7 @@ Within the oscillator menu you can control the parameters of the 2\*3 SID oscill
   <span class="LI">Demonstration of using detune in legacy mode on six oscillators (stereo - compare with finetune example above):<br>
   **MP3**"http://www.ucapps.de/mp3/midibox_sid/mbsidv2_osc_detune.mp3"#ffffff**
   </span>
-- **DtM (Detune Mode):** switches between normal (legacy) and SuperSaw +/- mode, which has been created by Lis0r based on the research from <a href="
-  http://www.nada.kth.se/utbildning/grukth/exjobb/rapportlistor/2010/rapporter10/szabo_adam_10131.pdf" target="_blank">this paper</a>
+- **DtM (Detune Mode):** switches between normal (legacy) and SuperSaw +/- mode, which has been created by Lis0r based on the research from <a href="https://www.nada.kth.se/utbildning/grukth/exjobb/rapportlistor/2010/rapporter10/szabo_adam_10131.pdf" target="_blank">this paper</a>
   <div><span class="LI">In SuperSaw mode the calculation changes to:
       <ul class="CL">
         <li>Left SID channel: OSC1 no detune, OSC2 +/- detune/3, OSC3 -/+ 2*detune/3</li>
@@ -118,7 +119,7 @@ Within the oscillator menu you can control the parameters of the 2\*3 SID oscill
 ## FILter menu
 
 Within the filter menu you can control the parameters of the SID filter. Each SID has only one 12db multistate filter, which can be assigned to the three oscillators and/or to the external audio input. Note that by default changes will take place for the left and right channel. By selecting a single channel within the "Shift" menu, you can do modifications for the two filters separately.
-<center><img src="midibox_sid/cs2/fil1.gif" width="386" height="38" alt="Filter"></center>
+<div><img src="midibox_sid/cs2/fil1.gif" width="386" height="38" alt="Filter"></div>
 
 - **Chn (Channel):** assigns the filter to oscillator channel 1/2/3
 - **Cut (CutOff):** sets the cutoff frequency (12bit value) from 000 to FFF (hexadecimal format).
@@ -145,7 +146,7 @@ Decide for yourself which one sounds better!
 ## LFO menu
 
 The lead engine provides six low frequency oscillators which can be assigned to different modulation targets within the modulation matrix.
-<center><img src="midibox_sid/cs2/lfo1.gif" width="434" height="38" alt="LFO"></center>
+<div><img src="midibox_sid/cs2/lfo1.gif" width="434" height="38" alt="LFO"></div>
 
 - **LFO:** selects one of 6 LFOs.
 - **Wav (Waveform):** selects the shape of the LFO. Following waveforms are provided: Sine, Triangle, Pulse, Ramp (Sawtooth), Random (Sample&Hold), and positive Sine/Triangle/Pulse/Ramp
@@ -162,7 +163,7 @@ The lead engine provides six low frequency oscillators which can be assigned to 
 ## ENVelope menu
 
 The lead engine provides two additional envelopes which can be assigned to different modulation targets within the modulation matrix.
-<center><img src="midibox_sid/cs2/env1.gif" width="457" height="19" alt="Envelope"></center>
+<div><img class="lcd" src="midibox_sid/cs2/env1.gif" width="914" height="38" alt="Envelope"></div>
 
 - **ENV:** selects one of 2 ENVs.
 - **Dep (Depth):** the intensity of the envelope effect. It can be controlled from -128 to +127. A negative value inverts the ENV waveform.
@@ -179,7 +180,7 @@ The lead engine provides two additional envelopes which can be assigned to diffe
 ## MODulation matrix menu
 
 The modulation matrix provides 8 independent pathes. Within each path, two sources are combined by an operator. A depth parameter is applied before the result is distributed to multiple targets. This powerful approach is basically inspired from Waldorf synthesizers (Modifier concept).
-<center><img src="midibox_sid/cs2/mod1.gif" width="409" height="19" alt="Modulation Matrix"></center>
+<div><img class="lcd" src="midibox_sid/cs2/mod1.gif" width="818" height="38" alt="Modulation Matrix"></div>
 
 - **MOD (modulation path):** selects one of the eight modulation paths, which should be displayed.
 - **Sr1 and Sr2 (Source #1 and #2):** the predefinitions are matching with the MIDIbox SID1 assignments, but you can change them as desired.\
@@ -245,7 +246,7 @@ Demos:
   A trigger you propably already know is the envelope gate, which is activated on a Note On event. Why not restarting the envelope when a LFO period has passed, when a (divided) MIDI clock has been received, or when a second envelope has reached the sustain phase? The trigger matrix allows you to combine such events.
 
   Another nice possibility is to restart LFOs, or to step through a wavetable which modifies sound parameters.
-  <center><img src="midibox_sid/cs2/trg1.gif" width="601" height="19" alt="Trigger Matrix"></center>
+  <div><img class="lcd" src="midibox_sid/cs2/trg1.gif" width="1202" height="38" alt="Trigger Matrix"></div>
 
   - **TRG (Trigger Source):** selects the trigger source which should be displayed:
     - **NOn:** a Note On event has been received
@@ -266,7 +267,7 @@ Demos:
   ## ConFiGuration menu
 
   Some basic settings for the MBSID Lead engine are collected here.
-  <center><img src="midibox_sid/cs2/cfg1.gif" width="242" height="38" alt="Configuration"></center>
+  <div><img src="midibox_sid/cs2/cfg1.gif" width="242" height="38" alt="Configuration"></div>
 
   - **Vol (Volume):** adjusts the output volume of the SID. Note that the SID mixer only provides a 4bit volume, but 7bit (0-127) can be modified here (for the V2A feature). Set the volume to the middle value (64) if it should be modulated from the modulation matrix!
   - **Leg (Legato):**
@@ -282,7 +283,7 @@ Demos:
   A more common usage of the arpeggiator, which you propably also know from other synthesizers, is the slow automated stepping through the notes of a chord. In this case the step speed and the gatelength is mostly derived from an incoming MIDI clock to synch the notes with a sequencer.
 
   Both variants are possible with the MIDIbox SID arpeggiator. And a special feature is, that each of the 2\*3 oscillator (left/right channel) has its own arpeggiator, so that different rhythmical textures can be generated and played the same time.
-  <center><img src="midibox_sid/cs2/arp1.gif" width="578" height="38" alt="Arpeggiator"></center>
+  <div><img src="midibox_sid/cs2/arp1.gif" width="578" height="38" alt="Arpeggiator"></div>
 
   - **OSC (Oscillator):** selects a single oscillator (1--, -2-, --3) or multiple oscillators (e.g. -23 or 123). Left/Right/Both SID channel has to be selected in the "shift" menu.
 
@@ -343,11 +344,11 @@ Demos:
   - controling the WT position from the modulation matrix
   - Left/Right/Both SID channels selectable
 
-  <center><img src="midibox_sid/cs2/wtc1.gif" width="530" height="38" alt="WT Configuration"></center>
+  <div><img src="midibox_sid/cs2/wtc1.gif" width="530" height="38" alt="WT Configuration"></div>
 
   - **WT1..4:** selects the wavetable
   - **Par (Parameter):** changes the parameter assignment. Once you move the encoder, a special page will be displayed which shows the parameter name in long format:
-    <center><img src="midibox_sid/cs2/wtc2.gif" width="242" height="38" alt="WT Assignment"></center>
+    <div><img src="midibox_sid/cs2/wtc2.gif" width="242" height="38" alt="WT Assignment"></div>
   - **SID:** allows to select, if the left, right or both channels should be controlled from the wavetable.
   - **Spd (Speed):** the wavetable speed derived from the trigger layer assignment (by default: the global clock). A speed value of 48 will step the WT on each 8th note, a value of 24 on each 16th note, 12 on each 32th note, 4 for each 64th note, 3 for each 128th note.
   - **MOD:** if enabled, the wavetable position will be controlled from a modulation target (-> MOD menu) within the begin and end range. The speed and loop parameter has no effect in this case.
@@ -361,7 +362,7 @@ Demos:
   ## WaveTable Editor menu
 
   In order to improve the oversight and handling, the wavetable has to be edited in a separate menu page. This has also the advantage, that in this page the wavetable position can be selected with the PAGE UP/DOWN buttons, whereas within the WTC menu these buttons select the wavetable number.
-  <center><img src="midibox_sid/cs2/wte1.gif" width="338" height="38" alt="WT Edit"></center>
+  <div><img src="midibox_sid/cs2/wte1.gif" width="338" height="38" alt="WT Edit"></div>
 
   - **Pos (Position):** the position within the wavetable (0-128, whereas mostly 0-31 is relevant for a common wavetable). Turn the encoder full-right to select "All" - in this case, a WT modification will be copied over to all entries of a column.
   - **2nd..5th column:** the wavetable entries. At the top you will see the address, at the bottom the relative or absolute value.
@@ -377,7 +378,7 @@ Demos:
   Three additional "knob" functions are available for Velocity (K#V), Pitchbender (K#P) and Aftertouch (K#A).
 
   Knob values are also accessible as modulation source (-> see MOD menu) regardless of the knob assignments.
-  <center><img src="midibox_sid/cs2/knb1.gif" width="626" height="38" alt="Knobs"></center>
+  <div><img src="midibox_sid/cs2/knb1.gif" width="626" height="38" alt="Knobs"></div>
 
   - **K#1..K#5:** the actual knob values, range: 0..255. They can be changed from this menu, via MIDI or via control surface, if the "assign" control layer of the OSC section is activated.
   - **K#V, K#P, K#A:** the additional knob functions for Velocity/Pitchbender/Aftertouch.\
@@ -394,7 +395,7 @@ Demos:
   Note that it is not a requirement that the modulated CV values control external hardware - they could also be used by internal - optional - engine extensions in future.
 
   In addition, 8 digital switch outputs are predefined which allow you to enable/disable external effects. Yes, it would be fine if they would be controllable from the trigger matrix as well, but unfortunately there is no place within the trigger matrix anymore! :-( However, maybe a workaround (e.g. optional replacing of WT assignments to Switch assignments) could be feasible if somebody really finds this feature useful.
-  <center><img src="midibox_sid/cs2/ext1.gif" width="385" height="19" alt="External"></center>
+  <div><img class="lcd" src="midibox_sid/cs2/ext1.gif" width="770" height="38" alt="External"></div>
 
   - **A#1..A#8 (analog output 1..8):**  12bit value (internally 16bit), displayed in hexadecimal format (range 000-FFF)
   - **S#1..S#8 (digital switches 1..8):**  switches on/off an external digital pin
@@ -402,15 +403,15 @@ Demos:
   ## SAVe menu
 
   Within the save menu a patch can be stored in the given bank/patch slot. The name of the currently stored patch is displayed, so that you know, which one is overwritten once you press the Do! (third selection) button.
-  <center><img src="midibox_sid/cs2/sav1.gif" width="242" height="38" alt="Save"></center>
+  <div><img src="midibox_sid/cs2/sav1.gif" width="242" height="38" alt="Save"></div>
 
   Before the patch will be stored, you will be asked for the new name. Confirm with the first select button (below SAVE)
-  <center><img src="midibox_sid/cs2/sav2.gif" width="242" height="38" alt="Save"></center>
+  <div><img src="midibox_sid/cs2/sav2.gif" width="242" height="38" alt="Save"></div>
 
   ## RaNDom Generator menu
 
   This generator allows to randomize single parts, or the whole patch with slightly constrained values (to improve the results).
-  <center><img src="midibox_sid/cs2/rnd1.gif" width="530" height="38" alt="Random"></center>
+  <div><img src="midibox_sid/cs2/rnd1.gif" width="530" height="38" alt="Random"></div>
 
   Following quickly generated random patches speak for themself:\
   **MP3**"http://www.ucapps.de/mp3/midibox_sid/mbsidv2_rnd.mp3"#ffffff**

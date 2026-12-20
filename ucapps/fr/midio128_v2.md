@@ -14,7 +14,7 @@ digitales.
 La MIDIO128 a &eacute;t&eacute;
 con&ccedil;ue &agrave; l'origine pour "midifier" un tr&eacute;s vieil
 "orchestrion" (piano m&eacute;canique) appell&eacute; Frati. Son
-propri&eacute;taire, Willy, en donne une description <a href="http://mmd.foxtail.com/Archives/Digests/199910/1999.10.24.02.html" target="_blank">ici</a> et plus en d&eacute;tails&nbsp;<a href="http://mmd.foxtail.com/Tech/mvdReijden.html" target="_blank">ici</a>. Un jour Willy me demanda de l'aide pour r&eacute;aliser une interface entre son orchestrion et son
+propri&eacute;taire, Willy, en donne une description <a href="https://mmd.foxtail.com/Archives/Digests/199910/1999.10.24.02.html" target="_blank">ici</a> et plus en d&eacute;tails&nbsp;<a href="https://mmd.foxtail.com/Tech/mvdReijden.html" target="_blank">ici</a>. Un jour Willy me demanda de l'aide pour r&eacute;aliser une interface entre son orchestrion et son
 PC, afin de pouvoir enregistrer et rejouer les airs du cylindre via
 MIDI. Il n'&eacute;tait pas tr&eacute;s compliqu&eacute; pour moi, en
 partant du design de la MIDIbox64, de cr&eacute;er une application qui
@@ -217,7 +217,7 @@ midio128.ini.</i></p>
    <dt></dt>
               <h2>  Merger MIDI </h2>
    <dd>
-                <p class="DESC">Le Merger MIDI doit &ecirc;tre activ&eacute; dans le fichier midio128.ini (voir <a href="midio128/mk_midio128_syx.zip">mk_midio128_syx.zip</a>).
+                <p class="DESC">Le Merger MIDI doit &ecirc;tre activ&eacute; dans le fichier midio128.ini (voir mk_midio128_syx.zip).
 Si vous l'activez, la MIDIO128 renverra tous les
 &eacute;v&egrave;nement MIDI entrants vers le port MIDI Out. Cela vous
 permet de cascader plusieurs appareils MIDI, par exemple de brancher
@@ -250,7 +250,7 @@ aident &agrave; isoler la MIDIO128 d'autres mat&eacute;riels critiques.</p>
    <dt></dt>
               <h2>  Comment configurer la MIDIO128 </h2>
    <dd>
-                <p class="DESC">Utilisez le script <a href="midio128/mk_midio128_syx.zip">mk_midio128_syx.zip</a> pour assigner les &eacute;v&egrave;nements MIDI aux I/O et l'&eacute;diteur de Serge <a href="http://miostools.midibox.org" target="_blank">SysExBox</a> pour transf&eacute;rer les donn&eacute;es de configuration &agrave; la MIDIO128.</p>
+                <p class="DESC">Utilisez le script mk_midio128_syx.zip pour assigner les &eacute;v&egrave;nements MIDI aux I/O et l'&eacute;diteur de Serge <a href="https://miostools.midibox.org" target="_blank">SysExBox</a> pour transf&eacute;rer les donn&eacute;es de configuration &agrave; la MIDIO128.</p>
    </dd>
             </dl>
 
@@ -261,12 +261,12 @@ aident &agrave; isoler la MIDIO128 d'autres mat&eacute;riels critiques.</p>
                 <table border="0" cellpadding="0" cellspacing="5" width="100%">
     <tbody>
                     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Sch&eacute;mas &amp; PCBs</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Sch&eacute;mas &amp; PCBs</strong></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Fichier</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Taille</strong></font></td>
-      <td class="TABCOLOR1" nowrap="nowrap"><font size="2"><strong>Description</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Fichier</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Taille</strong></span></td>
+      <td class="TABCOLOR1" nowrap="nowrap"><span class="fs-small"><strong>Description</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mbhp.html">MBHP</a></td>
@@ -274,7 +274,7 @@ aident &agrave; isoler la MIDIO128 d'autres mat&eacute;riels critiques.</p>
       <td class="TABCOLOR2">voir MIDIbox Hardware Platform</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Firmware</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Firmware</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mios_download.html">MIOS Download</a></td>
@@ -292,10 +292,10 @@ aident &agrave; isoler la MIDIO128 d'autres mat&eacute;riels critiques.</p>
       <td class="TABCOLOR2">Le ChangeLog de la MIDIO128&nbsp;</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>G&eacute;n&eacute;rateur de fichier "</strong></font><font size="3"><strong>.syx"&nbsp;</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>G&eacute;n&eacute;rateur de fichier "</strong></span><span class="fs-medium"><strong>.syx"&nbsp;</strong></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="midio128/mk_midio128_syx.zip">mk_midio128_syx.zip</a></td>
+      <td class="TABCOLOR2">mk_midio128_syx.zip</td>
       <td class="TABCOLOR2">11k</td>
       <td class="TABCOLOR2">Pour cr&eacute;er les dumps de configuration pour la MIDIO128</td>
     </tr>
@@ -305,15 +305,15 @@ aident &agrave; isoler la MIDIO128 d'autres mat&eacute;riels critiques.</p>
       <td class="TABCOLOR2">L'impl&eacute;mentation SysEx&nbsp;</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Gestionnaire de</strong></font><font size="3"><strong> Download/Upload&nbsp;</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Gestionnaire de</strong></span><span class="fs-medium"><strong> Download/Upload&nbsp;</strong></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://miostools.midibox.org" target="_blank">miostools.midibox.org</a></td>
+      <td class="TABCOLOR2"><a href="https://miostools.midibox.org" target="_blank">miostools.midibox.org</a></td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">Gestionnaire de Download/Upload par <a href="mailto:serge@programmeert.com">Serge</a></td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>PCBs alternatifs (voir aussi <a href="mbhp.html">MBHP</a>)</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>PCBs alternatifs (voir aussi <a href="mbhp.html">MBHP</a>)</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="midio128/midio128_pcb_rasmus.zip">midio128_pcb_rasmus.zip</a></td>
@@ -326,7 +326,7 @@ aident &agrave; isoler la MIDIO128 d'autres mat&eacute;riels critiques.</p>
       <td class="TABCOLOR2">mod&egrave;le de PCB par <a href="mailto:roman.krause@online-club.de">Roman Krause</a></td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Misc.</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Misc.</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="http://forum.ucapps.de">MIDIbox Forum</a></td>
@@ -334,7 +334,7 @@ aident &agrave; isoler la MIDIO128 d'autres mat&eacute;riels critiques.</p>
       <td class="TABCOLOR2">Le support du Forum MIDIbox</td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://wiki.midibox.org" target="_blank">MIDIbox Wiki</a></td>
+      <td class="TABCOLOR2"><a href="https://wiki.midibox.org" target="_blank">MIDIbox Wiki</a></td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">Une foule d'informations compl&eacute;mentaires sur les MIDIbox, MIOS et la MIDIO128</td>
     </tr>
@@ -364,7 +364,7 @@ aident &agrave; isoler la MIDIO128 d'autres mat&eacute;riels critiques.</p>
       <td class="TABCOLOR2">Une photo de l'interface MIDI pour le Frati&nbsp;</td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://mmd.foxtail.com/Tech/mvdReijden.html">mvdReijden.html</a></td>
+      <td class="TABCOLOR2"><a href="https://mmd.foxtail.com/Tech/mvdReijden.html">mvdReijden.html</a></td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">Une article sur le projet MIDIO128 par Willy van Reijden</td>
     </tr>

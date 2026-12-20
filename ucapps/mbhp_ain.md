@@ -2,7 +2,7 @@
 
 # MIDIbox Hardware Platform, Analog IN Module
 
-<center><img src="mbhp/mbhp_ainx4.jpg" width="500" height="428"></center>
+<div><img src="mbhp/mbhp_ainx4.jpg" width="500" height="428"></div>
 
 **Note: the MBHP_AIN module is only used by MIOS8 based applications which are running on the [MBHP_CORE](mbhp_core.html) module. For MIOS32 based applications, e.g. running on a [MBHP_CORE_LPC17](mbhp_core_lpc17.html) module, please use [MBHP_AINSER64](mbhp_ainser64.html)!**
 
@@ -12,13 +12,13 @@ The AIN module comes with 4051 multiplexers for analog signals, each multiplexer
   <dd>
   <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
     <tr>
-      <td colspan="4" class="TABCOLOR1">PCB data, can be viewed, modified and converted with <a href="http://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a>. The .pdf based schematic has been created with <a href="http://opencircuitdesign.com/xcircuit" target="_blank">xcircuit</a>. There are no special eagle schematics available, since components have been netlisted in the .brd file directly!</td>
+      <td colspan="4" class="TABCOLOR1">PCB data, can be viewed, modified and converted with <a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a>. The .pdf based schematic has been created with <a href="https://opencircuitdesign.com/xcircuit" target="_blank">xcircuit</a>. There are no special eagle schematics available, since components have been netlisted in the .brd file directly!</td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Module</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Schematic</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Layout Data</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Quick-view</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Module</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Schematic</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Layout Data</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Quick-view</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><i>MBHP_AINX4_V2</i></td>
@@ -29,17 +29,17 @@ The AIN module comes with 4051 multiplexers for analog signals, each multiplexer
   </table></dd>
   <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
     <tr>
-      <td colspan="4" class="TABCOLOR1"><font size="3">Additional informations</font></td>
+      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">Additional informations</span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>File</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Size</strong></font></td>
-      <td nowrap class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>File</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Size</strong></span></td>
+      <td nowrap class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mbhp/mbhp_ainx4_orderlist.txt">mbhp_ainx4_orderlist.txt</a></td>
       <td class="TABCOLOR2">1k</td>
-      <td class="TABCOLOR2"><a href="http://www.reichelt.de/" target="_blank">Reichelt</a> orderlist</td>
+      <td class="TABCOLOR2"><a href="https://www.reichelt.de/" target="_blank">Reichelt</a> orderlist</td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mbhp/mbhp_ainx4_64pots.pdf">mbhp_ainx4_64pots.pdf</a></td>
@@ -61,9 +61,9 @@ The AIN module comes with 4051 multiplexers for analog signals, each multiplexer
 <p class="DESC">Following interfaces are provided by the ainx4 module:</p>
   <dd><table class="BOX" width="100%" border="1" cellspacing="5" cellpadding="0">
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Name</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>No. of pins</strong></font></td>
-      <td nowrap class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Name</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>No. of pins</strong></span></td>
+      <td nowrap class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2">J1, J2, J3, J4</td>
@@ -92,12 +92,12 @@ The AIN module comes with 4051 multiplexers for analog signals, each multiplexer
 <dl>
    <dt><h2>  Used Components </h2></dt>
    <dd>
-<p class="DESC">Here a list of the used components. A complete orderlist for <a href="http://www.reichelt.de" target="_blank">Reichelt</a> can be found <a href="mbhp/mbhp_ainx4_orderlist.txt">here</a>, Mouser partlist for the US: see <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV's Website</a>, if you have a orderlist for a distributor on your country, feel free publish it on this page!</p>
+<p class="DESC">Here a list of the used components. A complete orderlist for <a href="https://www.reichelt.de" target="_blank">Reichelt</a> can be found <a href="mbhp/mbhp_ainx4_orderlist.txt">here</a>, Mouser partlist for the US: see <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV's Website</a>, if you have a orderlist for a distributor on your country, feel free publish it on this page!</p>
   <dd><table class="BOX" width="100%" border="1" cellspacing="5" cellpadding="0">
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Part Name</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Value</strong></font></td>
-      <td nowrap class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Part Name</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Value</strong></span></td>
+      <td nowrap class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2">IC1, IC2, IC3, IC4</td>
@@ -128,39 +128,39 @@ The AIN module comes with 4051 multiplexers for analog signals, each multiplexer
   <dd>
   <dd><table cellspacing="0" cellpadding="0">
     <tr>
-      <td><img src="mbhp/mbhp_ain_1.jpg" width="280" height="123" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_ain_1.jpg" width="280" height="123" border="0" alt="Start with soldering the 9 bridges which save you from creating a 2-layer board."></td>
       <td class="TABCOLOR2">Start with soldering the 9 bridges which save you from creating a 2-layer board. You can use the cutted legs of caps and resistors, before you throw them away after you finished all the modules! :-)</td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_ain_3.jpg" width="280" height="123" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_ain_3.jpg" width="280" height="123" border="0" alt="Mount the sockets and connectors."></td>
       <td class="TABCOLOR2">Mount the sockets and connectors.<br><b>Note:</b> analog experts suggest not to use sockets here, search in the web for the reasons. For beginners I strongly suggest the use of sockets! </td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_ain_4.jpg" width="280" height="118" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_ain_4.jpg" width="280" height="118" border="0" alt="4 additional bridges have to be connected via isolated cables between the analog outputs of the 4051 and J5"></td>
       <td class="TABCOLOR2">4 additional bridges have to be connected via isolated cables between the analog outputs of the 4051 and J5</td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_ain_5.jpg" width="280" height="272" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_ain_5.jpg" width="280" height="272" border="0" alt="This picture shows how to connect two AINX4 modules together."></td>
       <td class="TABCOLOR2">This picture shows how to connect two AINX4 modules together. The J6 plugs (address pins) have to be joined 1:1, same with the power supply pins of J5</td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_ain_10.jpg" width="280" height="126" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_ain_10.jpg" width="280" height="126" border="0" alt="Add also the four additional Bypass Caps between Vdd and ground of each chip on the bottom side of the PCB as close to the..."></td>
       <td class="TABCOLOR2">Add also the four additional Bypass Caps between Vdd and ground of each chip on the bottom side of the PCB as close to the +5V power input of the 4051 as possible. They improve the power integrity. Since there isn't a ground rail near by the +5V input, I've used a so called "shrink hose" (german: Schrumpfschlauch) to isolate the cap leg which goes to ground.</td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_ain_6.jpg" width="280" height="305" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_ain_6.jpg" width="280" height="305" border="0" alt="Now add the connection cable to the core module."></td>
       <td class="TABCOLOR2">Now add the connection cable to the core module. See also the <a href="mbhp/mbhp_midibox64.gif">MIDIbox64 Module Diagramm</a> and <a href="mbhp/mbhp_ainx4_64pots.pdf">mbhp_ainx4_64pots.pdf</a> for further details.</td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_ain_7.jpg" width="280" height="254" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_ain_7.jpg" width="280" height="254" border="0" alt="Connection to the core module."></td>
       <td class="TABCOLOR2">Connection to the core module.</td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_ain_8.jpg" width="280" height="142" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_ain_8.jpg" width="280" height="142" border="0" alt="Two AINX4 modules connected with 64 pots (backside)"></td>
       <td class="TABCOLOR2">Two AINX4 modules connected with 64 pots (backside)</td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_ain_9.jpg" width="280" height="142" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_ain_9.jpg" width="280" height="142" border="0" alt="Two AINX4 modules connected with 64 pots (frontside)."></td>
       <td class="TABCOLOR2">Two AINX4 modules connected with 64 pots (frontside). It's on you how to attach the modules on the chassis</td>
     </tr>
   </table></dd>

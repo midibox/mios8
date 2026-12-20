@@ -2,7 +2,7 @@
 
 # MIDIbox Hardware Platform, CORE_STM32 Module
 
-<center><img src="mbhp/mbhp_core_stm32_v2.jpg" width="550" height="413"></center>
+<div><img src="mbhp/mbhp_core_stm32_v2.jpg" width="550" height="413"></div>
 
 After 10 years of using the [PIC](mbhp_core.html) as microcontroller for the MIDIbox Hardware Platform, and living with all the limitations, I decided to switch to a modern 32bit controller in order to develop more powerful applications, and to give other programmers the possibility to realize their own ideas without the need for learning assembly language once performance or memory utilisation does matter.
 
@@ -19,8 +19,8 @@ At 2008 while I evaluated different microcontrollers, it turned out, that <a hre
 - STM32 is supplied at 3.3V, but 5V tolerant inputs allow to access all existing MBHP modules without additional hardware. Even for output functions no level shifters are required when pins are used in Open Drain mode with external Pull-Up to 5V
 - Performance boost by using the DMA for background operations, such as scanning DIN/DOUT modules, analog inputs but also I2S transfers (Audio Output) w/o loading the CPU
 - Very helpful peripheral driver library provided by STM
-- Supported by a free available Realtime Operating System: <a href="http://www.freertos.org" target="_blank">FreeRTOS</a>
-- Supported by <a href="http://openocd.berlios.de/web/" target="_blank">OpenOCD</a> for flashing a virgin device and debugging via JTAG
+- Supported by a free available Realtime Operating System: <a href="https://www.freertos.org" target="_blank">FreeRTOS</a>
+- Supported by <a href="https://openocd.berlios.de/web/" target="_blank">OpenOCD</a> for flashing a virgin device and debugging via JTAG
 - Fast upload of application code via USB MIDI (ca. 14..17kb/s) - thanks to the [MIOS32 Bootloader](mios32_bootstrap_newbies.html) no JTAG or COM programmer required for common users
 - Due to improved performance, it allowed me to program MIOS32 and some first applications completely in C. This finally makes MIDIbox applications portable, e.g. it is possible to emulate a MIDIbox on a PC/Mac.
 
@@ -40,13 +40,13 @@ Ok, enough praises for this nice toy. Here a list of issues/imperfections I don'
    <dd>
    <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
     <tr>
-      <td colspan="4" class="TABCOLOR1">PCB data, can be viewed, modified and converted with <a href="http://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a>. The .pdf based schematic has been created with <a href="http://opencircuitdesign.com/xcircuit" target="_blank">xcircuit</a>. There are no special eagle schematics available, since components have been netlisted in the .brd file directly!</td>
+      <td colspan="4" class="TABCOLOR1">PCB data, can be viewed, modified and converted with <a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a>. The .pdf based schematic has been created with <a href="https://opencircuitdesign.com/xcircuit" target="_blank">xcircuit</a>. There are no special eagle schematics available, since components have been netlisted in the .brd file directly!</td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Module</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Schematic</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Layout Data</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Quick-view</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Module</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Schematic</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Layout Data</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Quick-view</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><i>MBHP_CORE_STM32_V2</i></td>
@@ -57,17 +57,17 @@ Ok, enough praises for this nice toy. Here a list of issues/imperfections I don'
   </table></dd>
   <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
     <tr>
-      <td colspan="4" class="TABCOLOR1"><font size="3">Additional informations</font></td>
+      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">Additional informations</span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>File</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Size</strong></font></td>
-      <td nowrap class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>File</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Size</strong></span></td>
+      <td nowrap class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mbhp/mbhp_core_stm32_orderlist.txt">mbhp_core_stm32_orderlist.txt</a></td>
       <td class="TABCOLOR2">1k</td>
-      <td class="TABCOLOR2"><a href="http://www.reichelt.de/" target="_blank">Reichelt</a> orderlist</td>
+      <td class="TABCOLOR2"><a href="https://www.reichelt.de/" target="_blank">Reichelt</a> orderlist</td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mbhp/mbhp_core_stm32_midi3_extension.pdf">mbhp_core_stm32_midi3_extension.pdf</a></td>
@@ -84,9 +84,9 @@ Ok, enough praises for this nice toy. Here a list of issues/imperfections I don'
 <p class="DESC">Following interfaces are provided by the core module:
   <dd></dd></p><table class="BOX" width="100%" border="1" cellspacing="5" cellpadding="0">
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Name</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>No. of pins</strong></font></td>
-      <td nowrap class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Name</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>No. of pins</strong></span></td>
+      <td nowrap class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2">J1</td>
@@ -191,7 +191,7 @@ The application is started when these jumpers are <b>NOT</b> connected!</td>
   <dd>
   <dd><table cellspacing="2" cellpadding="2">
     <tr>
-      <td><img src="mbhp/mbhp_core_stm32_2.jpg" width="280" height="246" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_core_stm32_2.jpg" width="280" height="246" border="0" alt="This is the minimum number of components to get a sign of life from a preburned STM32 chip which already contains the MIOS32..."></td>
       <td class="TABCOLOR2">This is the minimum number of components to get a sign of life from a preburned STM32 chip which already contains the <a href="mios32_bootstrap_newbies.html">MIOS32 bootloader</a>:
 <ul class="CL">
 <li>the USB socket (to supply 5V from a USB port)
@@ -210,14 +210,14 @@ USB transfers are not possible at this low frequency!
       </td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_core_stm32_3.jpg" width="280" height="206" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_core_stm32_3.jpg" width="280" height="206" border="0" alt="Disconnect the USB cable, and add the 12 MHz crystal and the two 33 pF caps C1/C2."></td>
       <td class="TABCOLOR2">Disconnect the USB cable, and add the 12 MHz crystal and the two 33 pF caps C1/C2.<br>
 Once the chip is powered again, the LED will flash much faster with a period of 1 second.<br>
 It will only flash three times, thereafter the (default test) application is started. It's up to the application how the on-board LED is used thereafter.
       </td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_core_stm32_4.jpg" width="280" height="237" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_core_stm32_4.jpg" width="280" height="237" border="0" alt="Disconnect the USB cable, and add the two 27 Ohm resistors R9 and R10 the 1k pull-up resistor R14 Connect the USB cable..."></td>
       <td class="TABCOLOR2">Disconnect the USB cable, and add 
 <ul class="CL">
 <li>the two 27 Ohm resistors R9 and R10
@@ -232,7 +232,7 @@ After two seconds (LED stopped flashing) your OS should report a new MIDI port.
       </td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_core_stm32_5.jpg" width="280" height="189" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_core_stm32_5.jpg" width="280" height="189" border="0" alt="Disconnect the USB cable, and add the 100 nF bypass caps C3, C4, C5, C6, C7, C16 the 10 uF cap C17 the 100k resistor R1 41k..."></td>
       <td class="TABCOLOR2">Disconnect the USB cable, and add
 <ul class="CL">
 <li>the 100 nF bypass caps C3, C4, C5, C6, C7, C16
@@ -250,7 +250,7 @@ Remove the jumper to start the application.
       </td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_core_stm32_6.jpg" width="280" height="193" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_core_stm32_6.jpg" width="280" height="193" border="0" alt="Add Jumper J23 (Boot0) and MIDI Link port J11 to the board."></td>
       <td class="TABCOLOR2">Add 
 <ul class="CL">
   <li>Jumper J23 (Boot0)
@@ -261,7 +261,7 @@ Accordingly, following advice is only relevant for the case that you neither own
       </td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_core_stm32_7.jpg" width="280" height="189" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_core_stm32_7.jpg" width="280" height="189" border="0" alt="Let's stuff the MIDI interface circuit: 220 Ohm Resistors R20, R21, R22, R25, R26, R27 1k Resistors R18, R23 4k7 Resistors..."></td>
       <td class="TABCOLOR2">Let's stuff the MIDI interface circuit:
 <ul class="CL">
   <li> 220 Ohm Resistors R20, R21, R22, R25, R26, R27
@@ -274,12 +274,12 @@ Accordingly, following advice is only relevant for the case that you neither own
       </td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_core_stm32_io_test_query.gif" width="280" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_core_stm32_io_test_query.gif" width="280" border="0" alt="Check each MIDI In/Out port by connecting it via a common MIDI interface to your computer, opening MIOS Studio, selecting..."></td>
       <td class="TABCOLOR2">Check each MIDI In/Out port by connecting it via a common MIDI interface to your computer, opening MIOS Studio, selecting the correct MIDI interface, and using the "Query" button. If the core responds with some informative messages, the bidirectional communication is working.
       </td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_core_stm32_8.jpg" width="280" height="210" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_core_stm32_8.jpg" width="280" height="210" border="0" alt="The LCD interface: 16 pin socket and 74HC595 (IC2) BC337 Transistor T1 100 nF cap C14 two 10k Trimmpots P1, P2 10k Resistor..."></td>
       <td class="TABCOLOR2">The LCD interface:
 <ul class="CL">
   <li> 16 pin socket and 74HC595 (IC2)
@@ -293,7 +293,7 @@ Note that the second LCD (connected to J15B) is only supported by a small number
       </td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_core_stm32_9.jpg" width="280" height="210" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_core_stm32_9.jpg" width="280" height="210" border="0" alt="Serial ports consist of: 2x5 DIL headers J8/9, J16 and J19 Pull-Up resistors arrays R30, R32 (41k arrays) and R31 (4220 Ohm..."></td>
       <td class="TABCOLOR2">Serial ports consist of:
 <ul class="CL">
   <li> 2x5 DIL headers J8/9, J16 and J19
@@ -304,14 +304,14 @@ Pull-Up resistors are only required if a 5V supplied module is connected to a se
       </td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_core_stm32_10.jpg" width="280" height="222" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_core_stm32_10.jpg" width="280" height="222" border="0" alt="For J8/J9 (R31) it is recommended to use 220 Ohm resistors, especially if many DIN/DOUT modules are connected."></td>
       <td class="TABCOLOR2">For J8/J9 (R31) it is recommended to use 220 Ohm resistors, especially if many DIN/DOUT modules are connected. For other ports 4*1k arrays are sufficient and recommended as long as the 5V option is used (again: leave out the array if 3.3V option is used!).<br>
 If you are planning to use the core module for different applications, you can use SIP socket strips for the 3 resistor arrays, so that you are able to remove/replace them whenever required. The 5 pins of the arrays can be extended with cutted resistor legs (yeah - here we need them again)<br>
 TODO: provide table with all the options
       </td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_core_stm32_11.jpg" width="280" height="210" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_core_stm32_11.jpg" width="280" height="210" border="0" alt="Add the components for the remaining ports: 2x5 DIL headers for J5A/B/C 2 pin header J18, 1k resistor R11, 1N4148 diode for..."></td>
       <td class="TABCOLOR2">Add the components for the remaining ports:
 <ul class="CL">
   <li>2x5 DIL headers for J5A/B/C
@@ -320,7 +320,7 @@ TODO: provide table with all the options
       </li></ul></td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_core_stm32_12.jpg" width="280" height="228" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_core_stm32_12.jpg" width="280" height="228" border="0" alt="Finally add the 7805 based voltage regulation unit if the core shouldn't be supplied via USB, but by an external PSU or..."></td>
       <td class="TABCOLOR2">Finally add the 7805 based voltage regulation unit if the core shouldn't be supplied via USB, but by an external PSU or transformer:
 <ul class="CL">
   <li>2200 uF cap C8, 330 nF cap C9
@@ -334,7 +334,7 @@ Note that USB Power Jumper J17 <b>has to be removed</b> when the core is supplie
       </td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_core_stm32_v2.jpg" width="280" height="210" border="0" alt=""></td>
+      <td><img src="mbhp/mbhp_core_stm32_v2.jpg" width="280" height="210" border="0" alt="DONE! :-)"></td>
       <td class="TABCOLOR2"><b>DONE! :-)</b>
       </td>
     </tr>
@@ -358,8 +358,8 @@ In fact, the required equipment is more expensive than buying a board with preas
   <dd>
   <p class="INFO">The pinning of the 2x8 LCD connectors J15A and J15B is mirrored to simplify the cabling of common 2x40 displays (and partly due to historical reasons - it's originated from the so called "UltraPCB").<br>
 Following pictures illustrate the orientation of the IDC connectors:
-</p><p></p><center><img src="mbhp/mbhp_core_stm32_lcd_cable1.jpg" width="550" height="344"></center>
-<p></p><center><img src="mbhp/mbhp_core_stm32_lcd_cable2.jpg" width="550" height="317"></center>
+</p><p></p><div><img src="mbhp/mbhp_core_stm32_lcd_cable1.jpg" width="550" height="344"></div>
+<p></p><div><img src="mbhp/mbhp_core_stm32_lcd_cable2.jpg" width="550" height="317"></div>
   </dd>
 </dl>
 

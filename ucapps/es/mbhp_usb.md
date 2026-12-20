@@ -4,11 +4,11 @@
 
 ## NOTA: HAY UN M&Oacute;DULO USB ALTERNATIVO DE BAJO COSTE [EN DESARROLLO](mbhp_usb_pic.html)!
 
-<center><img src="mbhp/mbhp_usb.jpg" height="384" width="512"></center>
+<div><img src="mbhp/mbhp_usb.jpg" height="384" width="512"></div>
 
 El m&oacute;dulo USB tiene 2 puertos MIDI In y 2
 puertos MIDI Out que est&aacute;n enlazados al ordenador via USB. El
-controlador est&aacute; basado en la [Definici&oacute;n de Clase de Dispositivo (Device Class Definition)](http://www.usb.org/developers/devclass_docs/midi10.pdf) de <a href="http://www.usb.org" target="_blank">www.usb.org</a> y funciona con todos los sistemas operativos que soporten esta clase:: WinME, Win2k, WinXP, Mac OS X, Linux, <a href="http://www.pegasosppc.com/" target="_blank">Pegasos</a>, MorphOS y OS4.\
+controlador est&aacute; basado en la [Definici&oacute;n de Clase de Dispositivo (Device Class Definition)](https://www.usb.org/sites/default/files/midi10.pdf) de <a href="https://www.usb.org" target="_blank">www.usb.org</a> y funciona con todos los sistemas operativos que soporten esta clase:: WinME, Win2k, WinXP, Mac OS X, Linux, <a href="http://www.pegasosppc.com/" target="_blank">Pegasos</a>, MorphOS y OS4.\
 <i>Nota: la clase de dispositivo MIDI-USB&nbsp; **not**&nbsp;soportada por Win95, Win98, Win98SE, OS/2 o Mac OS9!</i>
 
 De momento el m&oacute;dulo solo se ha probado
@@ -47,7 +47,7 @@ Pero tambi&eacute;n hay buenas noticias:
 El firmware del USB est&aacute; escrito en C, c&oacute;digo abierto para aquellos que quieran mejorar su controlador o solo den sus
 primeros pasos en el mundo de los USB. El c&oacute;digo se ha
 desarrollado con la herramienta gratu&iacute;ta EZ-USB que se puede
-descargar de la web de <a href="http://www.cypress.com/" target="_blank">Cypress.</a>
+descargar de la web de <a href="https://www.cypress.com/" target="_blank">Cypress.</a>
 (Design Resources-&gt;Developer Kits-&gt;Universal Serial Bus-&gt;Full
 Speed Peripherals-&gt;AN2131-DK001 EZ-USB Development Kit-&gt;EZ-USB
 Development Tools V2.61.700 - 62 MB!).\
@@ -56,7 +56,7 @@ herramientas no son necesarias para hacer funcionar el m&oacute;dulo
 MBHP USB, el panel de control que permite cargar el firmware viene en
 el paquete mbhp_usb_v1_2.zip!
 
-El coraz&oacute;n del m&oacute;dulo es el AN2131SC de [Cypress](http://www.cypress.com), un derivado de 8051 con perif&eacute;rico USB integrado. La ventaja de este chip es su disponibilidad ([Reichelt](http://www.reichelt.de): 10.50 EUR, [DigiKey](http://www.digikey.com/):
+El coraz&oacute;n del m&oacute;dulo es el AN2131SC de [Cypress](https://www.cypress.com), un derivado de 8051 con perif&eacute;rico USB integrado. La ventaja de este chip es su disponibilidad ([Reichelt](https://www.reichelt.de): 10.50 EUR, [DigiKey](https://www.digikey.com/):
 US $10.50), la memoria SDRAM de 8k integrada, que te evita tener que
 instalar una memoria externa, el bootloader IIC que carga el firmware
 desde una EEPROM (24LC64) a una SRAM durante el encendido, y, por
@@ -76,17 +76,17 @@ electr&oacute;nicas no cuesten m&aacute;s de 20 &euro;. Es solo una
 alternativa para verdaderos entusiastas de la electr&oacute;nica o para
 los que hayan terminado con &eacute;xito todos los m&oacute;dulos MBHP
 y ...&iexcl;busquen un nuevo desaf&iacute;o! ;-)\
-Si est&aacute;s buscando una alternativa barata, compra un <a href="http://www.m-audio.com" target="_blank">M-Audio MIDIsport 2x2</a> &nbsp;por unos 90 &euro;, busca un dispositivo similar en&nbsp;<a href="http://www.ebay.de" target="_blank">EBay</a> o&nbsp;compra algunas tarjetas de sonido con interfaz MIDI de segunda mano.
+Si est&aacute;s buscando una alternativa barata, compra un <a href="https://www.m-audio.com" target="_blank">M-Audio MIDIsport 2x2</a> &nbsp;por unos 90 &euro;, busca un dispositivo similar en&nbsp;<a href="https://www.ebay.de" target="_blank">EBay</a> o&nbsp;compra algunas tarjetas de sonido con interfaz MIDI de segunda mano.
 <dl>
    <dt></dt><h2>  Descarga </h2>
    <dd>
    </dd><dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
     <tbody><tr>
-      <td colspan="4" class="TABCOLOR1"><font size="3">Los datos PCB se pueden visionar, modificar y convertir con&nbsp;<a href="http://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a></font></td>
+      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">Los datos PCB se pueden visionar, modificar y convertir con&nbsp;<a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>M&oacute;dulo</strong></font></td><td class="TABCOLOR1"><font size="2"><strong>Esquema</strong></font></td><td class="TABCOLOR1"><font size="2"><strong>Datos de Base</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Vista R&aacute;pida</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>M&oacute;dulo</strong></span></td><td class="TABCOLOR1"><span class="fs-small"><strong>Esquema</strong></span></td><td class="TABCOLOR1"><span class="fs-small"><strong>Datos de Base</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Vista R&aacute;pida</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><i>MBHP_USB_V1</i></td>
@@ -111,11 +111,11 @@ prefabricada ver&aacute;s que esa conexi&oacute;n ya est&aacute; hecha.</td></tr
   </tbody></table></dd>
   <dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
     <tbody><tr>
-      <td colspan="4" class="TABCOLOR1"><font size="3">Firmware</font></td>
+      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">Firmware</span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>archivo</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Tama&ntilde;o</strong></font></td><td class="TABCOLOR1" nowrap="nowrap"><font size="2"><strong><span style="text-decoration: underline;">Descripci&oacute;n</span></strong></font></td></tr><tr><td class="TABCOLOR2"><a href="mbhp/mbhp_usb_v1_2.zip">mbhp_usb_v1_2.zip</a></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>archivo</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Tama&ntilde;o</strong></span></td><td class="TABCOLOR1" nowrap="nowrap"><span class="fs-small"><strong><span style="text-decoration: underline;">Descripci&oacute;n</span></strong></span></td></tr><tr><td class="TABCOLOR2"><a href="mbhp/mbhp_usb_v1_2.zip">mbhp_usb_v1_2.zip</a></td>
       <td class="TABCOLOR2">453k</td>
       <td class="TABCOLOR2">Este
 paquete contiene el firmware pre-compilado, el c&oacute;digo fuente y
@@ -128,16 +128,16 @@ entre v1_1 y v1_2: &iexcl;cada puerto es precargado con 128 bytes!</td>
   </tbody></table></dd>
   <dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
     <tbody><tr>
-      <td colspan="4" class="TABCOLOR1"><font size="3">Informaci&oacute;n adicional</font></td>
+      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">Informaci&oacute;n adicional</span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Archivo</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Tama&ntilde;o</strong></font></td><td class="TABCOLOR1" nowrap="nowrap"><font size="2"><strong>descripci&oacute;n</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Archivo</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Tama&ntilde;o</strong></span></td><td class="TABCOLOR1" nowrap="nowrap"><span class="fs-small"><strong>descripci&oacute;n</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mbhp/mbhp_usb_orderlist.txt">mbhp_usb_orderlist.txt</a></td>
       <td class="TABCOLOR2">1k</td>
-      <td class="TABCOLOR2"><a href="http://www.reichelt.de/" target="_blank">Lista de &nbsp;pedido para Reichelt</a></td></tr><tr><td class="TABCOLOR2"><a href="mbhp/mbhp_usb_connections_case1.pdf">mbhp_usb_connections_case1.pdf</a></td>
+      <td class="TABCOLOR2"><a href="https://www.reichelt.de/" target="_blank">Lista de &nbsp;pedido para Reichelt</a></td></tr><tr><td class="TABCOLOR2"><a href="mbhp/mbhp_usb_connections_case1.pdf">mbhp_usb_connections_case1.pdf</a></td>
       <td class="TABCOLOR2">5k</td>
       <td class="TABCOLOR2">C&oacute;mo conectar 1 m&oacute;dulo core y un teclado MIDI</td></tr><tr><td class="TABCOLOR2"><a href="mbhp/mbhp_usb_connections_case2.pdf">mbhp_usb_connections_case2.pdf</a></td>
       <td class="TABCOLOR2">5k</td>
@@ -152,9 +152,9 @@ entre v1_1 y v1_2: &iexcl;cada puerto es precargado con 128 bytes!</td>
 <p class="DESC">El m&oacute;dulo USB provee las siguientes interfaces:</p>
   </dd><dd><table class="BOX" border="1" cellpadding="0" cellspacing="5" width="100%">
     <tbody><tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Nombre</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>No.de pins</strong></font></td>
-      <td class="TABCOLOR1" nowrap="nowrap"><font size="2"><strong>Descripci&oacute;n</strong></font></td></tr><tr><td class="TABCOLOR2">J1</td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Nombre</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>No.de pins</strong></span></td>
+      <td class="TABCOLOR1" nowrap="nowrap"><span class="fs-small"><strong>Descripci&oacute;n</strong></span></td></tr><tr><td class="TABCOLOR2">J1</td>
       <td class="TABCOLOR2">2</td>
       <td class="TABCOLOR2">Puerto
 de alimentaci&oacute;n externa. Se puede usar para alimentar el
@@ -213,7 +213,7 @@ quieres &nbsp;proveer el m&oacute;dulo core, usa J1 en su lugar.</td>
 <dl>
    <dt></dt><h2>  Componentes Utilizados </h2>
    <dd>
-<p class="DESC">Aqu&iacute; hay una lista de los componentes usados. Puedes encontrar una lista de pedido completa para <a href="http://www.reichelt.de" target="_blank">Reichelt</a> pulsando <a href="mbhp/mbhp_usb_orderlist.txt">aqu&iacute;</a>, lista de partes Mouser para US: ver <a href="http://mbhp.coinoptech.com" target="_blank">P&aacute;gina Web de SmashTV; </a>si tienes una lista de pedido para un distribuidor de tu pa&iacute;s, si&eacute;ntete libre de publicarla aqu&iacute;!</p>
+<p class="DESC">Aqu&iacute; hay una lista de los componentes usados. Puedes encontrar una lista de pedido completa para <a href="https://www.reichelt.de" target="_blank">Reichelt</a> pulsando <a href="mbhp/mbhp_usb_orderlist.txt">aqu&iacute;</a>, lista de partes Mouser para US: ver <a href="http://mbhp.coinoptech.com" target="_blank">P&aacute;gina Web de SmashTV; </a>si tienes una lista de pedido para un distribuidor de tu pa&iacute;s, si&eacute;ntete libre de publicarla aqu&iacute;!</p>
   </dd>
 </dl>
 
@@ -285,7 +285,7 @@ sin el controlador EZ-USB y en otros sistemas operativos.</p>
 <dl>
   <dt></dt><h2>  Funcionamiento </h2>
   <dd>
-<p class="DESC">El funcionamiento no es problema ;-) ver tambi&eacute;n <a href="http://www.midibox.org/forum/index.php?topic=2342.0">los resultados de Benchmark</a></p></dd></dl>
+<p class="DESC">El funcionamiento no es problema ;-) ver tambi&eacute;n <a href="https://www.midibox.org/forum/index.php?topic=2342.0">los resultados de Benchmark</a></p></dd></dl>
 
 <dl><h2>  Cr&eacute;ditos </h2>
   <dd><p class="DESC">Muchas

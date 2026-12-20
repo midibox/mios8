@@ -14,7 +14,7 @@ v&eacute;rifier quels &eacute;v&egrave;nements MIDI
 "sortent" de votre MIDIBOX. La plupart des moniteurs MIDI vous
 permettent de renvoyer (en interne) les donn&eacute;es MIDI sur le
 MIDI in de votre carte son ou de votre synth&eacute;tiseur logiciel.
-Je vous recommande&nbsp;<a href="http://www.midiox.com" target="_blank">MIDI-OX</a>&nbsp;de Jamie O'Connell et Jerry Jorgenrud qui est tr&eacute;s complet,
+Je vous recommande&nbsp;<a href="https://www.midiox.com" target="_blank">MIDI-OX</a>&nbsp;de Jamie O'Connell et Jerry Jorgenrud qui est tr&eacute;s complet,
 et bien s&ucirc;r MIOS Studio qui dispose aussi d'une
 fen&ecirc;tre de monitoring MIDI et de possibilit&eacute; de
 mappage des ports!
@@ -449,7 +449,7 @@ Reaktor plus bas..</p></td>
   </tr>
   <tr>   
      <td><img src="midibox64e_tutor/cs48.gif" alt="EncMode" height="38" width="194"></td>
-     <td><p class="DESC">00 +/- speed est le mode g&eacute;r&eacute; par les produits de <a href="http://www.steinberg.de" target="_blank">Steinberg</a>&nbsp;.</p></td>
+     <td><p class="DESC">00 +/- speed est le mode g&eacute;r&eacute; par les produits de <a href="https://www.steinberg.de" target="_blank">Steinberg</a>&nbsp;.</p></td>
   </tr>
   <tr>   
      <td><img src="midibox64e_tutor/cs49.gif" alt="EncMode" height="38" width="194"></td>
@@ -471,7 +471,7 @@ d&eacute;cr&eacute;menter et 01 pour incr&eacute;menter.</p></td>
      <td><p class="DESC">Un
 mode relatif sp&eacute;cial pour&nbsp;
 incr&eacute;menter/d&eacute;cr&eacute;menter les
-&eacute;v&egrave;nements comme d&eacute;crit dans les <a href="http://www.midi.org/" target="_blank">sp&eacute;cification</a><a href="http://www.midi.org" target="_blank"> MIDI</a>: Bn 60 xx&nbsp;pour incr&eacute;menter et Bn 61 xx&nbsp;pour
+&eacute;v&egrave;nements comme d&eacute;crit dans les <a href="https://www.midi.org/" target="_blank">sp&eacute;cification</a><a href="https://www.midi.org" target="_blank"> MIDI</a>: Bn 60 xx&nbsp;pour incr&eacute;menter et Bn 61 xx&nbsp;pour
 d&eacute;cr&eacute;menter (n = num&eacute;ro de canal, xx = num&eacute;ro du param&egrave;tre).</p></td>
   </tr>
   </tbody></table>
@@ -621,7 +621,7 @@ trouverez plus d'information sur cette page:&nbsp; <a href="midibox_to_com.html"
     <p class="DESC">Ce menu vous permet de s&eacute;lectionner l' ID de
 votre MIDIbox, et vous pouvez lancer un Dump SysEx manuellement en
 pressant sur la touche Snapshot.<br>
-      <img src="midibox64e_tutor/cs60.gif" alt="SysEx menu" height="38" width="194"><br>Voir aussi le&nbsp;<a href="howtosysex.html">SysEx HowTo</a>&nbsp;pour de plus amples informations.
+      <img src="midibox64e_tutor/cs60.gif" alt="SysEx menu" height="38" width="194"><br>Voir aussi le&nbsp;<a href="howto_tools_mbsyx.html">SysEx HowTo</a>&nbsp;pour de plus amples informations.
     </p>
   </td>
 </tr>
@@ -723,7 +723,7 @@ encodeurs la banque et le groupe lorsque ce bouton est enfonc&eacute;!</li>
 
 ## Configuration via Dump SysEx
 
-Consultez le [SysEx HowTo](howtosysex.html)
+Consultez le [SysEx HowTo](howto_tools_mbsyx.html)
 pour plus d'informations. Notez que certaines fonctionnalit&eacute;s
 comme les valeurs Min/Max pour les encodeurs, ou l'&eacute;dition des
 mod&egrave;les de LEDring, entre autres, ne peuvent &ecirc;tres
@@ -759,6 +759,6 @@ Vous aveze maintenant deux fa&ccedil;on de contr&ocirc;ler Reaktor:
 
 ## FAQ, Tips & Tricks
 
-Vous trouverez r&eacute;unies sur le&nbsp;[MIDIbox Wiki](http://wiki.midibox.org) et sur le [Forum](http://forum.ucapps.de/) [MIDIbox](http://forum.ucapps.de/)&nbsp;un grand nombre d'informations compl&eacute;mentaires.<a href="http://forum.ucapps.de"></a>
+Vous trouverez r&eacute;unies sur le&nbsp;[MIDIbox Wiki](https://wiki.midibox.org) et sur le [Forum](http://forum.ucapps.de/) [MIDIbox](http://forum.ucapps.de/)&nbsp;un grand nombre d'informations compl&eacute;mentaires.<a href="http://forum.ucapps.de"></a>
 
 <!-- FOOTER -->

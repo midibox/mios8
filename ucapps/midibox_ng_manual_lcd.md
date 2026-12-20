@@ -8,6 +8,8 @@
 
 [MIDIbox NG](midibox_ng.html) provides so many different LCD hardware options, that this topic deserves a special page! Choose one of these types for your MIDIbox. Note that it isn't possible to combine different LCDs; means: you can connect multiple character LCDs or multiple graphical LCDs, but the firmware doesn't allow to use both type of LCDs at the same time.
 
+<!-- TOC -->
+
 ## Character LCDs (CLCDs)
 
 Character LCDs are available for few money in many different variants, most of them comply to the HD44780 industrial standard from <a href="http://semiconductor.hitachi.com" target="_blank">Hitachi</a>. Regardless of the number of provided characters (2x16, 2x20, 4x16, 4x20, 2x40), they are communicating over the same bus interface with the core.
@@ -85,9 +87,9 @@ EVENT_xxx ... lcd_pos=6:1:1 label="LCD6"
 </pre></tt></div>
 
 and will print:\
-<img src="midibox_ng/cs/lcdhw2.gif" width="781" height="19" alt="Screen">\
+<img class="lcd" src="midibox_ng/cs/lcdhw2.gif" width="1562" height="38" alt="Screen">\
 Long text messages will be combined in a single 'X' line with an overall dimension of 120x2:
-<img src="midibox_ng/cs/lcdhw3.gif" width="781" height="19" alt="Screen">\
+<img class="lcd" src="midibox_ng/cs/lcdhw3.gif" width="1562" height="38" alt="Screen">\
 With following configuration:
 <div><tt><pre style="margin-left:50px; font-size:8pt">
 set lcd_type CLCD
@@ -99,8 +101,8 @@ store
 </pre></tt></div>
 
 we would get a 60x4 screen instead:\
-<img src="midibox_ng/cs/lcdhw4_1.gif" width="385" height="19" alt="Screen">\
-<img src="midibox_ng/cs/lcdhw4_2.gif" width="385" height="19" alt="Screen">
+<img class="lcd" src="midibox_ng/cs/lcdhw4_1.gif" width="770" height="38" alt="Screen">\
+<img class="lcd" src="midibox_ng/cs/lcdhw4_2.gif" width="770" height="38" alt="Screen">
 
 ## 7..64 CLCDs
 
@@ -202,7 +204,7 @@ With the "normal font" (6x8) up to 42x8 characters can be print, fonts can be se
 ## SED1520 based GLCDs
 
 GLCDs which are SED1520 compatible are an inexpensive alternative solution for KS0108 based displays.\
-E.g. the "Wintek WD-G1203T" with 122x32 pixel resolution available at <a href="http://www.pollin.de/shop/dt/MzM0OTc4OTk-/Bauelemente_Bauteile/Aktive_Bauelemente/Displays/LCD_Modul_WINTEK_WD_G1203T.html" target="_blank">Pollin</a> is sold for only 2 EUR!\
+E.g. the "Wintek WD-G1203T" with 122x32 pixel resolution available at <a href="https://www.pollin.de/shop/dt/MzM0OTc4OTk-/Bauelemente_Bauteile/Aktive_Bauelemente/Displays/LCD_Modul_WINTEK_WD_G1203T.html" target="_blank">Pollin</a> is sold for only 2 EUR!\
 Please note that not every SED1520 based GLCD at Pollin is recommendable. E.g. the "LCD Datavision DG-12232" didn't work at my side. It would also need a negative display voltage and 50V AC (!) to supply the EL backlight - forget this display! ;-)
 
 The bus interface is similar to a character based LCD, but every 61x32 segment needs a CS (chip select) line which is available at J28\
@@ -309,7 +311,7 @@ Each LCD has a size of 128x64, the LCD handler will reserve 21x8 characters for 
 
 ## SSD1306 GLCDs
 
-These are my personal favourites: the tiny OLEDs which are available today provide high resolution and nice looking colours for an attractive price of typically 4..8 EUR. If you are searching for OLEDs, take care that they come with a breakout board, because soldering the pads on a veroboard is almost impossible, and some caps for the integrated DCDC to generate higher voltages have to be added as well... no fun! I found an attractive OLED/PCB combination from Alientek at <a href="http://item.taobao.com/item.htm?id=6239945991" target="_blank">Taobao</a> which is recommendable. Buy it via <a href="http://www.yoybuy.com" target="_blank">Yoybuy</a> for easier handling if you don't like shops w/o english translations.\
+These are my personal favourites: the tiny OLEDs which are available today provide high resolution and nice looking colours for an attractive price of typically 4..8 EUR. If you are searching for OLEDs, take care that they come with a breakout board, because soldering the pads on a veroboard is almost impossible, and some caps for the integrated DCDC to generate higher voltages have to be added as well... no fun! I found an attractive OLED/PCB combination from Alientek at <a href="http://item.taobao.com/item.htm?id=6239945991" target="_blank">Taobao</a> which is recommendable. Buy it via <a href="https://www.yoybuy.com" target="_blank">Yoybuy</a> for easier handling if you don't like shops w/o english translations.\
 Up to 12 OLEDs can be (natively) controlled by a MIOS32 based core, they are accessed via 4-wire serial interface.\
 Schematics: [mbhp_lcd_ssd1306_single_mios32.pdf](mbhp/mbhp_lcd_ssd1306_single_mios32.pdf), [mbhp_lcd_ssd1306_multiple_mios32.pdf](mbhp/mbhp_lcd_ssd1306_multiple_mios32.pdf)\
 Photo: [follow this link](mbhp/mbhp_glcd_ssd1306.jpg) and [this link](mbhp/mbhp_glcd_ssd1306_sideview.jpg)

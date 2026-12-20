@@ -35,14 +35,14 @@ Although a huge amount of data has to be managed, the sequencer continues to run
 ## Press EXIT Button!
 
 The EXIT button changes from the current page to a menu which shows all available pages at the left LCD, and session functions at the right LCD:
-<center><img src="midibox_seq/cs4/session_main.gif" width="481" height="19" alt="Session Screen"></center>
+<div><img class="lcd" src="midibox_seq/cs4/session_main.gif" width="962" height="38" alt="Session Screen"></div>
 
 Use the 8 leftsided encoders or the datawheel to scroll through the pages, use the 8 leftsided buttons to enter a page, and use the 8 rightsided buttons to select session functions (or to enter the info page).
 
 ## OPEN: Changing the Session
 
 The "Open" function enters a screen which allows you to scroll through the /SESSION directory and to enter a session:
-<center><img src="midibox_seq/cs4/session_open.gif" width="481" height="19" alt="Session Screen"></center>
+<div><img class="lcd" src="midibox_seq/cs4/session_open.gif" width="962" height="38" alt="Session Screen"></div>
 
 The leftsided encoders or the datawheel scroll through the list, the leftsided buttons directly load and initialize a session in (almost) zero-time.
 
@@ -57,28 +57,28 @@ This approach avoids the danger that patterns are overwritten during a live sess
 ## SAVE AS: Store Session in new Directory
 
 The "Save As" function stores the current session into a new directory:
-<center><img src="midibox_seq/cs4/session_saveas.gif" width="481" height="19" alt="Session Screen"></center>
+<div><img class="lcd" src="midibox_seq/cs4/session_saveas.gif" width="962" height="38" alt="Session Screen"></div>
 
 It will be checked if the Session already exists. You can either overwrite the old session, or store it under a different name:
-<center><img src="midibox_seq/cs4/session_exist.gif" width="481" height="19" alt="Session Screen"></center>
+<div><img class="lcd" src="midibox_seq/cs4/session_exist.gif" width="962" height="38" alt="Session Screen"></div>
 
 ## NEW: Creating a new Session
 
 The "New" function creates a session with the default settings for all tracks/mixer maps/songs/groove styles:
-<center><img src="midibox_seq/cs4/session_new.gif" width="481" height="19" alt="Session Screen"></center>
+<div><img class="lcd" src="midibox_seq/cs4/session_new.gif" width="962" height="38" alt="Session Screen"></div>
 
 This function especially has to be used on new SD Cards to create the /SESSIONS directory and to create a default session.
 
 ## IMPORT/EXPORT Sessions
 
 The Utility-&gt;Disk page provides two functions to copy patterns/songs/mixer maps/grooves/configs from one session to another:
-<center><img src="midibox_seq/cs4/disk1.gif" width="481" height="19" alt="Disk"></center>
+<div><img class="lcd" src="midibox_seq/cs4/disk1.gif" width="962" height="38" alt="Disk"></div>
 
 **Import:** The patterns of another session will be copied into the current session. Note that this function can also be used to copy patterns within the current session:
-<center><img src="midibox_seq/cs4/disk_si1.gif" width="481" height="19" alt="Disk"></center>
+<div><img class="lcd" src="midibox_seq/cs4/disk_si1.gif" width="962" height="38" alt="Disk"></div>
 
 **Export:** The patterns of the current session will be copied into another session. This function can be used to copy patterns within the current session as well:
-<center><img src="midibox_seq/cs4/disk_se1.gif" width="481" height="19" alt="Disk"></center>
+<div><img class="lcd" src="midibox_seq/cs4/disk_se1.gif" width="962" height="38" alt="Disk"></div>
 
 Alternatively patterns can be exchanged the following way:
 - Store the patterns as presets (MENU-&gt;EVNT-&gt;PRESETS) from one session, change to a new session and load the presets.

@@ -2,9 +2,9 @@
 
 # Plataforma de Hardware MIDIbox, M&oacute;dulo IIC MIDI
 
-<center><img src="mbhp/mbhp_iic_midi_sideview.jpg" height="464" width="550"></center>
+<div><img src="mbhp/mbhp_iic_midi_sideview.jpg" height="464" width="550"></div>
 
-El m&oacute;dulo IIC MIDI provee un puente entre IIC and MIDI, y solo consiste en un miscocontrolador PIC16F88 de <a href="http://www.microchip.com" target="_blank">Microchip</a>, que funciona con un firmware especial (&iexcl;no MIOS!).
+El m&oacute;dulo IIC MIDI provee un puente entre IIC and MIDI, y solo consiste en un miscocontrolador PIC16F88 de <a href="https://www.microchip.com" target="_blank">Microchip</a>, que funciona con un firmware especial (&iexcl;no MIOS!).
 
 IIC y MIDI son ambas interfaces seriales:
 - IIC (Inter-IC, la abreviatura "I2C"
@@ -24,7 +24,7 @@ ahorr&aacute;ndole tiempo y tareas de memoria intensiva. Esto mejora el
 funcionamiento en general.
 
 Se ha preparado el firmware para hasta 4 esclavos IIC MIDI conectados v&iacute;a bus IIC a un solo master:
-<center><img src="mbhp/mbhp_iic_midi_bus.gif" height="250" width="550"></center>
+<div><img src="mbhp/mbhp_iic_midi_bus.gif" height="250" width="550" alt="Se ha preparado el firmware para hasta 4 esclavos IIC MIDI conectados v&iacute;a bus IIC a un solo master"></div>
 
 Cada esclavo necesita una direcci&oacute;n
 &uacute;nica, que debe ser seleccionada con dos jumpers (codificado
@@ -45,11 +45,14 @@ plantilla para este tipo de inventos, como sensores especiales,
 extensiones anal&oacute;gicas/digitales IO, puentes a RS232, puertos
 PS2&nbsp;o... &iquest;qu&eacute; me dices de ethernet, un enlace
 wireless o un m&oacute;dem? ;-)
+
+<!-- TOC -->
+
 <dl><dt></dt><h2>  Casos de Uso </h2>
   <dd>
   <p class="DESC">El m&oacute;dulo se ha desarrollado con los siguientes usos en mente:
   </p><ul class="CL">
-    <li>como "apa&ntilde;o" para el irritante <a href="http://forum.microchip.com/tm.aspx?m=85120" target="_blank">error de silicona EUSART</a>,
+    <li>como "apa&ntilde;o" para el irritante <a href="https://forum.microchip.com/tm.aspx?m=85120" target="_blank">error de silicona EUSART</a>,
 que se da en los PICs m&aacute;s recientes como el PIC18F4620
 (dispositivo flash 64k) y &nbsp;el PIC18F4550 (dispositivo USB), y que
 afecta a la fiabilidad del puerto MIDI Out</li>
@@ -81,7 +84,7 @@ seleccionar las direcciones 0x12, 0x14 o 0x16. <b>Cada m&oacute;dulo
 esclavo necesita una direcci&oacute;n &uacute;nica en el bus IIC,
 as&iacute; que &iexcl;nunca uses la misma configuraci&oacute;n para
 m&aacute;s de un m&oacute;dulo!</b><br>
-</p><center><img src="mbhp/mbhp_iic_midi_jumpers.gif" height="204" width="551"></center><p></p>
+</p><div><img src="mbhp/mbhp_iic_midi_jumpers.gif" height="204" width="551"></div><p></p>
 <p class="DESC">El puerto J4 es un puerto "de enlace MIDIbox" , que da MIDI IN/OUT en el nivel TTL. Se puede conectar a un m&oacute;dulo&nbsp;<a href="mbhp_ltc.html">MBHP_LTC</a>
 para duplicar el MIDI OUT, y para obtener un MIDI THRU. Tambi&eacute;n
 se puede usar J4 para una conexi&oacute;n directa con otro
@@ -100,7 +103,7 @@ p&aacute;ginas apropiadas de proyecto. Si no se da ninguna referencia,
 deja este pin abierto. Nunca conectes juntas las l&iacute;neas RI# de
 los esclavos, esto causar&iacute;a un cortocircuito.</p>
 <p class="DESC">Un diagrama de conexi&oacute;n simplificado:<br>
-</p><center><img src="mbhp/mbhp_iic_midi_interconnections.gif" height="429" width="550"></center><p></p>
+</p><div><img src="mbhp/mbhp_iic_midi_interconnections.gif" height="429" width="550"></div><p></p>
 <p class="DESC"><b>Nota importante para usuarios de MBHP_CORE_V2:</b>
 es necesaria una resistencia pull-up de 1k entre el Vd y la
 l&iacute;nea SC, soldada directamente al CORE::J4 para permitir
@@ -121,8 +124,8 @@ est&aacute; disponible, tendr&aacute;s que "quemar" el firmware en el
 PIC16F88 por tus propios medios, usando un programador PIC como <a href="mbhp_burner.html">MBHP_BURNER</a>.</p>
 <p class="DESC">Para programadores de 40 pines ser&aacute; necesario un adaptador a 18 pines. El esquema est&aacute; <a href="mbhp/mbhp_burner_16f88_adapter.pdf">aqu&iacute;</a>.
 </p><p class="DESC">Fotos del adaptador de programaci&oacute;n:<br>
-</p><center><img src="mbhp/mbhp_burner_16f88_adapter.jpg" height="200" width="345"></center><p></p>
-<p class="DESC">El voltaje de programaci&oacute;n es de 13.1V ( &iexcl;dispositivo PIC16F!), Hay que usar el software de programaci&oacute;n <a href="http://www.sprut.de/electronic/soft/pbrenner.htm" target="_blank">PBrenner</a>.</p>
+</p><div><img src="mbhp/mbhp_burner_16f88_adapter.jpg" height="200" width="345"></div><p></p>
+<p class="DESC">El voltaje de programaci&oacute;n es de 13.1V ( &iexcl;dispositivo PIC16F!), Hay que usar el software de programaci&oacute;n <a href="https://www.sprut.de/electronic/soft/pbrenner.htm" target="_blank">PBrenner</a>.</p>
   </dd>
 </dl>
 
@@ -154,7 +157,7 @@ Start y la direcci&oacute;n, contin&uacute;a con los bytes de datos,
 que son directamente redirigidos hacia el buffer MIDI Tx del
 m&oacute;dulo MBHP_IIC_MIDI. Despu&eacute;s del &uacute;ltimo byte, ha
 de enviarse una condici&oacute;n de Stop para liberar el bus:<br>
-</p><center><img src="mbhp/mbhp_iic_midi_tx.gif" height="57" width="548"></center><p></p>
+</p><div><img src="mbhp/mbhp_iic_midi_tx.gif" height="57" width="548"></div><p></p>
  <p class="DESC">El
 buffer
 Tx tiene un tama&ntilde;o de 96 bytes. Una vez que est&aacute; lleno,
@@ -193,10 +196,10 @@ ser 1 (Master Read operation). Luego, el master puede leer el primer
 byte que contiene el "tipo de paquete" . Si es 0, el master puede
 abortar la transacci&oacute;n enviando una NAK y una condici&oacute;n
 de Stop:<br>
-</p><center><img src="mbhp/mbhp_iic_midi_rx_type0.gif" height="53" width="554"></center><p></p>
+</p><div><img src="mbhp/mbhp_iic_midi_rx_type0.gif" height="53" width="554"></div><p></p>
 <p class="DESC">Si el tipo de paquete no es cero, el master debe leer hasta tres bytes adicionales:<br>
-</p><center><img src="mbhp/mbhp_iic_midi_rx_type_ne_0.gif" height="101" width="550"></center><p></p>
-<p class="DESC">La codificaci&oacute;n de un "paquete" est&aacute; inspirada en la especificaci&oacute;n <a href="http://www.usb.org/developers/devclass_docs" target="_blank">USB MIDI</a>.
+</p><div><img src="mbhp/mbhp_iic_midi_rx_type_ne_0.gif" height="101" width="550"></div><p></p>
+<p class="DESC">La codificaci&oacute;n de un "paquete" est&aacute; inspirada en la especificaci&oacute;n <a href="https://www.usb.org/documents" target="_blank">USB MIDI</a>.
 Usar este formato tiene una ventaja, que un router MIDI-&gt;IIC-&gt;USB
 s&oacute;lo necesita redirigir el paquete a la pipa IN del host USB (El
 tipo de paquete es el CIN, y el n&uacute;mero de cable puede ser OReado
@@ -207,9 +210,9 @@ bloqueadas - MBHP_IIC_MIDI
 transmite el evento MIDI completo:<br>
 s    </p><table border="0" cellpadding="1" cellspacing="1" width="100%">
   <tbody><tr>
-    <td class="TABCOLOR1"><font size="2"><strong>Tipo</strong></font></td>
-    <td class="TABCOLOR1"><font size="2"><strong>Tama&ntilde;o</strong></font></td>
-    <td class="TABCOLOR1"><font size="2"><strong>Descripci&oacute;n</strong></font></td>
+    <td class="TABCOLOR1"><span class="fs-small"><strong>Tipo</strong></span></td>
+    <td class="TABCOLOR1"><span class="fs-small"><strong>Tama&ntilde;o</strong></span></td>
+    <td class="TABCOLOR1"><span class="fs-small"><strong>Descripci&oacute;n</strong></span></td>
   </tr>
   <tr>
     <td class="TABCOLOR2">0x00</td>
@@ -340,13 +343,13 @@ segundo:<br>
    <dd>
    </dd><dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
     <tbody><tr>
-      <td colspan="4" class="TABCOLOR1"><font size="3">los datos PCB se pueden visionar, modificar y convertir con <a href="http://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a></font></td>
+      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">los datos PCB se pueden visionar, modificar y convertir con <a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>M&oacute;dulo</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Esquema</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Datos de base</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Vista R&aacute;pida</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>M&oacute;dulo</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Esquema</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Datos de base</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Vista R&aacute;pida</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><i>MBHP_IIC_MIDI</i></td>
@@ -363,12 +366,12 @@ segundo:<br>
   </tbody></table></dd>
   <dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
     <tbody><tr>
-      <td colspan="4" class="TABCOLOR1"><font size="3">Firmware</font></td>
+      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">Firmware</span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Archivo</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Tama&ntilde;o</strong></font></td>
-      <td class="TABCOLOR1" nowrap="nowrap"><font size="2"><strong>Descripci&oacute;n</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Archivo</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Tama&ntilde;o</strong></span></td>
+      <td class="TABCOLOR1" nowrap="nowrap"><span class="fs-small"><strong>Descripci&oacute;n</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mbhp/mbhp_iic_midi_v1_0c.zip">mbhp_iic_midi_v1_0c.zip</a></td>
@@ -378,17 +381,17 @@ segundo:<br>
   </tbody></table></dd>
   <dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
     <tbody><tr>
-      <td colspan="4" class="TABCOLOR1"><font size="3">Informaci&oacute;n adicional</font></td>
+      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">Informaci&oacute;n adicional</span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Archivo</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Tama&ntilde;o</strong></font></td>
-      <td class="TABCOLOR1" nowrap="nowrap"><font size="2"><strong>Descripci&oacute;n</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Archivo</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Tama&ntilde;o</strong></span></td>
+      <td class="TABCOLOR1" nowrap="nowrap"><span class="fs-small"><strong>Descripci&oacute;n</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mbhp/mbhp_iic_midi_orderlist.txt">mbhp_iic_midi_orderlist.txt</a></td>
       <td class="TABCOLOR2">1k</td>
-      <td class="TABCOLOR2"><a href="http://www.reichelt.de/" target="_blank">lista de pedido Reichelt</a></td>
+      <td class="TABCOLOR2"><a href="https://www.reichelt.de/" target="_blank">lista de pedido Reichelt</a></td>
     </tr>
   </tbody></table></dd></dl>
 

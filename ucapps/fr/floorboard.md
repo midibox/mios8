@@ -4,7 +4,7 @@
 
 ### Date de cr&eacute;ation: Juillet 2000
 
-<center><img src="floorboard/floorboard.gif" width="575"></center>
+<div><img src="floorboard/floorboard.gif" width="575"></div>
 
 Un simple controleur type P&eacute;dalier
 avec 12 buttons et un &eacute;cran &agrave; LEDs .Il permet d'envoyer
@@ -32,12 +32,12 @@ de fonctions, modifiez le code-source! :)
                 <table border="0" cellpadding="0" cellspacing="5" width="100%">
                   <tbody>
                     <tr>
-                      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Schematic</strong></font></td>
+                      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Schematic</strong></span></td>
                     </tr>
                     <tr>
-                      <td class="TABCOLOR1"><font size="2"><strong>Fichier</strong></font></td>
-                      <td class="TABCOLOR1"><font size="2"><strong>Size</strong></font></td>
-                      <td class="TABCOLOR1" nowrap="nowrap"><font size="2"><strong>Description</strong></font></td>
+                      <td class="TABCOLOR1"><span class="fs-small"><strong>Fichier</strong></span></td>
+                      <td class="TABCOLOR1"><span class="fs-small"><strong>Size</strong></span></td>
+                      <td class="TABCOLOR1" nowrap="nowrap"><span class="fs-small"><strong>Description</strong></span></td>
                     </tr>
                     <tr>
                       <td class="TABCOLOR2"><a href="floorboard/floorboard.pdf">floorboard.pdf</a></td>
@@ -47,7 +47,7 @@ MIDI<br>
                       </td>
                     </tr>
                     <tr>
-                      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Firmware</strong></font></td>
+                      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Firmware</strong></span></td>
                     </tr>
                     <tr>
                       <td class="TABCOLOR2"><a href="floorboard/floorboard_v1001.hex.zip">floorboard_v1001.hex.zip</a></td>
@@ -56,9 +56,9 @@ MIDI<br>
 PIC16F87x-20</td>
                     </tr>
                     <tr>
-                      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Code
-                      </strong></font><font size="3"><strong>Source <br>
-                      </strong></font></td>
+                      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Code
+                      </strong></span><span class="fs-medium"><strong>Source <br>
+                      </strong></span></td>
                     </tr>
                     <tr>
                       <td class="TABCOLOR2"><a href="floorboard/floorboard_v1.1.zip">floorboard_v1.1.zip</a></td>
@@ -67,9 +67,9 @@ PIC16F87x-20</td>
 p&eacute;dalier MIDI (Floorboard) </td>
                     </tr>
                     <tr>
-                      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Liste
+                      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Liste
 d'achat <br>
-                      </strong></font></td>
+                      </strong></span></td>
                     </tr>
                     <tr>
                       <td class="TABCOLOR2"><a href="floorboard/floorboard_bestelliste.txt">floorboard_bestelliste.txt</a></td>

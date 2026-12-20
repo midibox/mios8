@@ -1,4 +1,4 @@
-<!-- HEADER 3 MIOS C Example -->
+<!-- HEADER 3 MIOS C Example: Send mapped CC Events on pot movements -->
 
 ### Send mapped CC Events on pot movements
 
@@ -12,7 +12,7 @@ Copy the SDCC skeleton into a new directory, open the main.c file and enhance th
 //   o one for the first MIDI byte (MIDI status)
 //   o a second for the second MIDI byte (here: CC number)
 // The meaning of the bytes can be found in the MIDI spec
-// (-> http://www.borg.com/~jglatt/tech/midispec.htm)
+// (-> https://www.borg.com/~jglatt/tech/midispec.htm)
 <!---->
 const unsigned char pot_event_map[64][2] = {
   // Pot 1..16 send CC#0x5b (Reverb) over MIDI Channel #1..16

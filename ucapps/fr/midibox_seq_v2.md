@@ -8,7 +8,7 @@
 
 ### Date de Cr&eacute;ation 2003-2004
 
-<center><a href="midibox_seq/mbseq_panel_proto_final.gif"><img src="midibox_seq/mbseq_final1.jpg" height="285" width="574"></a></center>
+<div><a href="midibox_seq/mbseq_panel_proto_final.gif"><img src="midibox_seq/mbseq_final1.jpg" height="285" width="574"></a></div>
 
 **NOTE:** Cette
 version est d&eacute;pass&eacute;e!&nbsp;&nbsp;la V3 du
@@ -17,6 +17,8 @@ impl&eacute;ment&eacute;e durant
 l'ann&eacute;e 2006, elle remplace cette ancienne version.
 Consultez&nbsp;&nbsp;[cette
 page](midibox_seq.html) pour plus de d&eacute;tails.
+
+<!-- TOC -->
 
 <a name="features"></a>
 <dl>
@@ -106,7 +108,7 @@ fills/breaks/chorus, etc..</li>
                 <li>Sync externe (MIDI clock slave)</li>
                 <li>r&eacute;solution: 4x MIDI
 clock&nbsp;(96 ppqn)</li>
-                <li>Diff&eacute;rentes <a href="midibox_seq_options.html">options </a><a href="midibox_seq_options.html">hardware</a> (du
+                <li>Diff&eacute;rentes <a href="midibox_seq_v3_options.html">options </a><a href="midibox_seq_v3_options.html">hardware</a> (du
 design "vintage" avec 64 potars au design ergonomique avec 2&nbsp;
 LCDs 2x40 et 17encodeurs rotatifs)</li>
               </ul>
@@ -220,7 +222,7 @@ la
 configuration minimale jusqu'&agrave; la surface de
 contr&ocirc;le
 compl&egrave;te.<br>
-Consultez aussi le chap&icirc;tre <a href="midibox_seq_options.html">discussion &agrave;
+Consultez aussi le chap&icirc;tre <a href="midibox_seq_v3_options.html">discussion &agrave;
 propos des diff&eacute;rentes options mat&eacute;rielles</a>
 avant de vous lancez dans le choix de vos composants!</p>
                 <p class="INFO">Voici la liste pour la
@@ -228,26 +230,26 @@ version "tout options" du "MIDIbox SEQ V2"&nbsp; - vous pouvez
 r&eacute;duire le co&ucirc;t de revient en choisissant des
 boutons plus
 &eacute;conomiques, un boitier et un panneau moins cher ou en
-organisant des achats collectifs sur le <a href="http://forum.midibox.org/" target="_blank">Forum</a><a href="http://forum.midibox.org" target="_blank">
+organisant des achats collectifs sur le <a href="https://forum.midibox.org/" target="_blank">Forum</a><a href="https://forum.midibox.org" target="_blank">
 MIDIbox</a>!</p>
                 <p class="INFO">Notez que des PCBs
 pr&ecirc;ts &agrave; l'emploi peuvent &ecirc;tre
-command&eacute;s sur le site <a href="http://www.mikes-elektronikseite.de/midiseite.htm" target="_blank">www.mikes-elektronikseite.de</a> ou <a href="http://mbhp.coinoptech.com/" target="_blank">http://mbhp.coinoptech.com</a>.
+command&eacute;s sur le site <a href="https://www.mikes-elektronikseite.de/midiseite.htm" target="_blank">www.mikes-elektronikseite.de</a> ou <a href="http://mbhp.coinoptech.com/" target="_blank">http://mbhp.coinoptech.com</a>.
 SmashTV propose &eacute;galement des kits complets pour les modules
 CORE/DINX4 et DOUTX4&nbsp;!!!</p>
                 <p class="INFO">Les prix et les
-num&eacute;ros de commandes sont pour <a href="http://www.reichelt.de" target="_blank">Reichelt</a>
+num&eacute;ros de commandes sont pour <a href="https://www.reichelt.de" target="_blank">Reichelt</a>
 si ce n'est pas sp&eacute;cifi&eacute;. Vous trouverez une
 liste des
-magasins d'&eacute;lectronique hors d'allemagne sur la page <a href="wheretoorder.html">WhereToOrder</a>&nbsp;.</p>
+magasins d'&eacute;lectronique hors d'allemagne sur la page WhereToOrder&nbsp;.</p>
               </dd>
               <dd>
                 <table border="0" cellpadding="0" cellspacing="5" width="100%">
                   <tbody>
                     <tr>
-                      <td class="TABCOLOR1"><font size="2"><strong>Part</strong></font></td>
-                      <td class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
-                      <td class="TABCOLOR1"><font size="2"><strong>Prix</strong></font></td>
+                      <td class="TABCOLOR1"><span class="fs-small"><strong>Part</strong></span></td>
+                      <td class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
+                      <td class="TABCOLOR1"><span class="fs-small"><strong>Prix</strong></span></td>
                     </tr>
                     <tr>
                       <td class="TABCOLOR2">&nbsp;
@@ -290,8 +292,8 @@ Displaytech "LCD 402A LED"</td>
                     <tr>
                       <td class="TABCOLOR2">BankSticks</td>
                       <td class="TABCOLOR2">2 x 24C256,
-Part #ST 24C256 BN6 chez <a href="http://www.reichelt.de" target="_blank">Reichelt</a><br>
-or 1 x 24LC512 I/P, Part #579-24LC512-I/P chez <a href="http://www.mouser.com" target="_blank">Mouser</a></td>
+Part #ST 24C256 BN6 chez <a href="https://www.reichelt.de" target="_blank">Reichelt</a><br>
+or 1 x 24LC512 I/P, Part #579-24LC512-I/P chez <a href="https://www.mouser.com" target="_blank">Mouser</a></td>
                       <td class="TABCOLOR2">ca. 4 EUR</td>
                     </tr>
                     <tr>
@@ -310,7 +312,7 @@ exemple&nbsp;"LED 3mm St <i>colour</i>"</td>
                     <tr>
                       <td class="TABCOLOR2">17 encoders</td>
                       <td class="TABCOLOR2">par
-exemple&nbsp;M-SW-ROT chez <a href="http://www.voti.nl/winkel/producten.html#M-SW-ROT" target="_blank">Voti</a> ou les encodeurs Bourns de <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV's
+exemple&nbsp;M-SW-ROT chez <a href="https://www.voti.nl/winkel/producten.html#M-SW-ROT" target="_blank">Voti</a> ou les encodeurs Bourns de <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV's
 Shop</a> </td>
                       <td class="TABCOLOR2">ca. 20 EUR</td>
                     </tr>
@@ -318,7 +320,7 @@ Shop</a> </td>
                       <td class="TABCOLOR2">16 Knobs<br>
 1 datawheel</td>
                       <td class="TABCOLOR2">12 x "DK13-164
-black-soft", 4 x "DK13-164 gray-soft", 1 x "DK38-144" chez <a href="http://www.albs.de" target="_blank">Albs</a></td>
+black-soft", 4 x "DK13-164 gray-soft", 1 x "DK38-144" chez <a href="https://www.albs.de" target="_blank">Albs</a></td>
                       <td class="TABCOLOR2">ca. 12 EUR</td>
                     </tr>
                     <tr>
@@ -337,7 +339,7 @@ mural (Power supply) 9V / 500 mA "MW 17-GS/6"</td>
                     <tr>
                       <td class="TABCOLOR2">Boitier</td>
                       <td class="TABCOLOR2">19" 3U rack
-#460 019 chez <a href="http://www.pollin.de" target="_blank">Pollin</a></td>
+#460 019 chez <a href="https://www.pollin.de" target="_blank">Pollin</a></td>
                       <td class="TABCOLOR2">ca. 33 EUR</td>
                     </tr>
                     <tr>
@@ -359,12 +361,12 @@ T&eacute;l&eacute;chargements </h2>
                 <table border="0" cellpadding="0" cellspacing="5" width="100%">
                   <tbody>
                     <tr>
-                      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Sch&eacute;mas &amp; PCBs</strong></font></td>
+                      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Sch&eacute;mas &amp; PCBs</strong></span></td>
                     </tr>
                     <tr>
-                      <td class="TABCOLOR1"><font size="2"><strong>Fichiers</strong></font></td>
-                      <td class="TABCOLOR1"><font size="2"><strong>Taille</strong></font></td>
-                      <td class="TABCOLOR1" nowrap="nowrap"><font size="2"><strong>Description</strong></font></td>
+                      <td class="TABCOLOR1"><span class="fs-small"><strong>Fichiers</strong></span></td>
+                      <td class="TABCOLOR1"><span class="fs-small"><strong>Taille</strong></span></td>
+                      <td class="TABCOLOR1" nowrap="nowrap"><span class="fs-small"><strong>Description</strong></span></td>
                     </tr>
                     <tr>
                       <td class="TABCOLOR2"><a href="mbhp.html">MBHP</a></td>
@@ -400,7 +402,7 @@ par d&eacute;faut des pins DOUT&nbsp;pour l'option
 setup_mbseq_vintage</td>
                     </tr>
                     <tr>
-                      <td class="TABCOLOR2"><a href="http://www.midibox.org/midibox_seq_photos/">Pictures</a></td>
+                      <td class="TABCOLOR2"><a href="https://www.midibox.org/midibox_seq_photos/">Pictures</a></td>
                       <td class="TABCOLOR2">LINK</td>
                       <td class="TABCOLOR2">Qulelques
 images de la vie int&eacute;rieure du MIDIbox SEQ</td>
@@ -413,7 +415,7 @@ avant qui peut &ecirc;tre &eacute;dit&eacute;e avec
 Frontpanel Designer of <a href="http://www.schaeffer-apparatebau.de" target="_blank">Schaeffer Apparatebau</a></td>
                     </tr>
                     <tr>
-                      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Firmware</strong></font></td>
+                      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Firmware</strong></span></td>
                     </tr>
                     <tr>
                       <td class="TABCOLOR2"><a href="mios_download.html">MIOS Download</a></td>
@@ -422,10 +424,10 @@ Frontpanel Designer of <a href="http://www.schaeffer-apparatebau.de" target="_bl
 le&nbsp; PIC18F452 avec le Code source, publi&eacute;</td>
                     </tr>
                     <tr>
-                      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Documentation</strong></font></td>
+                      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Documentation</strong></span></td>
                     </tr>
                     <tr>
-                      <td class="TABCOLOR2"><a href="midibox_seq_options.html">Options</a></td>
+                      <td class="TABCOLOR2"><a href="midibox_seq_v3_options.html">Options</a></td>
                       <td class="TABCOLOR2">LINK</td>
                       <td class="TABCOLOR2">Description
 des diff&eacute;rentes options mat&eacute;rielles</td>
@@ -476,7 +478,7 @@ CC du MIDIbox SEQ</td>
 SysEx&nbsp;du MIDIbox SEQ</td>
                     </tr>
                     <tr>
-                      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Misc.</strong></font></td>
+                      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Misc.</strong></span></td>
                     </tr>
                     <tr>
                       <td class="TABCOLOR2"><a href="http://forum.ucapps.de">MIDIbox Forum</a></td>
@@ -485,7 +487,7 @@ SysEx&nbsp;du MIDIbox SEQ</td>
 forum MIDIbox</td>
                     </tr>
                     <tr>
-                      <td class="TABCOLOR2"><a href="http://wiki.midibox.org" target="_blank">MIDIbox
+                      <td class="TABCOLOR2"><a href="https://wiki.midibox.org" target="_blank">MIDIbox
 Wiki</a></td>
                       <td class="TABCOLOR2">LINK</td>
                       <td class="TABCOLOR2">Une multitude
@@ -895,7 +897,7 @@ Gates sont disponibles aux pins RC0 (CORE::J6::RC) et RC1
               <h1>MIDIbox SEQ V2</h1>
               <h1>Manuel Utilisateur</h1>
               <p></p>
-              <center><a href="midibox_seq/mbseq_panel_proto_final.gif"><img src="midibox_seq/mbseq_final3.jpg" width="575"></a></center>
+              <div><a href="midibox_seq/mbseq_panel_proto_final.gif"><img src="midibox_seq/mbseq_final3.jpg" width="575"></a></div>
               <p></p>
               <dl>
                 <dt></dt>
@@ -1008,7 +1010,7 @@ s&eacute;lectionn&eacute; de la piste en cours
 d'&eacute;dition sera
 jou&eacute;. Si vous pr&eacute;f&eacute;rez que le mode
 Solo affecte
-les 3 Layers d'une piste en Mode Drum, vous trouverez sur <a href="http://www.midibox.org/forum/index.php?topic=4239.msg28093#msg28093">ce
+les 3 Layers d'une piste en Mode Drum, vous trouverez sur <a href="https://www.midibox.org/forum/index.php?topic=4239.msg28093#msg28093">ce
 post du forum MIDIbox</a> les modifications &agrave; faire
 dans l'application.<br>
 Notez que le comportement de ce bouton peut &ecirc;tre
@@ -1169,14 +1171,14 @@ d'&eacute;cran parlent d'elles-m&ecirc;me, non? ;-)</p>
                     <tbody>
                       <tr>
                         <td>
-                        <p><img src="midibox_seq/cs/menu01.gif" alt="Display Page" height="19" width="97"></p>
+                        <p><img class="lcd" src="midibox_seq/cs/menu01.gif" alt="Display Page" height="38" width="194"></p>
                         <p class="INFO">Display Page</p>
                         </td>
                         <td>
                         <table align="left" cellpadding="3" cellspacing="2">
                           <tbody>
                             <tr>
-                              <td><img src="midibox_seq/cs/menu01_01.gif" alt="" height="19" width="481"></td>
+                              <td><img class="lcd" src="midibox_seq/cs/menu01_01.gif" alt="" height="38" width="962"></td>
                               <td>
                               <p class="DESC">&nbsp;</p>
                               </td>
@@ -1200,7 +1202,7 @@ d'&eacute;cran parlent d'elles-m&ecirc;me, non? ;-)</p>
 <!---------------------------------------------------------------------------->
                       <tr>
                         <td>
-                        <p><img src="midibox_seq/cs/menu02.gif" alt="Mute Tracks" height="19" width="97"></p>
+                        <p><img class="lcd" src="midibox_seq/cs/menu02.gif" alt="Mute Tracks" height="38" width="194"></p>
                         <p class="INFO">Mute Tracks</p>
                         </td>
                         <td>
@@ -1219,7 +1221,7 @@ d'&eacute;cran parlent d'elles-m&ecirc;me, non? ;-)</p>
 <!---------------------------------------------------------------------------->
                       <tr>
                         <td>
-                        <p><img src="midibox_seq/cs/menu03.gif" alt="Patterns" height="19" width="97"></p>
+                        <p><img class="lcd" src="midibox_seq/cs/menu03.gif" alt="Patterns" height="38" width="194"></p>
                         <p class="INFO">Patterns</p>
                         </td>
                         <td>
@@ -1238,7 +1240,7 @@ d'&eacute;cran parlent d'elles-m&ecirc;me, non? ;-)</p>
 <!---------------------------------------------------------------------------->
                       <tr>
                         <td>
-                        <p><img src="midibox_seq/cs/menu04.gif" alt="Song" height="19" width="97"></p>
+                        <p><img class="lcd" src="midibox_seq/cs/menu04.gif" alt="Song" height="38" width="194"></p>
                         <p class="INFO">Song</p>
                         </td>
                         <td>
@@ -1281,7 +1283,7 @@ d'&eacute;cran parlent d'elles-m&ecirc;me, non? ;-)</p>
 <!---------------------------------------------------------------------------->
                       <tr>
                         <td>
-                        <p><img src="midibox_seq/cs/menu05.gif" alt="Track Events" height="19" width="97"></p>
+                        <p><img class="lcd" src="midibox_seq/cs/menu05.gif" alt="Track Events" height="38" width="194"></p>
                         <p class="INFO">Track Events</p>
                         </td>
                         <td>
@@ -1342,7 +1344,7 @@ d'&eacute;cran parlent d'elles-m&ecirc;me, non? ;-)</p>
 <!---------------------------------------------------------------------------->
                       <tr>
                         <td>
-                        <p><img src="midibox_seq/cs/menu06.gif" alt="Track Mode" height="19" width="97"></p>
+                        <p><img class="lcd" src="midibox_seq/cs/menu06.gif" alt="Track Mode" height="38" width="194"></p>
                         <p class="INFO">Track Mode</p>
                         </td>
                         <td>
@@ -1397,7 +1399,7 @@ d'&eacute;cran parlent d'elles-m&ecirc;me, non? ;-)</p>
 <!---------------------------------------------------------------------------->
                       <tr>
                         <td>
-                        <p><img src="midibox_seq/cs/menu07.gif" alt="Direction" height="19" width="97"></p>
+                        <p><img class="lcd" src="midibox_seq/cs/menu07.gif" alt="Direction" height="38" width="194"></p>
                         <p class="INFO">Direction</p>
                         </td>
                         <td>
@@ -1434,7 +1436,7 @@ d'&eacute;cran parlent d'elles-m&ecirc;me, non? ;-)</p>
 <!---------------------------------------------------------------------------->
                       <tr>
                         <td>
-                        <p><img src="midibox_seq/cs/menu08.gif" alt="Clock Divider" height="19" width="97"></p>
+                        <p><img class="lcd" src="midibox_seq/cs/menu08.gif" alt="Clock Divider" height="38" width="194"></p>
                         <p class="INFO">Clock Divider</p>
                         </td>
                         <td>
@@ -1459,7 +1461,7 @@ d'&eacute;cran parlent d'elles-m&ecirc;me, non? ;-)</p>
 <!---------------------------------------------------------------------------->
                       <tr>
                         <td>
-                        <p><img src="midibox_seq/cs/menu09.gif" alt="Track Length" height="19" width="97"></p>
+                        <p><img class="lcd" src="midibox_seq/cs/menu09.gif" alt="Track Length" height="38" width="194"></p>
                         <p class="INFO">Track Length</p>
                         </td>
                         <td>
@@ -1484,7 +1486,7 @@ d'&eacute;cran parlent d'elles-m&ecirc;me, non? ;-)</p>
 <!---------------------------------------------------------------------------->
                       <tr>
                         <td>
-                        <p><img src="midibox_seq/cs/menu10.gif" alt="Track Transpose" height="19" width="97"></p>
+                        <p><img class="lcd" src="midibox_seq/cs/menu10.gif" alt="Track Transpose" height="38" width="194"></p>
                         <p class="INFO">Track Transpose</p>
                         </td>
                         <td>
@@ -1509,7 +1511,7 @@ d'&eacute;cran parlent d'elles-m&ecirc;me, non? ;-)</p>
 <!---------------------------------------------------------------------------->
                       <tr>
                         <td>
-                        <p><img src="midibox_seq/cs/menu11.gif" alt="Track Groove" height="19" width="97"></p>
+                        <p><img class="lcd" src="midibox_seq/cs/menu11.gif" alt="Track Groove" height="38" width="194"></p>
                         <p class="INFO">Track Groove</p>
                         </td>
                         <td>
@@ -1540,7 +1542,7 @@ d'&eacute;cran parlent d'elles-m&ecirc;me, non? ;-)</p>
 <!---------------------------------------------------------------------------->
                       <tr>
                         <td>
-                        <p><img src="midibox_seq/cs/menu12.gif" alt="Layer Assignments" height="19" width="97"></p>
+                        <p><img class="lcd" src="midibox_seq/cs/menu12.gif" alt="Layer Assignments" height="38" width="194"></p>
                         <p class="INFO">Layer Assignments</p>
                         </td>
                         <td>
@@ -1559,7 +1561,7 @@ d'&eacute;cran parlent d'elles-m&ecirc;me, non? ;-)</p>
 <!---------------------------------------------------------------------------->
                       <tr>
                         <td>
-                        <p><img src="midibox_seq/cs/menu13.gif" alt="Track Shift" height="19" width="97"></p>
+                        <p><img class="lcd" src="midibox_seq/cs/menu13.gif" alt="Track Shift" height="38" width="194"></p>
                         <p class="INFO">Track Shift</p>
                         </td>
                         <td>
@@ -1578,7 +1580,7 @@ d'&eacute;cran parlent d'elles-m&ecirc;me, non? ;-)</p>
 <!---------------------------------------------------------------------------->
                       <tr>
                         <td>
-                        <p><img src="midibox_seq/cs/menu14.gif" alt="Manual Trigger" height="19" width="97"></p>
+                        <p><img class="lcd" src="midibox_seq/cs/menu14.gif" alt="Manual Trigger" height="38" width="194"></p>
                         <p class="INFO">Manual Trigger</p>
                         </td>
                         <td>
@@ -1597,7 +1599,7 @@ d'&eacute;cran parlent d'elles-m&ecirc;me, non? ;-)</p>
 <!---------------------------------------------------------------------------->
                       <tr>
                         <td>
-                        <p><img src="midibox_seq/cs/menu21.gif" alt="Record Steps" height="19" width="97"></p>
+                        <p><img class="lcd" src="midibox_seq/cs/menu21.gif" alt="Record Steps" height="38" width="194"></p>
                         <p class="INFO">Record Steps</p>
                         </td>
                         <td>
@@ -1616,7 +1618,7 @@ d'&eacute;cran parlent d'elles-m&ecirc;me, non? ;-)</p>
 <!---------------------------------------------------------------------------->
                       <tr>
                         <td>
-                        <p><img src="midibox_seq/cs/menu15.gif" alt="Morphing" height="19" width="97"></p>
+                        <p><img class="lcd" src="midibox_seq/cs/menu15.gif" alt="Morphing" height="38" width="194"></p>
                         <p class="INFO">Morphing</p>
                         </td>
                         <td>
@@ -1678,7 +1680,7 @@ dans ce mode.</p>
 <!---------------------------------------------------------------------------->
                       <tr>
                         <td>
-                        <p><img src="midibox_seq/cs/menu16.gif" alt="BPM" height="19" width="97"></p>
+                        <p><img class="lcd" src="midibox_seq/cs/menu16.gif" alt="BPM" height="38" width="194"></p>
                         <p class="INFO">BPM</p>
                         </td>
                         <td>
@@ -1703,7 +1705,7 @@ dans ce mode.</p>
 <!---------------------------------------------------------------------------->
                       <tr>
                         <td>
-                        <p><img src="midibox_seq/cs/menu17.gif" alt="Save Pattern" height="19" width="97"></p>
+                        <p><img class="lcd" src="midibox_seq/cs/menu17.gif" alt="Save Pattern" height="38" width="194"></p>
                         <p class="INFO">Save Pattern</p>
                         </td>
                         <td>
@@ -1734,7 +1736,7 @@ dans ce mode.</p>
 <!---------------------------------------------------------------------------->
                       <tr>
                         <td>
-                        <p><img src="midibox_seq/cs/menu18.gif" alt="Metronome" height="19" width="97"></p>
+                        <p><img class="lcd" src="midibox_seq/cs/menu18.gif" alt="Metronome" height="38" width="194"></p>
                         <p class="INFO">Metronome</p>
                         </td>
                         <td>
@@ -1753,20 +1755,20 @@ dans ce mode.</p>
 <!---------------------------------------------------------------------------->
                       <tr>
                         <td>
-                        <p><img src="midibox_seq/cs/menu22.gif" alt="MBSEQ Options" height="19" width="97"></p>
+                        <p></p>
                         <p class="INFO">MBSEQ Options</p>
                         </td>
                         <td>
                         <table align="left" cellpadding="3" cellspacing="2">
                           <tbody>
                             <tr>
-                              <td><img src="midibox_seq/cs/menu22_01.gif" alt="" height="38" width="194"></td>
+                              <td></td>
                               <td>
                               <p class="DESC">&nbsp;</p>
                               </td>
                             </tr>
                             <tr>
-                              <td><img src="midibox_seq/cs/menu22_02.gif" alt="" height="38" width="194"></td>
+                              <td></td>
                               <td>
                               <p class="DESC">&nbsp;</p>
                               </td>
@@ -1778,7 +1780,7 @@ dans ce mode.</p>
 <!---------------------------------------------------------------------------->
                       <tr>
                         <td>
-                        <p><img src="midibox_seq/cs/menu19.gif" alt="MIDI Configuration" height="19" width="97"></p>
+                        <p><img class="lcd" src="midibox_seq/cs/menu19.gif" alt="MIDI Configuration" height="38" width="194"></p>
                         <p class="INFO">MIDI Configuration</p>
                         </td>
                         <td>
@@ -1809,7 +1811,7 @@ trouverez plus d'information sur cette page: <a href="midibox_to_com.html">MIDIb
 <!---------------------------------------------------------------------------->
                       <tr>
                         <td>
-                        <p><img src="midibox_seq/cs/menu20.gif" alt="Send SysEx" height="19" width="97"></p>
+                        <p><img class="lcd" src="midibox_seq/cs/menu20.gif" alt="Send SysEx" height="38" width="194"></p>
                         <p class="INFO">Send SysEx</p>
                         </td>
                         <td>

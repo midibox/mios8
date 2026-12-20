@@ -20,7 +20,7 @@ Cre&eacute; la primera versi&oacute;n de la MIDIbox en
 Junio de 1998. En aquel tiempo, los controladores MIDI eran
 dif&iacute;ciles de encontrar y demasiado caros. La caja solo
 ten&iacute;a 8 potes y 8 botones, pero controlar sintetizadores por
-software como <a href="http://www.propellerheads.se" target="_blank">Rebirth</a> de Propellerhead o <a href="http://www.native-instruments.de/" target="_blank">Generator</a> de Native Instruments no fue ning&uacute;n problema. Tambi&eacute;n soportaba las tarjetas de sonido como AWE y XG.\
+software como <a href="https://www.propellerheads.se" target="_blank">Rebirth</a> de Propellerhead o <a href="https://www.native-instruments.de/" target="_blank">Generator</a> de Native Instruments no fue ning&uacute;n problema. Tambi&eacute;n soportaba las tarjetas de sonido como AWE y XG.\
 La <a href="http://www.elektor-electronics.co.uk" target="_blank">Revista Elektor</a> public&oacute; esta versi&oacute;n en &nbsp;febrero del a&ntilde;o 2000.
 
 La respuesta de la comunidad en internet fue muy buena,

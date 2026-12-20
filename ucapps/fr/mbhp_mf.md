@@ -2,7 +2,7 @@
 
 # MIDIbox Hardware Platform, Motorfader
 
-<center><img src="mbhp/mbhp_mf.jpg" alt="MBHP MF Module" height="370" width="600"></center>
+<div><img src="mbhp/mbhp_mf.jpg" alt="MBHP MF Module" height="370" width="600"></div>
 
 Le module MF permet au module [CORE](mbhp_core.html)
 de contr&ocirc;ler 8 faders motoris&eacute;s (ou pots
@@ -10,18 +10,21 @@ motoris&eacute;s) avec une r&eacute;solution allant
 jusqu'&agrave; 10-bit. Notez que tous les types de faders
 motoris&eacute;s ne sont pas support&eacute;s par le module MF,
 ceci est d&eacute;taill&eacute; plus bas.
+
+<!-- TOC -->
+
 <dl>
 <dt></dt><h2>  T&eacute;l&eacute;chargements </h2>
 <dd>
 </dd><dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
 <tbody><tr>
-<td colspan="4" class="TABCOLOR1"><font size="3">les mod&egrave;les de PCB peuvent &ecirc;tre ouverts, modifi&eacute;s et convertis avec</font><font size="3">&nbsp;<a href="http://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a></font></td>
+<td colspan="4" class="TABCOLOR1"><span class="fs-medium">les mod&egrave;les de PCB peuvent &ecirc;tre ouverts, modifi&eacute;s et convertis avec</span><span class="fs-medium">&nbsp;<a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a></span></td>
 </tr>
 <tr>
-<td class="TABCOLOR1"><font size="2"><strong>Module</strong></font></td>
-<td class="TABCOLOR1"><font size="2"><strong>Sch&eacute;ma</strong></font></td>
-<td class="TABCOLOR1"><font size="2"><strong>Layout</strong></font></td>
-<td class="TABCOLOR1"><font size="2"><strong>Aper&ccedil;u</strong></font></td>
+<td class="TABCOLOR1"><span class="fs-small"><strong>Module</strong></span></td>
+<td class="TABCOLOR1"><span class="fs-small"><strong>Sch&eacute;ma</strong></span></td>
+<td class="TABCOLOR1"><span class="fs-small"><strong>Layout</strong></span></td>
+<td class="TABCOLOR1"><span class="fs-small"><strong>Aper&ccedil;u</strong></span></td>
 </tr>
 <tr>
 <td class="TABCOLOR2"><i>MBHP_MF_V1</i></td>
@@ -32,17 +35,17 @@ ceci est d&eacute;taill&eacute; plus bas.
 </tbody></table></dd>
 <dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
 <tbody><tr>
-<td colspan="4" class="TABCOLOR1"><font size="3">Informations compl&eacute;mentaires</font></td>
+<td colspan="4" class="TABCOLOR1"><span class="fs-medium">Informations compl&eacute;mentaires</span></td>
 </tr>
 <tr>
-<td class="TABCOLOR1"><font size="2"><strong>Fichiers</strong></font></td>
-<td class="TABCOLOR1"><font size="2"><strong>Taille</strong></font></td>
-<td class="TABCOLOR1" nowrap="nowrap"><font size="2"><strong>Description</strong></font></td>
+<td class="TABCOLOR1"><span class="fs-small"><strong>Fichiers</strong></span></td>
+<td class="TABCOLOR1"><span class="fs-small"><strong>Taille</strong></span></td>
+<td class="TABCOLOR1" nowrap="nowrap"><span class="fs-small"><strong>Description</strong></span></td>
 </tr>
 <tr>
 <td class="TABCOLOR2"><a href="mbhp/mbhp_mf_orderlist.txt">mbhp_mf_orderlist.txt</a></td>
 <td class="TABCOLOR2">1k</td>
-<td class="TABCOLOR2">Liste de commande chez <a href="http://www.reichelt.de/" target="_blank">Reichelt</a>&nbsp;</td>
+<td class="TABCOLOR2">Liste de commande chez <a href="https://www.reichelt.de/" target="_blank">Reichelt</a>&nbsp;</td>
 </tr>
 <tr>
 <td class="TABCOLOR2"><a href="mbhp/mbhp_mf_interconnections.pdf">mbhp_mf_interconnections.pdf</a></td>
@@ -91,7 +94,7 @@ signaux: un pour "position du fader trop basse", et un autre pour
 au&nbsp;H-Bridge TC4427(en fran&ccedil;ais: <a href="http://fribotte.free.fr/bdtech/Drivers/DrivesPontH.html">pont en H</a>),
 qui d&eacute;livre l'alimentation et contr&ocirc;le le sens de rotation
 jusqu'&agrave; que le fader atteigne la position cible, quand ces deux
-signaux sont &agrave; 0 (voir aussi <a href="http://www.robotroom.com/HBridge.html" target="_blank">la page de David Cook's</a>, vous y trouverez d'autres informations sur les&nbsp;H-Bridges&nbsp;).</li>
+signaux sont &agrave; 0 (voir aussi <a href="https://www.robotroom.com/HBridge.html" target="_blank">la page de David Cook's</a>, vous y trouverez d'autres informations sur les&nbsp;H-Bridges&nbsp;).</li>
 <li>L'inconv&eacute;nient de ce circuit, c'est sa complexit&eacute;. Un
 circuit distinct est requis pour chaque fader, le co&ucirc;t des composants
 et&nbsp;la place n&eacute;cessaire deviennent vite trop importants.
@@ -161,7 +164,7 @@ possibilit&eacute; pour l'utilisateur de r&eacute;gler la
 p&eacute;riode de la fr&eacute;quence aussi bien que le rapport cyclique de la PWM&nbsp;, afin
 que le pilote puisse s'adapter &agrave; diff&eacute;rents types de
 faders et diff&eacute;rents voltages de moteur:<br>
-<center><img src="mbhp/mf/mbmf_pwm_settings.gif" height="379" width="320"></center><br>Le
+<div><img src="mbhp/mf/mbmf_pwm_settings.gif" height="379" width="320"></div><br>Le
 pilote MF bascule automatiquement en mode PWM d&eacute;s que la
 distance entre la position actuelle et la position cible est
 inf&eacute;rieure &agrave; 10% de la course totale
@@ -189,7 +192,7 @@ r&eacute;ellement un processus dynamique, j'ai donc cr&eacute;&eacute;
 un diagramme, bas&eacute; sur le r&eacute;sultat des mesures
 r&eacute;alis&eacute;es, qui est optionnellement charg&eacute; dans la
 SRAM lorsque le pilote MF est actif:<br>
-<center><img src="mbhp/mf/mf_dynamic_deadband_dsc.gif" height="199" width="320"></center></li>
+<div><img src="mbhp/mf/mf_dynamic_deadband_dsc.gif" height="199" width="320"></div></li>
 </ul>
 </dd>
 </dl>
@@ -252,8 +255,8 @@ tenez-nous inform&eacute;s, la communaut&eacute; MIDIbox ainsi que
 moi-m&ecirc;me, des r&eacute;sultats obtenus.</p>
 <table border="0" cellpadding="0" cellspacing="5" width="100%">
 <tbody><tr>
-<td class="TABCOLOR1"><font size="2"><strong>Type Number</strong></font></td>
-<td class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
+<td class="TABCOLOR1"><span class="fs-small"><strong>Type Number</strong></span></td>
+<td class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
 </tr>
 <tr>
 <td class="TABCOLOR2" rowspan="2"><span class="NORM"><b>ALPS<br>RSAON11M9</b><br><i>OK</i></span></td>
@@ -315,9 +318,9 @@ sont beaucoup plus lents que les faders motoris&eacute;s.</p>
 <dd>
 <ul>
 <li><a href="http://www.allelectronics.com/cgi-bin/category.cgi?category=search&item=MSP-10K&type=store" target="_blank">PANASONIC #EVANMKP08B14</a> chez <a href="http://www.allelectronics.com" target="_blank">All Electronics Corp./USA</a> pour environ 7$ US </li>
-<li><a href="http://www.alps.de" target="_blank">ALPS Fader #RSAON11M9</a> chez <a href="http://www.albs.de" target="_blank">albs ALLTRONIC/Germany</a>&nbsp;pour environ&nbsp;20 EUR</li>
-<li><a href="http://www.deltron-emcon.com/jkcm/default.aspx?pg=14" target="_blank">ALPS Fader #RSAON11M9</a> chez <a href="http://www.deltron-emcon.com/jkcm/default.aspx?pg=14" target="_blank">Deltron Roxburgh/UK</a>&nbsp;pour environ 10&pound;</li>
-<li><a href="http://www.conrad.com/" target="_blank">ALPS Fader RSAON11M9, num&eacute;ro de commande #442081-07</a> chez <a href="http://www.conrad.cm/" target="_blank">Conrad</a>&nbsp;pour environ 23 EUR</li>
+<li><a href="http://www.alps.de" target="_blank">ALPS Fader #RSAON11M9</a> chez <a href="https://www.albs.de" target="_blank">albs ALLTRONIC/Germany</a>&nbsp;pour environ&nbsp;20 EUR</li>
+<li><a href="https://www.deltron-emcon.com/jkcm/default.aspx?pg=14" target="_blank">ALPS Fader #RSAON11M9</a> chez <a href="https://www.deltron-emcon.com/jkcm/default.aspx?pg=14" target="_blank">Deltron Roxburgh/UK</a>&nbsp;pour environ 10&pound;</li>
+<li><a href="https://www.conrad.com/" target="_blank">ALPS Fader RSAON11M9, num&eacute;ro de commande #442081-07</a> chez <a href="http://www.conrad.cm/" target="_blank">Conrad</a>&nbsp;pour environ 23 EUR</li>
 </ul>
 </dd>
 </dl>
@@ -326,7 +329,7 @@ sont beaucoup plus lents que les faders motoris&eacute;s.</p>
 <dd>
 </dd><dd><table cellpadding="0" cellspacing="0">
 <tbody><tr>
-<td><img src="mbhp/mbhp_mf_1.jpg" alt="" border="0" height="230" width="280"></td>
+<td><img src="mbhp/mbhp_mf_1.jpg" border="0" height="230" width="280" alt="Commencez par souder les 13 ponts, ces derniers vous &eacute;vitent d'avoir &agrave; r&eacute;aliser un pcb double-face..."></td>
 <td class="TABCOLOR2">Commencez par souder les 13 ponts, ces derniers
 vous &eacute;vitent d'avoir &agrave; r&eacute;aliser un pcb double-face
 (2-layer). Utilisez pour cela le reste des pattes de vos
@@ -335,21 +338,21 @@ mont&eacute;s, et attendez d'avoir fini tous vos modules avant de les
 jeter! :-)</td>
 </tr>
 <tr>
-<td><img src="mbhp/mbhp_mf_2.jpg" alt="" border="0" height="232" width="280"></td>
+<td><img src="mbhp/mbhp_mf_2.jpg" border="0" height="232" width="280" alt="Montez tous composants &agrave; l'exception des ICs."></td>
 <td class="TABCOLOR2">Montez tous composants &agrave; l'exception des ICs.</td>
 </tr>
 <tr>
-<td><img src="mbhp/mbhp_mf_3.jpg" alt="" border="0" height="210" width="280"></td>
+<td><img src="mbhp/mbhp_mf_3.jpg" border="0" height="210" width="280" alt="Notez que les diodes ont une polarit&eacute; &agrave; respecter!"></td>
 <td class="TABCOLOR2">Notez que les diodes ont une polarit&eacute; &agrave; respecter!</td>
 </tr>
 <tr>
-<td><img src="mbhp/mbhp_mf_4.jpg" alt="" border="0" height="207" width="280"></td>
+<td><img src="mbhp/mbhp_mf_4.jpg" border="0" height="207" width="280" alt="Connectez le module MF au module CORE module comme d&eacute;crit ici."></td>
 <td class="TABCOLOR2">Connectez le module MF au module CORE module comme d&eacute;crit <a href="mbhp/mbhp_mf_interconnections.pdf">ici</a>.<br>Non
 repr&eacute;sent&eacute; ici: alimentez vos modules et v&eacute;rifiez
 les voltages Vss/Vdd avant d'installer tout IC dans son support!</td>
 </tr>
 <tr>
-<td><img src="mbhp/mbhp_mf_5.jpg" alt="" border="0" height="210" width="280"></td>
+<td><img src="mbhp/mbhp_mf_5.jpg" border="0" height="210" width="280" alt="Module MF connect&eacute; au CORE et motorfaders."></td>
 <td class="TABCOLOR2">Module MF connect&eacute; au CORE et motorfaders.</td>
 </tr>
 </tbody></table></dd>
@@ -460,7 +463,7 @@ mesurer la&nbsp; charge capacitive des sensors. D&eacute;s qu'un sensor
 est touch&eacute;, sa </a><a>charge capacitive augmente</a><a>, et
 l'impulsion est alors per&ccedil;ue par les pins du module DIN, le
 pilote MIOS SRIO interpr&egrave;te alors le changement d'&eacute;tat.
-Vous trouverez plus d'informations dans </a><a href="http://www.midibox.org/forum/index.php?topic=1544.0" target="_blank">cet article du forum</a>.</p>
+Vous trouverez plus d'informations dans </a><a href="https://www.midibox.org/forum/index.php?topic=1544.0" target="_blank">cet article du forum</a>.</p>
 </dd>
 </dl>
 <dl>
@@ -472,9 +475,9 @@ concepts de base et les ont exp&eacute;riment&eacute;s avec les
 composants analogiques. Les tests et les suggestions de
 Rasmus ont &eacute;t&eacute; des plus utiles lors du
 brainstorming et de la r&eacute;alisation des prototypes. :)</p>
-<p class="DESC">Remerciements aussi &agrave;&nbsp;<a href="mailto:david@robotroom.com">david@robotroom.com</a>&nbsp;pour son excellent cours sur les H-Bridges : <a href="http://www.robotroom.com/HBridge.html" target="_blank">www.robotroom.com/HBridge.html</a>.</p>
+<p class="DESC">Remerciements aussi &agrave;&nbsp;<a href="mailto:david@robotroom.com">david@robotroom.com</a>&nbsp;pour son excellent cours sur les H-Bridges : <a href="https://www.robotroom.com/HBridge.html" target="_blank">www.robotroom.com/HBridge.html</a>.</p>
 <p class="DESC">Remerciement &agrave; Steven C. qui nous a fait don d'un fader motoris&eacute; Panasonic pour nos tests.</p>
-<p class="DESC">Remerciements &agrave; <a href="http://www.albs.de" target="_blank">albs.de</a> qui ont bien voulu me pr&ecirc;ter un exemplaire des faders RSAOK11VP et RSAOK11W&nbsp;pour nos tests.</p>
+<p class="DESC">Remerciements &agrave; <a href="https://www.albs.de" target="_blank">albs.de</a> qui ont bien voulu me pr&ecirc;ter un exemplaire des faders RSAOK11VP et RSAOK11W&nbsp;pour nos tests.</p>
 </dd>
 </dl>
 </dd>

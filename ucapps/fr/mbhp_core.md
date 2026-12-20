@@ -2,11 +2,11 @@
 
 # MIDIbox Hardware Platform, Core Module
 
-<center><img src="mbhp/mbhp_core_v3.jpg" height="400" width="550"></center>
+<div><img src="mbhp/mbhp_core_v3.jpg" height="400" width="550"></div>
 
 Le module CORE est le coeur de toutes les applications
 de la plateforme MBHP. Le module repose sur un composant principal : le PIC18F452, un
-micro-cont&ocirc;leur fabriqu&eacute; par&nbsp;<a href="http://www.microchip.com" target="_blank">Microchip</a>.&nbsp;Il fonctionne &agrave; une fr&eacute;quence de 40 MHz
+micro-cont&ocirc;leur fabriqu&eacute; par&nbsp;<a href="https://www.microchip.com" target="_blank">Microchip</a>.&nbsp;Il fonctionne &agrave; une fr&eacute;quence de 40 MHz
 (synchronis&eacute; en externe par un crystal 10 MHz) et offre des
 performances suffisantes pour g&eacute;rer tous les modules
 analogiques
@@ -46,6 +46,9 @@ avec tous les avantages et d&eacute;savantages que cela
 repr&eacute;sente, n'est pas n&eacute;cessaire. Et de nouvelles
 applications compatibles&nbsp;au niveau logiciel et mat&eacute;riel
 vont pouvoir voir le jour dans les ann&eacute;es &agrave; venir.
+
+<!-- TOC -->
+
 <dl>
    <dt></dt>
               <h2>  MBHP_CORE_V3 </h2>
@@ -68,13 +71,13 @@ version du circuit &agrave; monter, une&nbsp;<a href="mbhp_core_old.html">page s
                 <table border="0" cellpadding="0" cellspacing="5" width="100%">
     <tbody>
                     <tr>
-      <td colspan="4" class="TABCOLOR1"><font size="3">Les mod&egrave;les de PCB peuvent &ecirc;tre ouverts, modifi&eacute;s et convertis avec</font><font size="3">&nbsp;<a href="http://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a></font></td>
+      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">Les mod&egrave;les de PCB peuvent &ecirc;tre ouverts, modifi&eacute;s et convertis avec</span><span class="fs-medium">&nbsp;<a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Module</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Sch&eacute;ma</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Layout</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Aper&ccedil;u</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Module</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Sch&eacute;ma</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Layout</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Aper&ccedil;u</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><i>MBHP_CORE_V3</i></td>
@@ -89,17 +92,17 @@ version du circuit &agrave; monter, une&nbsp;<a href="mbhp_core_old.html">page s
                 <table border="0" cellpadding="0" cellspacing="5" width="100%">
     <tbody>
                     <tr>
-      <td colspan="4" class="TABCOLOR1"><font size="3">Informations compl&eacute;mentaires</font></td>
+      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">Informations compl&eacute;mentaires</span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Fichier</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Taille</strong></font></td>
-      <td class="TABCOLOR1" nowrap="nowrap"><font size="2"><strong>Description</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Fichier</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Taille</strong></span></td>
+      <td class="TABCOLOR1" nowrap="nowrap"><span class="fs-small"><strong>Description</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mbhp/mbhp_core_orderlist.txt">mbhp_core_orderlist.txt</a></td>
       <td class="TABCOLOR2">1k</td>
-      <td class="TABCOLOR2"><a href="http://www.reichelt.de/" target="_blank">liste de commande chez </a><a href="http://www.reichelt.de/" target="_blank">Reichelt</a></td>
+      <td class="TABCOLOR2"><a href="https://www.reichelt.de/" target="_blank">liste de commande chez </a><a href="https://www.reichelt.de/" target="_blank">Reichelt</a></td>
     </tr>
                   </tbody>
                 </table>
@@ -116,9 +119,9 @@ version du circuit &agrave; monter, une&nbsp;<a href="mbhp_core_old.html">page s
                 <table class="BOX" border="1" cellpadding="0" cellspacing="5" width="100%">
     <tbody>
                     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Nom</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Nbre de pins</strong></font></td>
-      <td class="TABCOLOR1" nowrap="nowrap"><font size="2"><strong>Description</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Nom</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Nbre de pins</strong></span></td>
+      <td class="TABCOLOR1" nowrap="nowrap"><span class="fs-small"><strong>Description</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2">J1</td>
@@ -251,7 +254,7 @@ afin d'&eacute;viter des flux de donn&eacute;es MIDI invalides.</td>
    <dt></dt>
               <h2>  Used Components </h2>
    <dd>
-                <p class="DESC">Voici la liste des composants utilis&eacute;s. Une liste de commande compl&egrave;te chez&nbsp;<a href="http://www.reichelt.de" target="_blank">Reichelt</a>&nbsp;est disponible&nbsp;<a href="mbhp/mbhp_core_orderlist.txt">ici</a>,&nbsp;pour les U.S.A. une liste de commande chez MOUSER est disponible sur le site de <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV</a>,&nbsp;et si vous avez fait une liste pour un fournisseur dans votre pays,
+                <p class="DESC">Voici la liste des composants utilis&eacute;s. Une liste de commande compl&egrave;te chez&nbsp;<a href="https://www.reichelt.de" target="_blank">Reichelt</a>&nbsp;est disponible&nbsp;<a href="mbhp/mbhp_core_orderlist.txt">ici</a>,&nbsp;pour les U.S.A. une liste de commande chez MOUSER est disponible sur le site de <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV</a>,&nbsp;et si vous avez fait une liste pour un fournisseur dans votre pays,
 n'h&eacute;sitez pas &agrave; me la faire parvenir, elle sera
 publi&eacute;e ici.</p>
   </dd>
@@ -259,9 +262,9 @@ publi&eacute;e ici.</p>
                 <table class="BOX" border="1" cellpadding="0" cellspacing="5" width="100%">
     <tbody>
                     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Nom</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Valeur</strong></font></td>
-      <td class="TABCOLOR1" nowrap="nowrap"><font size="2"><strong>Description</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Nom</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Valeur</strong></span></td>
+      <td class="TABCOLOR1" nowrap="nowrap"><span class="fs-small"><strong>Description</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2">IC1</td>
@@ -441,7 +444,7 @@ socle DIL &agrave; 40 pins, l'optocoupleur un socle DIL &agrave; 8 pins.</td>
                 <table cellpadding="0" cellspacing="0">
     <tbody>
                     <tr>
-      <td><img src="mbhp/mbhp_core_v3_1.jpg" alt="" border="0" height="358" width="280"></td>
+      <td><img src="mbhp/mbhp_core_v3_1.jpg" border="0" height="358" width="280" alt="Commencez par souder les 4 ponts , ces derniers vous &eacute;vitent d'avoir &agrave; r&eacute;aliser un pcb double-face..."></td>
       <td class="TABCOLOR2">Commencez par souder les 4 ponts , ces derniers
 vous &eacute;vitent d'avoir &agrave; r&eacute;aliser un pcb double-face
 (2-layer). Utilisez pour cela le reste des pattes de vos
@@ -453,7 +456,7 @@ plus pr&eacute;s du PCB, car elle sera recouverte ensuite par le
 support 40 pins.</td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_core_v3_2.jpg" alt="" border="0" height="366" width="280"></td>
+      <td><img src="mbhp/mbhp_core_v3_2.jpg" border="0" height="366" width="280" alt="Montez les composants."></td>
       <td class="TABCOLOR2">Montez les composants.<br>
 Gardez &agrave; l'esprit, que pour les condensateurs electrolytiques C5
 et C4, pour la diode D1, pour le transistor T1 et pour les deux ICs
@@ -462,14 +465,14 @@ respect&eacute;e. Si vous avez un doute, reportez-vous aux
 sch&eacute;mas, ou ouvrez le fichier .brd file avec Eagle.</td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_core_v3_3.jpg" alt="" border="0" height="341" width="280"></td>
+      <td><img src="mbhp/mbhp_core_v3_3.jpg" border="0" height="341" width="280" alt="Les pattes du 7805 peuvent &ecirc;tre l&eacute;g&egrave;rement pli&eacute;es comme sur la photo."></td>
       <td class="TABCOLOR2">Les pattes du 7805 peuvent &ecirc;tre
 l&eacute;g&egrave;rement pli&eacute;es comme sur la photo. Ce sera
 n&eacute;cessaire si vous utilisez un connecteur DIL pour le LCD
 (socket J8)</td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_core_v3_4.jpg" alt="" border="0" height="353" width="280"></td>
+      <td><img src="mbhp/mbhp_core_v3_4.jpg" border="0" height="353" width="280" alt="Deux cables isol&eacute;s doivent &ecirc;tre soud&eacute;s au dos&nbsp; PCB (voir aussi l'aper&ccedil;u)."></td>
       <td class="TABCOLOR2">Deux cables isol&eacute;s doivent &ecirc;tre soud&eacute;s au dos&nbsp; PCB (voir aussi l'<a href="mbhp/mbhp_core_v3.gif">aper&ccedil;u</a>).
 Ils sont uniquement requis pour l'utilisation de certains modules (par
 ex. modules IIC, module SID). Si vous &ecirc;tes certain que votre
@@ -477,7 +480,7 @@ application n'a pas recours &agrave; ces modules, vous pouvez vous
 abstenir d'installer ces ponts.</td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_core_v3_5.jpg" alt="" border="0" height="288" width="280"></td>
+      <td><img src="mbhp/mbhp_core_v3_5.jpg" border="0" height="288" width="280" alt="TESTS: alimentez votre module une fois que tous les composants sont mont&eacute;s &agrave; l'exception du PIC et de..."></td>
       <td class="TABCOLOR2">TESTS: alimentez votre module une fois que tous
 les composants sont mont&eacute;s &agrave; l'exception du PIC et de
 l'optocoupleur. V&eacute;rifiez le voltage entre les principaux pins
@@ -489,7 +492,7 @@ IC1:Vdd(32) - IC1:Vss(31) = 5V<br>
 IC2(8) - IC2:(5) = 5V</td>
     </tr>
     <tr>
-      <td><img src="mbhp/mbhp_core_v3_6.jpg" alt="" border="0" height="363" width="280"></td>
+      <td><img src="mbhp/mbhp_core_v3_6.jpg" border="0" height="363" width="280" alt="Une photo d'un module termin&eacute; - vous noterez certaines diff&eacute;rences entre ce module et les autres modules CORE..."></td>
       <td class="TABCOLOR2">Une photo d'un module termin&eacute; - vous
 noterez certaines diff&eacute;rences entre ce module et les autres
 modules CORE, c'est juste que j'en ai mont&eacute; plusieurs en essayant
@@ -521,19 +524,19 @@ L'&eacute;tape suivante consiste &agrave; <a href="mios_bootstrap.html">uploader
                 <table cellpadding="0" cellspacing="0">
     <tbody>
                     <tr>
-      <td><img src="mbhp/cable_soldering1.jpg" alt="" border="0" height="250" width="320"></td>
+      <td><img src="mbhp/cable_soldering1.jpg" border="0" height="250" width="320" alt="tout d'abord d&eacute;nudez l'extr&eacute;mit&eacute; du c&acirc;ble &agrave; l'aide d'une pince coupante"></td>
       <td class="TABCOLOR2">tout d'abord d&eacute;nudez l'extr&eacute;mit&eacute; du c&acirc;ble &agrave; l'aide d'une pince coupante</td>
     </tr>
     <tr>
-      <td><img src="mbhp/cable_soldering2.jpg" alt="" border="0" height="250" width="320"></td>
+      <td><img src="mbhp/cable_soldering2.jpg" border="0" height="250" width="320" alt="le c&acirc;ble doit &ecirc;tre &eacute;tam&eacute; afin d'assurer une bonne jonction"></td>
       <td class="TABCOLOR2">le c&acirc;ble doit &ecirc;tre &eacute;tam&eacute; afin d'assurer une bonne jonction</td>
     </tr>
     <tr>
-      <td><img src="mbhp/cable_soldering3.jpg" alt="" border="0" height="250" width="320"></td>
+      <td><img src="mbhp/cable_soldering3.jpg" border="0" height="250" width="320" alt="les connecteurs doivent &ecirc;tre eux aussi pr&eacute;alablement &eacute;tam&eacute;s"></td>
       <td class="TABCOLOR2">les connecteurs doivent &ecirc;tre eux aussi pr&eacute;alablement &eacute;tam&eacute;s</td>
     </tr>
     <tr>
-      <td><img src="mbhp/cable_soldering4.jpg" alt="" border="0" height="250" width="320"></td>
+      <td><img src="mbhp/cable_soldering4.jpg" border="0" height="250" width="320" alt="vous pouvez maintenant souder facilement vos c&acirc;bles &agrave; vos pins sans ajouter de soudure"></td>
       <td class="TABCOLOR2">vous pouvez maintenant souder facilement vos c&acirc;bles &agrave; vos pins sans ajouter de soudure</td>
     </tr>
                   </tbody>

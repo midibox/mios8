@@ -20,7 +20,7 @@ Comentarios cortos sobre las caracter&iacute;sticas de este m&oacute;dulo:
   <dd>
     <p class="INFO">Audiocommander
 ha desarrollado una aplicaci&oacute;n para este m&oacute;dulo! Puedes
-encontrar los detalles, firmware y un circuito mejorado en el <a href="http://www.midibox.org/dokuwiki/doku.php?id=midibox_speakjet">Wiki MIDIbox</a>.</p>
+encontrar los detalles, firmware y un circuito mejorado en el <a href="https://www.midibox.org/dokuwiki/doku.php?id=midibox_speakjet">Wiki MIDIbox</a>.</p>
   </dd>
 <dt></dt><h2>  Para Programadores: algoritmo de acceso MBHP_IIC_SPEAKJET&nbsp; </h2>
   <dd>
@@ -35,12 +35,12 @@ MBHP_IIC_SPEAKJET con las siguientes funciones de transmisi&oacute;n:</p>
    <dd>
    </dd><dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
     <tbody><tr>
-      <td colspan="4" class="TABCOLOR1"><font size="3">los datos PCB se pueden visionar, modificar y convertir con&nbsp; <a href="http://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a></font></td>
+      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">los datos PCB se pueden visionar, modificar y convertir con&nbsp; <a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>M&oacute;dulo</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Esquema</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Datos de base</strong></font></td><td class="TABCOLOR1"><font size="2"><strong>Vista r&aacute;pida</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>M&oacute;dulo</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Esquema</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Datos de base</strong></span></td><td class="TABCOLOR1"><span class="fs-small"><strong>Vista r&aacute;pida</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><i>MBHP_IIC_SPEAKJET</i></td>
@@ -51,11 +51,11 @@ MBHP_IIC_SPEAKJET con las siguientes funciones de transmisi&oacute;n:</p>
   </tbody></table></dd>
   <dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
     <tbody><tr>
-      <td colspan="4" class="TABCOLOR1"><font size="3">Firmware</font></td>
+      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">Firmware</span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Archivo</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Tama&ntilde;o</strong></font></td><td class="TABCOLOR1" nowrap="nowrap"><font size="2"><strong><span style="text-decoration: underline;">Descripci&oacute;n</span></strong></font></td></tr><tr><td class="TABCOLOR2"><a href="mbhp/mbhp_iic_speakjet_v1_0b.zip">mbhp_iic_speakjet_v1_0b.zip</a></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Archivo</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Tama&ntilde;o</strong></span></td><td class="TABCOLOR1" nowrap="nowrap"><span class="fs-small"><strong><span style="text-decoration: underline;">Descripci&oacute;n</span></strong></span></td></tr><tr><td class="TABCOLOR2"><a href="mbhp/mbhp_iic_speakjet_v1_0b.zip">mbhp_iic_speakjet_v1_0b.zip</a></td>
       <td class="TABCOLOR2">20k</td>
       <td class="TABCOLOR2">Este paquete contiene el firmware precompilado y el c&oacute;digo fuente para PIC16F88</td>
     </tr>

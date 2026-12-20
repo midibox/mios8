@@ -1,29 +1,32 @@
 <!-- HEADER 3 Impressum -->
 
-## Impressum
+# Impressum
+
+## Angaben gemäß § 18 Abs. 1 MStV
 
 Thorsten Klose\
 Hochäckerstr. 101\
 81737 München\
 Germany
 
-## Copyright
+www.uCApps.de ist ein privates, nicht-kommerzielles Projekt. Fragen zu den MIDIbox Projekten werden im [MIDIbox Forum](https://forum.midibox.org) beantwortet.
+
+Hinweise zum Datenschutz: siehe [Datenschutzerklärung](datenschutz.html).
+
+## Haftung für Inhalte
+
+Die Inhalte dieser Seiten wurden mit Sorgfalt erstellt. Für die Richtigkeit, Vollständigkeit und Aktualität der Inhalte wird jedoch keine Gewähr übernommen. Der Nachbau der veröffentlichten Schaltungen sowie die Nutzung von Firmware, Schaltplänen und Platinenlayouts erfolgt auf eigene Gefahr.
+
+Für eigene Inhalte bin ich nach den allgemeinen Gesetzen verantwortlich. Sollten Rechtsverletzungen bekannt werden, werden die betreffenden Inhalte umgehend entfernt.
+
+## Haftung für Links
+
+Diese Website enthält Links zu externen Websites Dritter, auf deren Inhalte ich keinen Einfluss habe. Für die Inhalte der verlinkten Seiten ist stets der jeweilige Anbieter oder Betreiber verantwortlich. Die verlinkten Seiten wurden zum Zeitpunkt der Verlinkung auf mögliche Rechtsverstöße überprüft; rechtswidrige Inhalte waren nicht erkennbar. Eine permanente inhaltliche Kontrolle der verlinkten Seiten ist ohne konkrete Anhaltspunkte einer Rechtsverletzung nicht zumutbar. Bei Bekanntwerden von Rechtsverletzungen werden derartige Links umgehend entfernt.
+
+## Urheberrecht
 
 Sämtliche Grafiken und Inhalte sind urheberrechtlich geschützt. Die Vervielfältigung einschließlich Speicherung und Nutzung auf optischen und elektronischen Datenträgern ist nur mit ausdrücklicher schriftlicher Zustimmung gestattet. Die ganze oder teilweise Verwertung der Inhalte inklusive der Einspeisung in Online-Dienste durch unberechtigte Dritte ist untersagt.
 
-## Haftungsausschluss
-
-Der Betreiber haftet nicht für:
-- fehlerhafte Seiten oder Links
-- unmittelbare Schäden, die aus einem nicht ordnungsgemäßen Betrieb entstehen
-- die Inhalte externer Webseiten und Verweise ("Links").
-- eventuelle Schäden, die aus dem Besuch externer Inhalte entstehen.
-- Leistungsstörungen im Zusammenhang mit Leistungen, die als Fremdleistung lediglich vermittelt werden
-- fehlerhafte Daten in den Datenbanken
-- mittelbare Schäden jeder Art oder entgangenen Gewinn
-- Privatsphäre
-
-Mit Urteil vom 12. Mai 1998 hat das Landgericht Hamburg entschieden, daß man durch die Ausbringung eines Links die Inhalte der gelinkten Seite ggf. mit zu verantworten hat. Dies kann, so das LG, nur dadurch verhindert werden, daß man sich ausdr&uuml;cklich von diesen Inhalten distanziert.\
-F&uuml;r alle Links von **http://www.uCApps.de** auf andere Seiten im Internet gilt: Es wird ausdr&uuml;cklich erkl&auml;rt, daß keinerlei Einfluß auf die Gestaltung und die Inhalte der gelinkten Seiten besteht. Deshalb wird sich hiermit von allen Inhalten aller gelinkten Seiten distanziert und diese Inhalte NICHT zu eigen gemacht. Diese Erkl&auml;rung gilt f&uuml;r alle unter **http://www.uCApps.de/** befindlichen Seiten.
+Für Firmware, Quellcode, Schaltpläne und Platinenlayouts gelten zusätzlich die Lizenzbedingungen, die im jeweiligen Download bzw. Repository angegeben sind. Fotos in der [MIDIbox Gallery](midibox_gallery.html) stammen von den jeweils genannten Erbauern und sind deren Eigentum.
 
 <!-- FOOTER -->

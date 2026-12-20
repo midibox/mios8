@@ -4,7 +4,7 @@
 
 ### Erstellt im Februar 2000
 
-<center><img src="midimon/midimon.jpg" width="575"></center>
+<div><img src="midimon/midimon.jpg" width="575"></div>
 
 Der MIDI-Monitor zeigt Events, die &uuml;ber eine MIDI-Leitung
 geschickt werden, im Klartext an. Er ist gerade dann sehr hilfreich, wenn man
@@ -17,7 +17,7 @@ sowie SysEx-Daten im Hexadezimal-Format. Mit den zwei Tasten kann in der
 Historie vor- und zur&uuml;ckgebl&auml;ttert werden. Empf&auml;ngt der Monitor sog. MIDI-Time-Code (MTC), so wird dieser in der obersten Zeile dargestellt. Alternativ wird auch die aktuelle Songposition sowie die BPM angezeigt, sobald ein MIDI Clock empfangen wird.
 
 Optional kann ein 8-Digit LED Display angeschlossen werden, dass ebenfalls den MIDI-Time-Code, bzw. die Songposition anzeigt. Wer die Schaltung lediglich als MTC-Monitor nutzen m&ouml;chte, kann das LC-Display auch einfach weglassen.
-<center><img src="midimon/midimon_mtc.jpg" width="575"></center>
+<div><img src="midimon/midimon_mtc.jpg" width="575"></div>
 
 <table align="CENTER" cellspacing="2" cellpadding="3">
   <tr>   
@@ -38,12 +38,12 @@ Optional kann ein 8-Digit LED Display angeschlossen werden, dass ebenfalls den M
   <dt><h2>  Download </h2></dt>
   <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Schaltpl&auml;ne</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Schaltpl&auml;ne</strong></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Datei</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Gr&ouml;sse</strong></font></td>
-      <td nowrap class="TABCOLOR1"><font size="2"><strong>Beschreibung</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Datei</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Gr&ouml;sse</strong></span></td>
+      <td nowrap class="TABCOLOR1"><span class="fs-small"><strong>Beschreibung</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="midimon/midimon.pdf">midimon.pdf</a></td>
@@ -61,7 +61,7 @@ Optional kann ein 8-Digit LED Display angeschlossen werden, dass ebenfalls den M
       <td class="TABCOLOR2">Verbindungsplan zum <a href="mbhp_dout.html">DOUTX4</a> modul</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>PCBs</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>PCBs</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mbhp.html">MBHP</a></td>
@@ -69,7 +69,7 @@ Optional kann ein 8-Digit LED Display angeschlossen werden, dass ebenfalls den M
       <td class="TABCOLOR2">siehe MIDIbox Hardware Platform</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Firmwares</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Firmwares</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mios_download.html">MIOS Download</a></td>
@@ -82,15 +82,15 @@ Optional kann ein 8-Digit LED Display angeschlossen werden, dass ebenfalls den M
       <td class="TABCOLOR2">Firmware fuer den PIC16F877 (veraltet - nicht mehr fuer neue Projekte verwenden!)</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Misc.</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Misc.</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="midimon/midimon_resarray.jpg">midimon_resarray.jpg</a></td>
       <td class="TABCOLOR2">11k</td>
-      <td class="TABCOLOR2">Dieses Bild zeigt, wie ein Widerstands-Array (<a href="http://www.reichelt.de" target="_blank">Reichelt</a> Bestellnummer: SIL9-8 10k, EUR 0.12) an das <a href="mbhp_core.html">MBHP_CORE</a> Modul angeschlossen wird.</td>
+      <td class="TABCOLOR2">Dieses Bild zeigt, wie ein Widerstands-Array (<a href="https://www.reichelt.de" target="_blank">Reichelt</a> Bestellnummer: SIL9-8 10k, EUR 0.12) an das <a href="mbhp_core.html">MBHP_CORE</a> Modul angeschlossen wird.</td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://wiki.midibox.org" target="_blank">MIDIbox Wiki</a></td>
+      <td class="TABCOLOR2"><a href="https://wiki.midibox.org" target="_blank">MIDIbox Wiki</a></td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">A lot of additional informations on MIDIbox and MIOS</td>
     </tr>

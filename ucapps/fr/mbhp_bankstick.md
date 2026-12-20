@@ -2,7 +2,7 @@
 
 # MIDIbox Hardware Platform, BankStick
 
-<center><img src="mbhp/mbhp_bankstick.jpg" height="188" width="442"></center>
+<div><img src="mbhp/mbhp_bankstick.jpg" height="188" width="442"></div>
 
 Le BankStick, pris en charge par la plupart
 des projets MIDIbox, est un support de sauvegarde interchangeable et
@@ -12,7 +12,7 @@ Ces EEPROMs permettent de configurer des
 adresses sp&eacute;cifiques via les pins #1, #2 et #3, il est ainsi
 possible de connecter ensemble 8 EEPROMs, et d'y acc&eacute;der
 individuellement depuis le module [MBHP_CORE](mbhp_core.html)&nbsp;:
-<center><img src="mbhp/mbhp_multi_bankstick.gif" height="257" width="550"></center>
+<div><img src="mbhp/mbhp_multi_bankstick.gif" height="257" width="550"></div>
 
 Les applications MIOS permettent de changer
 de BankStick pendant que la MIDIbox tourne, comme on peut le faire avec
@@ -21,7 +21,7 @@ fiche Sub-D, car les EEPROMs s'ins&egrave;rent sans difficult&eacute;
 dans le boitier du connecteur. Mais vous pouvez utiliser d'autres types
 de connecteur et/ou de boitiers pour les EEPROMs si vous le souhaitez.\
 Circuit:
-<center><img src="mbhp/mbhp_bankstick.gif" height="233" width="554"></center>
+<div><img src="mbhp/mbhp_bankstick.gif" height="233" width="554"></div>
 
 ## Fabricants:
 
@@ -44,13 +44,13 @@ elles ne disposent pas toutes du m&ecirc;me nombre d'entr&eacute;es
 
 ## Disponibilit&eacute;:
 
-- *24C256*, Part #ST 24C256 BN6 chez <a href="http://www.reichelt.de" target="_blank">Reichelt</a>
+- *24C256*, Part #ST 24C256 BN6 chez <a href="https://www.reichelt.de" target="_blank">Reichelt</a>
   , pour 1.20E (le num&eacute;ro de catalogue laisse penser qu'il s'agit
   d'EEPROM de la marque ST, mais depuis 2004 ils fournissent des puces
   ATMEL disposant d'entr&eacute;es CS (chip select)
-- *24LC256-I/P*, Part #150234-14 chez&nbsp; <a href="http://www.conrad.com" target="_blank">Conrad</a> pour environ 2.80E
-- *24LC256-E/P-ND* chez&nbsp; <a href="http://www.digikey.com" target="_blank">Digikey</a>&nbsp;pour environ US $2.40
-- *579-24LC256-I/P* chez&nbsp; <a href="http://www.mouser.com" target="_blank">Mouser</a> pour environ US $1.70
+- *24LC256-I/P*, Part #150234-14 chez&nbsp; <a href="https://www.conrad.com" target="_blank">Conrad</a> pour environ 2.80E
+- *24LC256-E/P-ND* chez&nbsp; <a href="https://www.digikey.com" target="_blank">Digikey</a>&nbsp;pour environ US $2.40
+- *579-24LC256-I/P* chez&nbsp; <a href="https://www.mouser.com" target="_blank">Mouser</a> pour environ US $1.70
 
 ## Prise en charge MIOS:
 

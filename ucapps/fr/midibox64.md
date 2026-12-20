@@ -4,7 +4,7 @@
 
 ### Created 2001-2002
 
-<center><img src="midibox/midibox64_foto.jpg" width="575"></center>
+<div><img src="midibox/midibox64_foto.jpg" width="575"></div>
 
 <a name="features"></a>
 <dl>
@@ -101,11 +101,11 @@ pour convertir un fichier texte" .ini "en fichier binaire ".syx" et
 faire un dump SysEx, via MIDI. Le script a &eacute;t&eacute;
 &eacute;crit en perl et fonctionne sous Windows, Macintosh, Be-OS,
 Linux, ...<br>
-<a href="mailto:serge@programmeert.com">Serge</a> a d&eacute;velopp&eacute; une interface graphique (GUI) disponible ici: <a href="http://miostools.midibox.org">miostools.midibox.org</a>.<br>Voici quelques capture d'&eacute;cran:<br>
-</p><center><img src="howto_tools/vmb64_1.gif" height="452" width="577"></center>
-<center><img src="howto_tools/vmb64_2.gif" height="452" width="577"></center>
-<center><img src="howto_tools/vmb64_3.gif" height="452" width="577"></center>
-<center><img src="howto_tools/vmb64_4.gif" height="452" width="577"></center>
+<a href="mailto:serge@programmeert.com">Serge</a> a d&eacute;velopp&eacute; une interface graphique (GUI) disponible ici: <a href="https://miostools.midibox.org">miostools.midibox.org</a>.<br>Voici quelques capture d'&eacute;cran:<br>
+</p><div><img src="howto_tools/vmb64_1.gif" height="452" width="577"></div>
+<div><img src="howto_tools/vmb64_2.gif" height="452" width="577"></div>
+<div><img src="howto_tools/vmb64_3.gif" height="452" width="577"></div>
+<div><img src="howto_tools/vmb64_4.gif" height="452" width="577"></div>
    </dd>
 </dl>
 
@@ -120,12 +120,12 @@ Linux, ...<br>
   <dt></dt><h2>  T&eacute;l&eacute;chargements </h2>
   <dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
     <tbody><tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Sch&eacute;mas &amp; PCBs</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Sch&eacute;mas &amp; PCBs</strong></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Fichiers</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Taille</strong></font></td>
-      <td class="TABCOLOR1" nowrap="nowrap"><font size="2"><strong>Description</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Fichiers</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Taille</strong></span></td>
+      <td class="TABCOLOR1" nowrap="nowrap"><span class="fs-small"><strong>Description</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mbhp.html">MBHP</a></td>
@@ -133,7 +133,7 @@ Linux, ...<br>
       <td class="TABCOLOR2">voir la section MIDIbox Hardware Platform</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Firmware</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Firmware</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mios_download.html">MIOS Download</a></td>
@@ -158,7 +158,7 @@ aux boutons en plus des &eacute;v&egrave;nement MIDI et Meta&nbsp;</td>
       <td class="TABCOLOR2">ChangeLog de la MIDIbox64&nbsp;</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>G&eacute;n&eacute;rateur de fichier </strong></font><font size="3"><strong>.syx File&nbsp;</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>G&eacute;n&eacute;rateur de fichier </strong></span><span class="fs-medium"><strong>.syx File&nbsp;</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="midibox/mk_syx.zip">mk_syx.zip</a></td>
@@ -171,18 +171,18 @@ aux boutons en plus des &eacute;v&egrave;nement MIDI et Meta&nbsp;</td>
       <td class="TABCOLOR2">A propos du format SysEx</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Editor &amp; Download Manager</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Editor &amp; Download Manager</strong></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://miostools.midibox.org" target="_blank">miostools.midibox.org</a></td>
+      <td class="TABCOLOR2"><a href="https://miostools.midibox.org" target="_blank">miostools.midibox.org</a></td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">Editeur pour les MIDIbox Editor et gestionnaire d'upload par <a href="mailto:serge@programmeert.com">Serge</a></td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Tutoriels et Pas &agrave; Pas</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Tutoriels et Pas &agrave; Pas</strong></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://www.midibox.org/users/tor_arne/midibox64_walkthrough/index.html" target="_blank">Pas &agrave; Pas</a></td>
+      <td class="TABCOLOR2"><a href="https://www.midibox.org/users/tor_arne/midibox64_walkthrough/index.html" target="_blank">Pas &agrave; Pas</a></td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2"><a href="mailto:torarne@utepils.com">Tor Arne Vestb&oslash;</a> a &eacute;crit ce superbe pas &agrave; pas pour la MIDIbox64. Consultez-le! :-)</td>
     </tr>
@@ -200,7 +200,7 @@ du commun!</td>
       <td class="TABCOLOR2">Le tutoriel MIDIbox64&nbsp;</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Misc.</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Misc.</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="http://forum.ucapps.de">MIDIbox Forum</a></td>
@@ -208,17 +208,17 @@ du commun!</td>
       <td class="TABCOLOR2">Le support du Forum MIDIbox&nbsp;</td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://wiki.midibox.org" target="_blank">MIDIbox Wiki</a></td>
+      <td class="TABCOLOR2"><a href="https://wiki.midibox.org" target="_blank">MIDIbox Wiki</a></td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">Des informations suppl&eacute;mentaires sur les MIDIbox et le MIOS</td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="midibox/midibox64_controll_surface.dxf" target="_blank">midibox64_controll_surface.dxf</a></td>
       <td class="TABCOLOR2">45k</td>
-      <td class="TABCOLOR2">Fa&ccedil;ade pour la MIDIbox64 en format<font size="-1"> AutoCAD, par <a href="mailto:phatpd@hotmail.com">Peter</a></font></td>
+      <td class="TABCOLOR2">Fa&ccedil;ade pour la MIDIbox64 en format<span class="fs-smaller"> AutoCAD, par <a href="mailto:phatpd@hotmail.com">Peter</a></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://www.midibox.org/users/tor_arne/midibox_cubase_setup.xml.zip" target="_blank">midibox_cubase_setup.xml.zip</a></td>
+      <td class="TABCOLOR2"><a href="https://www.midibox.org/users/tor_arne/midibox_cubase_setup.xml.zip" target="_blank">midibox_cubase_setup.xml.zip</a></td>
       <td class="TABCOLOR2">3k</td>
       <td class="TABCOLOR2">Setup de la Remote Control dans Cubase pour la MIDIbox64 by <a href="mailto:torarne@utepils.com">Tor Arne</a></td>
     </tr>
@@ -235,7 +235,7 @@ du commun!</td>
   </tbody></table></dd>
 </dl>
 
-<center><img src="http://www.midibox.org/midibox_gallery/elektromeier1.jpg" width="575"></center>
+<div><img src="https://www.midibox.org/midibox_gallery/elektromeier1.jpg" width="575"></div>
 
 <span class="MEDIUM"><b>"Think different":</b> la MIDIbox64 de <a href="mailto:elektromeier@swissonline.ch">Patrick</a><br>Vous trouverez d'autres MIDIbox originales dans la <a href="midibox_gallery.html">MIDIbox Gallery</a>.</span>
 

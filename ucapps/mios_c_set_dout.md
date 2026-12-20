@@ -1,4 +1,4 @@
-<!-- HEADER 3 MIOS C Example -->
+<!-- HEADER 3 MIOS C Example: Controlling 128 LEDs via MIDI -->
 
 ### Controlling 128 LEDs via MIDI
 
@@ -38,7 +38,7 @@ void MPROC_NotifyReceivedEvnt(
   if( evnt0 == 0x80 || evnt0 == 0x90 ) {
 
     // 90 xx 00 is the same like a note off event!
-    // (-> http://www.borg.com/~jglatt/tech/midispec.htm)
+    // (-> https://www.borg.com/~jglatt/tech/midispec.htm)
     if( evnt0 == 0x80 || evnt2 == 0x00 ) {
 
       // Note Off

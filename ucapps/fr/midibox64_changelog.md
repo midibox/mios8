@@ -62,7 +62,7 @@
       FF 05 11 | Decrement BankStick Bank with overflow\
       FF 05 12 | Increment BankStick Bank without overflow\
       FF 05 13 | Increment BankStick Bank with overflow\
-      Exemple de fa&ccedil;ade: [here](http://www.midibox.org/midibox_gallery/matthias1.jpg)
+      Exemple de fa&ccedil;ade: [here](https://www.midibox.org/midibox_gallery/matthias1.jpg)
   - PayC a apport&eacute; quelques am&eacute;liorations notamment pour les &eacute;crans 4x16&nbsp;
   - Fichiers
     source s&eacute;par&eacute;s pour les &eacute;crans LCD 2x16, 2x20,
@@ -382,7 +382,7 @@
     mat&eacute;rielle, essayez la correction logicielle.
   - Prise en charge de 16 LEDs suppl&eacute;mentaires (voir [midibox64_sr.pdf](midibox/midibox64_sr.pdf)).
 - *V0.026*
-  - Support de l'extension Motor, optionnelle (voir [midibox64_mf.pdf](midibox/midibox64_mf.pdf)). Vous trouverez plus d'informations sur cette extension [ici](midibox64_mf.html).
+  - Support de l'extension Motor, optionnelle (voir [midibox64_mf.pdf](midibox/midibox64_mf.pdf)). Vous trouverez plus d'informations sur cette extension [ici](midibox/midibox64_mf.pdf).
     Elle vous permet de piloter jusqu'&agrave; 64 Faders
     Motoris&eacute;s/pots motoris&eacute;s. Leur nombre doit &ecirc;tre
     d&eacute;fini dans le fichier .ini (voir [mk_syx.zip](midibox/mk_syx.zip)).

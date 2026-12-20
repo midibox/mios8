@@ -346,7 +346,7 @@ synchronization, the improved 8580 filter algorithm, etc...
 - Note that the SysEx commands have been
   [changed](http://www.ucapps.de/midibox_sid/midibox_sid_sysex_implementation.txt).
   Beside of the firmware, also the new
-  [JSynthLib editor](http://www.ucapps.de/midibox_sid/jsynth_017_with_mbsid_rel4.zip) is required.
+  JSynthLib editor is required.
 
 - 50 preset sounds are available [here](http://www.ucapps.de/midibox_sid/example_patches_v4.zip)
 
@@ -358,9 +358,9 @@ synchronization, the improved 8580 filter algorithm, etc...
   ([mbsid_demo8.mp3](http://members.tripod.de/ucapps/midibox_sid/mbsid_demo8.mp3))
   which demonstrates the possibilities (note: **all** sounds have been created
   with the MIDIbox SID! They have been enriched with external effects).\
-  The new [JSynthLib editor](http://www.ucapps.de/midibox_sid/jsynth_017_with_mbsid_rel3.zip)
+  The new JSynthLib editor
   is required to edit the tables. Here are some
-  [Example Patches](http://www.ucapps.de/midibox_sid/example_patches_v3.zip)
+  Example Patches
 
 ## MIDIboxSID V1.2
 

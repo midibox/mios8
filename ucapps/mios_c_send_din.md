@@ -1,4 +1,4 @@
-<!-- HEADER 3 MIOS C Example -->
+<!-- HEADER 3 MIOS C Example: Send Note Events on digital input changes -->
 
 ### Send Note Events on digital input changes
 

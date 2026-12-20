@@ -34,7 +34,7 @@ Je me contenterais donc ici d'ajouter quelques pr&eacute;cisions quant &agrave; 
 - La partie "Tools" contient les programmes qui vous permettront d'uploader le MIOS et vos applications, et de les configurer. [MIOS Studio](mios_studio.html)
   est l'application la plus simple &agrave; utiliser pour l'upload, c'est
   aussi un outil MIDI tr&eacute;s complet. En cas de besoin consultez
-  &eacute;galement les pages "[MIDI Troubleshooting](http://www.ucapps.de/howto_debug_midi_fr.html)" et "[Bootstrap Loader](http://www.ucapps.de/mios_bootstrap.html)".
+  &eacute;galement les pages "[MIDI Troubleshooting](http://www.ucapps.de/howto_debug_midi.html)" et "[Bootstrap Loader](http://www.ucapps.de/mios_bootstrap.html)".
 - La
   partie "Troubleshooting" contient diverses applications
   destin&eacute;es &agrave; vous aider &agrave; r&eacute;soudre les
@@ -67,6 +67,6 @@ Je me contenterais donc ici d'ajouter quelques pr&eacute;cisions quant &agrave; 
   vous devez d'abord charger le MIOS avant de pouvoir uploader une
   application.
 
-&nbsp;N'h&eacute;sitez pas &agrave; poser vos questions sur [le Forum MIDIbox](http://www.midibox.org/forum/index.php) . <a href="http://www.midibox.org/forum/index.php"></a>
+&nbsp;N'h&eacute;sitez pas &agrave; poser vos questions sur [le Forum MIDIbox](https://www.midibox.org/forum/index.php) . <a href="https://www.midibox.org/forum/index.php"></a>
 
 <!-- FOOTER -->

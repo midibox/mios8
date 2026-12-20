@@ -6,9 +6,11 @@
 
 ### Created 2003-2004
 
-<center><a href="midibox_seq/mbseq_panel_proto_final.gif"><img src="midibox_seq/mbseq_final1.jpg" width="574" height="285"></a></center>
+<p><a href="midibox_seq/mbseq_panel_proto_final.gif"><img src="midibox_seq/mbseq_final1.jpg" width="574" height="285" style="display:block;width:100%;height:auto"></a></p>
 
 **NOTE:** This design is expired! In 2009 MIDIbox SEQ V4 has been developed which replaced the old version. See [this page](midibox_seq.html) for more details.
+
+<!-- TOC -->
 
 <a name="features"></a>
 <dl>
@@ -51,7 +53,7 @@
     <li> 48-255 BPM (MIDI clock master)</li>
     <li> external sync (MIDI clock slave)</li>
     <li> works with quadrubled MIDI clock resolution (96 ppqn)</li>
-    <li> several <a href="midibox_seq_options.html">hardware options</a> (from vintage design with 64 pots to ergonomic design with two 2x40 LCDs and 17 rotary encoders)</li>
+    <li> several <a href="midibox_seq_v3_options.html">hardware options</a> (from vintage design with 64 pots to ergonomic design with two 2x40 LCDs and 17 rotary encoders)</li>
   </ul>
 </dl>
 
@@ -97,15 +99,15 @@
    <dt><h2>  Hardware costs </h2></dt>
    <dd>
    <p class="INFO">The MIDIbox SEQ can be extended successively from the minimal configuration to the complete control surface.<br>
-   Please read also the <a href="midibox_seq_options.html">discussion about the various hardware options</a> before selecting the parts!</p>
-   <p class="INFO">Here a list of the complete "MIDIbox SEQ V2" option - you can reduce the costs by choosing cheaper buttons, a cheaper case/panel and by organizing collective orders in the <a href="http://forum.midibox.org" target="_blank">MIDIbox Forum</a>!</p>
-   <p class="INFO">Note that premade PCBs can be purchased at <a href="http://www.mikes-elektronikseite.de" target="_blank">www.mikes-elektronikseite.de</a> or <a href="http://mbhp.coinoptech.com/" target="_blank">http://mbhp.coinoptech.com</a>. SmashTV also purchases complete kits of the CORE/DINX4 and DOUTX4 modules!!!</p>
-   <p class="INFO">Prices and ordering numbers are from <a href="http://www.reichelt.de" target="_blank">Reichelt</a> if not specified. A list of alternative electronic shops outside germany can be found at the <a href="wheretoorder.html">WhereToOrder</a> page.</p>
+   Please read also the <a href="midibox_seq_v3_options.html">discussion about the various hardware options</a> before selecting the parts!</p>
+   <p class="INFO">Here a list of the complete "MIDIbox SEQ V2" option - you can reduce the costs by choosing cheaper buttons, a cheaper case/panel and by organizing collective orders in the <a href="https://forum.midibox.org" target="_blank">MIDIbox Forum</a>!</p>
+   <p class="INFO">Note that premade PCBs can be purchased at <a href="https://www.mikes-elektronikseite.de" target="_blank">www.mikes-elektronikseite.de</a> or <a href="http://mbhp.coinoptech.com/" target="_blank">http://mbhp.coinoptech.com</a>. SmashTV also purchases complete kits of the CORE/DINX4 and DOUTX4 modules!!!</p>
+   <p class="INFO">Prices and ordering numbers are from <a href="https://www.reichelt.de" target="_blank">Reichelt</a> if not specified. A list of alternative electronic shops outside germany can be found at the WhereToOrder page.</p>
    <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>Part</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Price</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Part</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Price</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mbhp_core.html">1 MBHP_CORE</a><br>module</td>
@@ -133,8 +135,8 @@
     </tr>
     <tr>
       <td class="TABCOLOR2">BankSticks</td>
-      <td class="TABCOLOR2">2 x 24C256, Part #ST 24C256 BN6 from <a href="http://www.reichelt.de" target="_blank">Reichelt</a><br>
-                          or 1 x 24LC512 I/P, Part #579-24LC512-I/P from <a href="http://www.mouser.com" target="_blank">Mouser</a></td>
+      <td class="TABCOLOR2">2 x 24C256, Part #ST 24C256 BN6 from <a href="https://www.reichelt.de" target="_blank">Reichelt</a><br>
+                          or 1 x 24LC512 I/P, Part #579-24LC512-I/P from <a href="https://www.mouser.com" target="_blank">Mouser</a></td>
       <td class="TABCOLOR2">ca. 4 EUR</td>
     </tr>
     <tr>
@@ -149,12 +151,12 @@
     </tr>
     <tr>
       <td class="TABCOLOR2">17 encoders</td>
-      <td class="TABCOLOR2">for example M-SW-ROT from <a href="http://www.voti.nl/winkel/producten.html#M-SW-ROT" target="_blank">Voti</a> or the Bourns encoders from <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV's Shop</a> </td>
+      <td class="TABCOLOR2">for example M-SW-ROT from <a href="https://www.voti.nl/winkel/producten.html#M-SW-ROT" target="_blank">Voti</a> or the Bourns encoders from <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV's Shop</a> </td>
       <td class="TABCOLOR2">ca. 20 EUR</td>
     </tr>
     <tr>
       <td class="TABCOLOR2">16 Knobs<br>1 datawheel</td>
-      <td class="TABCOLOR2">12 x "DK13-164 black-soft", 4 x "DK13-164 gray-soft", 1 x "DK38-144" from <a href="http://www.albs.de" target="_blank">Albs</a></td>
+      <td class="TABCOLOR2">12 x "DK13-164 black-soft", 4 x "DK13-164 gray-soft", 1 x "DK38-144" from <a href="https://www.albs.de" target="_blank">Albs</a></td>
       <td class="TABCOLOR2">ca. 12 EUR</td>
     </tr>
     <tr>
@@ -169,7 +171,7 @@
     </tr>
     <tr>
       <td class="TABCOLOR2">Case</td>
-      <td class="TABCOLOR2">19" 3U rack #460 019 from <a href="http://www.pollin.de" target="_blank">Pollin</a></td>
+      <td class="TABCOLOR2">19" 3U rack #460 019 from <a href="https://www.pollin.de" target="_blank">Pollin</a></td>
       <td class="TABCOLOR2">ca. 33 EUR</td>
     </tr>
     <tr>
@@ -185,12 +187,12 @@
   <dt><h2>  Download </h2></dt>
   <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Schematics &amp; PCBs</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Schematics &amp; PCBs</strong></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>File</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Size</strong></font></td>
-      <td nowrap class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>File</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Size</strong></span></td>
+      <td nowrap class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mbhp.html">MBHP</a></td>
@@ -218,7 +220,7 @@
       <td class="TABCOLOR2">default DOUT pin assignments for the setup_mbseq_vintage option</td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://www.midibox.org/midibox_seq_photos/">Pictures</a></td>
+      <td class="TABCOLOR2"><a href="https://www.midibox.org/midibox_seq_photos/">Pictures</a></td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">Some pictures of the inner life of MIDIbox SEQ</td>
     </tr>
@@ -228,7 +230,7 @@
       <td class="TABCOLOR2">Panel which can be edited with the Frontpanel Designer of <a href="http://www.schaeffer-apparatebau.de" target="_blank">Schaeffer Apparatebau</a></td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Firmware</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Firmware</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mios_download.html">MIOS Download</a></td>
@@ -236,10 +238,10 @@
       <td class="TABCOLOR2">MIOS based firmware for PIC18F devices with source code</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Documentation</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Documentation</strong></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="midibox_seq_options.html">Options</a></td>
+      <td class="TABCOLOR2"><a href="midibox_seq_v3_options.html">Options</a></td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">Description about various hardware options</td>
     </tr>
@@ -294,7 +296,7 @@
       <td class="TABCOLOR2">Matteo Bosi has created a useful sheet template where you can write down some notes about the saved tracks - it improves the overview a lot!</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Misc.</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Misc.</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="http://forum.ucapps.de">MIDIbox Forum</a></td>
@@ -302,7 +304,7 @@
       <td class="TABCOLOR2">Support at the MIDIbox Forum</td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://wiki.midibox.org" target="_blank">MIDIbox Wiki</a></td>
+      <td class="TABCOLOR2"><a href="https://wiki.midibox.org" target="_blank">MIDIbox Wiki</a></td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">A lot of additional informations on MIDIbox and MIOS</td>
     </tr>
@@ -445,7 +447,7 @@ This page discusses various hardware options which are provided by [MIDIbox SEQ]
 
 # User Manual for MIDIbox SEQ V2
 
-<center><a href="midibox_seq/mbseq_panel_proto_final.gif"><img src="midibox_seq/mbseq_final3.jpg" width="575"></a></center>
+<div><a href="midibox_seq/mbseq_panel_proto_final.gif"><img src="midibox_seq/mbseq_final3.jpg" width="575"></a></div>
 
 <dl>
   <dt><h2>  Buttons </h2></dt>
@@ -571,11 +573,11 @@ This page discusses various hardware options which are provided by [MIDIbox SEQ]
   <table class="BOX" width="100%" align="CENTER" border cellspacing="2" cellpadding="3">
   <!---------------------------------------------------------------------------->
   <tr>
-    <td><p><img src="midibox_seq/cs/menu01.gif" width="97" height="19" alt="Display Page"></p><p class="INFO">Display Page</p></td>
+    <td><p><img class="lcd" src="midibox_seq/cs/menu01.gif" width="194" height="38" alt="Display Page"></p><p class="INFO">Display Page</p></td>
     <td>
       <table align="LEFT" cellspacing="2" cellpadding="3">
       <tr>   
-        <td><img src="midibox_seq/cs/menu01_01.gif" width="481" height="19" alt=""></td>
+        <td><img class="lcd" src="midibox_seq/cs/menu01_01.gif" width="962" height="38" alt=""></td>
         <td><p class="DESC">&nbsp;</p>
       </td></tr>
       <tr>   
@@ -591,7 +593,7 @@ This page discusses various hardware options which are provided by [MIDIbox SEQ]
   </tr>
   <!---------------------------------------------------------------------------->
   <tr>
-    <td><p><img src="midibox_seq/cs/menu02.gif" width="97" height="19" alt="Mute Tracks"></p><p class="INFO">Mute Tracks</p></td>
+    <td><p><img class="lcd" src="midibox_seq/cs/menu02.gif" width="194" height="38" alt="Mute Tracks"></p><p class="INFO">Mute Tracks</p></td>
     <td>
       <table align="LEFT" cellspacing="2" cellpadding="3">
       <tr>   
@@ -603,7 +605,7 @@ This page discusses various hardware options which are provided by [MIDIbox SEQ]
   </tr>
   <!---------------------------------------------------------------------------->
   <tr>
-    <td><p><img src="midibox_seq/cs/menu03.gif" width="97" height="19" alt="Patterns"></p><p class="INFO">Patterns</p></td>
+    <td><p><img class="lcd" src="midibox_seq/cs/menu03.gif" width="194" height="38" alt="Patterns"></p><p class="INFO">Patterns</p></td>
     <td>
       <table align="LEFT" cellspacing="2" cellpadding="3">
       <tr>   
@@ -615,7 +617,7 @@ This page discusses various hardware options which are provided by [MIDIbox SEQ]
   </tr>
   <!---------------------------------------------------------------------------->
   <tr>
-    <td><p><img src="midibox_seq/cs/menu04.gif" width="97" height="19" alt="Song"></p><p class="INFO">Song</p></td>
+    <td><p><img class="lcd" src="midibox_seq/cs/menu04.gif" width="194" height="38" alt="Song"></p><p class="INFO">Song</p></td>
     <td>
       <table align="LEFT" cellspacing="2" cellpadding="3">
       <tr>   
@@ -643,7 +645,7 @@ This page discusses various hardware options which are provided by [MIDIbox SEQ]
   </tr>
   <!---------------------------------------------------------------------------->
   <tr>
-    <td><p><img src="midibox_seq/cs/menu05.gif" width="97" height="19" alt="Track Events"></p><p class="INFO">Track Events</p></td>
+    <td><p><img class="lcd" src="midibox_seq/cs/menu05.gif" width="194" height="38" alt="Track Events"></p><p class="INFO">Track Events</p></td>
     <td>
       <table align="LEFT" cellspacing="2" cellpadding="3">
       <tr>   
@@ -683,7 +685,7 @@ This page discusses various hardware options which are provided by [MIDIbox SEQ]
   </tr>
   <!---------------------------------------------------------------------------->
   <tr>
-    <td><p><img src="midibox_seq/cs/menu06.gif" width="97" height="19" alt="Track Mode"></p><p class="INFO">Track Mode</p></td>
+    <td><p><img class="lcd" src="midibox_seq/cs/menu06.gif" width="194" height="38" alt="Track Mode"></p><p class="INFO">Track Mode</p></td>
     <td>
       <table align="LEFT" cellspacing="2" cellpadding="3">
       <tr>   
@@ -719,7 +721,7 @@ This page discusses various hardware options which are provided by [MIDIbox SEQ]
   </tr>
   <!---------------------------------------------------------------------------->
   <tr>
-    <td><p><img src="midibox_seq/cs/menu07.gif" width="97" height="19" alt="Direction"></p><p class="INFO">Direction</p></td>
+    <td><p><img class="lcd" src="midibox_seq/cs/menu07.gif" width="194" height="38" alt="Direction"></p><p class="INFO">Direction</p></td>
     <td>
       <table align="LEFT" cellspacing="2" cellpadding="3">
       <tr>   
@@ -743,7 +745,7 @@ This page discusses various hardware options which are provided by [MIDIbox SEQ]
   </tr>
   <!---------------------------------------------------------------------------->
   <tr>
-    <td><p><img src="midibox_seq/cs/menu08.gif" width="97" height="19" alt="Clock Divider"></p><p class="INFO">Clock Divider</p></td>
+    <td><p><img class="lcd" src="midibox_seq/cs/menu08.gif" width="194" height="38" alt="Clock Divider"></p><p class="INFO">Clock Divider</p></td>
     <td>
       <table align="LEFT" cellspacing="2" cellpadding="3">
       <tr>   
@@ -759,7 +761,7 @@ This page discusses various hardware options which are provided by [MIDIbox SEQ]
   </tr>
   <!---------------------------------------------------------------------------->
   <tr>
-    <td><p><img src="midibox_seq/cs/menu09.gif" width="97" height="19" alt="Track Length"></p><p class="INFO">Track Length</p></td>
+    <td><p><img class="lcd" src="midibox_seq/cs/menu09.gif" width="194" height="38" alt="Track Length"></p><p class="INFO">Track Length</p></td>
     <td>
       <table align="LEFT" cellspacing="2" cellpadding="3">
       <tr>   
@@ -775,7 +777,7 @@ This page discusses various hardware options which are provided by [MIDIbox SEQ]
   </tr>
   <!---------------------------------------------------------------------------->
   <tr>
-    <td><p><img src="midibox_seq/cs/menu10.gif" width="97" height="19" alt="Track Transpose"></p><p class="INFO">Track Transpose</p></td>
+    <td><p><img class="lcd" src="midibox_seq/cs/menu10.gif" width="194" height="38" alt="Track Transpose"></p><p class="INFO">Track Transpose</p></td>
     <td>
       <table align="LEFT" cellspacing="2" cellpadding="3">
       <tr>   
@@ -791,7 +793,7 @@ This page discusses various hardware options which are provided by [MIDIbox SEQ]
   </tr>
   <!---------------------------------------------------------------------------->
   <tr>
-    <td><p><img src="midibox_seq/cs/menu11.gif" width="97" height="19" alt="Track Groove"></p><p class="INFO">Track Groove</p></td>
+    <td><p><img class="lcd" src="midibox_seq/cs/menu11.gif" width="194" height="38" alt="Track Groove"></p><p class="INFO">Track Groove</p></td>
     <td>
       <table align="LEFT" cellspacing="2" cellpadding="3">
       <tr>   
@@ -811,7 +813,7 @@ This page discusses various hardware options which are provided by [MIDIbox SEQ]
   </tr>
   <!---------------------------------------------------------------------------->
   <tr>
-    <td><p><img src="midibox_seq/cs/menu12.gif" width="97" height="19" alt="Layer Assignments"></p><p class="INFO">Layer Assignments</p></td>
+    <td><p><img class="lcd" src="midibox_seq/cs/menu12.gif" width="194" height="38" alt="Layer Assignments"></p><p class="INFO">Layer Assignments</p></td>
     <td>
       <table align="LEFT" cellspacing="2" cellpadding="3">
       <tr>   
@@ -823,7 +825,7 @@ This page discusses various hardware options which are provided by [MIDIbox SEQ]
   </tr>
   <!---------------------------------------------------------------------------->
   <tr>
-    <td><p><img src="midibox_seq/cs/menu13.gif" width="97" height="19" alt="Track Shift"></p><p class="INFO">Track Shift</p></td>
+    <td><p><img class="lcd" src="midibox_seq/cs/menu13.gif" width="194" height="38" alt="Track Shift"></p><p class="INFO">Track Shift</p></td>
     <td>
       <table align="LEFT" cellspacing="2" cellpadding="3">
       <tr>   
@@ -835,7 +837,7 @@ This page discusses various hardware options which are provided by [MIDIbox SEQ]
   </tr>
   <!---------------------------------------------------------------------------->
   <tr>
-    <td><p><img src="midibox_seq/cs/menu14.gif" width="97" height="19" alt="Manual Trigger"></p><p class="INFO">Manual Trigger</p></td>
+    <td><p><img class="lcd" src="midibox_seq/cs/menu14.gif" width="194" height="38" alt="Manual Trigger"></p><p class="INFO">Manual Trigger</p></td>
     <td>
       <table align="LEFT" cellspacing="2" cellpadding="3">
       <tr>   
@@ -847,7 +849,7 @@ This page discusses various hardware options which are provided by [MIDIbox SEQ]
   </tr>
   <!---------------------------------------------------------------------------->
   <tr>
-    <td><p><img src="midibox_seq/cs/menu21.gif" width="97" height="19" alt="Record Steps"></p><p class="INFO">Record Steps</p></td>
+    <td><p><img class="lcd" src="midibox_seq/cs/menu21.gif" width="194" height="38" alt="Record Steps"></p><p class="INFO">Record Steps</p></td>
     <td>
       <table align="LEFT" cellspacing="2" cellpadding="3">
       <tr>   
@@ -859,7 +861,7 @@ This page discusses various hardware options which are provided by [MIDIbox SEQ]
   </tr>
   <!---------------------------------------------------------------------------->
   <tr>
-    <td><p><img src="midibox_seq/cs/menu15.gif" width="97" height="19" alt="Morphing"></p><p class="INFO">Morphing</p></td>
+    <td><p><img class="lcd" src="midibox_seq/cs/menu15.gif" width="194" height="38" alt="Morphing"></p><p class="INFO">Morphing</p></td>
     <td>
       <p class="DESC"><img src="midibox_seq/cs/menu15_01b.gif" width="194" height="38" alt="" align="left">This menu allows you to configure the morphing features of MIDIbox SEQ. The screen shows the target pattern (Pt), the morphing position which can be modified directly with the datawheel or with the modulation wheel of an external keyboard, the selected track and the morphing mode.</p>
       <p class="DESC"><img src="midibox_seq/cs/menu15_02.gif" width="194" height="38" alt="" align="left">Smth stands for "Smooth morphing": Layer A, B and C (on Notes: Note number, velocity, gatelength - on CC: CC number, value and gatelength) are faded smoothly from one to another pattern with the data/modulation wheel.</p>
@@ -870,7 +872,7 @@ This page discusses various hardware options which are provided by [MIDIbox SEQ]
   </tr>
   <!---------------------------------------------------------------------------->
   <tr>
-    <td><p><img src="midibox_seq/cs/menu16.gif" width="97" height="19" alt="BPM"></p><p class="INFO">BPM</p></td>
+    <td><p><img class="lcd" src="midibox_seq/cs/menu16.gif" width="194" height="38" alt="BPM"></p><p class="INFO">BPM</p></td>
     <td>
       <table align="LEFT" cellspacing="2" cellpadding="3">
       <tr>   
@@ -886,7 +888,7 @@ This page discusses various hardware options which are provided by [MIDIbox SEQ]
   </tr>
   <!---------------------------------------------------------------------------->
   <tr>
-    <td><p><img src="midibox_seq/cs/menu17.gif" width="97" height="19" alt="Save Pattern"></p><p class="INFO">Save Pattern</p></td>
+    <td><p><img class="lcd" src="midibox_seq/cs/menu17.gif" width="194" height="38" alt="Save Pattern"></p><p class="INFO">Save Pattern</p></td>
     <td>
       <table align="LEFT" cellspacing="2" cellpadding="3">
       <tr>   
@@ -906,7 +908,7 @@ This page discusses various hardware options which are provided by [MIDIbox SEQ]
   </tr>
   <!---------------------------------------------------------------------------->
   <tr>
-    <td><p><img src="midibox_seq/cs/menu18.gif" width="97" height="19" alt="Metronome"></p><p class="INFO">Metronome</p></td>
+    <td><p><img class="lcd" src="midibox_seq/cs/menu18.gif" width="194" height="38" alt="Metronome"></p><p class="INFO">Metronome</p></td>
     <td>
       <table align="LEFT" cellspacing="2" cellpadding="3">
       <tr>   
@@ -918,15 +920,15 @@ This page discusses various hardware options which are provided by [MIDIbox SEQ]
   </tr>
   <!---------------------------------------------------------------------------->
   <tr>
-    <td><p><img src="midibox_seq/cs/menu22.gif" width="97" height="19" alt="MBSEQ Options"></p><p class="INFO">MBSEQ Options</p></td>
+    <td><p></p><p class="INFO">MBSEQ Options</p></td>
     <td>
       <table align="LEFT" cellspacing="2" cellpadding="3">
       <tr>   
-        <td><img src="midibox_seq/cs/menu22_01.gif" width="194" height="38" alt=""></td>
+        <td></td>
         <td><p class="DESC">&nbsp;</p>
       </td></tr>
       <tr>   
-        <td><img src="midibox_seq/cs/menu22_02.gif" width="194" height="38" alt=""></td>
+        <td></td>
         <td><p class="DESC">&nbsp;</p>
       </td></tr>
       </table>
@@ -934,7 +936,7 @@ This page discusses various hardware options which are provided by [MIDIbox SEQ]
   </tr>
   <!---------------------------------------------------------------------------->
   <tr>
-    <td><p><img src="midibox_seq/cs/menu19.gif" width="97" height="19" alt="MIDI Configuration"></p><p class="INFO">MIDI Configuration</p></td>
+    <td><p><img class="lcd" src="midibox_seq/cs/menu19.gif" width="194" height="38" alt="MIDI Configuration"></p><p class="INFO">MIDI Configuration</p></td>
     <td>
       <p class="DESC"><img src="midibox_seq/cs/menu19_01.gif" width="194" height="38" alt="" align="left">The MIDI merger allows you to plug the MIDIbox and a keyboard to a computer w/o the need for a second MIDI In interface. Just plug the MIDI Out of your keyboard to the MIDI In of MIDIbox and the MIDI Out of the MIDIbox to the MIDI In of your computer.</p>
       <p class="DESC"><img src="midibox_seq/cs/menu19_02.gif" width="194" height="38" alt="" align="left">If you connect the MIDI In of the MIDIbox with MIDI Out of your computer, you should disable the MIDI merger in order to avoid endless feedback loops.</p>
@@ -945,7 +947,7 @@ This page discusses various hardware options which are provided by [MIDIbox SEQ]
   </tr>
   <!---------------------------------------------------------------------------->
   <tr>
-    <td><p><img src="midibox_seq/cs/menu20.gif" width="97" height="19" alt="Send SysEx"></p><p class="INFO">Send SysEx</p></td>
+    <td><p><img class="lcd" src="midibox_seq/cs/menu20.gif" width="194" height="38" alt="Send SysEx"></p><p class="INFO">Send SysEx</p></td>
     <td>
       <p class="DESC"><img src="midibox_seq/cs/menu20_01.gif" width="194" height="38" alt="" align="left">In this submenu the device ID can be selected, and a SysEx dump of the current pattern can be triggered manually with the SELECT button.<br>Note that the device ID won't be saved in the EEPROM memory, it will be derived from the MIOS device ID after power-on.</p>
     </td>

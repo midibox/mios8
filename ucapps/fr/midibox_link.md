@@ -28,7 +28,7 @@ et ainsi forc&eacute;ment renvoy&eacute;s sur le dernier MIDI Out.
 Et voil&agrave; - &ccedil;a fonctionne sans composants suppl&eacute;mentaires!
 
 Voici quelques sch&eacute;mas pour rendre tout &ccedil;a plus clair:
-<center><a href="midibox_link/tunnel2.gif"><img src="midibox_link/tunnel2.gif" width="575"></a></center>
+<div><a href="midibox_link/tunnel2.gif"><img src="midibox_link/tunnel2.gif" width="575"></a></div>
 
 La premi&egrave;re image montre le probl&egrave;me de
 bouclage MIDI possible lorsque tous les Mergers sont activ&eacute;s.
@@ -41,7 +41,7 @@ programme h&ocirc;te n'est pas en mesure de filtrer les
 &eacute;v&egrave;nements qu'il a d&eacute;j&agrave; envoy&eacute;, il
 va de nouveau les renvoy&eacute;s, et ainsi de suite, jusqu'&agrave; ce
 que le programme (ou Windows) plante :-/
-<center><a href="midibox_link/tunnel3.gif"><img src="midibox_link/tunnel3.gif" width="575"></a></center>
+<div><a href="midibox_link/tunnel3.gif"><img src="midibox_link/tunnel3.gif" width="575"></a></div>
 
 La solution: chaque &eacute;v&egrave;nement devant
 &ecirc;tre envoy&eacute; &agrave; l'h&ocirc;te est inclu dans une trame
@@ -52,7 +52,7 @@ trame seront renvoy&eacute;s sur le MIDI Out, tous les autres seront
 filtr&eacute;s.
 
 Voici le sch&eacute;ma des connectionS MIDI - notez qu'il n'y a qu'une route, qui passe "au travers" des Cores 1 &agrave; 3.
-<center><a href="midibox_link/tunnel1.gif"><img src="midibox_link/tunnel1.gif" width="575"></a></center>
+<div><a href="midibox_link/tunnel1.gif"><img src="midibox_link/tunnel1.gif" width="575"></a></div>
 
 Le meilleur pour la fin: par ce moyen, des informations
 autres que des &eacute;v&egrave;nements MIDI peuvent &ecirc;tre
@@ -69,7 +69,7 @@ tr&eacute;s facilement. :-)
 
 **PIC18F (MIOS)**: le MIDIbox Link est int&eacute;gr&eacute; au syst&egrave;me d'exploitation. Voir aussi la description de la fonction [MIOS_MIDI_MergerSet](http://www.ucapps.de/mios_fun.html#MIOS_MIDI_MergerSet).
 
-Le MIDIbox Link s'active via le menu de configuration MIDI, avec <a href="http://miostools.midibox.org" target="_blank">l'Editeur GUI</a> ou part le script [mk_syx](midibox/mk_syx.zip)&nbsp;.
+Le MIDIbox Link s'active via le menu de configuration MIDI, avec <a href="https://miostools.midibox.org" target="_blank">l'Editeur GUI</a> ou part le script [mk_syx](midibox/mk_syx.zip)&nbsp;.
 Toutes les MIDIbox except&eacute;e la derni&egrave;re de la
 cha&icirc;ne doivent &ecirc;tre r&eacute;gl&eacute;es sur "MIDIbox
 Link Forwarding Point", la derni&egrave;re sur "MIDIbox Link Endpoint".
@@ -78,7 +78,7 @@ Si un gros syst&egrave;me MIDI avec un menu de
 navigation complet pour de multiples Cores doit &ecirc;tre
 r&eacute;alis&eacute;, il est fortement recommand&eacute; d'utiliser le
 [MIOS](mios.html), car ce syst&egrave;me est beaucoup plus flexible, comparativement aux firmwares PIC16F. Voici une configuration possible:
-<center><a href="midibox_link/tunnel4.gif"><img src="midibox_link/tunnel4.gif" width="575"></a></center>
+<div><a href="midibox_link/tunnel4.gif"><img src="midibox_link/tunnel4.gif" width="575"></a></div>
 
 Le premier Core fournit l'interface de navigation via
 menus. Il envoit des informations de contr&ocirc;les au dernier Core

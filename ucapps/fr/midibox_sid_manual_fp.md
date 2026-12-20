@@ -10,11 +10,13 @@ Ce chap&icirc;tre pr&eacute;sente la
 fa&ccedil;ade de la MIDIbox SID V2. 9a et vous donneras une id&eacute;e de
 la configuration minimale n&eacute;cessaire et un aper&ccedil;u des
 diff&eacute;rentes options que propose le firmware.
-<center><a href="midibox_sid/cs2/fp/mbsidv2_front_full.gif"><img src="midibox_sid/cs2/fp/mbsidv2_front.gif" alt="MIDIbox SID V2 Frontpanel" height="178" width="550"></a></center>
+<div><a href="midibox_sid/cs2/fp/mbsidv2_front_full.gif"><img src="midibox_sid/cs2/fp/mbsidv2_front.gif" alt="MIDIbox SID V2 Frontpanel" height="178" width="550"></a></div>
+
+<!-- TOC -->
 
 ## Fa&ccedil;ade V1 vs. V2
 
-Comme je l'ai souvent soulign&eacute; sur le site ou le&nbsp; <a href="http://forum.midibox.org" target="_blank">forum MIDIbox</a>,
+Comme je l'ai souvent soulign&eacute; sur le site ou le&nbsp; <a href="https://forum.midibox.org" target="_blank">forum MIDIbox</a>,
 une des principale contrainte lors de la phase de conception de la
 MIDIbox SID V2 &eacute;t&eacute; de maintenir compatible la nouvelle
 version avec la fa&ccedil;ade de la&nbsp; MIDIbox SID V1, afin
@@ -43,7 +45,7 @@ nom de "Step A" - elle vous permet d&eacute;j&agrave; d'acc&eacute;der
 contr&ocirc;le vous permettant d'&eacute;diter directement (sans avoir
 &agrave; naviguer dans les menus) manquent. C'est un compromis entre
 co&ucirc;t mat&eacute;riel et ergonomie.
-<center><img src="midibox_sid/cs2/fp/mbsidv2_front_mini1.gif" alt="MIDIbox SID V2 Minimum Frontpanel" height="176" width="400"></center>
+<div><img src="midibox_sid/cs2/fp/mbsidv2_front_mini1.gif" alt="MIDIbox SID V2 Minimum Frontpanel" height="176" width="400"></div>
 
 Cette config requiert un &eacute;cran [LCD 2x20](midibox_sid/cs2/2x20.gif), 9 boutons et un encodeur rotatif, 11 entr&eacute;es digitales d'un module [MBHP_DIN](mbhp_din.html)
 suffisent. Vous pouvez soit r&eacute;aliser un module DINX2 "&agrave;
@@ -126,7 +128,7 @@ plusieurs SIDs simultan&eacute;ment en maintenant enfonc&eacute; un
 premier bouton SID puis en s&eacute;lectionnant les suivant - dans ce
 cas, l'&eacute;dition d'un param&egrave;tre affectera tous les SIDs
 s&eacute;lectionn&eacute;s.
-<center><img src="midibox_sid/cs2/fp/mbsidv2_front_mini2.gif" alt="MIDIbox SID V2 Minimum Frontpanel" height="178" width="400"></center>
+<div><img src="midibox_sid/cs2/fp/mbsidv2_front_mini2.gif" alt="MIDIbox SID V2 Minimum Frontpanel" height="178" width="400"></div>
 
 Il est logique d'ajouter des LEDs pour indiquer les SID s&eacute;lectionn&eacute;s. Vous aurez besoin alors d'un module [DOUT](mbhp_dout.html)
 avec un seul shift register (faites le sur une platine d'essai,
@@ -151,7 +153,7 @@ La surface de contr&ocirc;le
 compl&egrave;te est divis&eacute;e en plusieurs sections; la section
 OSC contr&ocirc;le les param&egrave;tres sp&eacute;cifiques aux
 oscillateurs, et vous permet d'acc&eacute;der aux fonctions "Knob".
-<center><img src="midibox_sid/cs2/fp/mbsidv2_osc.gif" alt="OSC Section" height="118" width="350"></center>
+<div><img src="midibox_sid/cs2/fp/mbsidv2_osc.gif" alt="OSC Section" height="118" width="350"></div>
 
 Les 5 encodeurs rotatifs sont mapp&eacute;s
 sur trois couches (ENV, MISC et KNOBS), s&eacute;lectionnable via le
@@ -192,7 +194,7 @@ aux param&egrave;tre CutOff&nbsp; et R&eacute;sonnance. Deux boutons
 vous permettent d'&eacute;diter les assignation de canal du filtre, et
 le type de filtre (Lowpass,
 Bandpass, Highpass -selections multiple&nbsp;possible). 8 LEDs indiquent l'&eacute;tat des s&eacute;lections.
-<center><img src="midibox_sid/cs2/fp/mbsidv2_filter.gif" alt="Filter Section" height="122" width="150"></center>
+<div><img src="midibox_sid/cs2/fp/mbsidv2_filter.gif" alt="Filter Section" height="122" width="150"></div>
 
 Deux de ces LEDs ne sont pas
 forc&eacute;ment n&eacute;cessaire et peuvent &ecirc;tre omises pour
@@ -217,7 +219,7 @@ La section LFO vous permet d'&eacute;diter
 les param&egrave;tres Depht et Rate des LFOs. Vous pouvez&nbsp;
 s&eacute;lectionner le LFO (1-6 pour le mode Lead Engine, 1-2 pour le
 mode Multi Engine) et la forme d'onde.
-<center><img src="midibox_sid/cs2/fp/mbsidv2_lfo.gif" alt="LFO Section" height="120" width="231"></center>
+<div><img src="midibox_sid/cs2/fp/mbsidv2_lfo.gif" alt="LFO Section" height="120" width="231"></div>
 
 Notez que la MIDIbox SID propose plus de 5
 waveforms - les waveforms suppl&eacute;mentaire sont indiqu&eacute;s
@@ -230,7 +232,7 @@ une autre . Par exemple pour une Waveform "Sine Positive",LEDs Random + Sine all
 La section ENV permet l'&eacute;dition
 directe des param&egrave;tres Depth/Attack/Decay/Release des deux
 enveloppes (Lead engine uniquement, Multi engine: une enveloppe).
-<center><img src="midibox_sid/cs2/fp/mbsidv2_env.gif" alt="ENV Section" height="119" width="320"></center>
+<div><img src="midibox_sid/cs2/fp/mbsidv2_env.gif" alt="ENV Section" height="119" width="320"></div>
 
 Le bouton Ctrl permet de basculer entre
 l'&eacute;dition des enveloppes et du layer "assign". Le layer "Assign"
@@ -245,7 +247,7 @@ l'&eacute;dition des wavetables.
 Voici probablement la fonctionnalit&eacute;
 la plus hallucinante de la MIDIbox SID: La matrice de Modulation, qui
 permet d'activer tr&eacute;s rapidement les connections source-&gt;cible des modulation. La matrice fonctionne comme une patchbay.
-<center><img src="midibox_sid/cs2/fp/mbsidv2_matrix.gif" alt="Modulation Matrix" height="187" width="500"></center>
+<div><img src="midibox_sid/cs2/fp/mbsidv2_matrix.gif" alt="Modulation Matrix" height="187" width="500"></div>
 
 Vous disposez de 8 lignes de sources de
 modulation pr&eacute;d&eacute;finies (ENV1..2, LFO1..LFO6), et 7
@@ -362,10 +364,10 @@ s&eacute;quenceur ou des LFOs analogiques.
 
 Certains utilisateurs ont rajout&eacute;
 &agrave; la fa&ccedil;ade de leur SID des boutons, LEDs et encodeurs
-suppl&eacute;mentaires. Une petite recherche dans le <a href="http://forum.midibox.org/" target="_blank">forum</a>vous
+suppl&eacute;mentaires. Une petite recherche dans le <a href="https://forum.midibox.org/" target="_blank">forum</a>vous
 permettra de trouver quelques codes et explications. Parmis les
 modification les plus aboutie vous trouverez l'&eacute;tonnanteMB-6582
-de Wilba's MB-6582. Pleins d'infos sont disponibles dans le <a href="http://www.midibox.org/dokuwiki/doku.php?id=wilba_mb_6582" target="_blank">Wiki</a>.
+de Wilba's MB-6582. Pleins d'infos sont disponibles dans le <a href="https://www.midibox.org/dokuwiki/doku.php?id=wilba_mb_6582" target="_blank">Wiki</a>.
 
 Si vous souhaitez simplement
 r&eacute;assigner des boutons et/ou des encodeurs &agrave; des pins DIN

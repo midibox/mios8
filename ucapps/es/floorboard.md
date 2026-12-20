@@ -4,7 +4,7 @@
 
 ### Creado en Julio del a&ntilde;o 2000
 
-<center><img src="floorboard/floorboard.gif" width="575"></center>
+<div><img src="floorboard/floorboard.gif" width="575"></div>
 
 Esto es un Floorboard (pedalera) simple que
 consta de 12 botones de pie&nbsp;y una pantalla LED. Te permite "saltarte" los mensajes de Cambio de Programa con los pies para cambiar
@@ -26,22 +26,22 @@ aplicaci&oacute;n- si necesitais m&aacute;s funcionalidades,
 solo teneis que mejorar el c&oacute;digo fuente. :)
 <dl>
 <dt></dt><h2>  Descarga </h2> <dd><table border="0" cellpadding="0" cellspacing="5" width="100%"> <tbody><tr>
-<td colspan="3" class="TABCOLOR1"><font size="3"><strong>Esquem&aacute;tico</strong></font></td>
-</tr> <tr> <td class="TABCOLOR1"><font size="2"><strong>Archivo</strong></font></td>
-<td class="TABCOLOR1"><font size="2"><strong>Tama&ntilde;o</strong></font></td>
-<td class="TABCOLOR1" nowrap="nowrap"><font size="2"><strong>Descripci&oacute;n</strong></font></td>
+<td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Esquem&aacute;tico</strong></span></td>
+</tr> <tr> <td class="TABCOLOR1"><span class="fs-small"><strong>Archivo</strong></span></td>
+<td class="TABCOLOR1"><span class="fs-small"><strong>Tama&ntilde;o</strong></span></td>
+<td class="TABCOLOR1" nowrap="nowrap"><span class="fs-small"><strong>Descripci&oacute;n</strong></span></td>
 </tr> <tr> <td class="TABCOLOR2"><a href="floorboard/floorboard.pdf">floorboard.pdf</a></td>
 <td class="TABCOLOR2">12k</td> <td class="TABCOLOR2"> Circuito Floorboard</td> </tr>
-<tr> <td class="TABCOLOR2"><a href="http://www.midibox.org/dokuwiki/doku.php?id=floorboard" target="_blank">WikiPage</a></td> <td class="TABCOLOR2">LINK</td> <td class="TABCOLOR2">Layout
-para Floorboard PCB hecho por MTE</td> </tr> <tr> <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Firmware</strong></font></td>
+<tr> <td class="TABCOLOR2"><a href="https://www.midibox.org/dokuwiki/doku.php?id=floorboard" target="_blank">WikiPage</a></td> <td class="TABCOLOR2">LINK</td> <td class="TABCOLOR2">Layout
+para Floorboard PCB hecho por MTE</td> </tr> <tr> <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Firmware</strong></span></td>
 </tr> <tr> <td class="TABCOLOR2"><a href="floorboard/floorboard_v1001.hex.zip">floorboard_v1001.hex.zip</a></td>
 <td class="TABCOLOR2">1k</td> <td class="TABCOLOR2">Firmware de&nbsp;Floorboard para
-PIC16F87x-20</td> </tr> <tr> <td colspan="3" class="TABCOLOR1"><font size="3"><strong>C&oacute;digo
-fuente&nbsp;</strong></font></td> </tr> <tr>
+PIC16F87x-20</td> </tr> <tr> <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>C&oacute;digo
+fuente&nbsp;</strong></span></td> </tr> <tr>
 <td class="TABCOLOR2"><a href="floorboard/floorboard_v1.1.zip">floorboard_v1.1.zip</a></td>
 <td class="TABCOLOR2">14k</td> <td class="TABCOLOR2">C&oacute;digo Fuente del
-Floorboard&nbsp;</td> </tr> <tr> <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Lista
-de Pedido</strong></font></td> </tr> <tr>
+Floorboard&nbsp;</td> </tr> <tr> <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Lista
+de Pedido</strong></span></td> </tr> <tr>
 <td class="TABCOLOR2"><a href="floorboard/floorboard_bestelliste.txt">floorboard_bestelliste.txt</a></td>
 <td class="TABCOLOR2">1k</td> <td class="TABCOLOR2">Lista de pedido Reichelt para usuarios
 alemanes</td> </tr> </tbody></table></dd>

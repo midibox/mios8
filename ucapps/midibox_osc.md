@@ -2,7 +2,9 @@
 
 # MIDIbox OSC Server/Client
 
-OSC stands for <a href="http://opensoundcontrol.org/introduction-osc" target="_blank">"Open Sound Control"</a>. This protocol becomes more and more popular these days, especially with the advent of gadgets such as iPhone and iPad which provide a touchscreen and wireless network interface, perfectly suitable for remote controlling musical gear. But the protocol allows much more usecases of course! It's especially more flexible than the MIDI protocol, which was tailored around the capabilities of synths developed in the 80s, and therefore has certain limitations (e.g. number of channels, resolution, the way how frequencies of notes are controlled).
+OSC stands for <a href="https://opensoundcontrol.stanford.edu/" target="_blank">"Open Sound Control"</a>. This protocol becomes more and more popular these days, especially with the advent of gadgets such as iPhone and iPad which provide a touchscreen and wireless network interface, perfectly suitable for remote controlling musical gear. But the protocol allows much more usecases of course! It's especially more flexible than the MIDI protocol, which was tailored around the capabilities of synths developed in the 80s, and therefore has certain limitations (e.g. number of channels, resolution, the way how frequencies of notes are controlled).
+
+<!-- TOC -->
 
 ## OSC vs. MIDI
 
@@ -11,7 +13,7 @@ As somebody who developed programs for MIDI since the early 90s (started on a C6
 **Speed:** very often you will read that OSC is faster than MIDI as informations are typically sent over fast ethernet interfaces.\
 This statement is true as long as MIDI devices are connected through a common MIDI interface running at a baudrate of 31.25kbaud. Accordingly, the transmission of a single (unoptimized) MIDI event (3 bytes) will take ca. 1 mS, while over an ethernet line a bundle of OSC messages could be transmitted in a fraction of this time.\
 This statement is not true once MIDI events are sent over a different physical interface, such as USB.\
-If OSC is processed by a common microcontroller, USB-MIDI is even faster - see also the results of <a href="http://midibox.org/forums/topic/12644-mbseq-v4-midi-out-performance/" target="_blank">these experiments</a>!
+If OSC is processed by a common microcontroller, USB-MIDI is even faster - see also the results of <a href="https://forum.midibox.org/t/mbseq-v4-midi-out-performance/12675" target="_blank">these experiments</a>!
 
 **Speed2:** sometimes I also read the argument that MIDI is so outdated that people don't understand why it hasn't been replaced by more modern protocol yet. From my experiences with using MIDI with low-cost microcontrollers: I'm very happy that it still exists! The usage of MIDI is uncomplicated and still leads to better performance compared to OSC; OSC can never beat it in these terms since the protocol requires more hardware and more computing power. Of course, today even cheap microcontrollers of the typical DIY range are powerful enough to send/receive OSC messages (if not via ethernet, then via RS232 resp. COM devices), but developers quickly run into problems once multiple tasks should run in parallel.\
 Not only that OSC increases the CPU load, it also leads to the requirement to process incoming packets much faster than with MIDI messages to avoid buffer overruns.\
@@ -42,7 +44,7 @@ It's currently included in applications like:
 - [MIDIO128](midio128.html)
 - [MIDIbox KB](midibox_kb.html)
 - upcoming [MIDIbox NG](midibox_ng.html)
-- upcoming [MIDIbox CV V2](http://midibox.org/forums/topic/16415-midibox-cv-v2-concept/)
+- upcoming [MIDIbox CV V2](https://forum.midibox.org/t/midibox-cv-v2-concept/16126)
 
 Please note: since these applications also include the MIDI router "plug-in", it's possible to use the MIDIboxes as OSC&lt;-&gt;MIDI translator as well. See the appr. configuration example below.
 
@@ -51,7 +53,7 @@ If you would like to include OSC into your self-developed application, then have
 ## Ethernet Configuration
 
 The way how the ethernet interface and OSC server/client can be configured depends on the MIDIbox project, e.g. [MIDIbox SEQ](midibox_seq.html) provides a special configuration page for this:
-<center><img src="midibox_seq/cs4/eth1.gif" width="481" height="19" alt="Ethernet"></center>
+<div><img class="lcd" src="midibox_seq/cs4/eth1.gif" width="962" height="38" alt="Ethernet"></div>
 
 Alternatively all applications can be configured from the MIOS Terminal, which is part of [MIOS Studio](mios_studio.html). Therefore below I will only refer to this possibility to keep this documentation generic.
 
@@ -124,7 +126,7 @@ OSC related commands:
   - **1: Text Msg (Integer):** uses human readable pathes, values are in integer format
   - **2: Text Msg (Float):** uses human readable pathes, values are in float format
   - **3: MPP (Pianist Pro):** selects format which is used by <a href="http://moocowmusic.com/PianistPro/index.html" target="_blank">Pianist Pro</a>
-  - **4: TOSC (TouchOSC):** selects format which is used by <a href="http://hexler.net/software/touchosc" target="_blank">TouchOSC</a>
+  - **4: TOSC (TouchOSC):** selects format which is used by <a href="https://hexler.net/software/touchosc" target="_blank">TouchOSC</a>
 
 ## Supported OSC Packet Formats
 
@@ -132,7 +134,7 @@ Following <a href="http://opensoundcontrol.org" target="_blank">OSC</a> formats 
 - **MIDI:** MIDI events are bundled into MIDI elements, so that they can be forwarded with a MIDI proxy running on a computer. Currently only a <a href="https://github.com/midibox/mios32/tree/master/tools/osc_midi_proxy" target="_blank">selfwritten proxy for MacOS exists</a>, but it should be possible to port it to other operating systems as well (if somebody is interested: step forward!)\
   The proxy supports common MIDI events, but also SysEx streams (!!!) embedded into "blobs".\
   OSC packets are sent to the path "/midi1" ... "/midi4" depending on the OSC port number.
-- **Text Msg (Integer or Float):** MIDI events will be converted into human readable pathes. Values are either in integer or float format (e.g. float is the only type which is supported by <a href="http://www.native-instruments.com/#/en/products/producer/reaktor-5/" target="_blank">NI Reaktor</a>.\
+- **Text Msg (Integer or Float):** MIDI events will be converted into human readable pathes. Values are either in integer or float format (e.g. float is the only type which is supported by <a href="https://www.native-instruments.com/#/en/products/producer/reaktor-5/" target="_blank">NI Reaktor</a>.\
   List of Events:
   - **Note Events:** /&lt;chn&gt;/note &lt;key-number&gt; &lt;velocity&gt;
   - **Polypressure Events:** /&lt;chn&gt;/polypressure &lt;key-number&gt; &lt;velocity&gt;
@@ -148,7 +150,7 @@ Following <a href="http://opensoundcontrol.org" target="_blank">OSC</a> formats 
   - **Program Change Events:** /mcmpp/programchange/&lt;chn&gt;/&lt;program-number&gt;
   - **Aftertouch Events:** /aftertouch/&lt;chn&gt; &lt;key-number&gt;
   - **Pitchbend Events:** /pitch/&lt;chn&gt; &lt;pitch&gt;
-- **TouchOSC:** MIDI events will be converted into the format which is compatible to <a href="http://hexler.net/software/touchosc" target="_blank">TouchOSC</a>:
+- **TouchOSC:** MIDI events will be converted into the format which is compatible to <a href="https://hexler.net/software/touchosc" target="_blank">TouchOSC</a>:
   - **Note Events:** /&lt;chn&gt;/note\_&lt;key-number&gt; &lt;velocity&gt;
   - **Polypressure Events:** /&lt;chn&gt;/polypressure\_&lt;key-number&gt; &lt;velocity&gt;
   - **CC Events:** /&lt;chn&gt;/cc\_&lt;cc-number&gt; &lt;cc-value&gt;
@@ -157,7 +159,7 @@ Following <a href="http://opensoundcontrol.org" target="_blank">OSC</a> formats 
   - **Pitchbend Events:** /&lt;chn&gt;/pitchbend &lt;pitch&gt;
 
   A simple example configuration for iPad can be downloaded [from here](midio128/midio128_v3_touchosc_patches.zip).\
-  **Update:** this format is also the best choice for newer <a href="http://www.native-instruments.com/#/en/products/producer/reaktor-5/" target="_blank">Native Instruments Reaktor</a> versions meanwhile, because it's natively supported (nice word game ;-)) - see also the configuration example at the end of this page.
+  **Update:** this format is also the best choice for newer <a href="https://www.native-instruments.com/#/en/products/producer/reaktor-5/" target="_blank">Native Instruments Reaktor</a> versions meanwhile, because it's natively supported (nice word game ;-)) - see also the configuration example at the end of this page.
 
 Please note: local and remote port have to be swapped when two devices communicate together. It's like connecting the "MIDI OUT" to the "MIDI IN" port. In other words: the "local port" of your MIDIbox has to be set to the "remote port" of the remote host, and vice versa.
 
@@ -166,7 +168,7 @@ Please note also that the MIDIbox implementation allows to use the same port num
 ## Visualize OSC data on a PC/Mac
 
 The [OSC Tool of MIOS Studio](mios_studio.html) allows to send and receive OSC datagrams:
-<center><img src="mios_studio/mios_studio_osc.png" width="853" height="553"></center>
+<div><img src="mios_studio/mios_studio_osc.png" width="853" height="553" alt="The OSC Tool of MIOS Studio allows to send and receive OSC datagrams"></div>
 
 Similar to the SysEx window, there is one frame to enter data that should be sent, and another frame which displays received messages.
 
@@ -177,10 +179,10 @@ The local port is the one which receives OSC datagrams from any IP. It's allowed
 If no data is received in the monitor, it makes sense to check the IP address of your MIDIbox from your PC/Mac.\
 This can be done from the command line (Windows: run 'cmd', MacOS: search for 'terminal' in Spotlight).\
 Example:
-<center><img src="midibox_seq/midibox_seq_eth_ping1.png" width="589" height="261" alt="Ethernet Ping1"></center>
+<div><img src="midibox_seq/midibox_seq_eth_ping1.png" width="589" height="261" alt="Ethernet Ping1"></div>
 
 Note that with a WiFi connection the latency could be much higher:
-<center><img src="midibox_seq/midibox_seq_eth_ping2.png" width="606" height="274" alt="Ethernet Ping2"></center>
+<div><img src="midibox_seq/midibox_seq_eth_ping2.png" width="606" height="274" alt="Ethernet Ping2"></div>
 
 So: *ping* is also a nice tool to determine the network performance!
 
@@ -300,7 +302,7 @@ We want to use the integrated MIDI router to translate MIDI events from an exter
   Finally you should add your device to the device list (here: MIDIbox 192.168.1.103 10000)
 - Integrate a synth into the Reaktor ensemble, select a knob and display the preferences.\
   Select the Connect tab and then the OSC event to which the knob shut listen (here: CutOff to cc_1):
-  <img src="midibox_osc/midibox_osc_reaktor_cutoff.png" width="601" height="630">\
+  <img src="midibox_osc/midibox_osc_reaktor_cutoff.png" width="601" height="630" alt="Select the Connect tab and then the OSC event to which the knob shut listen (here: CutOff to cc_1)">\
   -&gt;done! :-)
 
 ## Usage Example: MIDIbox to MIDIbox via Ethernet

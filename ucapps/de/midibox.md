@@ -6,8 +6,8 @@ Die MIDIbox ist ein MIDI-Controller mit Potentiometern und Tastern. Sie erlaubt 
 
 Wie all meine Projekte, so ist auch die MIDIbox ein freies DIY-Projekt. Alle Schaltpl&auml;ne und Firmwares sind frei verf&uuml;gbar. Die Hardware ist bewusst recht einfach gehalten, so dass selbst unerfahrene Bastler die Schaltung zusammenl&ouml;ten k&ouml;nnen, sofern sie wissen, an welcher Seite sie den L&ouml;tkolben anfassen sollten.
 
-Die erste MIDIbox entwarf ich im Juni 1998 zu einer Zeit, als Controllerboxen noch schwer zu finden und sehr teuer waren. Die Box bestand gerade mal aus 8 Potentiometern und 8 Tastern, aber mit ihr war es bereits problemlos m&ouml;glich, Softwaresynthesizer wie den <a href="http://www.propellerheads.se" target="_blank">Rebirth</a> von Propellerhead oder den <a href="http://www.native-instruments.de/" target="_blank">Generator</a> von Native Instruments anzusteuern. Auch spezielle B&auml;nke f&uuml;r AWE und XG Soundkarten waren vorgesehen.\
-Im Februar 2000 wurde diese Version in der Zeitschrift <a href="http://www.elektor.de" target="_blank">Elektor</a> ver&ouml;ffentlicht.
+Die erste MIDIbox entwarf ich im Juni 1998 zu einer Zeit, als Controllerboxen noch schwer zu finden und sehr teuer waren. Die Box bestand gerade mal aus 8 Potentiometern und 8 Tastern, aber mit ihr war es bereits problemlos m&ouml;glich, Softwaresynthesizer wie den <a href="https://www.propellerheads.se" target="_blank">Rebirth</a> von Propellerhead oder den <a href="https://www.native-instruments.de/" target="_blank">Generator</a> von Native Instruments anzusteuern. Auch spezielle B&auml;nke f&uuml;r AWE und XG Soundkarten waren vorgesehen.\
+Im Februar 2000 wurde diese Version in der Zeitschrift <a href="https://www.elektor.de" target="_blank">Elektor</a> ver&ouml;ffentlicht.
 
 Die Resonanz von der Internet Gemeinde war riesig, doch leider waren einige Bauteile sehr schwer aufzutreiben. So entschloss ich mich zu einem Redesign: der MIDIbox Plus. Diese Version bot zus&auml;tzlich ein Display, bis zu 96 B&auml;nke und wurde sp&auml;ter auf 16 Potis erweitert.
 

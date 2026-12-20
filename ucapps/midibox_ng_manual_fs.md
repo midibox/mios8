@@ -8,22 +8,24 @@
 
 The aim of this chapter is to give you a rough oversight about the configuration of a [MIDIbox NG](midibox_ng.html) before your are working through the details of the [.NGC](midibox_ng_manual_ngc.html), [.NGL](midibox_ng_manual_ngl.html) and [.NGR](midibox_ng_manual_ngr.html) format.
 
+<!-- TOC -->
+
 ## Editing Configuration Files
 
 First of all it makes sense to get familiar with [MIOS Studio](mios_studio.html) and especially the integrated MIOS Filebrowser, because it will enable you to try out changes in your MIDIbox NG setup quickly by editing the configuration files, and transfering the changes via USB-MIDI.
 
 After power-on, your MIDIbox will always load the DEFAULT.NGC and DEFAULT.NGL file - you will see the appr. messages in the MIOS Terminal (click on the image to enlarge):
-<center><a href="mios_studio/mios_studio_mbng1.png"><img src="mios_studio/mios_studio_mbng1.png" width="401" height="350"></a></center>
+<div><a href="mios_studio/mios_studio_mbng1.png"><img src="mios_studio/mios_studio_mbng1.png" width="401" height="350"></a></div>
 
 The DEFAULT files will be automatically generated if they don't exist on the connected SD Card.
 
 By opening the MIOS Filebrowser tool in MIOS Studio, you will be able to access the files which are stored on SD Card:
-<center><a href="mios_studio/mios_studio_mbng2.png"><img src="mios_studio/mios_studio_mbng2.png" width="508" height="285"></a></center>
+<div><a href="mios_studio/mios_studio_mbng2.png"><img src="mios_studio/mios_studio_mbng2.png" width="508" height="285" alt="By opening the MIOS Filebrowser tool in MIOS Studio, you will be able to access the files which are stored on SD Card"></a></div>
 
 After a click on the "Update" button, files can be uploaded/downloaded from/to your harddisk - but it's especially possible to edit files without the need for an external text editor!
 
 After transfering your changes back to the SD Card (press the SAVE button), the new file can be loaded from the MIOS Terminal with the "load" command:
-<center><a href="mios_studio/mios_studio_mbng3.png"><img src="mios_studio/mios_studio_mbng3.png" width="401" height="350"></a></center>
+<div><a href="mios_studio/mios_studio_mbng3.png"><img src="mios_studio/mios_studio_mbng3.png" width="401" height="350" alt="After transfering your changes back to the SD Card (press the SAVE button), the new file can be loaded from the MIOS..."></a></div>
 
 **UPDATE:** since MIDIbox NG V1.019 the file will be loaded automatically whenever it has been uploaded. There is no need to enter the "load" command into the MIOS Terminal after the upload anymore! :-)
 
@@ -112,7 +114,7 @@ EVENT_BUTTON id=1  type=NoteOn key=36 chn=3 range=0:100 ports=0100010000000000
 
 The MIDI event will now be send over USB2 and MIDI OUT2
 
-**Important:** the MIDI IN monitor of MIOS Studio won't display this event, because it only allows to select a single input port. Select the second USB port of your MIDIbox NG to display the event, or just run a second MIOS Studio instance, or a different MIDI monitor (such as the <a href="http://www.snoize.com/MIDIMonitor/" target="_blank">Snoize MIDI Monitor for MacOS</a> or <a href="http://www.midiox.com" target="_blank">MIDI-Ox for Windows</a>).
+**Important:** the MIDI IN monitor of MIOS Studio won't display this event, because it only allows to select a single input port. Select the second USB port of your MIDIbox NG to display the event, or just run a second MIOS Studio instance, or a different MIDI monitor (such as the <a href="https://www.snoize.com/MIDIMonitor/" target="_blank">Snoize MIDI Monitor for MacOS</a> or <a href="https://www.midiox.com" target="_blank">MIDI-Ox for Windows</a>).
 
 ## Be Verbose!
 
@@ -191,7 +193,7 @@ Ok, this demonstration should also show you, that it's possible to send SysEx st
 
 Let's get serious again! A typical usecase for buttons is to switch between different modes of an external device. If the mode has to be configured over a single CC event, you need to assign multiple buttons. In conjunction with LEDs it would be nice if only the LED which matches with the mode selection is lit, and that all others are off.
 
-This behaviour can be configured with so called "Radio groups" (see also <a href="http://en.wikipedia.org/wiki/Radio_button" target="_blank">this Wikipedia article about Radio Buttons</a>).
+This behaviour can be configured with so called "Radio groups" (see also <a href="https://en.wikipedia.org/wiki/Radio_button" target="_blank">this Wikipedia article about Radio Buttons</a>).
 
 So, let's try it! Following experiment requires 8 buttons connected to the first DIN shift register (input D0..D7), and 8 LEDs connected to the first DOUT shift register (output D7..D0):
 <div><pre style="margin-left:50px; font-size:8pt">
@@ -231,7 +233,7 @@ EVENT_LED    id= 16                type=CC chn=1 cc= 1  range=70:79 radio_group=
 
 ## Rotate me!
 
-We are coming to the next control element: a <a href="http://www.midibox.org/dokuwiki/doku.php?id=encoders" target="_blank">Rotary Encoder</a>.
+We are coming to the next control element: a <a href="https://www.midibox.org/dokuwiki/doku.php?id=encoders" target="_blank">Rotary Encoder</a>.
 
 MIOS32 supports different type of encoders, we can mainly differentiate between "detented" and "non-detented". For detented encoders we also have to differ between various types, mainly depending on the state where it makes "click" ;-)
 
@@ -383,7 +385,7 @@ So, in following configuration example we assume a 16 LED Ring configuration, be
 DOUT_MATRIX n= 1   rows=16 sr_dout_sel1= 1 sr_dout_sel2= 2  sr_dout_r1= 3 sr_dout_r2= 4
 </pre></div>
 
-Today we would prefer to use <a href="http://www.midibox.org/dokuwiki/doku.php?id=fairlightiii" target="_blank">Fairlightiii's premade PCB solution</a> instead - more informations about this once I get my hands on the PCBs! :-)
+Today we would prefer to use <a href="https://www.midibox.org/dokuwiki/doku.php?id=fairlightiii" target="_blank">Fairlightiii's premade PCB solution</a> instead - more informations about this once I get my hands on the PCBs! :-)
 
 Anyhow, as you can see in the definitions above, the matrix allocates four DOUT shift registers to select the 16 rows, and to output the pattern. The pattern is predefined for 11 LEDs, but could also be changed for any number of LEDs with the [LED_MATRIX_PATTERN](midibox_ng_manual_ngc.html) command.
 

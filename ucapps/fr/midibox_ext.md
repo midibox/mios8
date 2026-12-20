@@ -17,7 +17,7 @@ les utilisateurs des MIDIbox. Inspirez-vous en et n'h&eacute;sitez pas
 
 Convertir les signaux de "drum pad" en
 &eacute;v&egrave;nements MIDI requiert un bon nombre de modifications
-dans la programmation, effort queAdmir Salahovic n'a pas h&eacute;sit&eacute; &agrave; faire . Vous trouverez sa page web -fr&eacute;quemment mise &agrave; jour- ici: <a href="http://edrum.info" target="_blank">http://edrum.info</a>
+dans la programmation, effort queAdmir Salahovic n'a pas h&eacute;sit&eacute; &agrave; faire . Vous trouverez sa page web -fr&eacute;quemment mise &agrave; jour- ici: <a href="https://edrum.info" target="_blank">https://edrum.info</a>
 
 ---
 
@@ -29,7 +29,7 @@ Ce circuit illustre comment connecter une p&eacute;dale d'expression &agrave; la
 
 ## Un circuit pour Cont&ocirc;leur &agrave; vent (Breath Controller) , &eacute;galement r&eacute;alis&eacute; par&nbsp; [Matteo Bosi](mailto:matteo@alchemystudio.it)
 
-Design par Matteo Bosi (2002) [matteo@alchemystudio.it](mailto:matteo@alchemystudio.it) - Visitez mon site et d&eacute;couvrez ma musique : <a href="http://www.alchemystudio.it" target="_blank">http://www.alchemystudio.it</a>
+Design par Matteo Bosi (2002) [matteo@alchemystudio.it](mailto:matteo@alchemystudio.it) - Visitez mon site et d&eacute;couvrez ma musique : <a href="https://www.alchemystudio.it" target="_blank">https://www.alchemystudio.it</a>
 
 NOTE: je ne veux endosser AUCUNE responsabilit&eacute;
 quant &agrave; quelconque dommage qui pourrait survenir&nbsp; pour vous
@@ -83,7 +83,7 @@ ressources relatifs &agrave; l'utilisation de BC, vous apprendrez qu'il
 y a plusieurs mani&egrave;res de s'en servir, pour les s&eacute;quences
 comme pour le jeu live. Le composant principal de ce design est le
 capteur de pression SDX01G2, fabriqu&eacute; par Sensym (vous trouverez
-plus d'informations sur <a href="http://www.sensortechnics.com" target="_blank">www.sensortechnics.com</a> ou en tapant SDX01G2 sur <a href="http://www.google.com" target="_blank">google</a> par exemple).\
+plus d'informations sur <a href="http://www.sensortechnics.com" target="_blank">www.sensortechnics.com</a> ou en tapant SDX01G2 sur <a href="https://www.google.com" target="_blank">google</a> par exemple).\
 Il mesure la pression dans une fourchette de 0-1 psi (0-60 mbar) et
 renvoie un signal compris entre 0 et 18 mV. Vous conna&icirc;trez ses
 sp&eacute;cifications en [t&eacute;l&eacute;chargeant la datasheet](midibox_ext/breath/sdx01g2.pdf).
@@ -213,16 +213,16 @@ mot &agrave; propos de l'exemple #6: il d&eacute;montre que cet
 extension peut &ecirc;tre utilis&eacute;e comme une efficace&nbsp;
 "random rhythm- and scratching machine" ;-)&nbsp;
 <dl>
-   <dt> <img src="images/bullet.gif" alt=""> <a href="midibox_ext/lfo/lfo_schematic.pdf" target="_blank">lfo_schematic.pdf</a> <font size="-1"> <i>(14 k)</i> Sch&eacute;ma de l'extension LFO (+ Mixer et interface) </font></dt>
-   <dt> <img src="images/bullet.gif" alt=""> <a href="midibox_ext/lfo/lfo_powersupply.pdf" target="_blank">lfo_powersupply.pdf</a> <font size="-1"> <i>(6 k)</i> Alimentation +/- 12 V </font></dt>
-      <dt> <img src="images/bullet.gif" alt=""> <a href="midibox_ext/lfo/lfo_indicator.gif">lfo_indicator.gif</a> <font size="-1"> <i>(5k)</i> simple indicateur &agrave; LED pour les LFOs par </font><a href="mailto:groovejet@freenet.de">Peter</a></dt>
-      <dt> <img src="images/bullet.gif" alt=""> <a href="midibox_ext/lfo/lfo_pcb.zip">lfo_pcb.zip</a> <font size="-1"> <i>(8k)</i> PCB Layout par </font><a href="mailto:mirolaf@planet.nl">Olaf van Kampen</a></dt>
-   <dt> <img src="images/bullet.gif" alt=""> <font size="-1">Exemple avec un LFO:</font> <a href="http://www.ucapps.de/mp3/midibox_ext/lfo/lfodemo1.mp3">1</a> <font size="-1"> <i>(567 k)</i> </font></dt>
-   <dt> <img src="images/bullet.gif" alt="">&nbsp;<font size="-1">Exemple avec trois</font><font size="-1"> LFOs:</font> <a href="http://www.ucapps.de/mp3/midibox_ext/lfo/lfodemo2.mp3">2</a> <font size="-1"> <i>(485 k)</i> </font> <a href="http://www.ucapps.de/mp3/midibox_ext/lfo/lfodemo3.mp3">3</a> <font size="-1"> <i>(113 k)</i> </font> <a href="http://www.ucapps.de/mp3/midibox_ext/lfo/lfodemo4.mp3">4</a> <font size="-1"> <i>(98 k)</i> </font> <a href="http://www.ucapps.de/mp3/midibox_ext/lfo/lfodemo5.mp3">5</a> <font size="-1"> <i>(102 k)</i> </font> <a href="http://www.ucapps.de/mp3/midibox_ext/lfo/lfodemo6.mp3">6</a> <font size="-1"> <i>(1065 k)</i></font></dt>
-   <dt> <img src="images/bullet.gif" alt=""> <a href="midibox_ext/lfo/breadboard.jpg">breadboard.jpg</a> <font size="-1"> <i>(31 k)</i> Le circuit sur une platine d'&eacute;ssai<br>
-</font></dt>
-   <dt> <img src="images/bullet.gif" alt=""> <a href="http://www.intersil.com/design/parametric/productinfo.asp?pn=ICL8038CCPD" target="_blank">ICL8038</a> <font size="-1"> Datasheet </font></dt>
-   <dt> <img src="images/bullet.gif" alt=""> <a href="http://www.national.com/pf/LM/LM324.html" target="_blank">LM324</a> <font size="-1"> Datasheet </font></dt>
+   <dt> <img src="images/bullet.gif" alt=""> <a href="midibox_ext/lfo/lfo_schematic.pdf" target="_blank">lfo_schematic.pdf</a> <span class="fs-smaller"> <i>(14 k)</i> Sch&eacute;ma de l'extension LFO (+ Mixer et interface) </span></dt>
+   <dt> <img src="images/bullet.gif" alt=""> <a href="midibox_ext/lfo/lfo_powersupply.pdf" target="_blank">lfo_powersupply.pdf</a> <span class="fs-smaller"> <i>(6 k)</i> Alimentation +/- 12 V </span></dt>
+      <dt> <img src="images/bullet.gif" alt=""> <a href="midibox_ext/lfo/lfo_indicator.gif">lfo_indicator.gif</a> <span class="fs-smaller"> <i>(5k)</i> simple indicateur &agrave; LED pour les LFOs par </span><a href="mailto:groovejet@freenet.de">Peter</a></dt>
+      <dt> <img src="images/bullet.gif" alt=""> <a href="midibox_ext/lfo/lfo_pcb.zip">lfo_pcb.zip</a> <span class="fs-smaller"> <i>(8k)</i> PCB Layout par </span><a href="mailto:mirolaf@planet.nl">Olaf van Kampen</a></dt>
+   <dt> <img src="images/bullet.gif" alt=""> <span class="fs-smaller">Exemple avec un LFO:</span> <a href="http://www.ucapps.de/mp3/midibox_ext/lfo/lfodemo1.mp3">1</a> <span class="fs-smaller"> <i>(567 k)</i> </span></dt>
+   <dt> <img src="images/bullet.gif" alt="">&nbsp;<span class="fs-smaller">Exemple avec trois</span><span class="fs-smaller"> LFOs:</span> <a href="http://www.ucapps.de/mp3/midibox_ext/lfo/lfodemo2.mp3">2</a> <span class="fs-smaller"> <i>(485 k)</i> </span> <a href="http://www.ucapps.de/mp3/midibox_ext/lfo/lfodemo3.mp3">3</a> <span class="fs-smaller"> <i>(113 k)</i> </span> <a href="http://www.ucapps.de/mp3/midibox_ext/lfo/lfodemo4.mp3">4</a> <span class="fs-smaller"> <i>(98 k)</i> </span> <a href="http://www.ucapps.de/mp3/midibox_ext/lfo/lfodemo5.mp3">5</a> <span class="fs-smaller"> <i>(102 k)</i> </span> <a href="http://www.ucapps.de/mp3/midibox_ext/lfo/lfodemo6.mp3">6</a> <span class="fs-smaller"> <i>(1065 k)</i></span></dt>
+   <dt> <img src="images/bullet.gif" alt=""> <a href="midibox_ext/lfo/breadboard.jpg">breadboard.jpg</a> <span class="fs-smaller"> <i>(31 k)</i> Le circuit sur une platine d'&eacute;ssai<br>
+</span></dt>
+   <dt> <img src="images/bullet.gif" alt=""> <a href="https://www.intersil.com/design/parametric/productinfo.asp?pn=ICL8038CCPD" target="_blank">ICL8038</a> <span class="fs-smaller"> Datasheet </span></dt>
+   <dt> <img src="images/bullet.gif" alt=""> <a href="http://www.national.com/pf/LM/LM324.html" target="_blank">LM324</a> <span class="fs-smaller"> Datasheet </span></dt>
 </dl>
 
 <!-- FOOTER -->

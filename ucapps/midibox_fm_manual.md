@@ -2,7 +2,7 @@
 
 # MIDIbox FM User Manual
 
-<center><a href="midibox_fm/mbfm_frontpanel.gif"><img src="midibox_fm/mbfm_frontpanel.jpg" width="575" height="109&quot;"></a></center>
+<div><a href="midibox_fm/mbfm_frontpanel.gif"><img src="midibox_fm/mbfm_frontpanel.jpg" width="575" height="109&quot;"></a></div>
 
 This User Manual is relevant for all people who are interested in extending their [MIDIbox FM](midibox_fm.html) by a control surface. Users who are planning to build the low-cost solution (MBHP_CORE+MBHP_OPL3 only) will find some informations about the available sound parameters (which alternatively can be changed via SysEx by using the [JSynthLib](jsynthlib.html) based editor) in the menu descriptions at the end of this page.
 
@@ -19,6 +19,8 @@ Fast access between the operators is possible with the four OP select buttons at
 The same selection handling is provided for the four instruments. It's even possible to set a parameter of four OPs and four instruments to the same value at the same time (nice for quick changes on stacked sounds).
 
 The Instr/OP button toggles between Instrument/Operator selection (this saves four additional buttons)
+
+<!-- TOC -->
 
 ## Main Screen
 
@@ -262,7 +264,7 @@ This page allows to store the parameter setups into the connected BankSticks:
 
 <img src="midibox_fm/cs/menu_aout.gif" width="482" height="38" alt="">
 
-The AOUT page allows to assign the modulation sources of an instrument to an AOUT channel. Note that analog (CV) outputs are an optional feature which require a [MBHP_AOUT](mbhp_aout.html), [MBHP_AOUT_LC](mbhp_aout_lc.html) or [MBHP_AOUT_NG](http://www.midibox.org/dokuwiki/aout_ng) module.
+The AOUT page allows to assign the modulation sources of an instrument to an AOUT channel. Note that analog (CV) outputs are an optional feature which require a [MBHP_AOUT](mbhp_aout.html), [MBHP_AOUT_LC](mbhp_aout_lc.html) or [MBHP_AOUT_NG](https://www.midibox.org/dokuwiki/aout_ng) module.
 - **AOUT**: selects the AOUT channel which should be configured (1-8)
 - **Inst**: assigns an instrument to the AOUT channel (1-4)
 - **Assg**: assigns one or more modulation sources to the AOUT channel (L: first LFO, L: second LFO, E: envelope generator EG5) -- the modulation depth has to be adjusted separately in the LFO/EG5 menu page and is saved with the instrument patch

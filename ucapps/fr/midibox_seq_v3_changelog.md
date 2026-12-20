@@ -111,7 +111,7 @@
     ternaires (Triplet)\
     L'affichage de la page "clock divider" a &eacute;t&eacute;
     refait:\
-    <img src="midibox_seq/cs3/menu08_01.gif" alt="Clock Divider" height="19" width="481">
+    <img class="lcd" src="midibox_seq/cs3/menu08_01.gif" alt="Clock Divider" height="38" width="962">
   - Ajout d'un mode "MIDI clock Auto" : le
     s&eacute;quenceur passe automatiquement en mode master lorsque la
     touche Play est enfonc&eacute;e. Il bascule automatiquement en mode
@@ -142,7 +142,7 @@
     &eacute;v&egrave;nements
     re&ccedil;us sur le deuxi&egrave;me port MIDI IN vers les ports
     MIDI OUT\
-    <img src="midibox_seq/cs3/menu19_01.gif" alt="MIDI Cfg" height="19" width="481">
+    <img class="lcd" src="midibox_seq/cs3/menu19_01.gif" alt="MIDI Cfg" height="38" width="962">
   - La gamme de
     r&eacute;f&egrave;rence peut maintenant &ecirc;tre soit
     "globale" soit relative aux patterns. A la diff&eacute;rence du
@@ -154,7 +154,7 @@
     Seul un des 4 groupes peut stocker la gamme de
     r&eacute;f&egrave;rence, vous pouvez choisir lequel via le menu
     UTIL-&gt;OPT\
-    <img src="midibox_seq/cs3/menu25_01.gif" alt="Options" height="19" width="481">
+    <img class="lcd" src="midibox_seq/cs3/menu25_01.gif" alt="Options" height="38" width="962">
   - La gamme de
     r&eacute;f&egrave;rence peut de plus
     &ecirc;tre contr&ocirc;l&eacute;e via le CC#3, donc aussi
@@ -188,12 +188,12 @@
     Master. L'&eacute;cran affiche "SLA" en mode Slave (pas de
     d&eacute;tection du BPM pour cet &eacute;cran!)\
     Vous trouverez les sch&eacute;mas ici: [MIDIbox SEQ V3 Hardware
-    Options](midibox_seq_options.html)
+    Options](midibox_seq_v3_options.html)
   - Corrections de bugs.
 - *V3.1*
   - ajout d'une nouvelle page "Random
     Generator", qui remplace l'ancienne fonction Random du menu Utility.\
-    <img src="midibox_seq/cs3/menu27_01.gif" alt="Random" height="19" width="481">\
+    <img class="lcd" src="midibox_seq/cs3/menu27_01.gif" alt="Random" height="38" width="962">\
     Dans cette page, l'intensit&eacute; pour les trois Layers de
     param&egrave;tres et les trois Trigger-Layers peut &ecirc;tre
     configur&eacute;e ind&eacute;pendamment

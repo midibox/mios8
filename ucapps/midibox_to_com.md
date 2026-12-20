@@ -11,7 +11,7 @@ The MIDIbox-to-COM interface enables you to connect the MIDIbox to a COM (RS232)
    <dt><h2>  Hardware Requirements </h2></dt>
    <dd>
 <p class="DESC">The MIDI interface of the MIDIbox must be replaced by a RS232 interface. The MAX232 chip does this simple job, it just shifts the TTL voltage levels of the PIC to the -12/+12 V levels of the RS232 port.</p>
-    <center><a href="midibox/midibox_com_schematic.gif"><img src="midibox/midibox_com_schematic.gif" width="500" alt="midibox_com_schematic.gif"></a></center>
+    <div><a href="midibox/midibox_com_schematic.gif"><img src="midibox/midibox_com_schematic.gif" width="500"></a></div>
    </dd>
 </dl>
 
@@ -19,7 +19,7 @@ The MIDIbox-to-COM interface enables you to connect the MIDIbox to a COM (RS232)
 <dl>
    <dt><h2>  Driver Requirements </h2></dt>
    <dd>
-<p class="DESC">I tested the RS232 interface with the <a href="http://www.yamaha.co.uk/xg/html/software/s_serial.htm" target="_blank">CBX serial port driver</a> by Yamaha and noticed no problems. :)<br>The <a href="http://www.edirol.com/index.php?option=com_content&task=view&id=67&Itemid=394" target="_blank">Roland Driver</a> works also fine (search for serial MIDI driver)!<br>And here a third driver, provided by <a href="http://www.kawaius.com/archive/download_archive.html">Kawai for the K5000 workstation</a>. Nenad reported that the two driver above failed on his computer, but the (much simpler) Kawai driver works.</p>
+<p class="DESC">I tested the RS232 interface with the <a href="http://www.yamaha.co.uk/xg/html/software/s_serial.htm" target="_blank">CBX serial port driver</a> by Yamaha and noticed no problems. :)<br>The <a href="http://www.edirol.com/index.php?option=com_content&task=view&id=67&Itemid=394" target="_blank">Roland Driver</a> works also fine (search for serial MIDI driver)!<br>And here a third driver, provided by <a href="https://www.kawaius.com/archive/download_archive.html">Kawai for the K5000 workstation</a>. Nenad reported that the two driver above failed on his computer, but the (much simpler) Kawai driver works.</p>
    </dd>
 </dl>
 
@@ -69,12 +69,12 @@ must be changed to:
   <dt><h2>  Download </h2></dt>
   <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Schematic/PCB</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Schematic/PCB</strong></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>File</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Size</strong></font></td>
-      <td nowrap class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>File</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Size</strong></span></td>
+      <td nowrap class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="midibox/midibox_com_schematic.gif">midibox_com_schematic.gif</a></td>
@@ -87,7 +87,7 @@ must be changed to:
       <td class="TABCOLOR2">This PCB provides a MIDIbox-to-COM port</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Testing the RS232 interface</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Testing the RS232 interface</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="howto_debug_midi.html">PIC16F MIDI Troubleshooting</a></td>

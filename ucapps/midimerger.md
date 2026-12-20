@@ -4,7 +4,7 @@
 
 ### Created in January 2002
 
-<center><img src="midimerger/midimerger.jpg" width="575"></center>
+<div><img src="midimerger/midimerger.jpg" width="575"></div>
 
 <a name="features"></a>
 <dl>
@@ -29,9 +29,9 @@
   <dd><p class="DESC"><b>PIC16F87x based:</b> the initial version of the MIDImerger project was running on a PIC16F874. This chip is still supported (all PIC16F87x devices will work with the firmware), but if you are planning to build a new merger, and don't already own a spare PIC16F87x, the cheaper PIC16F88 variant is recommended instead.</p>
   <p class="DESC"><b>PIC18F452 based:</b> this is another variant for people who own a spare PIC18F452. There are two different .hex files: one which can be burned directly into the PIC, and another which can be downloaded via <a href="mios_bootstrap.html">MIOS Bootstrap Loader</a> the same way like you would do with MIOS (download has to be started within 2 seconds after power-on.</p>
   <p class="DESC"><b>PIC16F88 based:</b> this is the latest variant, which runs on a smaller PIC. An external crystal is not required, so that this solution is not only cheaper, but also easier to build.</p>
-<img src="images/1x1dot.gif" height="5" alt=""><br>
-  <p class="DSC">The PIC18F452 based solution allows to upload the firmware via MIDI, which is nice if you don't own a PIC programmer and purchased a preburned chip from <a href="http://www.mikes-elektronikseite.de" target="_blank">Mike</a> or <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV</a>.</p>
-  <p class="DESC">For all other variants you either need a PIC programmer like <a href="mbhp_burner.html">MBHP_BURNER</a>, or you can search in the <a href="http://forum.midibox.org" target="_blank">MIDIbox Forum</a> for somebody close to your location, who could burn the PIC for you.</p>
+<div style="height:5px"></div>
+  <p class="DSC">The PIC18F452 based solution allows to upload the firmware via MIDI, which is nice if you don't own a PIC programmer and purchased a preburned chip from <a href="https://www.mikes-elektronikseite.de" target="_blank">Mike</a> or <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV</a>.</p>
+  <p class="DESC">For all other variants you either need a PIC programmer like <a href="mbhp_burner.html">MBHP_BURNER</a>, or you can search in the <a href="https://forum.midibox.org" target="_blank">MIDIbox Forum</a> for somebody close to your location, who could burn the PIC for you.</p>
   </dd>
 </dl>
 
@@ -53,12 +53,12 @@
   <dt><h2>  Download </h2></dt>
   <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Schematic</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Schematic</strong></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR1"><font size="2"><strong>File</strong></font></td>
-      <td class="TABCOLOR1"><font size="2"><strong>Size</strong></font></td>
-      <td nowrap class="TABCOLOR1"><font size="2"><strong>Description</strong></font></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>File</strong></span></td>
+      <td class="TABCOLOR1"><span class="fs-small"><strong>Size</strong></span></td>
+      <td nowrap class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="midimerger/midimerger.pdf">midimerger.pdf</a></td>
@@ -81,7 +81,7 @@
       <td class="TABCOLOR2">Interconnection Examples for MIDImerger to MBHP_CORE</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>Firmware</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Firmware</strong></span></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="midimerger/midimerger_v1_5.zip">midimerger_v1_5.zip</a></td>
@@ -89,17 +89,17 @@
       <td class="TABCOLOR2">MIDImerger Firmware for all hardware variants</td>
     </tr>
     <tr>
-      <td colspan="3" class="TABCOLOR1"><font size="3"><strong>PCB Layout</strong></font></td>
+      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>PCB Layout</strong></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://www.midibox.org/users/mike/midimerger_pcb_v1.zip">midimerger_pcb_v1.zip</a></td>
+      <td class="TABCOLOR2"><a href="https://www.midibox.org/users/mike/midimerger_pcb_v1.zip">midimerger_pcb_v1.zip</a></td>
       <td class="TABCOLOR2">3.1MB</td>
-      <td class="TABCOLOR2">Mike has created a PCB layout for the old MIDImerger hardware, which is also available in his <a href="http://www.mikes-elektronikseite.de" target="_blank">Shop</a>.<br><a href="midimerger/merger_by_smc.jpg">Picture (thanks SMC!)</a>.<br>Note that it has been made for the DIP40 devices, a layout for the newer (and cheaper) PIC16F88 based circuit is not available yet.</td>
+      <td class="TABCOLOR2">Mike has created a PCB layout for the old MIDImerger hardware, which is also available in his <a href="https://www.mikes-elektronikseite.de" target="_blank">Shop</a>.<br><a href="midimerger/merger_by_smc.jpg">Picture (thanks SMC!)</a>.<br>Note that it has been made for the DIP40 devices, a layout for the newer (and cheaper) PIC16F88 based circuit is not available yet.</td>
     </tr>
   </table></dd>
 </dl>
 
-<center><img src="midimerger/midimerger_pic16f88.jpg" width="550" height="442"><br>
-  <span class="INFO">Complete PIC16F88 variant built on a vectorboard.</span></center>
+<div><img src="midimerger/midimerger_pic16f88.jpg" width="550" height="442" alt="Complete PIC16F88 variant built on a vectorboard."><br>
+  <span class="INFO">Complete PIC16F88 variant built on a vectorboard.</span></div>
 
 <!-- FOOTER -->
