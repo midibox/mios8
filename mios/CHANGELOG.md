@@ -120,7 +120,7 @@ Changes are only relevant for PIC18F4620!
 - a new Bootloader has been releaed (V1.2)
 
 - an update package for MIOS V1.9 and Bootloader V1.2 is
-  available under http://www.ucapps.de/mios/mios_update_v1_9.zip
+  available on the MIOS download page: https://www.ucapps.de/mios_download.html
   It makes the update so comfortable and secure as possible
 
 - MIOS and Bootloader now supports the MBHP_IIC_MIDI module
@@ -287,7 +287,7 @@ Changes are only relevant for PIC18F4620!
 
 - a new display type #6 has been added which redirects single
   characters and strings to the MIDI interface. The used protocol
-  is documented in the http://www.ucapps.de/mios/mios_sysex_implementation.txt
+  is documented in the https://github.com/midibox/mios8/blob/master/doc/mios/mios_sysex_implementation.txt
 
 - a LCD message receiver has been added to the MIDI processor.
   Incoming characters will be print for 2 seconds on screen.
