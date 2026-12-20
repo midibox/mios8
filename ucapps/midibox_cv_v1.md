@@ -159,7 +159,7 @@ ENC_ENTRY  1,  4,  MIOS_ENC_MODE_DETENTED       ; Data Wheel
   <table class="BOX" width="100%" align="CENTER" border cellspacing="2" cellpadding="3">
   <!---------------------------------------------------------------------------->
   <tr>
-    <td><p><img src="midibox_cv/menu01.gif" width="97" height="19" alt="Main Page"></p><p class="INFO">Main Page</p></td>
+    <td><p><img class="lcd" src="midibox_cv/menu01.gif" width="194" height="38" alt="Main Page"></p><p class="INFO">Main Page</p></td>
     <td>
       <p class="DESC"><img src="midibox_cv/menu01_01.gif" width="194" height="38" alt="" align="left">This is the initial screen after power-on. It consists of the patch number, 8 meters which display the CV output value and which show animated triggers when the value is changed via MIDI. At the bottom line the patch name is displayed.<br>The patch number P001..P128 can be changed within this page by pressing the left/right button/turning the datawheel.</p>
       <p class="DESC"><img src="midibox_cv/menu01_02.gif" width="194" height="38" alt="" align="left">Changes in the configuration can be stored within this page by pressing the SELECT button for more than 2 seconds.</p>
@@ -169,7 +169,7 @@ ENC_ENTRY  1,  4,  MIOS_ENC_MODE_DETENTED       ; Data Wheel
   </tr>
   <!---------------------------------------------------------------------------->
   <tr>
-    <td><p><img src="midibox_cv/menu02.gif" width="97" height="19" alt="MIDI Events"></p><p class="INFO">MIDI Events</p></td>
+    <td><p><img class="lcd" src="midibox_cv/menu02.gif" width="194" height="38" alt="MIDI Events"></p><p class="INFO">MIDI Events</p></td>
     <td>
       <p class="DESC"><img src="midibox_cv/menu02_00a.gif" width="194" height="38" alt="" align="left">In most menus you can select the CV output and other parameters.</p>
       <p class="DESC"><img src="midibox_cv/menu02_00b.gif" width="194" height="38" alt="" align="left">The cursor position can be changed with the SELECT button.</p>
@@ -183,28 +183,28 @@ ENC_ENTRY  1,  4,  MIOS_ENC_MODE_DETENTED       ; Data Wheel
   </tr>
   <!---------------------------------------------------------------------------->
   <tr>
-    <td><p><img src="midibox_cv/menu03.gif" width="97" height="19" alt="Transpose"></p><p class="INFO">Transpose</p></td>
+    <td><p><img class="lcd" src="midibox_cv/menu03.gif" width="194" height="38" alt="Transpose"></p><p class="INFO">Transpose</p></td>
     <td>
       <p class="DESC"><img src="midibox_cv/menu03_01.gif" width="194" height="38" alt="" align="left">CV output which are assigned to Notes can be transposed individually by -8/+7 octaves and -8/+7 semitones.</p>
     </td>
   </tr>
   <!---------------------------------------------------------------------------->
   <tr>
-    <td><p><img src="midibox_cv/menu04.gif" width="97" height="19" alt="Keyboard Zone"></p><p class="INFO">Keyboard Zone</p></td>
+    <td><p><img class="lcd" src="midibox_cv/menu04.gif" width="194" height="38" alt="Keyboard Zone"></p><p class="INFO">Keyboard Zone</p></td>
     <td>
       <p class="DESC"><img src="midibox_cv/menu04_01.gif" width="194" height="38" alt="" align="left">CV outputs which are assigned to Notes can be split into different keyboard zones. This allows you to play different sounds with a single keyboard. You are also able to layer sounds by overlapping the zones and transposing the notes.</p>
     </td>
   </tr>
   <!---------------------------------------------------------------------------->
   <tr>
-    <td><p><img src="midibox_cv/menu05.gif" width="97" height="19" alt="Pitchrange"></p><p class="INFO">Pitchrange</p></td>
+    <td><p><img class="lcd" src="midibox_cv/menu05.gif" width="194" height="38" alt="Pitchrange"></p><p class="INFO">Pitchrange</p></td>
     <td>
       <p class="DESC"><img src="midibox_cv/menu05_01.gif" width="194" height="38" alt="" align="left">CV outputs which are assigned to Notes can be controlled with a Pitchbender in addition. This submenu allows you to define about how many semitones the Pitchbender should shift the voltage level in negative and positive direction.</p>
     </td>
   </tr>
   <!---------------------------------------------------------------------------->
   <tr>
-    <td><p><img src="midibox_cv/menu06.gif" width="97" height="19" alt="Note Handling"></p><p class="INFO">Note Handling</p></td>
+    <td><p><img class="lcd" src="midibox_cv/menu06.gif" width="194" height="38" alt="Note Handling"></p><p class="INFO">Note Handling</p></td>
     <td>
       <p class="DESC">MIDIbox CV provides an individual note stack for each CV output. A note stack is not only advantageous for poly, but only for mono synths, because it improves live playing - without a note stack the Legato/Mono mode couldn't determine the held keys:
       </p><p class="DESC"><img src="midibox_cv/menu06_01.gif" width="194" height="38" alt="" align="left">Legato means that the gate will be switched on with the first pressed key, and it will be switched off when all keys are released.</p>
@@ -214,14 +214,14 @@ ENC_ENTRY  1,  4,  MIOS_ENC_MODE_DETENTED       ; Data Wheel
   </tr>
   <!---------------------------------------------------------------------------->
   <tr>
-    <td><p><img src="midibox_cv/menu07.gif" width="97" height="19" alt="CC/NRPN"></p><p class="INFO">CC/NRPN Number</p></td>
+    <td><p><img class="lcd" src="midibox_cv/menu07.gif" width="194" height="38" alt="CC/NRPN"></p><p class="INFO">CC/NRPN Number</p></td>
     <td>
       <p class="DESC"><img src="midibox_cv/menu07_01.gif" width="194" height="38" alt="" align="left">In this submenu the CC or NRPN LSB number has to be selected which is used when the appr. output reacts on CC or NRPN events.</p>
     </td>
   </tr>
   <!---------------------------------------------------------------------------->
   <tr>
-    <td><p><img src="midibox_cv/menu08.gif" width="97" height="19" alt="Gate Polarity"></p><p class="INFO">Gate Polarity</p></td>
+    <td><p><img class="lcd" src="midibox_cv/menu08.gif" width="194" height="38" alt="Gate Polarity"></p><p class="INFO">Gate Polarity</p></td>
     <td>
       <p class="DESC"><img src="midibox_cv/menu08_01.gif" width="194" height="38" alt="" align="left">the polarity of each individual gate output can be changed in this menu page. We have positive gate outputs by default (Gate goes high when a key is pressed).</p>
       <p class="DESC"><img src="midibox_cv/menu08_02.gif" width="194" height="38" alt="" align="left">By changing the polarity, the gate will be inverted (gate goes low when a key is pressed).</p>
@@ -229,7 +229,7 @@ ENC_ENTRY  1,  4,  MIOS_ENC_MODE_DETENTED       ; Data Wheel
   </tr>
   <!---------------------------------------------------------------------------->
   <tr>
-    <td><p><img src="midibox_cv/menu09.gif" width="97" height="19" alt="Output Curve"></p><p class="INFO">Output Curve</p></td>
+    <td><p><img class="lcd" src="midibox_cv/menu09.gif" width="194" height="38" alt="Output Curve"></p><p class="INFO">Output Curve</p></td>
     <td>
       <p class="DESC"><img src="midibox_cv/menu09_01.gif" width="194" height="38" alt="" align="left">The output curve for each individual CV output can be changed in this menu page. 1V/Oct is a linear curve which is provided by most synthesizers.</p>
       <p class="DESC"><img src="midibox_cv/menu09_02.gif" width="194" height="38" alt="" align="left">The V/Hz scaling is suitable for synths like the Korg MS-20. Note that this output behaviour needs to be calibrated, the calibration process is described below.</p>
@@ -239,7 +239,7 @@ ENC_ENTRY  1,  4,  MIOS_ENC_MODE_DETENTED       ; Data Wheel
   </tr>
   <!---------------------------------------------------------------------------->
   <tr>
-    <td><p><img src="midibox_cv/menu09_2.gif" width="97" height="19" alt="Interpolation"></p><p class="INFO">Interpolation</p></td>
+    <td><p><img class="lcd" src="midibox_cv/menu09_2.gif" width="194" height="38" alt="Interpolation"></p><p class="INFO">Interpolation</p></td>
     <td>
       <p class="DESC"><img src="midibox_cv/menu09_2_01.gif" width="194" height="38" alt="" align="left">The interpolation function allows you to smooth the CV output with a selectable slew rate from 1mS to 64mS (in steps of 2^n).</p>
       <p class="DESC">This feature is especially useful when CV outputs are controlled by 7bit velocity or CC values, as it gets use of the full 12bit resolution and reduces zipper noise dramatically.<br>
@@ -250,7 +250,7 @@ ENC_ENTRY  1,  4,  MIOS_ENC_MODE_DETENTED       ; Data Wheel
   </tr>
   <!---------------------------------------------------------------------------->
   <tr>
-    <td><p><img src="midibox_cv/menu10.gif" width="97" height="19" alt="Clock Divider"></p><p class="INFO">Clock Divider</p></td>
+    <td><p><img class="lcd" src="midibox_cv/menu10.gif" width="194" height="38" alt="Clock Divider"></p><p class="INFO">Clock Divider</p></td>
     <td>
       <p class="DESC"><img src="midibox_cv/menu10_02.gif" width="194" height="38" alt="" align="left">A clock sync output is available at J14 of the core module which is triggered on each incoming MIDI clock. The MIDI clock has a resolution of 24ppqn (24 pulses per quarter note).</p>
       <p class="DESC"><img src="midibox_cv/menu10_01.gif" width="194" height="38" alt="" align="left">Optionally the resolution of the clock can be increased by 32, 48 or 96 ppqn. This is realized by using a software implemented "phase locked loop" (PLL).</p>
@@ -259,7 +259,7 @@ ENC_ENTRY  1,  4,  MIOS_ENC_MODE_DETENTED       ; Data Wheel
   </tr>
   <!---------------------------------------------------------------------------->
   <tr>
-    <td><p><img src="midibox_cv/menu11.gif" width="97" height="19" alt="Calibration"></p><p class="INFO">Calibration</p></td>
+    <td><p><img class="lcd" src="midibox_cv/menu11.gif" width="194" height="38" alt="Calibration"></p><p class="INFO">Calibration</p></td>
     <td>
       <p class="DESC"><img src="midibox_cv/menu11_01.gif" width="194" height="38" alt="" align="left">This menu page simplifies the calibration of the AOUT module.</p>
       <p class="DESC"><img src="midibox_cv/menu11_02.gif" width="194" height="38" alt="" align="left">Different voltages can be selected (Minimum, Middle, Maximum, 1.00V, 2.00V, 4.00V and 8.00V), which have to be measured at the CV output.</p>
@@ -269,7 +269,7 @@ ENC_ENTRY  1,  4,  MIOS_ENC_MODE_DETENTED       ; Data Wheel
   </tr>
   <!---------------------------------------------------------------------------->
   <tr>
-    <td><p><img src="midibox_cv/menu12.gif" width="97" height="19" alt="MIDI Configuration"></p><p class="INFO">MIDI Configuration</p></td>
+    <td><p><img class="lcd" src="midibox_cv/menu12.gif" width="194" height="38" alt="MIDI Configuration"></p><p class="INFO">MIDI Configuration</p></td>
     <td>
       <p class="DESC"><img src="midibox_cv/menu12_01.gif" width="194" height="38" alt="" align="left">The MIDI merger allows you to plug the MIDIbox and a keyboard to a computer w/o the need for a second MIDI In interface. Just plug the MIDI Out of your keyboard to the MIDI In of MIDIbox and the MIDI Out of the MIDIbox to the MIDI In of your computer.</p>
       <p class="DESC"><img src="midibox_cv/menu12_02.gif" width="194" height="38" alt="" align="left">If you connect the MIDI In of the MIDIbox with MIDI Out of your computer, you should disable the MIDI merger in order to avoid endless feedback loops.</p>
@@ -280,7 +280,7 @@ ENC_ENTRY  1,  4,  MIOS_ENC_MODE_DETENTED       ; Data Wheel
   </tr>
   <!---------------------------------------------------------------------------->
   <tr>
-    <td><p><img src="midibox_cv/menu13.gif" width="97" height="19" alt="Send SysEx"></p><p class="INFO">Send SysEx</p></td>
+    <td><p><img class="lcd" src="midibox_cv/menu13.gif" width="194" height="38" alt="Send SysEx"></p><p class="INFO">Send SysEx</p></td>
     <td>
       <p class="DESC"><img src="midibox_cv/menu13_01.gif" width="194" height="38" alt="" align="left">In this submenu the device ID can be selected, and a SysEx dump which contains the current configuration can be triggered manually with the SELECT button.<br>Note that the device ID won't be saved in the EEPROM memory, it will be derived from the MIOS device ID after power-on.
     </p></td>

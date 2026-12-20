@@ -6,6 +6,8 @@
 
 MIOS Studio 2 is a <a href="http://www.rawmaterialsoftware.com/juce.php" target="_blank">Juce</a> based, platform-independent MIDI processing environment which allows to upload an application binary to a [MIOS8](mbhp_core.html), [STM32F1](mbhp_core_stm32.html), [STM32F4](mbhp_core_stm32f4.html) and [LPC17](mbhp_core_lpc17.html) core. It also provides MIDI monitors, a virtual MIDI keyboard, a terminal to communicate with MIOS32 applications (partly also used by MIOS8 applications), a SysEx transfer tool and configuration tools for [MIDIO128](midio128.html) and [MIDIbox CV V1](midibox_cv_v1.html), a SysEx Librarian and a Filebrowser.
 
+<!-- TOC -->
+
 ## Four simple steps to upload a MIOS application
 
 Start MIOS Studio and select the IN (1) and OUT (2) port of the MIDI interface to which you core module is connected:

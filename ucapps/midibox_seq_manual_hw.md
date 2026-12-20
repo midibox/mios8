@@ -6,6 +6,8 @@
 
 # User Manual --- Hardware Options
 
+<!-- TOC -->
+
 ## Hardware Variants
 
 We mainly differ between a [MIDIbox SEQ V4](midibox_seq.html) which is based on <a href="http://www.midibox.org/dokuwiki/doku.php?id=wilba_mb_seq" target="_blank">Wilba's frontpanel</a>, <a href="http://www.midibox.org/dokuwiki/doku.php?id=seq_v4_plus" target="_blank">midiphy frontpanel</a>, and the "traditional" variant which is based on the [MIDIbox SEQ V3](midibox_seq_v3.html) hardware with a replaced core module. Both are running with the same firmware, so that you won't miss any software feature!

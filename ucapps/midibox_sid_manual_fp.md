@@ -9,6 +9,8 @@
 This chapter introduces the frontpanel of the MIDIbox SID V2. It should give you a feeling about the minimum requirements and an oversight about possible options, which are provided by the firmware.
 <center><a href="midibox_sid/cs2/fp/mbsidv2_front_full.gif"><img src="midibox_sid/cs2/fp/mbsidv2_front.gif" width="550" height="178" alt="MIDIbox SID V2 Frontpanel"></a></center>
 
+<!-- TOC -->
+
 ## V1 vs. V2 Frontpanel
 
 As highlighted multiple times on my website and in the <a href="http://forum.midibox.org" target="_blank">MIDIbox Forum</a>, one of the hardest requirements during the design phase of MIDIbox SID V2 was to keep the frontpanel compatible with MIDIbox SID V1, so that nobody has to throw away his old case. This requirement has been successfully implemented - I'm still very happy with my own frontpanel which can be seen above. The only things which have been changed/enhanced are the functions of some buttons and encoders. The labels have been modified in the [Frontpanel template](midibox_sid/mbsidv2_front.fpd), which can be viewed and edited with Frontpanel Designer, a freeware available at <a href="http://www.schaeffer-apparatebau.de" target="_blank">Schaeffer Apparatebau</a>. So, if you are planning to create your own frontpanel, please use the new template as origin.

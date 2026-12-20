@@ -6,6 +6,8 @@
 
 <center><a href="midibox_seq/mbseq_panel_v3.gif"><img src="midibox_seq/mbseq_panel_v3_small.gif" height="161" width="575"></a></center>
 
+<!-- TOC -->
+
 <dl>
   <dt></dt>
               <h2>  Boutons/LEDs </h2>
@@ -268,7 +270,7 @@ C'est l'&eacute;cran principal, qui
 s'affiche au d&eacute;marrage de la machine. Vous pouvez revenir
 &agrave; cet &eacute;cran depuis n'importe quelle page Menu en pressant
 le bouton EDIT.
-<center><img src="midibox_seq/cs3/main.gif" alt="Edit Screen" height="19" width="481"></center>
+<center><img class="lcd" src="midibox_seq/cs3/main.gif" alt="Edit Screen" height="38" width="962"></center>
 
 La **ligne sup&eacute;rieure** affiche les informations suivantes:
 - **G1T1:** le num&eacute;ro de Groupe/Piste&nbsp;(1,2,3,4)
@@ -310,7 +312,7 @@ Ils peuvent &ecirc;tre modifi&eacute;s directement &agrave; l'aide des
 fonction du Layer s&eacute;lectionn&eacute;. Par exemple, pour le Layer
 C, la gatelength, visualis&eacute;e &agrave; l'aide de bargraphe
 verticaux, peut &ecirc;tre &eacute;dit&eacute;e:
-<center><img src="midibox_seq/cs3/menu01_02.gif" alt="Edit Length" height="19" width="481"></center>
+<center><img class="lcd" src="midibox_seq/cs3/menu01_02.gif" alt="Edit Length" height="38" width="962"></center>
 
 ## Gatelength
 
@@ -321,9 +323,9 @@ programmer des "glides" (legato) et de faire jouer un
 &eacute;v&egrave;nement plusieurs fois.
 
 La gatelength peut &ecirc;tre &eacute;dit&eacute;e sur une plage de 0% &agrave; 100% sur une r&eacute;solution de 23 pas.
-<center><img src="midibox_seq/cs3/menu01_03.gif" alt="" height="19" width="481"></center>
+<center><img class="lcd" src="midibox_seq/cs3/menu01_03.gif" alt="" height="38" width="962"></center>
 
-<center><img src="midibox_seq/cs3/menu01_04.gif" alt="" height="19" width="481"></center>
+<center><img class="lcd" src="midibox_seq/cs3/menu01_04.gif" alt="" height="38" width="962"></center>
 
 Dans l'exemple audio suivant, les
 gatelength de tous les pas sont &eacute;dit&eacute;es
@@ -344,17 +346,17 @@ L'exemple suivant illustre la fonction
 glide. La longueur de piste a &eacute;t&eacute; ramen&eacute;e &agrave;
 4 steps. Les notes suivantes sont jou&eacute;es avec une gatelength
 fixe de 92%:
-<center><img src="midibox_seq/cs3/menu01_05.gif" alt="" height="19" width="481"></center>
+<center><img class="lcd" src="midibox_seq/cs3/menu01_05.gif" alt="" height="38" width="962"></center>
 
 La length est ensuite r&eacute;gl&eacute;e
 sur "glide" pour le pas 2 - la note va &ecirc;tre rallong&eacute;e pour
 durer jusqu'au pas 3, afin de d&eacute;clencher un Glide pour les
 synth&eacute;s qui disposent d'une fonction "fingered portamento" ou
 "SusKey"
-<center><img src="midibox_seq/cs3/menu01_06.gif" alt="" height="19" width="481"></center>
+<center><img class="lcd" src="midibox_seq/cs3/menu01_06.gif" alt="" height="38" width="962"></center>
 
 Pour finir le Glide est activ&eacute; pour le pas 3:
-<center><img src="midibox_seq/cs3/menu01_07.gif" alt="" height="19" width="481"></center>
+<center><img class="lcd" src="midibox_seq/cs3/menu01_07.gif" alt="" height="38" width="962"></center>
 
 Voici ce que &ccedil;a donne:
 <div><object type="application/x-shockwave-flash" data="http://www.ucapps.de/audio_player/player.swf" id="audioplayer2" height="24" width="290">
@@ -409,9 +411,9 @@ Dans l'exemple suivant, diff&eacute;rents
 triggers" sont programm&eacute;s pour la caisse claire. Voici une
 capture d'&eacute;cran d'une s&eacute;quence de 32 pas (la
 s&eacute;quence est jou&eacute;e deux fois dans le mp3):
-<center><img src="midibox_seq/cs3/menu01_08a.gif" alt="" height="19" width="481"></center>
+<center><img class="lcd" src="midibox_seq/cs3/menu01_08a.gif" alt="" height="38" width="962"></center>
 
-<center><img src="midibox_seq/cs3/menu01_08b.gif" alt="" height="19" width="481"></center>
+<center><img class="lcd" src="midibox_seq/cs3/menu01_08b.gif" alt="" height="38" width="962"></center>
 
 voici le fichier audio:
 <div><object type="application/x-shockwave-flash" data="http://www.ucapps.de/audio_player/player.swf" id="audioplayer2" height="24" width="290">
@@ -428,7 +430,7 @@ voici le fichier audio:
 Ce menu vous permet de configuer le type
 d'&eacute;v&egrave;nement MIDI qui doit &ecirc;tre envoy&eacute; par la
 piste, ainsi que le canal MIDI et le port MIDI.
-<center><img src="midibox_seq/cs3/menu05_01.gif" alt="Track Event" height="19" width="481"></center>
+<center><img class="lcd" src="midibox_seq/cs3/menu05_01.gif" alt="Track Event" height="38" width="962"></center>
 
 - **Assignation des Layers:** &eacute;galement
   app&eacute;l&eacute; "Event Mode". Une piste contient 3 Layers, pilotant chacun
@@ -861,7 +863,7 @@ fichier setup_mbseq_v3.asm
 ## Page Track Mode (Shortcut: MENU+GP Button #3)
 
 Vous pouvez ici s&eacute;lectionner les options suivantes:
-<center><img src="midibox_seq/cs3/menu06_01.gif" alt="Track Mode" height="19" width="481"></center>
+<center><img class="lcd" src="midibox_seq/cs3/menu06_01.gif" alt="Track Mode" height="38" width="962"></center>
 
 - **Track Mode:**
   - **Normal:** pas de transposition ni d'arp&eacute;giateur
@@ -928,7 +930,7 @@ Vous pouvez ici s&eacute;lectionner les options suivantes:
 ## Page Track Direction (Shortcut: MENU+GP Button #4)
 
 Vous pouvez ici s&eacute;lectionner les options suivantes :
-<center><img src="midibox_seq/cs3/menu07_01.gif" alt="Direction" height="19" width="481"></center>
+<center><img class="lcd" src="midibox_seq/cs3/menu07_01.gif" alt="Direction" height="38" width="962"></center>
 
 - **Forward, Backward, Pendulum, PingPong, Random Direction, Random Step, Random Direction + Step:** le nom des fonctions est explicite...
 - **Progression Parameters:** cette fonction vous permet de jouer les pas dans le d&eacute;sordre et de mani&egrave;re discontinue.\
@@ -941,7 +943,7 @@ Dans le MP3 suivant, vous entendrez une
 s&eacute;quence statique modul&eacute;e par diff&eacute;rentes valeurs
 Step Fwd/Jump Back/Replay, valeurs &eacute;dit&eacute;es en temps
 r&eacute;els pendant le jeu de la s&eacute;quence:
-<center><img src="midibox_seq/cs3/menu01_09.gif" alt="" height="19" width="481"></center>
+<center><img class="lcd" src="midibox_seq/cs3/menu01_09.gif" alt="" height="38" width="962"></center>
 
 Et voil&agrave; ce que &ccedil;a donne :
 <div><object type="application/x-shockwave-flash" data="http://www.ucapps.de/audio_player/player.swf" id="audioplayer2" height="24" width="290">
@@ -956,7 +958,7 @@ Et voil&agrave; ce que &ccedil;a donne :
 ## Page Track Clock Divider (Shortcut: MENU+GP Button #5)
 
 Vous pouvez ici s&eacute;lectionner les options suivantes :
-<center><img src="midibox_seq/cs3/menu08_01.gif" alt="Clock Divider" height="19" width="481"></center>
+<center><img class="lcd" src="midibox_seq/cs3/menu08_01.gif" alt="Clock Divider" height="38" width="962"></center>
 
 - <b>Clock Divider:</b>le MBSEQ V3 travaille avec une r&eacute;solution allant jusqu'&agrave;
   96 ppqn, ce qui repr&eacute;sente 4 fois la r&eacute;solution normale d'une horloge MIDI standard de 24 ppqn.
@@ -1017,7 +1019,7 @@ S&eacute;quence rythmique avec diff&eacute;rents clock dividers:
 ## Page Track Length (Shortcut: MENU+GP Button #6)
 
 Vous pouvez ici s&eacute;lectionner les options suivantes :
-<center><img src="midibox_seq/cs3/menu09_01.gif" alt="Track Length" height="19" width="481"></center>
+<center><img class="lcd" src="midibox_seq/cs3/menu09_01.gif" alt="Track Length" height="38" width="962"></center>
 
 - **Length:** chaque piste peut jouer de 1 &agrave; 32 pas
 - **Loop:** vous pouvez ici d&eacute;finir un "point
@@ -1053,7 +1055,7 @@ A partir de 0:25, les trois pistes jouent ensemble.
 ## Page Track Transpose (Shortcut: MENU+GP Button #7)
 
 Vous pouvez ici s&eacute;lectionner les options suivantes :
-<center><img src="midibox_seq/cs3/menu10_01.gif" alt="Transpose" height="19" width="481"></center>
+<center><img class="lcd" src="midibox_seq/cs3/menu10_01.gif" alt="Transpose" height="38" width="962"></center>
 
 - **Octave Transpose:** transposition des notes d'une
   piste par
@@ -1069,7 +1071,7 @@ Vous pouvez ici s&eacute;lectionner les options suivantes :
 ## Page Track Groove (Shortcut: MENU+GP Button #8)
 
 Vous pouvez ici s&eacute;lectionner les options suivantes :
-<center><img src="midibox_seq/cs3/menu11_01.gif" alt="Groove" height="19" width="481"></center>
+<center><img class="lcd" src="midibox_seq/cs3/menu11_01.gif" alt="Groove" height="38" width="962"></center>
 
 - **Groove Style:** pour alt&eacute;rer le micro-timing d'une piste - les styles suivant ont &eacute;t&eacute; impl&eacute;ment&eacute;s:
   - **Shuffle:** chaque deuxi&egrave;me pas sera
@@ -1112,7 +1114,7 @@ additionnels, param&egrave;tres qui peuvent &ecirc;tres
 activ&eacute;s/d&eacute;sactivit&eacute;s individuellement pour chaque
 pas &agrave; l'aide des 16 boutons GP en mode Edit. Les fonctions
 suivantes peuvent &ecirc;tre assign&eacute;es aux trois Trigger Layers:
-<center><img src="midibox_seq/cs3/menu12_01.gif" alt="Trigger Assignments" height="19" width="481"></center>
+<center><img class="lcd" src="midibox_seq/cs3/menu12_01.gif" alt="Trigger Assignments" height="38" width="962"></center>
 
 - **Gate:** d&eacute;finit si un pas doit &ecirc;tre
   jou&eacute; ou non. Si le Gate n'est assign&eacute; &agrave; aucun
@@ -1140,7 +1142,7 @@ suivantes peuvent &ecirc;tre assign&eacute;es aux trois Trigger Layers:
 
 ## Manual Step Trigger (Shortcut: MENU+GP Button #11)
 
-<center><img src="midibox_seq/cs3/menu14_01.gif" alt="Manual Step Trigger" height="19" width="481"></center>
+<center><img class="lcd" src="midibox_seq/cs3/menu14_01.gif" alt="Manual Step Trigger" height="38" width="962"></center>
 
 Appuyer sur un bouton GP pour
 d&eacute;clencher un pas manuellement. Seuls las pas des pistes
@@ -1155,7 +1157,7 @@ Via ce menu, vous pouvez r&eacute;aliser un
 "morphing" en douceur entre deux patterns. La valeur "Morph" (0-127)
 peut &ecirc;tre pilot&eacute;e depuis ce menu, ou &agrave; l'aide d'un
 contr&ocirc;leur MIDI externe (par ex. avec la ModWheel):
-<center><img src="midibox_seq/cs3/menu15_01.gif" alt="Morphing" height="19" width="481"></center>
+<center><img class="lcd" src="midibox_seq/cs3/menu15_01.gif" alt="Morphing" height="38" width="962"></center>
 
 - **Grp. Target** le pattern cible vers lequel le pattern actuel doit &ecirc;tre "morph&eacute;"
 - **Val.** la position dans la course du morphing - peut &ecirc;tre pilot&eacute; &agrave; <span class="INFO">l'aide d'un contr&ocirc;leur MIDI externe</span>
@@ -1190,7 +1192,7 @@ La MIDIbox SEQ peut fonctionner en MIDI-clock master
 ou slave. L'horloge MIDI (24ppqn) est multipli&eacute;e par 4 en interne (96ppqn),
 ce qui signifie qu'un 16i&egrave;me de note correspond &agrave; 24 microticks.
 Les Microticks sont utilis&eacute;s pour la gatelength et plus particuli&egrave;rement pour la fonction groove.
-<center><img src="midibox_seq/cs3/menu16_01.gif" alt="BPM" height="19" width="481"></center>
+<center><img class="lcd" src="midibox_seq/cs3/menu16_01.gif" alt="BPM" height="38" width="962"></center>
 
 - **BPM Clock Mode** permet de basculer entre les modes "master", "slave" et "auto" .
   - En mode **master**, le tempo sera
@@ -1231,7 +1233,7 @@ Les Microticks sont utilis&eacute;s pour la gatelength et plus particuli&egrave;
 ## Page Metronome (acc&eacute;ssible uniquement depuis le Menu principal)
 
 Les options suivantes sont disponibles:
-<center><img src="midibox_seq/cs3/menu18_01.gif" alt="Metronome" height="19" width="481"></center>
+<center><img class="lcd" src="midibox_seq/cs3/menu18_01.gif" alt="Metronome" height="38" width="962"></center>
 
 - **on/off:** m&ecirc;me fonction que le bouton METRONOME
 - **Channel:** le canal MIDI sur lequel sera envoy&eacute; le m&eacute;tronome (port MIDI Out par d&eacute;faut)
@@ -1241,7 +1243,7 @@ Les options suivantes sont disponibles:
 ## Page Save (Shortcut: MENU+GP Button #14)
 
 Pour sauver le Pattern du Groupe actuellement s&eacute;lectionn&eacute;
-<center><img src="midibox_seq/cs3/menu17_01.gif" alt="Save" height="19" width="481"></center>
+<center><img class="lcd" src="midibox_seq/cs3/menu17_01.gif" alt="Save" height="38" width="962"></center>
 
 Comme c'est indiqu&eacute; sur
 l'&eacute;cran LCD de droite, pour confirmer la&nbsp;sauvegarde du
@@ -1251,7 +1253,7 @@ maintenir enfonc&eacute;e pendant deux secondes la touche SELECT.
 ## Page MIDI (Shortcut: MENU+GP Button #15)
 
 Les options suivantes sont disponibles:
-<center><img src="midibox_seq/cs3/menu19_01.gif" alt="MIDI Cfg" height="19" width="481"></center>
+<center><img class="lcd" src="midibox_seq/cs3/menu19_01.gif" alt="MIDI Cfg" height="38" width="962"></center>
 
 - **Keyboard Channel:** le canal MIDI via lequel
   seront contr&ocirc;l&eacute;s les arpeggiator/transposer, et &nbsp;sur
@@ -1289,7 +1291,7 @@ Les options suivantes sont disponibles:
 ## Page SysEx (Shortcut: MENU+GP Button #16)
 
 Pour envoyer un dump SysEx du pattern en cours d'&eacute;dition:
-<center><img src="midibox_seq/cs3/menu20_01.gif" alt="SysEx" height="19" width="481"></center>
+<center><img class="lcd" src="midibox_seq/cs3/menu20_01.gif" alt="SysEx" height="38" width="962"></center>
 
 Vous pouvez utiliser un gestionnaire SysEx
 comme MIDI-Ox pour recevoir le dump et stocker les donn&eacute;es sur
@@ -1321,7 +1323,7 @@ d'une note sera &eacute;galement enregistr&eacute;e, elle peut durer
 plus d'un pas. Si une nouvelle note est jou&eacute;e par dessus une
 note qui occupe plusieurs pas, celle-ci sera automatiquement
 "splitt&eacute;e".
-<center><img src="midibox_seq/cs3/menu21_01.gif" alt="Record" height="19" width="481"></center>
+<center><img class="lcd" src="midibox_seq/cs3/menu21_01.gif" alt="Record" height="38" width="962"></center>
 
 Le mode **realtime record** pour
 l'instant n'enregistre que des &eacute;v&egrave;nement de notes/CC
@@ -1361,7 +1363,7 @@ premi&egrave;re note sera enregistr&eacute;e sur le premier pas.
 ## Page Utility (Shortcut: MENU+GP Button #10 or F1)
 
 Ce menu propose diff&eacute;rentes fonctions pour l'&eacute;dition des pistes:
-<center><img src="midibox_seq/cs3/menu23_01.gif" alt="Utility" height="19" width="481"></center>
+<center><img class="lcd" src="midibox_seq/cs3/menu23_01.gif" alt="Utility" height="38" width="962"></center>
 
 - **Copy:** transf&egrave;re la piste s&eacute;lectionn&eacute;e dans le tampon de copie.\
   Tant que vous maintenez enfonc&eacute; le bouton GP en dessous de
@@ -1428,7 +1430,7 @@ fa&ccedil;on statique dans les layers, et peuvent donc &ecirc;tres
 modifi&eacute;es (dans la page EDIT, ou &agrave; l'aide des fonctions
 d'&eacute;dition Scroll, Move, ...) jusqu'&agrave; ce le
 r&eacute;sultat vous convienne.
-<center><img src="midibox_seq/cs3/menu27_01.gif" alt="Random" height="19" width="481"></center>
+<center><img class="lcd" src="midibox_seq/cs3/menu27_01.gif" alt="Random" height="38" width="962"></center>
 
 - **Generate:** g&eacute;n&egrave;re un nouveau pattern en fonction des param&egrave;tres &eacute;dit&eacute;s sur l'&eacute;cran de droite.
 - **Clr:** &eacute;fface les layers
@@ -1457,7 +1459,7 @@ r&eacute;sultat vous convienne.
 ## Page Options (Shortcut: UTIL (F1)-&gt;Opt.)
 
 Ce menu donne acc&eacute;s &agrave; diff&eacute;rentes fonctions sp&eacute;ciales:
-<center><img src="midibox_seq/cs3/menu25_01.gif" alt="Record" height="19" width="481"></center>
+<center><img class="lcd" src="midibox_seq/cs3/menu25_01.gif" alt="Record" height="38" width="962"></center>
 
 - **Sync. Pattern Change:** En activant cette option,
   les changements de pattern r&eacute;alis&eacute;s en mode PATTERN ou
@@ -1511,7 +1513,7 @@ Vous disposez de 7 pages,
 s&eacute;lectionnables avec la Datawheel, ou &agrave; l'aide des boutons
 Rew/Fwd si aucune Song n'est en lecture: Port MIDI, Canal MIDI, Prog.Change, Volume,
 Panorama, CC1-2
-<center><img src="midibox_seq/cs3/menu24_01.gif" alt="Mixer Map" height="19" width="481"></center>
+<center><img class="lcd" src="midibox_seq/cs3/menu24_01.gif" alt="Mixer Map" height="38" width="962"></center>
 
 Les valeurs peuvent &ecirc;tre
 modifi&eacute;es (et &eacute;mises) &agrave; l'aide des encodeurs GP. La
@@ -1532,7 +1534,7 @@ directement vers les ports MIDI - vous pouvez s&eacute;lectionner
 n'importe quel port, y compris les ports Loopback et AOUT!
 
 Une page "utility" peut &ecirc;tre affich&eacute;e &agrave; l'aide du bouton SELECT:
-<center><img src="midibox_seq/cs3/menu24_02.gif" alt="Mixer Utilities" height="19" width="481"></center>
+<center><img class="lcd" src="midibox_seq/cs3/menu24_02.gif" alt="Mixer Utilities" height="38" width="962"></center>
 
 Ce menu vous permet :
 - de changer et de charger une des Mixer Maps (parmis 127)
@@ -1555,7 +1557,7 @@ En mode Song, il est possible de dumper une ou plusieures Mixer Maps avant de ba
 ## &nbsp;Page Mute
 
 Ce menu vous permet de muter/d&eacute;muter les 16 pistes &agrave; l'aide des 16 boutons GP:
-<center><img src="midibox_seq/cs3/menu02_01.gif" alt="Mute Screen" height="19" width="481"></center>
+<center><img class="lcd" src="midibox_seq/cs3/menu02_01.gif" alt="Mute Screen" height="38" width="962"></center>
 
 Chaque piste dispose d'un bargraphe indiquant l'activit&eacute; MIDI.\
 En plus, vous pouvez lorsque la page Mute est affich&eacute;e,
@@ -1587,7 +1589,7 @@ lecture. Cette technique est illustr&eacute;e @ 2:44 de la* <a href="http://www.
 ## Page Pattern
 
 Vous pouvez via cette page changer instan&eacute;ment les patterns des quatres groupes de pistes:
-<center><img src="midibox_seq/cs3/menu03_01.gif" alt="Pattern" height="19" width="481"></center>
+<center><img class="lcd" src="midibox_seq/cs3/menu03_01.gif" alt="Pattern" height="38" width="962"></center>
 
 Les boutons GP et TRACK disposent de fonctions sp&eacute;ciales dans ce mode, pour une meilleure ergonomie:
 - **Boutons Track:** s&eacute;lectionnent l'un des quatres groupes:
@@ -1620,7 +1622,7 @@ Le second mode (le principal) permet quant
 &agrave; lui de programmer des encha&icirc;nements et bouclages de sets
 de Patterns. Vous pouvez basculer entre les modes Song et Phrase en
 rappuyant sur le bouton SONG.
-<center><img src="midibox_seq/cs3/menu04_01.gif" alt="Song" height="19" width="481"></center>
+<center><img class="lcd" src="midibox_seq/cs3/menu04_01.gif" alt="Song" height="38" width="962"></center>
 
 - **Song:** Actuellement 16 songs peuvent
   &ecirc;tre stock&eacute;es dans un BankStick d&eacute;di&eacute;.&nbsp;
@@ -1670,7 +1672,7 @@ aurez de nouveau acc&eacute;s au changements de Patterns.
 Un menu bien cach&eacute;: uniquement
 acc&eacute;ssible depuis le menu principal (appuyez sur le bouton EXIT
 et tournez la Datawheel jusqu'&agrave; l'entr&eacute;e "Format"):
-<center><img src="midibox_seq/cs3/menu26_01.gif" alt="Format" height="19" width="481"></center>
+<center><img class="lcd" src="midibox_seq/cs3/menu26_01.gif" alt="Format" height="38" width="962"></center>
 
 Cette menu permet de voir le nombre de
 BankSticks install&eacute;s et leurs assignements tels que

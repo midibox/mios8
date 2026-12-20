@@ -29,6 +29,8 @@ pilotable via MIDI. Une future version permettra de piloter gr&acirc;ce
 &agrave; l'option [MIDIbox link](midibox_link.html)
 des modules COREs PIC16F (et PIC18F) depuis la Control Surface PIC18F.
 
+<!-- TOC -->
+
 ## Historique:
 
 - [**Step A:**](midibox_sid_cs.html) *termin&eacute;*

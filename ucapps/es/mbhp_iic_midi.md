@@ -45,6 +45,9 @@ plantilla para este tipo de inventos, como sensores especiales,
 extensiones anal&oacute;gicas/digitales IO, puentes a RS232, puertos
 PS2&nbsp;o... &iquest;qu&eacute; me dices de ethernet, un enlace
 wireless o un m&oacute;dem? ;-)
+
+<!-- TOC -->
+
 <dl><dt></dt><h2>  Casos de Uso </h2>
   <dd>
   <p class="DESC">El m&oacute;dulo se ha desarrollado con los siguientes usos en mente:

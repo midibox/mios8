@@ -8,6 +8,8 @@
 
 [MIDIbox NG](midibox_ng.html) provides so many different LCD hardware options, that this topic deserves a special page! Choose one of these types for your MIDIbox. Note that it isn't possible to combine different LCDs; means: you can connect multiple character LCDs or multiple graphical LCDs, but the firmware doesn't allow to use both type of LCDs at the same time.
 
+<!-- TOC -->
+
 ## Character LCDs (CLCDs)
 
 Character LCDs are available for few money in many different variants, most of them comply to the HD44780 industrial standard from <a href="http://semiconductor.hitachi.com" target="_blank">Hitachi</a>. Regardless of the number of provided characters (2x16, 2x20, 4x16, 4x20, 2x40), they are communicating over the same bus interface with the core.
@@ -85,9 +87,9 @@ EVENT_xxx ... lcd_pos=6:1:1 label="LCD6"
 </pre></tt></div>
 
 and will print:\
-<img src="midibox_ng/cs/lcdhw2.gif" width="781" height="19" alt="Screen">\
+<img class="lcd" src="midibox_ng/cs/lcdhw2.gif" width="1562" height="38" alt="Screen">\
 Long text messages will be combined in a single 'X' line with an overall dimension of 120x2:
-<img src="midibox_ng/cs/lcdhw3.gif" width="781" height="19" alt="Screen">\
+<img class="lcd" src="midibox_ng/cs/lcdhw3.gif" width="1562" height="38" alt="Screen">\
 With following configuration:
 <div><tt><pre style="margin-left:50px; font-size:8pt">
 set lcd_type CLCD
@@ -99,8 +101,8 @@ store
 </pre></tt></div>
 
 we would get a 60x4 screen instead:\
-<img src="midibox_ng/cs/lcdhw4_1.gif" width="385" height="19" alt="Screen">\
-<img src="midibox_ng/cs/lcdhw4_2.gif" width="385" height="19" alt="Screen">
+<img class="lcd" src="midibox_ng/cs/lcdhw4_1.gif" width="770" height="38" alt="Screen">\
+<img class="lcd" src="midibox_ng/cs/lcdhw4_2.gif" width="770" height="38" alt="Screen">
 
 ## 7..64 CLCDs
 

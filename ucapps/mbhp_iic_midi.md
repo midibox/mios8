@@ -18,6 +18,9 @@ The firmware has been prepared for up to 4 IIC MIDI slaves connected via the IIC
 Each slave needs an unique address, which has to be be selected with two jumpers (binary coded). In theory up to 127 slaves could be attached to the bus by altering the base address within the firmware, but in practice the bus load could increase to a level, where buffers overflow and data get lost. Performance considerations are a complex topic, and I don't know if I will ever find the time to explain all the aspects in detail here, but I can say, that there shouldn't be performance issues with up to 4 IIC_MIDI slaves - this is the configuration I'm using for my own [MIDI Router](midi_router.html), which will be heavily tested under reallife conditions in the next years :)
 
 As a sidenote it should be mentioned, that not only MBHP_IIC_MIDI modules can be attached to the IIC bus, but also [BankSticks](mbhp_bankstick.html) (IIC EEPROMs), IIC LCDs or even other microcontrollers with IIC slave interface - the MBHP_IIC_MIDI firmware can be used as template for such "gadgets", like special sensors, analog/digital IO extensions, bridges to RS232, PS2 ports or... how about ethernet, a wireless link or a modem? ;-)
+
+<!-- TOC -->
+
 <dl>
   <dt><h2>  Use Cases </h2></dt>
   <dd>

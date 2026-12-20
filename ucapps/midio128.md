@@ -27,6 +27,8 @@ While the [previous version](midio128_v2.html) was based on the [expired PIC bas
 - integrated SD Card Reader (Mass Storage Device driver for USB)
 - more features available on request
 
+<!-- TOC -->
+
 ## Hardware
 
 The MIDIO128 V3 application consists of:
@@ -138,7 +140,7 @@ The pages are described in more details below.\
 Note that the 2x20 LCD will only display 4 of these items at once. Use the rotary encoder to scroll through the menu, and use a soft button to select the item above the button. Use the Exit button to get back to the previous page.
 
 The **DIN** page:\
-<img src="midio128/cs3/din1.gif" width="481" height="19" alt="Screen">\
+<img class="lcd" src="midio128/cs3/din1.gif" width="962" height="38" alt="Screen">\
 allows to configure parameters for each individual input pin of the DIN shift register chain:
 - **Pin:** the pin number counted from 0 (0..127)
 - **DIN:** the same number in "SR.Dx" format: first number displays the number of shift register (counted from 1, 1..16), and the second number the data input of the shift register (D0..D7)
@@ -153,7 +155,7 @@ allows to configure parameters for each individual input pin of the DIN shift re
 *Hot tip:* the usage of this page is too cumpersome for "mass edits" - if multiple (or all) pins should be changed, you might prefer to use a spreadsheet as described in the topic "Editing a patch with Excel/OpenOffice"
 
 The **DOUT** page:\
-<img src="midio128/cs3/dout1.gif" width="331" height="19" alt="Screen">\
+<img class="lcd" src="midio128/cs3/dout1.gif" width="662" height="38" alt="Screen">\
 allows to configure parameters for each individual output pin of the DOUT shift register chain:
 - **Pin:** the pin number counted from 0 (0..127)
 - **DOUT:** the same number in "SR.Dx" format: first number displays the number of shift register (counted from 1, 1..16), and the second number the data input of the shift register (D7..D0). Note that D7..D0 is reversed, so that outputs can be connected from the left to the right side of the MBHP_DOUT module!
@@ -177,7 +179,7 @@ allows to configure the scan matrices:
 The Matrix handler is prepared for supporting different modes, which will be added on request. Currently only a single matrix configuration [(DINs connected to columns, DOUTs connected to rows)](midio128/midio128_v3_scanmatrix.pdf) is available, and only Note events over a selectable channel with a selectable base note are sent.
 
 The **AIN** page:\
-<img src="midio128/cs3/ain1.gif" width="301" height="19" alt="Screen">\
+<img class="lcd" src="midio128/cs3/ain1.gif" width="602" height="38" alt="Screen">\
 allows to configure parameters for each individual analog pin of J5A/J5B of the core module:
 - **Pin:** the pin number counted from 0 (0..7)
 - **Evn0..Evn1:** the first two bytes of the event which is sent by the analog pin

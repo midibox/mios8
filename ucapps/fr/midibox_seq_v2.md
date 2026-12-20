@@ -18,6 +18,8 @@ l'ann&eacute;e 2006, elle remplace cette ancienne version.
 Consultez&nbsp;&nbsp;[cette
 page](midibox_seq.html) pour plus de d&eacute;tails.
 
+<!-- TOC -->
+
 <a name="features"></a>
 <dl>
               <dt></dt>
@@ -1169,14 +1171,14 @@ d'&eacute;cran parlent d'elles-m&ecirc;me, non? ;-)</p>
                     <tbody>
                       <tr>
                         <td>
-                        <p><img src="midibox_seq/cs/menu01.gif" alt="Display Page" height="19" width="97"></p>
+                        <p><img class="lcd" src="midibox_seq/cs/menu01.gif" alt="Display Page" height="38" width="194"></p>
                         <p class="INFO">Display Page</p>
                         </td>
                         <td>
                         <table align="left" cellpadding="3" cellspacing="2">
                           <tbody>
                             <tr>
-                              <td><img src="midibox_seq/cs/menu01_01.gif" alt="" height="19" width="481"></td>
+                              <td><img class="lcd" src="midibox_seq/cs/menu01_01.gif" alt="" height="38" width="962"></td>
                               <td>
                               <p class="DESC">&nbsp;</p>
                               </td>
@@ -1200,7 +1202,7 @@ d'&eacute;cran parlent d'elles-m&ecirc;me, non? ;-)</p>
 <!---------------------------------------------------------------------------->
                       <tr>
                         <td>
-                        <p><img src="midibox_seq/cs/menu02.gif" alt="Mute Tracks" height="19" width="97"></p>
+                        <p><img class="lcd" src="midibox_seq/cs/menu02.gif" alt="Mute Tracks" height="38" width="194"></p>
                         <p class="INFO">Mute Tracks</p>
                         </td>
                         <td>
@@ -1219,7 +1221,7 @@ d'&eacute;cran parlent d'elles-m&ecirc;me, non? ;-)</p>
 <!---------------------------------------------------------------------------->
                       <tr>
                         <td>
-                        <p><img src="midibox_seq/cs/menu03.gif" alt="Patterns" height="19" width="97"></p>
+                        <p><img class="lcd" src="midibox_seq/cs/menu03.gif" alt="Patterns" height="38" width="194"></p>
                         <p class="INFO">Patterns</p>
                         </td>
                         <td>
@@ -1238,7 +1240,7 @@ d'&eacute;cran parlent d'elles-m&ecirc;me, non? ;-)</p>
 <!---------------------------------------------------------------------------->
                       <tr>
                         <td>
-                        <p><img src="midibox_seq/cs/menu04.gif" alt="Song" height="19" width="97"></p>
+                        <p><img class="lcd" src="midibox_seq/cs/menu04.gif" alt="Song" height="38" width="194"></p>
                         <p class="INFO">Song</p>
                         </td>
                         <td>
@@ -1281,7 +1283,7 @@ d'&eacute;cran parlent d'elles-m&ecirc;me, non? ;-)</p>
 <!---------------------------------------------------------------------------->
                       <tr>
                         <td>
-                        <p><img src="midibox_seq/cs/menu05.gif" alt="Track Events" height="19" width="97"></p>
+                        <p><img class="lcd" src="midibox_seq/cs/menu05.gif" alt="Track Events" height="38" width="194"></p>
                         <p class="INFO">Track Events</p>
                         </td>
                         <td>
@@ -1342,7 +1344,7 @@ d'&eacute;cran parlent d'elles-m&ecirc;me, non? ;-)</p>
 <!---------------------------------------------------------------------------->
                       <tr>
                         <td>
-                        <p><img src="midibox_seq/cs/menu06.gif" alt="Track Mode" height="19" width="97"></p>
+                        <p><img class="lcd" src="midibox_seq/cs/menu06.gif" alt="Track Mode" height="38" width="194"></p>
                         <p class="INFO">Track Mode</p>
                         </td>
                         <td>
@@ -1397,7 +1399,7 @@ d'&eacute;cran parlent d'elles-m&ecirc;me, non? ;-)</p>
 <!---------------------------------------------------------------------------->
                       <tr>
                         <td>
-                        <p><img src="midibox_seq/cs/menu07.gif" alt="Direction" height="19" width="97"></p>
+                        <p><img class="lcd" src="midibox_seq/cs/menu07.gif" alt="Direction" height="38" width="194"></p>
                         <p class="INFO">Direction</p>
                         </td>
                         <td>
@@ -1434,7 +1436,7 @@ d'&eacute;cran parlent d'elles-m&ecirc;me, non? ;-)</p>
 <!---------------------------------------------------------------------------->
                       <tr>
                         <td>
-                        <p><img src="midibox_seq/cs/menu08.gif" alt="Clock Divider" height="19" width="97"></p>
+                        <p><img class="lcd" src="midibox_seq/cs/menu08.gif" alt="Clock Divider" height="38" width="194"></p>
                         <p class="INFO">Clock Divider</p>
                         </td>
                         <td>
@@ -1459,7 +1461,7 @@ d'&eacute;cran parlent d'elles-m&ecirc;me, non? ;-)</p>
 <!---------------------------------------------------------------------------->
                       <tr>
                         <td>
-                        <p><img src="midibox_seq/cs/menu09.gif" alt="Track Length" height="19" width="97"></p>
+                        <p><img class="lcd" src="midibox_seq/cs/menu09.gif" alt="Track Length" height="38" width="194"></p>
                         <p class="INFO">Track Length</p>
                         </td>
                         <td>
@@ -1484,7 +1486,7 @@ d'&eacute;cran parlent d'elles-m&ecirc;me, non? ;-)</p>
 <!---------------------------------------------------------------------------->
                       <tr>
                         <td>
-                        <p><img src="midibox_seq/cs/menu10.gif" alt="Track Transpose" height="19" width="97"></p>
+                        <p><img class="lcd" src="midibox_seq/cs/menu10.gif" alt="Track Transpose" height="38" width="194"></p>
                         <p class="INFO">Track Transpose</p>
                         </td>
                         <td>
@@ -1509,7 +1511,7 @@ d'&eacute;cran parlent d'elles-m&ecirc;me, non? ;-)</p>
 <!---------------------------------------------------------------------------->
                       <tr>
                         <td>
-                        <p><img src="midibox_seq/cs/menu11.gif" alt="Track Groove" height="19" width="97"></p>
+                        <p><img class="lcd" src="midibox_seq/cs/menu11.gif" alt="Track Groove" height="38" width="194"></p>
                         <p class="INFO">Track Groove</p>
                         </td>
                         <td>
@@ -1540,7 +1542,7 @@ d'&eacute;cran parlent d'elles-m&ecirc;me, non? ;-)</p>
 <!---------------------------------------------------------------------------->
                       <tr>
                         <td>
-                        <p><img src="midibox_seq/cs/menu12.gif" alt="Layer Assignments" height="19" width="97"></p>
+                        <p><img class="lcd" src="midibox_seq/cs/menu12.gif" alt="Layer Assignments" height="38" width="194"></p>
                         <p class="INFO">Layer Assignments</p>
                         </td>
                         <td>
@@ -1559,7 +1561,7 @@ d'&eacute;cran parlent d'elles-m&ecirc;me, non? ;-)</p>
 <!---------------------------------------------------------------------------->
                       <tr>
                         <td>
-                        <p><img src="midibox_seq/cs/menu13.gif" alt="Track Shift" height="19" width="97"></p>
+                        <p><img class="lcd" src="midibox_seq/cs/menu13.gif" alt="Track Shift" height="38" width="194"></p>
                         <p class="INFO">Track Shift</p>
                         </td>
                         <td>
@@ -1578,7 +1580,7 @@ d'&eacute;cran parlent d'elles-m&ecirc;me, non? ;-)</p>
 <!---------------------------------------------------------------------------->
                       <tr>
                         <td>
-                        <p><img src="midibox_seq/cs/menu14.gif" alt="Manual Trigger" height="19" width="97"></p>
+                        <p><img class="lcd" src="midibox_seq/cs/menu14.gif" alt="Manual Trigger" height="38" width="194"></p>
                         <p class="INFO">Manual Trigger</p>
                         </td>
                         <td>
@@ -1597,7 +1599,7 @@ d'&eacute;cran parlent d'elles-m&ecirc;me, non? ;-)</p>
 <!---------------------------------------------------------------------------->
                       <tr>
                         <td>
-                        <p><img src="midibox_seq/cs/menu21.gif" alt="Record Steps" height="19" width="97"></p>
+                        <p><img class="lcd" src="midibox_seq/cs/menu21.gif" alt="Record Steps" height="38" width="194"></p>
                         <p class="INFO">Record Steps</p>
                         </td>
                         <td>
@@ -1616,7 +1618,7 @@ d'&eacute;cran parlent d'elles-m&ecirc;me, non? ;-)</p>
 <!---------------------------------------------------------------------------->
                       <tr>
                         <td>
-                        <p><img src="midibox_seq/cs/menu15.gif" alt="Morphing" height="19" width="97"></p>
+                        <p><img class="lcd" src="midibox_seq/cs/menu15.gif" alt="Morphing" height="38" width="194"></p>
                         <p class="INFO">Morphing</p>
                         </td>
                         <td>
@@ -1678,7 +1680,7 @@ dans ce mode.</p>
 <!---------------------------------------------------------------------------->
                       <tr>
                         <td>
-                        <p><img src="midibox_seq/cs/menu16.gif" alt="BPM" height="19" width="97"></p>
+                        <p><img class="lcd" src="midibox_seq/cs/menu16.gif" alt="BPM" height="38" width="194"></p>
                         <p class="INFO">BPM</p>
                         </td>
                         <td>
@@ -1703,7 +1705,7 @@ dans ce mode.</p>
 <!---------------------------------------------------------------------------->
                       <tr>
                         <td>
-                        <p><img src="midibox_seq/cs/menu17.gif" alt="Save Pattern" height="19" width="97"></p>
+                        <p><img class="lcd" src="midibox_seq/cs/menu17.gif" alt="Save Pattern" height="38" width="194"></p>
                         <p class="INFO">Save Pattern</p>
                         </td>
                         <td>
@@ -1734,7 +1736,7 @@ dans ce mode.</p>
 <!---------------------------------------------------------------------------->
                       <tr>
                         <td>
-                        <p><img src="midibox_seq/cs/menu18.gif" alt="Metronome" height="19" width="97"></p>
+                        <p><img class="lcd" src="midibox_seq/cs/menu18.gif" alt="Metronome" height="38" width="194"></p>
                         <p class="INFO">Metronome</p>
                         </td>
                         <td>
@@ -1778,7 +1780,7 @@ dans ce mode.</p>
 <!---------------------------------------------------------------------------->
                       <tr>
                         <td>
-                        <p><img src="midibox_seq/cs/menu19.gif" alt="MIDI Configuration" height="19" width="97"></p>
+                        <p><img class="lcd" src="midibox_seq/cs/menu19.gif" alt="MIDI Configuration" height="38" width="194"></p>
                         <p class="INFO">MIDI Configuration</p>
                         </td>
                         <td>
@@ -1809,7 +1811,7 @@ trouverez plus d'information sur cette page: <a href="midibox_to_com.html">MIDIb
 <!---------------------------------------------------------------------------->
                       <tr>
                         <td>
-                        <p><img src="midibox_seq/cs/menu20.gif" alt="Send SysEx" height="19" width="97"></p>
+                        <p><img class="lcd" src="midibox_seq/cs/menu20.gif" alt="Send SysEx" height="38" width="194"></p>
                         <p class="INFO">Send SysEx</p>
                         </td>
                         <td>

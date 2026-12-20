@@ -9,6 +9,8 @@
 The optional Standard Control Surface (SCS) allows to edit some (but not all) configuration values without the need of a computer.
 <center><img src="midio128/midio128_v3_cs.jpg" width="550" height="554"></center>
 
+<!-- TOC -->
+
 ## Hardware: the original SCS
 
 Actually we've two ways how to access the SCS menu system. First let's describe the original SCS:

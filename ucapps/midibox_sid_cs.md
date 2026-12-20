@@ -12,6 +12,8 @@ The intention behind the minimal MIDIbox SID Control surface was to provide a fl
 
 If you haven't read the [introduction of MIOS](mios.html) yet, you should do it now, because the control unit is only supported by the PIC18F version of MIDIbox SID. There is no way to integrate something similar into the PIC16F version due to the limitations of this product family. Therefore the PIC16F based cores can only be used as pure sound devices whose parameters are soley controllable via MIDI. However, a later version of the control surface will provide a [link](midibox_link.html) to PIC16F (and PIC18F) cores so that several MIDIbox SIDs running with the older chip can be accessed from the PIC18F control unit.
 
+<!-- TOC -->
+
 ## Plans
 
 Current implementation status:

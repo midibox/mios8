@@ -94,6 +94,8 @@ variations brutales et des changement de sons saccad&eacute;s!).
 
 Le bouton Instr/OP permet de basculer entre s&eacute;lection Instrument/Operator (ce qui permet d'&eacute;conomiser 4 boutons)
 
+<!-- TOC -->
+
 ## Page Principale
 
 <img src="midibox_fm/cs/main.gif" alt="" height="38" width="482">

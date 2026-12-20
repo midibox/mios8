@@ -13,6 +13,8 @@ des composants choisis, et de la disponibilit&eacute; de chipsets SID.
 Quelques &eacute;conomies peuvent &ecirc;tre r&eacute;alis&eacute;es en
 organisant des achats group&eacute;s via le <a href="http://forum.midibox.org" target="_blank">Forum MIDIbox</a>!
 
+<!-- TOC -->
+
 ## Configuration minimale
 
 <center><img src="midibox_sid/midibox_sid_minimal.jpg" height="313" width="280"></center>

@@ -7,6 +7,9 @@
 <center><a href="midibox_seq/mbseq_v3_interconnections.pdf"><img src="midibox_seq/mbseq_v3_interconnections.gif" width="575" height="586"></a></center>
 
 Voici quelques explications &agrave; propos des diff&eacute;rentes options mat&eacute;rielles support&eacute;es par la [MIDIbox SEQ V3](midibox_seq.html). La plupart de ces options sont configurables dans le fichier setup_mbseq_v3.asm lorsqu'elle ne sont pas activ&eacute;es par d&eacute;faut. Si vous changez une option, vous devez alors r&eacute;assembler votre application avant de l'uploader dans votre MIDIbox, la proc&eacute;dure est d&eacute;crite dans le tutoriel [MPASM](howto_tools_mpasm.html)
+
+<!-- TOC -->
+
 <dl>
   <dt><h2>  setup_*.asm </h2></dt>
   <dd>

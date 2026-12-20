@@ -4,6 +4,8 @@
 
 OSC stands for <a href="http://opensoundcontrol.org/introduction-osc" target="_blank">"Open Sound Control"</a>. This protocol becomes more and more popular these days, especially with the advent of gadgets such as iPhone and iPad which provide a touchscreen and wireless network interface, perfectly suitable for remote controlling musical gear. But the protocol allows much more usecases of course! It's especially more flexible than the MIDI protocol, which was tailored around the capabilities of synths developed in the 80s, and therefore has certain limitations (e.g. number of channels, resolution, the way how frequencies of notes are controlled).
 
+<!-- TOC -->
+
 ## OSC vs. MIDI
 
 As somebody who developed programs for MIDI since the early 90s (started on a C64) I would like to give my personal opinions first before describing the OSC features provided by MIDIbox.
@@ -51,7 +53,7 @@ If you would like to include OSC into your self-developed application, then have
 ## Ethernet Configuration
 
 The way how the ethernet interface and OSC server/client can be configured depends on the MIDIbox project, e.g. [MIDIbox SEQ](midibox_seq.html) provides a special configuration page for this:
-<center><img src="midibox_seq/cs4/eth1.gif" width="481" height="19" alt="Ethernet"></center>
+<center><img class="lcd" src="midibox_seq/cs4/eth1.gif" width="962" height="38" alt="Ethernet"></center>
 
 Alternatively all applications can be configured from the MIOS Terminal, which is part of [MIOS Studio](mios_studio.html). Therefore below I will only refer to this possibility to keep this documentation generic.
 

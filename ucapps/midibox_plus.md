@@ -6,6 +6,8 @@
 
 <center><img src="midibox/midibox_plus_foto.jpg" width="575"></center>
 
+<!-- TOC -->
+
 Features:
 
 <a name="features"></a>

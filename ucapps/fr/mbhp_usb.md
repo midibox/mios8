@@ -2,6 +2,8 @@
 
 # MIDIbox Hardware Platform, Le Module USB&nbsp;
 
+<!-- TOC -->
+
 ## NOTE: UN NOUVEAU MODULE USB PLUS ECONOMIQUE EST&nbsp;[EN DEVELOPPEMENT](mbhp_usb_pic.html)!
 
 <center><img src="mbhp/mbhp_usb.jpg" height="384" width="512"></center>

@@ -8,6 +8,8 @@
 
 MIDIbox SID V2 can be extended successively from the minimal configuration to the complete control surface with up to 8 SIDs. The overall hardware costs mainly depend on the quality of components, and on the availability of the SID chip. Costs can be reduced by organizing group orders in the <a href="http://forum.midibox.org" target="_blank">MIDIbox Forum</a>!
 
+<!-- TOC -->
+
 ## Minimal Setup
 
 <center><img src="midibox_sid/midibox_sid_minimal.jpg" width="280" height="313"></center>

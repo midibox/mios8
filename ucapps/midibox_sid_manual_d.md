@@ -16,6 +16,8 @@ When drums are triggered via MIDI Notes, the velocity can control one sound para
 
 Alternatively, drums can be played from an internal 8 track/16 steps sequencer. Each track controls two drum instruments. 8 Drum patterns are stored within the patch, and the pattern can be interactively selected from a MIDI keyboard on the same way like known from the [Bassline Engine](midibox_sid_manual_b.html). It's an ideal solution for extensive jam sessions. :-)
 
+<!-- TOC -->
+
 ## Sound Demos
 
 The sound samples below should demonstrate the wide range of adjustability of the drum models.
@@ -104,7 +106,7 @@ The sequencer configuration page contains following items:
 ## DRuM menu menu
 
 This is the only page where drum instruments are edited:
-<center><img src="midibox_sid/cs2/d_drm1.gif" width="313" height="19" alt="Drums"></center>
+<center><img class="lcd" src="midibox_sid/cs2/d_drm1.gif" width="626" height="38" alt="Drums"></center>
 
 - **Ins(trument):** selects the drum instrument (1..16)
 - **Mdl (Model):** selects the drum model - the number of available models depends on the firmware version
@@ -164,7 +166,7 @@ Knob assignments are available as well. The special coding of the parameter tabl
 
 ## EXTernal menu
 
-<center><img src="midibox_sid/cs2/d_ext1.gif" width="385" height="19" alt="Externals"></center>
+<center><img class="lcd" src="midibox_sid/cs2/d_ext1.gif" width="770" height="38" alt="Externals"></center>
 
 In difference to the [Lead Engine](midibox_sid_manual_l.html), CV outputs are not available as modulation target. The static voltage levels and switch states can be changed here.
 

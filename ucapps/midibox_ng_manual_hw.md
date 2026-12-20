@@ -10,6 +10,8 @@
 
 **This page is under construction! It's currently only a rough draft which collects the supported modules, and will contain more detailed informations in future!**
 
+<!-- TOC -->
+
 ## MBHP_CORE_LPC17 or MBHP_CORE_STM32F4
 
 <img src="mbhp/mbhp_core_lpc17_v1.jpg" width="120" border="0" alt="" align="left">

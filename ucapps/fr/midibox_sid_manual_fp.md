@@ -12,6 +12,8 @@ la configuration minimale n&eacute;cessaire et un aper&ccedil;u des
 diff&eacute;rentes options que propose le firmware.
 <center><a href="midibox_sid/cs2/fp/mbsidv2_front_full.gif"><img src="midibox_sid/cs2/fp/mbsidv2_front.gif" alt="MIDIbox SID V2 Frontpanel" height="178" width="550"></a></center>
 
+<!-- TOC -->
+
 ## Fa&ccedil;ade V1 vs. V2
 
 Comme je l'ai souvent soulign&eacute; sur le site ou le&nbsp; <a href="http://forum.midibox.org" target="_blank">forum MIDIbox</a>,

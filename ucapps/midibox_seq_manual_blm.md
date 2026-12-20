@@ -81,7 +81,7 @@ Here a <a href="mbhp/mbhp_core_stm32_midi3_extension.pdf" target="_blank">schema
 No special configuration has to be done in the MBSEQ_HW.V4 file. Please don't be confused about BLM\_\* and BLM8x8\_\* parameters. BLM\_\* parameters configure the (expired) 4x16 BLM which was provided by MBSEQ V3 but isn't so powerful as BLM16x16+X. BLM8x8\_\* parameters configure a special matrix for Wilba's Frontpanel to save some shift registers.
 
 The only configuration which is required has to be done in the MIDI-&gt;Misc menu as shown in this picture:
-<center><img src="midibox_seq/cs4/midi4.gif" width="481" height="19" alt="MIDI Cfg"></center>
+<center><img class="lcd" src="midibox_seq/cs4/midi4.gif" width="962" height="38" alt="MIDI Cfg"></center>
 
 Once selected, MIDIbox SEQ V4 will start an auto-detection at this MIDI port and configure the BLM16x16+X firmware remotely.
 
@@ -93,7 +93,7 @@ The virtual MIDIbox BLM16x16+X runs on a Windows PC or Mac and allows you to eva
 <center><img src="midibox_blm/midibox_blm16x16_virtual.png" width="853" height="830"></center>
 
 To establish the communication between MIDIbox SEQ and the BLM emulation, select an unused USB MIDI port (e.g. USB4) in the BLM application and in the MENU+MIDI menu of your MIDIbox SEQ V4:
-<center><img src="midibox_seq/cs4/midi4_usb4.gif" width="481" height="19" alt="MIDI Cfg"></center>
+<center><img class="lcd" src="midibox_seq/cs4/midi4_usb4.gif" width="962" height="38" alt="MIDI Cfg"></center>
 
 **Important:** the BLM modes are normaly selected with the SHIFT button. Since it isn't possible to select two button functions with a mouse (if you don't own a touchscreen...), the SHIFT function can alternatively be activated with the space key of your computer keyboard.\
 **/Update:** since v1.1 the shift button functions are selectable (and displayed) with a second extra column at the left side of the BLM.

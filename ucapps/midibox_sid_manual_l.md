@@ -6,6 +6,8 @@
 
 # User Manual --- Lead Engine
 
+<!-- TOC -->
+
 ## Main Screen
 
 This is the main screen which is visible after startup. You can always go back to this screen by pressing the MENU button one or two times (depending on the current hierarchy level).
@@ -20,7 +22,7 @@ By moving the datawheel, the patch can be changed within the current bank. The b
 ## Root Menu
 
 Within the main screen, press one of the **RIGHT SELECT BUTTONS** (#2, #3, #4 or #5) to enter the root menu. The leftmost select button will enter the ensemble menu, which is described [here](midibox_sid_manual_e.html).
-<center><img src="midibox_sid/cs2/root1.gif" width="337" height="19" alt="Root"></center>
+<center><img class="lcd" src="midibox_sid/cs2/root1.gif" width="674" height="38" alt="Root"></center>
 
 It gives you quick access the submenus, which are described below.
 
@@ -38,7 +40,7 @@ By pressing the SHIFT (formerly LINK) button, a special menu will be displayed w
 ## OSCillator menu
 
 Within the oscillator menu you can control the parameters of the 2\*3 SID oscillators. Note that by default changes will take place for the left and right channel. By selecting a single channel within the "Shift" menu, you can do modifications for the six oscillators separately.
-<center><img src="midibox_sid/cs2/osc1.gif" width="433" height="19" alt="Oscillator"></center>
+<center><img class="lcd" src="midibox_sid/cs2/osc1.gif" width="866" height="38" alt="Oscillator"></center>
 
 - **OSC (Oscillator):** selects a single oscillator (1--, -2-, --3) or multiple oscillators (e.g. -23 or 123)
 - **Wav (Waveform):** selects the waveform:
@@ -162,7 +164,7 @@ The lead engine provides six low frequency oscillators which can be assigned to 
 ## ENVelope menu
 
 The lead engine provides two additional envelopes which can be assigned to different modulation targets within the modulation matrix.
-<center><img src="midibox_sid/cs2/env1.gif" width="457" height="19" alt="Envelope"></center>
+<center><img class="lcd" src="midibox_sid/cs2/env1.gif" width="914" height="38" alt="Envelope"></center>
 
 - **ENV:** selects one of 2 ENVs.
 - **Dep (Depth):** the intensity of the envelope effect. It can be controlled from -128 to +127. A negative value inverts the ENV waveform.
@@ -179,7 +181,7 @@ The lead engine provides two additional envelopes which can be assigned to diffe
 ## MODulation matrix menu
 
 The modulation matrix provides 8 independent pathes. Within each path, two sources are combined by an operator. A depth parameter is applied before the result is distributed to multiple targets. This powerful approach is basically inspired from Waldorf synthesizers (Modifier concept).
-<center><img src="midibox_sid/cs2/mod1.gif" width="409" height="19" alt="Modulation Matrix"></center>
+<center><img class="lcd" src="midibox_sid/cs2/mod1.gif" width="818" height="38" alt="Modulation Matrix"></center>
 
 - **MOD (modulation path):** selects one of the eight modulation paths, which should be displayed.
 - **Sr1 and Sr2 (Source #1 and #2):** the predefinitions are matching with the MIDIbox SID1 assignments, but you can change them as desired.\
@@ -245,7 +247,7 @@ Demos:
   A trigger you propably already know is the envelope gate, which is activated on a Note On event. Why not restarting the envelope when a LFO period has passed, when a (divided) MIDI clock has been received, or when a second envelope has reached the sustain phase? The trigger matrix allows you to combine such events.
 
   Another nice possibility is to restart LFOs, or to step through a wavetable which modifies sound parameters.
-  <center><img src="midibox_sid/cs2/trg1.gif" width="601" height="19" alt="Trigger Matrix"></center>
+  <center><img class="lcd" src="midibox_sid/cs2/trg1.gif" width="1202" height="38" alt="Trigger Matrix"></center>
 
   - **TRG (Trigger Source):** selects the trigger source which should be displayed:
     - **NOn:** a Note On event has been received
@@ -394,7 +396,7 @@ Demos:
   Note that it is not a requirement that the modulated CV values control external hardware - they could also be used by internal - optional - engine extensions in future.
 
   In addition, 8 digital switch outputs are predefined which allow you to enable/disable external effects. Yes, it would be fine if they would be controllable from the trigger matrix as well, but unfortunately there is no place within the trigger matrix anymore! :-( However, maybe a workaround (e.g. optional replacing of WT assignments to Switch assignments) could be feasible if somebody really finds this feature useful.
-  <center><img src="midibox_sid/cs2/ext1.gif" width="385" height="19" alt="External"></center>
+  <center><img class="lcd" src="midibox_sid/cs2/ext1.gif" width="770" height="38" alt="External"></center>
 
   - **A#1..A#8 (analog output 1..8):**  12bit value (internally 16bit), displayed in hexadecimal format (range 000-FFF)
   - **S#1..S#8 (digital switches 1..8):**  switches on/off an external digital pin

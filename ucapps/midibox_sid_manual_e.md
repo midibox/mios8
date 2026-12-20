@@ -6,6 +6,8 @@
 
 # User Manual --- Ensembles
 
+<!-- TOC -->
+
 ## Introduction
 
 An ensemble contains a collection of four patches, which are assigned to the MBSID master and the three MBSID slaves. In addition, it contains some global settings for each separate unit which are not stored within a patch, like BPM generator settings, AOUT assignments and filter calibration values. MIDI channels and keyboard splitzones can be defined for up to 6 instruments per MBSID unit (relevant for multi patches).
@@ -105,7 +107,7 @@ A global clock generator is available which sends clock events to the
 
 ## EXTernal menu
 
-<center><img src="midibox_sid/cs2/ens_ext1.gif" width="337" height="19" alt="SID"></center>
+<center><img class="lcd" src="midibox_sid/cs2/ens_ext1.gif" width="674" height="38" alt="SID"></center>
 
 - **SID:** selects the SID (1/2/3/4) which should be configured. Multi-Selections can be done with the four SID buttons.
 - **F2A (Filter to Analog):** Cutoff and Resonance are forwarded to external CV outputs as well (assignments have to be done in the setup\_\*.asm file). Note that the effective Cutoff frequency **behind** the modulation path is taken. This allows you to easily replace the internal filter by an external.\

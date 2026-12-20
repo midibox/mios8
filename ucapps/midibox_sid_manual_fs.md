@@ -8,6 +8,8 @@
 
 The aim of this chapter is to give you a rough oversight about the user interface handling, and the possibilities for sound modifications. The menu pages which are introduced here are described in detail within the Lead/Multi/Ensemble chapters of this manual.
 
+<!-- TOC -->
+
 ## BankStick Formatting
 
 Whenever you connect a new [BankStick](mbhp_bankstick.html) to the MIDIbox SID, it will be formatted automatically with 63 (24LC256) or 127 (24LC512) initial patches. The first patch is always the one which is stored in internal EEPROM. This procedure takes some seconds and will be notified on the LCD. In addition, the SID will play beeping sounds so long formatting is ongoing to notify that MBSID is not able to do anything else this time.
@@ -39,7 +41,7 @@ Here you can change some global parameters, like patch/bank assignments, MIDI ch
 Go back to the main page by pressing the MENU button.
 
 Now, within the main screen, press one of the **RIGHT SELECT BUTTONS** (#2, #3, #4 or #5) to enter the root menu of the synth engine.
-<center><img src="midibox_sid/cs2/root1.gif" width="337" height="19" alt="Root"></center>
+<center><img class="lcd" src="midibox_sid/cs2/root1.gif" width="674" height="38" alt="Root"></center>
 
 From this menu page, you get access to submenus which contain all available sound parameters.
 
@@ -149,11 +151,11 @@ But there are additional measures for ultimative fatness: the usage of detuned L
 <center><img src="midibox_sid/cs2/fs_lfo_3.gif" width="434" height="38" alt="LFO3"></center>
 
 Now change to the MOD menu to configure the source/target assignments:
-<center><img src="midibox_sid/cs2/fs_mod_lfo1.gif" width="409" height="19" alt="LFO Mod"></center>
+<center><img class="lcd" src="midibox_sid/cs2/fs_mod_lfo1.gif" width="818" height="38" alt="LFO Mod"></center>
 
-<center><img src="midibox_sid/cs2/fs_mod_lfo2.gif" width="409" height="19" alt="LFO Mod"></center>
+<center><img class="lcd" src="midibox_sid/cs2/fs_mod_lfo2.gif" width="818" height="38" alt="LFO Mod"></center>
 
-<center><img src="midibox_sid/cs2/fs_mod_lfo3.gif" width="409" height="19" alt="LFO Mod"></center>
+<center><img class="lcd" src="midibox_sid/cs2/fs_mod_lfo3.gif" width="818" height="38" alt="LFO Mod"></center>
 
 Note that:
 - we are using MOD path 3, 4 and 5, since they are already prepared for LFO1, LFO2 and LFO3 (default Src1 assignments)
@@ -189,7 +191,7 @@ With the previously created PW modulated patch it should sound like this:\
 **MP3**"http://www.ucapps.de/mp3/midibox_sid/mbsidv2_fs_fil1.mp3"#ffffff**
 
 Very static, no? So, let's modulate the filter cutoff frequency with an envelope. Change to the MOD menu and configure the MOD1 path like shown below:
-<center><img src="midibox_sid/cs2/fs_mod_env1.gif" width="409" height="19" alt="ENV1 Mod"></center>
+<center><img class="lcd" src="midibox_sid/cs2/fs_mod_env1.gif" width="818" height="38" alt="ENV1 Mod"></center>
 
 - ENV1 is used two times as modulation source - operator is 1+2, which means: the ENV modulation will be doubled
 - depth is set to 128 for maximum modulation
@@ -197,7 +199,7 @@ Very static, no? So, let's modulate the filter cutoff frequency with an envelope
 - Fil target is assigned for Left/Right channel
 
 Change to the ENV menu and change the parameters while playing some notes:
-<center><img src="midibox_sid/cs2/fs_env1.gif" width="457" height="19" alt="ENV1"></center>
+<center><img class="lcd" src="midibox_sid/cs2/fs_env1.gif" width="914" height="38" alt="ENV1"></center>
 
 The cutoff frequency should be set to minimum (0), so that the envelope can control the whole 12bit range! Sound example for different filter types (Lowpass, Bandpass, Low/Bandpass, Highpass:\
 **MP3**"http://www.ucapps.de/mp3/midibox_sid/mbsidv2_fs_fil2.mp3"#ffffff**
@@ -226,10 +228,10 @@ LFO1 should be set to following values (ensure that the Sync flag is set, so tha
 <center><img src="midibox_sid/cs2/fs_mod1_lfo1.gif" width="434" height="38" alt="LFO1"></center>
 
 Configure ENV1 like shown below:
-<center><img src="midibox_sid/cs2/fs_mod1_env1.gif" width="457" height="19" alt="ENV1"></center>
+<center><img class="lcd" src="midibox_sid/cs2/fs_mod1_env1.gif" width="914" height="38" alt="ENV1"></center>
 
 And finally the MOD matrix setup - set the values step by step in order to hear the changes:
-<center><img src="midibox_sid/cs2/fs_mod1_mod3.gif" width="409" height="19" alt="ENV1"></center>
+<center><img class="lcd" src="midibox_sid/cs2/fs_mod1_mod3.gif" width="818" height="38" alt="ENV1"></center>
 
 This is the result when LFO1 is played alone (Op=Sr1):\
 **MP3**"http://www.ucapps.de/mp3/midibox_sid/mbsidv2_fs_mod1_1.mp3"#ffffff**
@@ -246,10 +248,10 @@ Finally the inversion flag for the right audio channel is set - it was never so 
 Now let's try an unusual experiment: let's modulate the pitch of the oscillator with LFO2:
 <center><img src="midibox_sid/cs2/fs_mod1_lfo2.gif" width="434" height="38" alt="LFO1"></center>
 
-<center><img src="midibox_sid/cs2/fs_mod1_mod4.gif" width="409" height="19" alt="ENV1"></center>
+<center><img class="lcd" src="midibox_sid/cs2/fs_mod1_mod4.gif" width="818" height="38" alt="ENV1"></center>
 
 And the LFO2 rate with the same waveform, which already controls the filter (MP3=output of modulation path 3), combined via XOR with the constant value 90:
-<center><img src="midibox_sid/cs2/fs_mod1_mod5.gif" width="409" height="19" alt="ENV1"></center>
+<center><img class="lcd" src="midibox_sid/cs2/fs_mod1_mod5.gif" width="818" height="38" alt="ENV1"></center>
 
 Resulting sound:\
 **MP3**"http://www.ucapps.de/mp3/midibox_sid/mbsidv2_fs_mod1_5.mp3"#ffffff**
@@ -325,10 +327,10 @@ Resulting sequence:\
 ## Triggering
 
 The Trigger Matrix allows to react on events, like Note On/Off, LFO overruns, ENV phases or the global clock. For a short introduction it should be sufficient to enhance the previously created patch by a trigger connection between LFO1 period (L1P) and WT step (W1S..W4S):
-<center><img src="midibox_sid/cs2/fs_trg1.gif" width="601" height="19" alt="TRG1"></center>
+<center><img class="lcd" src="midibox_sid/cs2/fs_trg1.gif" width="1202" height="38" alt="TRG1"></center>
 
 As the WT is normaly triggered by the global clock generator, this connection should be disabled:
-<center><img src="midibox_sid/cs2/fs_trg2.gif" width="601" height="19" alt="TRG2"></center>
+<center><img class="lcd" src="midibox_sid/cs2/fs_trg2.gif" width="1202" height="38" alt="TRG2"></center>
 
 Finally the WT speed of **all three used tracks WT1..WT3** should be set to 1, so that the L1P event steps the wavetable without predivider:
 <center><img src="midibox_sid/cs2/fs_trg3.gif" width="482" height="38" alt="WTC"></center>

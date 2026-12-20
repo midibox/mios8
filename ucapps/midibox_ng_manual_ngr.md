@@ -15,6 +15,8 @@ The [MBHP_CORE_LPC17](mbhp_core_lpc17.html) module only allows direct execution 
 
 The .NGR file has the same name like the .NGC file. After power-on MIDIbox NG will load DEFAULT.NGC, and therefore also DEFAULT.NGR (if available).
 
+<!-- TOC -->
+
 ## Usecases
 
 Here a list of intended usecases:

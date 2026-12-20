@@ -10,6 +10,9 @@ motoris&eacute;s) avec une r&eacute;solution allant
 jusqu'&agrave; 10-bit. Notez que tous les types de faders
 motoris&eacute;s ne sont pas support&eacute;s par le module MF,
 ceci est d&eacute;taill&eacute; plus bas.
+
+<!-- TOC -->
+
 <dl>
 <dt></dt><h2>  T&eacute;l&eacute;chargements </h2>
 <dd>

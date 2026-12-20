@@ -20,6 +20,8 @@ The same selection handling is provided for the four instruments. It's even poss
 
 The Instr/OP button toggles between Instrument/Operator selection (this saves four additional buttons)
 
+<!-- TOC -->
+
 ## Main Screen
 
 <img src="midibox_fm/cs/main_inst.gif" width="482" height="38" alt="">

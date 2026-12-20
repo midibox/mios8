@@ -23,6 +23,8 @@ Following use cases have been considered:
 
 The bassline sequencer works like known from Roland TB-303. Up to 16 steps can be played. Each step consists of Note/Gate/Accent/Slide/Octave and an additional, free assignable sound parameter. Each patch contains 8 sequences, which can be selected from a MIDI keyboard, within the SQC menu, or from the modulation matrix buttons of the control surface.
 
+<!-- TOC -->
+
 ## Sound Demos
 
 Here a MP3 sample from my first spontaneous jam session with the completely overworked MBSID V2 bassline engine - note that this recording is the work of 30 minutes and not more (no optimisations, no MIDI automation). Sequences are played internally, they are selected from a MIDI keyboard. Parameters are tweaked from the Control Surface. The MIDIbox is synchronized via external MIDI clock to Logic Audio. Drums are played from a Spectrasonics Stylus RMX VST.\
@@ -52,7 +54,7 @@ The second part of this demo created some years later - the bank is part of the 
 ## Root Menu
 
 This is the root menu of the bassline engine. In difference to the [Lead Engine](midibox_sid_manual_l.html), you will miss the MOD (Modulation Matrix), TRG (Trigger Matrix) and WTC/WTE (Wavetable) entries. Instead, you will notice a new SEQ and SQC (Sequencer/Configuration menu)
-<center><img src="midibox_sid/cs2/b_root1.gif" width="289" height="19" alt="Root"></center>
+<center><img class="lcd" src="midibox_sid/cs2/b_root1.gif" width="578" height="38" alt="Root"></center>
 
 The root menu gives you quick access the submenus, which are described below.
 
@@ -99,7 +101,7 @@ The sequencer configuration page contains following items:
 
 ## OSCillator menu
 
-<center><img src="midibox_sid/cs2/b_osc1.gif" width="337" height="19" alt="Oscillator"></center>
+<center><img class="lcd" src="midibox_sid/cs2/b_osc1.gif" width="674" height="38" alt="Oscillator"></center>
 
 All parameters have the same purpose like described for the [Lead engine](midibox_sid_manual_l.html). Instead of the OSC (oscillator), the **A**udio **Ch**annel has to be selected (LR/L-/-R).
 
@@ -107,7 +109,7 @@ Note that this page only controls a single ("master") oscillator. The remaining 
 
 ## O23 menu
 
-<center><img src="midibox_sid/cs2/b_o23.gif" width="337" height="19" alt="Oscillator"></center>
+<center><img class="lcd" src="midibox_sid/cs2/b_o23.gif" width="674" height="38" alt="Oscillator"></center>
 
 Oscillator 2 and 3 of the SID are used as "slave oscillators" in bassline mode. This means, that their pitch and gate follow OSC1. This option is nice for fat unisono effects, but also for sync/ringmodulation, or layered waveforms - the resulting sound is less TB303-like, but much more "SIDish".\
 Yessss, we want this!!! :-)
@@ -129,7 +131,7 @@ Yessss, we want this!!! :-)
 
 ## LFO menu
 
-<center><img src="midibox_sid/cs2/b_lfo1.gif" width="313" height="19" alt="LFO"></center>
+<center><img class="lcd" src="midibox_sid/cs2/b_lfo1.gif" width="626" height="38" alt="LFO"></center>
 
 Each instrument features two LFOs with fixed modulation routing to Pitch, Pulsewidth and Filter. The modulation depth for these targets can be changed individually (**D.P** (Depth Pitch), **DPW** (Depth Pulsewidth), **D.F** (Depth Filter).
 
@@ -169,7 +171,7 @@ The typical TB303 parameters CutOff/Resonance/EnvMod/Decay/Accent are assigned t
 
 ## EXTernal menu
 
-<center><img src="midibox_sid/cs2/b_ext1.gif" width="385" height="19" alt="External"></center>
+<center><img class="lcd" src="midibox_sid/cs2/b_ext1.gif" width="770" height="38" alt="External"></center>
 
 In difference to the [Lead Engine](midibox_sid_manual_l.html), CV outputs are not available as modulation target. The static voltage levels and switch states can be changed here.
 
@@ -184,7 +186,7 @@ The only way to modulate analog outputs within multi patches is the use of the F
 
 ## RaNDom Generator menu
 
-<center><img src="midibox_sid/cs2/b_rnd1.gif" width="313" height="19" alt="Random"></center>
+<center><img class="lcd" src="midibox_sid/cs2/b_rnd1.gif" width="626" height="38" alt="Random"></center>
 
 Note/Gate/Slide/Accent and the sound parameter track can be randomized separately.
 

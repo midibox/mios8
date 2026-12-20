@@ -8,6 +8,8 @@
 
 This chapter lists all configuration commands and parameters of the .NGC file. If this format is new to you, please read the [First Steps chapter](midibox_ng_manual_fs.html) first to get a basic understanding.
 
+<!-- TOC -->
+
 ## Syntax
 
 The syntax of the .NGC file is tailored around the need to express the processing of MIDI events in an extendable format, so that simple operations can be defined with a small number of parameters, and complex configurations are (hopefully) still human readable. Each parameter has a name which will cause a bit more writing effort, on the other hand this will allow to provide extensions in future firmware versions without compatibility issues.

@@ -5,6 +5,9 @@
 <center><img src="mbhp/mbhp_mf.jpg" alt="MBHP MF Module" width="600" height="370"></center>
 
 The MF module allows the [CORE](mbhp_core.html) to control 8 motorfaders (or motorpots) with up to 10-bit resolution. Note that not each type of motorfader is qualified for this module, the details are described below.
+
+<!-- TOC -->
+
 <dl>
   <dt><h2>  Download </h2></dt>
   <dd>

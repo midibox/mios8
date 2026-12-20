@@ -46,6 +46,9 @@ avec tous les avantages et d&eacute;savantages que cela
 repr&eacute;sente, n'est pas n&eacute;cessaire. Et de nouvelles
 applications compatibles&nbsp;au niveau logiciel et mat&eacute;riel
 vont pouvoir voir le jour dans les ann&eacute;es &agrave; venir.
+
+<!-- TOC -->
+
 <dl>
    <dt></dt>
               <h2>  MBHP_CORE_V3 </h2>

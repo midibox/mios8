@@ -89,6 +89,9 @@ analogue/digitale, pont vers les ports RS232, PS2&nbsp; ou...
 pourquoi
 pas une connectique ethernet, une liaison wireless ou un
 modem? ;-)
+
+<!-- TOC -->
+
 <dl>
               <dt></dt>
               <h2> 

@@ -7,6 +7,9 @@
 <center><a href="midibox_seq/mbseq_v3_interconnections.pdf"><img src="midibox_seq/mbseq_v3_interconnections.gif" width="575" height="600"></a></center>
 
 This page discusses various hardware options which are provided by [MIDIbox SEQ V3](midibox_seq.html). Most of these settings can be adapted in the setup_mbseq_v3.asm if they are not enabled by default. Once you've changed an option, you have to reassemble and upload the code to your MIDIbox like described in the [GPASM](howto_tools_gpasm.html) tutorial
+
+<!-- TOC -->
+
 <dl>
   <dt><h2>  setup_*.asm </h2></dt>
   <dd>

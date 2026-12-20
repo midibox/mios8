@@ -28,10 +28,12 @@ But there are also disadvantages, which are mainly based on the construction of 
 - and another imperfection of the SID chip should be highlighted again: due to the ADSR bug it can happen, that with certain VCA ADSR settings (especially high attack, decay and/or release rates), a note will be broken while it starts to play. Best working ADSR settings have to be tried out while playing the song. Or A, D and R has to be set to 0 (sustain=15).\
   Alternatively the ABW (ADSR Bug Workaround) function can be activated, but this results into a latency of at least 30 mS.
 
+<!-- TOC -->
+
 ## Root Menu
 
 This is the root menu of the multi engine. In difference to the [Lead Engine](midibox_sid_manual_l.html), you will miss the MOD (Modulation Matrix) and TRG (Trigger Matrix) entries.
-<center><img src="midibox_sid/cs2/m_root1.gif" width="289" height="19" alt="Root"></center>
+<center><img class="lcd" src="midibox_sid/cs2/m_root1.gif" width="578" height="38" alt="Root"></center>
 
 The root menu gives you quick access the submenus, which are described below.
 
@@ -42,7 +44,7 @@ To initialise a Multi Patch, press the SHIFT (formerly LINK) button, and press t
 
 ## OSCillator menu
 
-<center><img src="midibox_sid/cs2/m_osc1.gif" width="361" height="19" alt="Oscillator"></center>
+<center><img class="lcd" src="midibox_sid/cs2/m_osc1.gif" width="722" height="38" alt="Oscillator"></center>
 
 All parameters have the same purpose like described for the [Lead engine](midibox_sid_manual_l.html). Instead of the OSC (oscillator), the **Ins**trument has to be selected (1-6).
 
@@ -112,7 +114,7 @@ Note that each instrument has an additional, dedicated velocity and pitchbender 
 
 ## EXTernal menu
 
-<center><img src="midibox_sid/cs2/m_ext1.gif" width="385" height="19" alt="External"></center>
+<center><img class="lcd" src="midibox_sid/cs2/m_ext1.gif" width="770" height="38" alt="External"></center>
 
 In difference to the [Lead Engine](midibox_sid_manual_l.html), CV outputs are not available as modulation target. The static voltage levels and switch states can be changed here.
 

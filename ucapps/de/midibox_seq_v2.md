@@ -10,6 +10,8 @@
 
 **ACHTUNG:** Dieses Design ist veraltet! Im Jahre 2006 habe ich MIDIbox SEQ V3 entwickelt, welche die alte Version ersetzt. Siehe [diese Seite](midibox_seq.html) f&uuml;r weitere Details.
 
+<!-- TOC -->
+
 <a name="features"></a>
 <dl>
   <dt><h2>  Feature-Liste V2 (alte Version!):</h2></dt>

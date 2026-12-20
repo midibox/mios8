@@ -21,14 +21,14 @@ In distance to the Transposer, the Arpeggiator allows you to play and transpose 
   </li><li><b>Length:</b> 8 steps (available as quick selection at the right side as well)
 </li></ul>
 Enter following notes into Layer A and B:
-<center><img src="midibox_seq/cs4/tut5_1a.gif" width="481" height="19" alt="Edit Screen"></center><br>
-<center><img src="midibox_seq/cs4/tut5_1b.gif" width="481" height="19" alt="Edit Screen"></center><br>
+<center><img class="lcd" src="midibox_seq/cs4/tut5_1a.gif" width="962" height="38" alt="Edit Screen"></center><br>
+<center><img class="lcd" src="midibox_seq/cs4/tut5_1b.gif" width="962" height="38" alt="Edit Screen"></center><br>
   </td></tr>                                                             
   <tr><td colspan="2">
 Change to the MENU-&gt;MODE page, enable the Arpeggiator and the sort function:<br>
-<center><img src="midibox_seq/cs4/tut5_2a.gif" width="481" height="19" alt="Edit Screen"></center><br>
+<center><img class="lcd" src="midibox_seq/cs4/tut5_2a.gif" width="962" height="38" alt="Edit Screen"></center><br>
 Thereafter change to the EDIT page (surprise! The note steps look different now), and enter following arp values:<br>
-<center><img src="midibox_seq/cs4/tut5_2b.gif" width="481" height="19" alt="Edit Screen"></center><br>
+<center><img class="lcd" src="midibox_seq/cs4/tut5_2b.gif" width="962" height="38" alt="Edit Screen"></center><br>
 What do the numbers mean:<br>
 <ul class="CL">
   <li>Step #1: plays the second note of the chord, transposed by +1 octave
@@ -46,7 +46,7 @@ Sidenote: <a href="midibox_sid.html">MIDIbox SID</a> in poly mode is used as sou
   </span></td></tr>                                                             
   <tr><td colspan="2">
 Change to the FX-&gt;ECHO page, and select following configuration:<br>
-<center><img src="midibox_seq/cs4/tut5_3a.gif" width="481" height="19" alt="Edit Screen"></center><br>
+<center><img class="lcd" src="midibox_seq/cs4/tut5_3a.gif" width="962" height="38" alt="Edit Screen"></center><br>
 Now it should sound like in this example:<br>
 **MP3**"http://www.ucapps.de/mp3/midibox_seq/mbseqv4_tut5_2.mp3"#ffffff**<br><span class="NORM">
 For the case that you don't already know this tune, here a hint: it's the beginning of the <a href="http://www.c64.org/HVSC/MUSICIANS/G/Galway_Martin/Miami_Vice.sid" target="_blank">"Miami Vice" ingame music</a>, composed by Martin Galway - master of the SIDs! :-)<br>
@@ -54,13 +54,13 @@ You can use <a href="http://sidplay2.sourceforge.net" target="_blank">SIDPLAY2</
   </span></td></tr>                                                             
   <tr><td colspan="2">
 We add an 8-step bassline which gets use of the Arpeggiator as well:
-<center><img src="midibox_seq/cs4/tut5_4a.gif" width="481" height="19" alt="Edit Screen"></center><br>
+<center><img class="lcd" src="midibox_seq/cs4/tut5_4a.gif" width="962" height="38" alt="Edit Screen"></center><br>
 Audio example:<br>
 **MP3**"http://www.ucapps.de/mp3/midibox_seq/mbseqv4_tut5_3.mp3"#ffffff**<br><span class="NORM">
   </span></td></tr>                                                             
   <tr><td colspan="2">
 And an additional 8-step line, where we also vary the velocity (in Parameter Layer B):<br>
-<center><img src="midibox_seq/cs4/tut5_5a.gif" width="481" height="19" alt="Edit Screen"></center><br>
+<center><img class="lcd" src="midibox_seq/cs4/tut5_5a.gif" width="962" height="38" alt="Edit Screen"></center><br>
 Audio example:<br>
 **MP3**"http://www.ucapps.de/mp3/midibox_seq/mbseqv4_tut5_4.mp3"#ffffff**<br><span class="NORM">
   </span></td></tr>                                                             

@@ -7,6 +7,9 @@
 **This module is [expired](mbhp_expired.html), as a better and less expensive solution has been developed: [MBHP_MF_NG](mbhp_mf_ng.html)**
 
 The MF module allows the [CORE](mbhp_core.html) to control 8 motorfaders (or motorpots) with up to 10-bit resolution. Note that not each type of motorfader is qualified for this module, the details are described below.
+
+<!-- TOC -->
+
 <dl>
   <dt><h2>  Download </h2></dt>
   <dd>

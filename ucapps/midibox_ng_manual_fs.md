@@ -8,6 +8,8 @@
 
 The aim of this chapter is to give you a rough oversight about the configuration of a [MIDIbox NG](midibox_ng.html) before your are working through the details of the [.NGC](midibox_ng_manual_ngc.html), [.NGL](midibox_ng_manual_ngl.html) and [.NGR](midibox_ng_manual_ngr.html) format.
 
+<!-- TOC -->
+
 ## Editing Configuration Files
 
 First of all it makes sense to get familiar with [MIOS Studio](mios_studio.html) and especially the integrated MIOS Filebrowser, because it will enable you to try out changes in your MIDIbox NG setup quickly by editing the configuration files, and transfering the changes via USB-MIDI.

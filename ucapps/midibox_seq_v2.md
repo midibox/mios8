@@ -10,6 +10,8 @@
 
 **NOTE:** This design is expired! In 2009 MIDIbox SEQ V4 has been developed which replaced the old version. See [this page](midibox_seq.html) for more details.
 
+<!-- TOC -->
+
 <a name="features"></a>
 <dl>
   <dt><h2>  Feature list of the OLD V2 version:</h2></dt>
@@ -571,11 +573,11 @@ This page discusses various hardware options which are provided by [MIDIbox SEQ]
   <table class="BOX" width="100%" align="CENTER" border cellspacing="2" cellpadding="3">
   <!---------------------------------------------------------------------------->
   <tr>
-    <td><p><img src="midibox_seq/cs/menu01.gif" width="97" height="19" alt="Display Page"></p><p class="INFO">Display Page</p></td>
+    <td><p><img class="lcd" src="midibox_seq/cs/menu01.gif" width="194" height="38" alt="Display Page"></p><p class="INFO">Display Page</p></td>
     <td>
       <table align="LEFT" cellspacing="2" cellpadding="3">
       <tr>   
-        <td><img src="midibox_seq/cs/menu01_01.gif" width="481" height="19" alt=""></td>
+        <td><img class="lcd" src="midibox_seq/cs/menu01_01.gif" width="962" height="38" alt=""></td>
         <td><p class="DESC">&nbsp;</p>
       </td></tr>
       <tr>   
@@ -591,7 +593,7 @@ This page discusses various hardware options which are provided by [MIDIbox SEQ]
   </tr>
   <!---------------------------------------------------------------------------->
   <tr>
-    <td><p><img src="midibox_seq/cs/menu02.gif" width="97" height="19" alt="Mute Tracks"></p><p class="INFO">Mute Tracks</p></td>
+    <td><p><img class="lcd" src="midibox_seq/cs/menu02.gif" width="194" height="38" alt="Mute Tracks"></p><p class="INFO">Mute Tracks</p></td>
     <td>
       <table align="LEFT" cellspacing="2" cellpadding="3">
       <tr>   
@@ -603,7 +605,7 @@ This page discusses various hardware options which are provided by [MIDIbox SEQ]
   </tr>
   <!---------------------------------------------------------------------------->
   <tr>
-    <td><p><img src="midibox_seq/cs/menu03.gif" width="97" height="19" alt="Patterns"></p><p class="INFO">Patterns</p></td>
+    <td><p><img class="lcd" src="midibox_seq/cs/menu03.gif" width="194" height="38" alt="Patterns"></p><p class="INFO">Patterns</p></td>
     <td>
       <table align="LEFT" cellspacing="2" cellpadding="3">
       <tr>   
@@ -615,7 +617,7 @@ This page discusses various hardware options which are provided by [MIDIbox SEQ]
   </tr>
   <!---------------------------------------------------------------------------->
   <tr>
-    <td><p><img src="midibox_seq/cs/menu04.gif" width="97" height="19" alt="Song"></p><p class="INFO">Song</p></td>
+    <td><p><img class="lcd" src="midibox_seq/cs/menu04.gif" width="194" height="38" alt="Song"></p><p class="INFO">Song</p></td>
     <td>
       <table align="LEFT" cellspacing="2" cellpadding="3">
       <tr>   
@@ -643,7 +645,7 @@ This page discusses various hardware options which are provided by [MIDIbox SEQ]
   </tr>
   <!---------------------------------------------------------------------------->
   <tr>
-    <td><p><img src="midibox_seq/cs/menu05.gif" width="97" height="19" alt="Track Events"></p><p class="INFO">Track Events</p></td>
+    <td><p><img class="lcd" src="midibox_seq/cs/menu05.gif" width="194" height="38" alt="Track Events"></p><p class="INFO">Track Events</p></td>
     <td>
       <table align="LEFT" cellspacing="2" cellpadding="3">
       <tr>   
@@ -683,7 +685,7 @@ This page discusses various hardware options which are provided by [MIDIbox SEQ]
   </tr>
   <!---------------------------------------------------------------------------->
   <tr>
-    <td><p><img src="midibox_seq/cs/menu06.gif" width="97" height="19" alt="Track Mode"></p><p class="INFO">Track Mode</p></td>
+    <td><p><img class="lcd" src="midibox_seq/cs/menu06.gif" width="194" height="38" alt="Track Mode"></p><p class="INFO">Track Mode</p></td>
     <td>
       <table align="LEFT" cellspacing="2" cellpadding="3">
       <tr>   
@@ -719,7 +721,7 @@ This page discusses various hardware options which are provided by [MIDIbox SEQ]
   </tr>
   <!---------------------------------------------------------------------------->
   <tr>
-    <td><p><img src="midibox_seq/cs/menu07.gif" width="97" height="19" alt="Direction"></p><p class="INFO">Direction</p></td>
+    <td><p><img class="lcd" src="midibox_seq/cs/menu07.gif" width="194" height="38" alt="Direction"></p><p class="INFO">Direction</p></td>
     <td>
       <table align="LEFT" cellspacing="2" cellpadding="3">
       <tr>   
@@ -743,7 +745,7 @@ This page discusses various hardware options which are provided by [MIDIbox SEQ]
   </tr>
   <!---------------------------------------------------------------------------->
   <tr>
-    <td><p><img src="midibox_seq/cs/menu08.gif" width="97" height="19" alt="Clock Divider"></p><p class="INFO">Clock Divider</p></td>
+    <td><p><img class="lcd" src="midibox_seq/cs/menu08.gif" width="194" height="38" alt="Clock Divider"></p><p class="INFO">Clock Divider</p></td>
     <td>
       <table align="LEFT" cellspacing="2" cellpadding="3">
       <tr>   
@@ -759,7 +761,7 @@ This page discusses various hardware options which are provided by [MIDIbox SEQ]
   </tr>
   <!---------------------------------------------------------------------------->
   <tr>
-    <td><p><img src="midibox_seq/cs/menu09.gif" width="97" height="19" alt="Track Length"></p><p class="INFO">Track Length</p></td>
+    <td><p><img class="lcd" src="midibox_seq/cs/menu09.gif" width="194" height="38" alt="Track Length"></p><p class="INFO">Track Length</p></td>
     <td>
       <table align="LEFT" cellspacing="2" cellpadding="3">
       <tr>   
@@ -775,7 +777,7 @@ This page discusses various hardware options which are provided by [MIDIbox SEQ]
   </tr>
   <!---------------------------------------------------------------------------->
   <tr>
-    <td><p><img src="midibox_seq/cs/menu10.gif" width="97" height="19" alt="Track Transpose"></p><p class="INFO">Track Transpose</p></td>
+    <td><p><img class="lcd" src="midibox_seq/cs/menu10.gif" width="194" height="38" alt="Track Transpose"></p><p class="INFO">Track Transpose</p></td>
     <td>
       <table align="LEFT" cellspacing="2" cellpadding="3">
       <tr>   
@@ -791,7 +793,7 @@ This page discusses various hardware options which are provided by [MIDIbox SEQ]
   </tr>
   <!---------------------------------------------------------------------------->
   <tr>
-    <td><p><img src="midibox_seq/cs/menu11.gif" width="97" height="19" alt="Track Groove"></p><p class="INFO">Track Groove</p></td>
+    <td><p><img class="lcd" src="midibox_seq/cs/menu11.gif" width="194" height="38" alt="Track Groove"></p><p class="INFO">Track Groove</p></td>
     <td>
       <table align="LEFT" cellspacing="2" cellpadding="3">
       <tr>   
@@ -811,7 +813,7 @@ This page discusses various hardware options which are provided by [MIDIbox SEQ]
   </tr>
   <!---------------------------------------------------------------------------->
   <tr>
-    <td><p><img src="midibox_seq/cs/menu12.gif" width="97" height="19" alt="Layer Assignments"></p><p class="INFO">Layer Assignments</p></td>
+    <td><p><img class="lcd" src="midibox_seq/cs/menu12.gif" width="194" height="38" alt="Layer Assignments"></p><p class="INFO">Layer Assignments</p></td>
     <td>
       <table align="LEFT" cellspacing="2" cellpadding="3">
       <tr>   
@@ -823,7 +825,7 @@ This page discusses various hardware options which are provided by [MIDIbox SEQ]
   </tr>
   <!---------------------------------------------------------------------------->
   <tr>
-    <td><p><img src="midibox_seq/cs/menu13.gif" width="97" height="19" alt="Track Shift"></p><p class="INFO">Track Shift</p></td>
+    <td><p><img class="lcd" src="midibox_seq/cs/menu13.gif" width="194" height="38" alt="Track Shift"></p><p class="INFO">Track Shift</p></td>
     <td>
       <table align="LEFT" cellspacing="2" cellpadding="3">
       <tr>   
@@ -835,7 +837,7 @@ This page discusses various hardware options which are provided by [MIDIbox SEQ]
   </tr>
   <!---------------------------------------------------------------------------->
   <tr>
-    <td><p><img src="midibox_seq/cs/menu14.gif" width="97" height="19" alt="Manual Trigger"></p><p class="INFO">Manual Trigger</p></td>
+    <td><p><img class="lcd" src="midibox_seq/cs/menu14.gif" width="194" height="38" alt="Manual Trigger"></p><p class="INFO">Manual Trigger</p></td>
     <td>
       <table align="LEFT" cellspacing="2" cellpadding="3">
       <tr>   
@@ -847,7 +849,7 @@ This page discusses various hardware options which are provided by [MIDIbox SEQ]
   </tr>
   <!---------------------------------------------------------------------------->
   <tr>
-    <td><p><img src="midibox_seq/cs/menu21.gif" width="97" height="19" alt="Record Steps"></p><p class="INFO">Record Steps</p></td>
+    <td><p><img class="lcd" src="midibox_seq/cs/menu21.gif" width="194" height="38" alt="Record Steps"></p><p class="INFO">Record Steps</p></td>
     <td>
       <table align="LEFT" cellspacing="2" cellpadding="3">
       <tr>   
@@ -859,7 +861,7 @@ This page discusses various hardware options which are provided by [MIDIbox SEQ]
   </tr>
   <!---------------------------------------------------------------------------->
   <tr>
-    <td><p><img src="midibox_seq/cs/menu15.gif" width="97" height="19" alt="Morphing"></p><p class="INFO">Morphing</p></td>
+    <td><p><img class="lcd" src="midibox_seq/cs/menu15.gif" width="194" height="38" alt="Morphing"></p><p class="INFO">Morphing</p></td>
     <td>
       <p class="DESC"><img src="midibox_seq/cs/menu15_01b.gif" width="194" height="38" alt="" align="left">This menu allows you to configure the morphing features of MIDIbox SEQ. The screen shows the target pattern (Pt), the morphing position which can be modified directly with the datawheel or with the modulation wheel of an external keyboard, the selected track and the morphing mode.</p>
       <p class="DESC"><img src="midibox_seq/cs/menu15_02.gif" width="194" height="38" alt="" align="left">Smth stands for "Smooth morphing": Layer A, B and C (on Notes: Note number, velocity, gatelength - on CC: CC number, value and gatelength) are faded smoothly from one to another pattern with the data/modulation wheel.</p>
@@ -870,7 +872,7 @@ This page discusses various hardware options which are provided by [MIDIbox SEQ]
   </tr>
   <!---------------------------------------------------------------------------->
   <tr>
-    <td><p><img src="midibox_seq/cs/menu16.gif" width="97" height="19" alt="BPM"></p><p class="INFO">BPM</p></td>
+    <td><p><img class="lcd" src="midibox_seq/cs/menu16.gif" width="194" height="38" alt="BPM"></p><p class="INFO">BPM</p></td>
     <td>
       <table align="LEFT" cellspacing="2" cellpadding="3">
       <tr>   
@@ -886,7 +888,7 @@ This page discusses various hardware options which are provided by [MIDIbox SEQ]
   </tr>
   <!---------------------------------------------------------------------------->
   <tr>
-    <td><p><img src="midibox_seq/cs/menu17.gif" width="97" height="19" alt="Save Pattern"></p><p class="INFO">Save Pattern</p></td>
+    <td><p><img class="lcd" src="midibox_seq/cs/menu17.gif" width="194" height="38" alt="Save Pattern"></p><p class="INFO">Save Pattern</p></td>
     <td>
       <table align="LEFT" cellspacing="2" cellpadding="3">
       <tr>   
@@ -906,7 +908,7 @@ This page discusses various hardware options which are provided by [MIDIbox SEQ]
   </tr>
   <!---------------------------------------------------------------------------->
   <tr>
-    <td><p><img src="midibox_seq/cs/menu18.gif" width="97" height="19" alt="Metronome"></p><p class="INFO">Metronome</p></td>
+    <td><p><img class="lcd" src="midibox_seq/cs/menu18.gif" width="194" height="38" alt="Metronome"></p><p class="INFO">Metronome</p></td>
     <td>
       <table align="LEFT" cellspacing="2" cellpadding="3">
       <tr>   
@@ -934,7 +936,7 @@ This page discusses various hardware options which are provided by [MIDIbox SEQ]
   </tr>
   <!---------------------------------------------------------------------------->
   <tr>
-    <td><p><img src="midibox_seq/cs/menu19.gif" width="97" height="19" alt="MIDI Configuration"></p><p class="INFO">MIDI Configuration</p></td>
+    <td><p><img class="lcd" src="midibox_seq/cs/menu19.gif" width="194" height="38" alt="MIDI Configuration"></p><p class="INFO">MIDI Configuration</p></td>
     <td>
       <p class="DESC"><img src="midibox_seq/cs/menu19_01.gif" width="194" height="38" alt="" align="left">The MIDI merger allows you to plug the MIDIbox and a keyboard to a computer w/o the need for a second MIDI In interface. Just plug the MIDI Out of your keyboard to the MIDI In of MIDIbox and the MIDI Out of the MIDIbox to the MIDI In of your computer.</p>
       <p class="DESC"><img src="midibox_seq/cs/menu19_02.gif" width="194" height="38" alt="" align="left">If you connect the MIDI In of the MIDIbox with MIDI Out of your computer, you should disable the MIDI merger in order to avoid endless feedback loops.</p>
@@ -945,7 +947,7 @@ This page discusses various hardware options which are provided by [MIDIbox SEQ]
   </tr>
   <!---------------------------------------------------------------------------->
   <tr>
-    <td><p><img src="midibox_seq/cs/menu20.gif" width="97" height="19" alt="Send SysEx"></p><p class="INFO">Send SysEx</p></td>
+    <td><p><img class="lcd" src="midibox_seq/cs/menu20.gif" width="194" height="38" alt="Send SysEx"></p><p class="INFO">Send SysEx</p></td>
     <td>
       <p class="DESC"><img src="midibox_seq/cs/menu20_01.gif" width="194" height="38" alt="" align="left">In this submenu the device ID can be selected, and a SysEx dump of the current pattern can be triggered manually with the SELECT button.<br>Note that the device ID won't be saved in the EEPROM memory, it will be derived from the MIOS device ID after power-on.</p>
     </td>

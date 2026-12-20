@@ -36,6 +36,9 @@ Ok, enough praises for this nice toy. Here a list of issues/imperfections that I
 - RAM splitted into two 32k halves, there is a gap between the two SRAM ranges which makes it difficult for a code developer to locate variables in GCC. This will lead to unwanted dependencies for bigger MIOS32 applications (large arrays have to be assigned to RAM sections in the C code)
 
 However, although some of these limitations are really annoying, I find the LPC17xx family a good alternative to [STM32F4](mbhp_core_stm32f4.html) for the MIDIbox Hardware Platform, especially due to the inexpensive LPCXPRESSO boards with on-board Ethernet PHY.
+
+<!-- TOC -->
+
 <dl>
   <dt><h2>  Installing the MIOS32 Bootloader </h2></dt>
   <dd>
