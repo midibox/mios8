@@ -1,11 +1,37 @@
 HEADER 3 ChangeLog of MIDIO128 V3
 
 <CENTER><H1>MIDIO128 V3 Change Log</H1></CENTER>
-<CENTER><H3>Last Release: 2014-01-28</H3></CENTER>
+<CENTER><H3>Last Release: 2026-03-13</H3></CENTER>
 
 <IMG SRC="images/1x1dot.gif" height=20 ALT=""><BR>
 
 <UL CLASS=CL>
+
+<IMG SRC="images/1x1dot.gif" height=20 ALT=""><BR>
+<LI><I>V3.021</I>
+  <UL CLASS=CL>
+   <LI> Fixed issue where MIDI file player sent the first note before "All Notes Off" CCs
+
+   <LI> "All Notes Off" and "Controller Reset" CCs, which are normally sent when the song is finished,
+     can now be optionally disabled:
+     <UL CLASS=CL>
+     <LI> in the SCS, change to .MID->Play, scroll screen right and disable the AlNO flag
+     <LI> or in your DEFAULT.MIO file, add following line:
+       MidiFileResetWithAllNotesOff;0
+     </UL>
+     Please note that there will be a negative side effect if this switch is disabled: if the sequence
+     is stopped, it might happen that there are "hanging notes" due to unplayed Note Off events.
+  </UL>
+</LI>
+
+<IMG SRC="images/1x1dot.gif" height=20 ALT=""><BR>
+<LI><I>V3.020</I>
+  <UL CLASS=CL>
+   <LI> STM32F4: support for bootloader "enforce_usb_device" flag
+
+   <LI> MIDI File Recorder now also working for matrix inputs
+  </UL>
+</LI>
 
 <IMG SRC="images/1x1dot.gif" height=20 ALT=""><BR>
 <LI><I>V3.019</I>

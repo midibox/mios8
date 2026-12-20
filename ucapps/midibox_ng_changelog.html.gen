@@ -1,7 +1,7 @@
 HEADER 3 ChangeLog of MIDIbox NG
 
 <CENTER><H1>MIDIbox NG Change Log</H1></CENTER>
-<CENTER><H3>Last Release: 2018-03-04</H3></CENTER>
+<CENTER><H3>Last Release: 2026-03-12</H3></CENTER>
 
 <P CLASS=DESC>Current firmware, schematics, additional infos are located at <A HREF="midibox_ng.html">http://www.uCApps.de/midibox_ng.html</A>.</P>
 
@@ -10,8 +10,53 @@ HEADER 3 ChangeLog of MIDIbox NG
 <UL CLASS=CL>
 
 <IMG SRC="images/1x1dot.gif" height=20 ALT=""><BR>
+<LI><I>V1.037</I>
+  <UL CLASS=CL>
+   <LI> .NGR: the "send SysEx" command can now also parse ASCII strings.<BR>
+     This is a comfortable way to send terminal commands to other MIDIboxes.<BR>
+     E.g. assumed that a MIDIbox SEQ is connected to MIDI OUT1, you could send:
+       send sysex OUT1 0xf0 0x00 0x00 0x7e 0x32 0x00 0x0d 0x00 "reset" 0x0a 0xf7<BR>
+     to reset the MIDIbox, or:
+       send sysex OUT1 0xf0 0x00 0x00 0x7e 0x32 0x00 0x0d 0x00 "new sesn42" 0x0a 0xf7<BR>
+     to create a new session, or:
+       send sysex OUT1 0xf0 0x00 0x00 0x7e 0x32 0x00 0x0d 0x00 "lcd Hello!" 0x0a 0xf7<BR>
+     to display a message on screen.<BR>
+
+     Transformation of values to ASCII isn't supported yet.<BR>
+     If it's a single digit, you could try ..."lcd Value: " [0x30 + ^value]
+
+   <LI> .NGR: support for controller ranges.
+     E.g. with:<BR>
+        set_active (id)ENC:1..4095 0<BR>
+     all encoders can be de-activated
+
+   <LI> WS2812: revised version now supports 1024 RGB LEDs by default
+
+   <LI> RGBLED: support for "rgbled_pattern"<BR>
+     See also cfg/tests/rgbled_3.ngc for usage examples
+   
+   <LI> DIO configuration now allows to mix inputs and outputs for a single port by providing
+     an "output_mask"<BR>
+     An example can be found under cfg/tests/diocfg_3.ngc
+
+   <LI> DIO support for J5AB (8 pins available at J5A and J5B)<BR>
+     It's even possible to mix digital inputs, outputs and analog inputs<BR>
+     An example can be found under cfg/tests/diocfg_4.ngc
+
+   <LI> SysEx streams: added ^chk_roland
+
+   <LI> Fixed wrong NRPN number issue
+   
+   <LI> LED Digits: leading zeros replaced by spaces & support for negative numbers
+   
+   <LI> Maps: now support up to 256 bytes (or 128 hwords) and negative values    
+  </UL>
+</LI>
+
+<IMG SRC="images/1x1dot.gif" height=20 ALT=""><BR>
 <LI><I>V1.036</I>
   <UL CLASS=CL>
+    
    <LI> new .NGR script command: send_seq (see cfg/test/seq* examples)
 
    <LI> added new MIDI event types: Clock, Start, Stop, Cont

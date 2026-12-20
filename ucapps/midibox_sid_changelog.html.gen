@@ -1,7 +1,7 @@
 HEADER 3 ChangeLog of MIDIbox SID V2
 
 <CENTER><H1>MIDIbox SID V2 Change Log</H1></CENTER>
-<CENTER><H3>Last Release: 2014-12-19</H3></CENTER>
+<CENTER><H3>Last Release: 2023-11-04</H3></CENTER>
 
 <IMG SRC="images/1x1dot.gif" height=5 ALT=""><BR>
 
@@ -10,6 +10,32 @@ HEADER 3 ChangeLog of MIDIbox SID V2
 <IMG SRC="images/1x1dot.gif" height=10 ALT=""><BR>
 
 <UL CLASS=CL>
+
+<IMG SRC="images/1x1dot.gif" height=20 ALT=""><BR>
+<LI><I>V2.046</I>
+  <UL CLASS=CL>
+    <LI> adapted MIDI synchronisation handling to newer LogicX versions:
+      <UL CLASS=CL>
+        <LI> SPP not considered anymore
+        <LI> fast back-to-back Stop->Continue won't sporadically stop the sequencer anymore
+      </UL>
+
+   <LI> UI change: if already selected bassline or drum sequence is selected again with the
+     matrix buttons, it will be disabled
+
+   <LI> MB6582 frontpanel: swapped left/right button so that it matches
+     with frontpanel labels
+  </UL>
+</LI>
+
+<IMG SRC="images/1x1dot.gif" height=20 ALT=""><BR>
+<LI><I>V2.045</I>
+  <UL CLASS=CL>
+   <LI> current instrument can now be selected via SysEx (see doc/mbsidv2_sysex_implementation.txt)
+
+   <LI> support for FPGASID (has to be enabled with DEFAULT_ENABLE_FPGASID switch in setup_*.asm)
+  </UL>
+</LI>
 
 <IMG SRC="images/1x1dot.gif" height=20 ALT=""><BR>
 <LI><I>V2.044</I>

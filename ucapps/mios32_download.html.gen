@@ -13,7 +13,7 @@ HEADER 3 MIOS32 Download Section
       <TD COLSPAN=2 NOWRAP CLASS=TABCOLOR1><FONT SIZE=2><STRONG>Description</STRONG></FONT></TD>
     </TR>
     <TR>
-      <TD CLASS=TABCOLOR2><A HREF="mios32/mios32_bootloader_v1_018.zip">mios32_bootloader_v1_018.zip</A></TD>
+      <TD CLASS=TABCOLOR2><A HREF="mios32/mios32_bootloader_v1_019.zip">mios32_bootloader_v1_019.zip</A></TD>
       <TD COLSPAN=2 CLASS=TABCOLOR2>MIOS32 Bootloader Update Package. Use this to program a virgin STM32, STM32F4 or LPC17xx device or to update/check a preprogrammed bootloader.<BR>
 In distance to MIOS8, MIOS32 doesn't require a separate installation since it is integrated in the application binary.<BR>
 Please note that commercial use is not allowed without my permission!</TD>
@@ -81,7 +81,7 @@ The GM5 driver is currently not supported for the MBHP_CORE_STM32F4 module, but 
       <TD CLASS=TABCOLOR2><A HREF="https://github.com/midibox/mios32/tree/master/apps/misc/usb_mass_storage_device" TARGET="_blank">SOURCE</A></TD>
     </TR>
     <TR>
-      <TD CLASS=TABCOLOR2><A HREF="mios32/midibox_seq_v4_097.zip">midibox_seq_v4_097.zip</A></TD>
+      <TD CLASS=TABCOLOR2><A HREF="mios32/midibox_seq_v4_098.zip">midibox_seq_v4_098.zip</A></TD>
       <TD CLASS=TABCOLOR2><A HREF="midibox_seq.html">MIDIbox SEQ V4</A></TD>
       <TD CLASS=TABCOLOR2><A HREF="https://github.com/midibox/mios32/tree/master/apps/sequencers/midibox_seq_v4" TARGET="_blank">SOURCE</A></TD>
     </TR>
@@ -110,12 +110,12 @@ The GM5 driver is currently not supported for the MBHP_CORE_STM32F4 module, but 
       <TD CLASS=TABCOLOR2><A HREF="https://github.com/midibox/mios32/tree/master/apps/controllers/midibox_kb_v1" TARGET="_blank">SOURCE</A></TD>
     </TR>
     <TR>
-      <TD CLASS=TABCOLOR2><A HREF="mios32/midibox_seq_v4_097.zip">midibox_seq_v4_097.zip</A></TD>
+      <TD CLASS=TABCOLOR2><A HREF="mios32/midibox_seq_v4_098.zip">midibox_seq_v4_098.zip</A></TD>
       <TD CLASS=TABCOLOR2><A HREF="midibox_seq.html">MIDIbox SEQ V4</A></TD>
       <TD CLASS=TABCOLOR2><A HREF="https://github.com/midibox/mios32/tree/master/apps/sequencers/midibox_seq_v4" TARGET="_blank">SOURCE</A></TD>
     </TR>
     <TR>
-      <TD CLASS=TABCOLOR2><A HREF="mios32/midibox_ng_v1_036.zip">midibox_ng_v1_036.zip</A></TD>
+      <TD CLASS=TABCOLOR2><A HREF="mios32/midibox_ng_v1_037.zip">midibox_ng_v1_037.zip</A></TD>
       <TD CLASS=TABCOLOR2><A HREF="midibox_ng.html">MIDIbox NG</A></TD>
       <TD CLASS=TABCOLOR2><A HREF="https://github.com/midibox/mios32/tree/master/apps/controllers/midibox_ng_v1" TARGET="_blank">SOURCE</A></TD>
     </TR>
@@ -140,7 +140,7 @@ The GM5 driver is currently not supported for the MBHP_CORE_STM32F4 module, but 
       <TD CLASS=TABCOLOR2><A HREF="https://github.com/midibox/mios32/tree/master/apps/misc/usb_mass_storage_device" TARGET="_blank">SOURCE</A></TD>
     </TR>
     <TR>
-      <TD CLASS=TABCOLOR2><A HREF="mios32/midibox_seq_v4_097.zip">midibox_seq_v4_097.zip</A></TD>
+      <TD CLASS=TABCOLOR2><A HREF="mios32/midibox_seq_v4_098.zip">midibox_seq_v4_098.zip</A></TD>
       <TD CLASS=TABCOLOR2><A HREF="midibox_seq.html">MIDIbox SEQ V4</A></TD>
       <TD CLASS=TABCOLOR2><A HREF="https://github.com/midibox/mios32/tree/master/apps/sequencers/midibox_seq_v4" TARGET="_blank">SOURCE</A></TD>
     </TR>
@@ -160,7 +160,7 @@ The GM5 driver is currently not supported for the MBHP_CORE_STM32F4 module, but 
       <TD CLASS=TABCOLOR2><A HREF="https://github.com/midibox/mios32/tree/master/apps/controllers/midibox_kb_v1" TARGET="_blank">SOURCE</A></TD>
     </TR>
     <TR>
-      <TD CLASS=TABCOLOR2><A HREF="mios32/midibox_ng_v1_036.zip">midibox_ng_v1_036.zip</A></TD>
+      <TD CLASS=TABCOLOR2><A HREF="mios32/midibox_ng_v1_037.zip">midibox_ng_v1_037.zip</A></TD>
       <TD CLASS=TABCOLOR2><A HREF="midibox_ng.html">MIDIbox NG</A></TD>
       <TD CLASS=TABCOLOR2><A HREF="https://github.com/midibox/mios32/tree/master/apps/controllers/midibox_ng_v1" TARGET="_blank">SOURCE</A></TD>
     </TR>

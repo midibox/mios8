@@ -1,13 +1,45 @@
 HEADER 3 ChangeLog of MIDIbox SEQ
 
 <CENTER><H1>MIDIbox SEQ V4 Change Log</H1></CENTER>
-<CENTER><H3>Last Release: 2022-10-07</H3></CENTER>
+<CENTER><H3>Last Release: 2026-03-13</H3></CENTER>
 
 <P CLASS=DESC>Current firmware, schematics, additional infos are located at <A HREF="midibox_seq.html">http://www.uCApps.de/midibox_seq.html</A>.</P>
 
 <IMG SRC="images/1x1dot.gif" height=10 ALT=""><BR>
 
 <UL CLASS=CL>
+
+<IMG SRC="images/1x1dot.gif" height=20 ALT=""><BR>
+<LI><I>V4.098</I>
+  <UL CLASS=CL>
+   <LI> Phrase Mode: if Option 3/33 "Pattern Change Synchronization" is activated, patterns will start
+     from step 1 after song position change. This is especially useful if phrases contain tracks
+     with different lengths.<BR>
+     Option 5/33 "Restart all Tracks on Pattern Change" should be disabled in this case because
+     it won't lead to the intended results.
+
+   <LI> LFO: added Clock Divider ("ClkDv") option which can be enabled with GP8 in LFO page.<BR>
+     It synchronizes the LFO to the timebase as defined in the Track Clock Divider page.
+
+   <LI> LFO: added Inverted Sine/Triangle/Sawtooth waveforms (iSin, iTri, iSaw at end of the Wave list)
+      
+   <LI> Edit: value changes on Nth1/Nth2 parameter layers only select supported (meaningful) value ranges
+      
+   <LI> new option 15/34 "ALL allows relative changes/ramps" can be used to disable these (existing) features
+     for users who don't need such enhanced editing capabilities and prefer simplified ALL button handling
+
+   <LI> it's now possible to play note c-2 (0) by transposing the track to lower ocatves
+
+   <LI> fixed crash when TPD is used in combination with "MIDI Section Control" feature
+
+   <LI> fixed unintended Ctrl layer events in Edit screen
+
+   <LI> fixed CC Humanize Fx
+
+   <LI> "auto-select unmuted track" option now also works for 2nd GP row of the 
+     Antilog Frontpanel as intended 
+  </UL>
+</LI>
 
 <IMG SRC="images/1x1dot.gif" height=20 ALT=""><BR>
 <LI><I>V4.097</I>
