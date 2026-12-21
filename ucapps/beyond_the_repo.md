@@ -170,20 +170,7 @@ Forks which are kept unmerged and separate repositories are listed in the table 
 
 ## How to get listed
 
-Did you extend a MIOS32 application, or write a new one? Open a <a href="https://github.com/midibox/mios32/issues/new?title=Beyond%20the%20Repo%3A%20" target="_blank">new issue</a> in the mios32 repository, copy the following lines into your message and fill them out:
-
-```
-Project name:
-Link:          (repository, branch or pull request)
-Kind:          (pull request into mios32 / separate repository)
-Based on:      (official application or module, or "from scratch")
-Hardware:      (supported core modules and required hardware)
-Status:        (experimental / works for me / used in live setups)
-Description:   (two or three sentences: what does it do, and why is it useful?)
-
-- [ ] The project is publicly available and has a README.md which explains how to build and use it.
-- [ ] I respect the license of the code my project is based on.
-```
+Did you extend a MIOS32 application, or write a new one? Please use the <a href="https://github.com/midibox/mios32/issues/new?template=beyond_the_repo.yml" target="_blank">Beyond the Repo issue template</a> in the mios32 repository: it asks for all the information which is needed for the list (project name, link, kind, base, hardware, status and a short description). You can also find it under *Issues* &rarr; *New issue* on GitHub.
 
 Your project should be publicly available on GitHub (or a similar service), and come with a short README.md which explains how to build and use it. Please respect the license of the code you are based on.
 
