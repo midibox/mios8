@@ -331,7 +331,7 @@ potars ne peuvent &ecirc;tre configur&eacute;es que via SysEx. </p>
                   <p class="INFO">Normal, Snapper and Relative Mode</p>
                   </td>
   <td>
-                  <p class="INFO">(L'id&eacute;e d'impl&eacute;menter ces diff&eacute;rents modes vient de&nbsp;<a href="mailto:frankgl@cyberway.com.sg">Frank</a> et <a href="mailto:klive@smug.adelaide.edu.au">Kieran</a>.&nbsp;Les descriptions sont en partie extraites du manuel du Synth&eacute;tiseur&nbsp; Access Virus&nbsp;. Copyright 2001 by <a href="http://www.access-music.de" target="_blank">Access Music GmbH</a>. Voir le <a href="http://forum.ucapps.de">Forum MIDIbox</a>&nbsp;pour plus de d&eacute;tails)</p>
+                  <p class="INFO">(L'id&eacute;e d'impl&eacute;menter ces diff&eacute;rents modes vient de&nbsp;<a href="mailto:frankgl@cyberway.com.sg">Frank</a> et <a href="mailto:klive@smug.adelaide.edu.au">Kieran</a>.&nbsp;Les descriptions sont en partie extraites du manuel du Synth&eacute;tiseur&nbsp; Access Virus&nbsp;. Copyright 2001 by <a href="http://www.access-music.de" target="_blank">Access Music GmbH</a>. Voir le <a href="https://forum.midibox.org">Forum MIDIbox</a>&nbsp;pour plus de d&eacute;tails)</p>
                   <table align="center" cellpadding="3" cellspacing="2">
   <tbody>
                       <tr>
@@ -463,6 +463,6 @@ march&eacute;. :)
 
 ## FAQ, Tips & Tricks
 
-Vous trouverez toutes les informations n&eacute;cessaires sur le [Wiki MIDIbox](https://wiki.midibox.org) et le [Forum MIDIbox](http://forum.ucapps.de).
+Vous trouverez toutes les informations n&eacute;cessaires sur le [Wiki MIDIbox](https://wiki.midibox.org) et le [Forum MIDIbox](https://forum.midibox.org).
 
 <!-- FOOTER -->

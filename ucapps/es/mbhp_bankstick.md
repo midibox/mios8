@@ -67,6 +67,6 @@ direcci&oacute;n de 16-bit. Poniendo 8 \* 24LC512, hay disponibles hasta
 512k.
 <div><img src="mbhp/mbhp_bankstick_pcb.jpg" height="222" width="500"></div>
 
-<a href="http://www.mikes-elektronikseite.com" target="_blank">Mike</a> ha creado un PCB para una placa de&nbsp;8 BankStick.
+<s>Mike</s> ha creado un PCB para una placa de&nbsp;8 BankStick.
 
 <!-- FOOTER -->

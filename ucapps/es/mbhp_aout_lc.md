@@ -62,7 +62,7 @@ IC especial o un mont&oacute;n de circuiter&iacute;a adicional -
 Para aquellos que a&uacute;n no se sientan
 desilusionados, aqu&iacute; hay dos ejemplos de audio que demuestran
 los resultados a esperar si se conecta el m&oacute;dulo AOUT_LC entre
-un&nbsp; MIDIbox SID y un filtro CEM3378&nbsp;: <a href="https://www.midibox.org/forum/index.php?topic=5538.0" target="_blank">Mensaje del Foro #1</a>, <a href="https://www.midibox.org/forum/index.php?topic=5633.0" target="_blank">Mensaje del Foro #2</a>.
+un&nbsp; MIDIbox SID y un filtro CEM3378&nbsp;: <a href="https://forum.midibox.org/t/cem3378-filter-first-impressions/5204" target="_blank">Mensaje del Foro #1</a>, <a href="https://forum.midibox.org/t/cem3378-schematic/8890" target="_blank">Mensaje del Foro #2</a>.
 <dl>
    <dt></dt><h2>  Descarga </h2>
    <dd>

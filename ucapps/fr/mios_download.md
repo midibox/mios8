@@ -67,6 +67,6 @@ Je me contenterais donc ici d'ajouter quelques pr&eacute;cisions quant &agrave; 
   vous devez d'abord charger le MIOS avant de pouvoir uploader une
   application.
 
-&nbsp;N'h&eacute;sitez pas &agrave; poser vos questions sur [le Forum MIDIbox](https://www.midibox.org/forum/index.php) . <a href="https://www.midibox.org/forum/index.php"></a>
+&nbsp;N'h&eacute;sitez pas &agrave; poser vos questions sur [le Forum MIDIbox](https://forum.midibox.org) . 
 
 <!-- FOOTER -->

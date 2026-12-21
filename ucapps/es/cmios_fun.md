@@ -3915,7 +3915,7 @@ BankStick no disponible</td>
   </tr>
   <tr>
     <td class="TABCOLOR2" width="150"><b>C_EJEMPLO</b></td>
-    <td class="TABCOLOR2"><pre>  // recibir 3 bytes del esclavo IIC conID 0x12<br><br>  MIOS_IIC_Start();    // start IIC<br>  MIOS_IIC_ByteSend(0x12 | 1);  <br>   // env&iacute;a direcci&oacute;nd e dispositivo -<br>   //   establecer bit #0 para notificar una lectura!!!<br>  // no continuar si el dispositivo IIC no est&aacute; disponible<br>  if( MIOS_BOX_STAT.BS_AVAILABLE ) {<br>    b0 = MIOS_IIC_ByteReceive;  // leer primer byte<br>    MIOS_IIC_AckSend();    // manda ACK<br>    b1 = MIOS_IIC_ByteReceive;  // leer segundo byte<br>    MIOS_IIC_AckSend();    // manda ACK<br>    b2 = MIOS_IIC_ByteReceive;  // leer tercer byte<br>  }<br>  MIOS_IIC_NakSend();    // manda NAK!!!<br>  MIOS_IIC_Stop();    // parar IIC<br><br>  Para m&aacute;s detalles sobre el protocolo IIC  (oficialmente llamado I2C), ver<br>     http://www.semiconductors.philips.com/buses/i2c/<br></pre></td>
+    <td class="TABCOLOR2"><pre>  // recibir 3 bytes del esclavo IIC conID 0x12<br><br>  MIOS_IIC_Start();    // start IIC<br>  MIOS_IIC_ByteSend(0x12 | 1);  <br>   // env&iacute;a direcci&oacute;nd e dispositivo -<br>   //   establecer bit #0 para notificar una lectura!!!<br>  // no continuar si el dispositivo IIC no est&aacute; disponible<br>  if( MIOS_BOX_STAT.BS_AVAILABLE ) {<br>    b0 = MIOS_IIC_ByteReceive;  // leer primer byte<br>    MIOS_IIC_AckSend();    // manda ACK<br>    b1 = MIOS_IIC_ByteReceive;  // leer segundo byte<br>    MIOS_IIC_AckSend();    // manda ACK<br>    b2 = MIOS_IIC_ByteReceive;  // leer tercer byte<br>  }<br>  MIOS_IIC_NakSend();    // manda NAK!!!<br>  MIOS_IIC_Stop();    // parar IIC<br><br>  Para m&aacute;s detalles sobre el protocolo IIC  (oficialmente llamado I2C), ver<br>     https://www.nxp.com/docs/en/user-guide/UM10204.pdf<br></pre></td>
   </tr>
   <tr>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_IIC_ByteReceive">Volver</a></td>
@@ -3947,7 +3947,7 @@ BankStick no disponible</td>
   </tr>
   <tr>
     <td class="TABCOLOR2" width="150"><b>C_EJEMPLO</b></td>
-    <td class="TABCOLOR2"><pre>  // env&iacute;a 0x34, 0x56, 0x78 al esclavo IIC con ID 0x12<br><br>  MIOS_IIC_Start();    // start IIC<br>  MIOS_IIC_ByteSend(0x12);  // env&iacute;a la direcci&oacute;n del dispositivo<br>                                // bit #0 limpiado para notificar una escritura!!!<br>  MIOS_IIC_ByteSend(0x34);  // enviar primer byte de datos<br>  MIOS_IIC_ByteSend(0x56);  // enviar segundo byte de datos<br>  MIOS_IIC_ByteSend(0x78);  // enviar tercer byte de datos<br>  MIOS_IIC_Stop();    // parar IIC<br><br>  Para m&aacute;s detalles sobre el protocolo IIC  (oficialmente llamado I2C), ver<br> http://www.semiconductors.philips.com/buses/i2c/<br><br> Puedes encontrar un ejemplo realzado con reintento de NAK en la p&aacute;gina MBHP_IIC_MIDI<br></pre></td>
+    <td class="TABCOLOR2"><pre>  // env&iacute;a 0x34, 0x56, 0x78 al esclavo IIC con ID 0x12<br><br>  MIOS_IIC_Start();    // start IIC<br>  MIOS_IIC_ByteSend(0x12);  // env&iacute;a la direcci&oacute;n del dispositivo<br>                                // bit #0 limpiado para notificar una escritura!!!<br>  MIOS_IIC_ByteSend(0x34);  // enviar primer byte de datos<br>  MIOS_IIC_ByteSend(0x56);  // enviar segundo byte de datos<br>  MIOS_IIC_ByteSend(0x78);  // enviar tercer byte de datos<br>  MIOS_IIC_Stop();    // parar IIC<br><br>  Para m&aacute;s detalles sobre el protocolo IIC  (oficialmente llamado I2C), ver<br> https://www.nxp.com/docs/en/user-guide/UM10204.pdf<br><br> Puedes encontrar un ejemplo realzado con reintento de NAK en la p&aacute;gina MBHP_IIC_MIDI<br></pre></td>
   </tr>
   <tr>
     <td colspan="2" class="TABCOLOR2" width="150"><a href="#back_MIOS_IIC_ByteSend">Volver</a></td>
@@ -3998,7 +3998,7 @@ BankStick no disponible</td>
     <td class="TABCOLOR2">habilita
 el "estrechamiento de reloj" como se especifica en las caracteristicas
 IIC&nbsp;
-http://www.semiconductors.philips.com/buses/i2c/ &nbsp;que es necesario
+https://www.nxp.com/docs/en/user-guide/UM10204.pdf &nbsp;que es necesario
 para algunos esclavos que no pueden servir el bus inmediatamente en una
 petici&oacute;n.</td>
   </tr>

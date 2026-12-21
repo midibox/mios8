@@ -564,7 +564,7 @@ Generator. Consultez le fichier README.txt pour plus d'informations</td>
   <dt></dt>
               <h2>  &nbsp;Exemples de Constructions </h2>
   <dd>
-                <p class="INFO"><img src="https://www.midibox.org/midibox_gallery/13.jpg" height="433" width="575"><br>
+                <p class="INFO"><img src="https://www.midibox.org/midibox_fm_photos/13.jpg" height="433" width="575"><br>
 L'int&eacute;rieur de la MIDIbox FM - <a href="https://www.midibox.org/midibox_fm_photos/">d'autres photos ici</a>.</p>
               </dd>
             </dl>

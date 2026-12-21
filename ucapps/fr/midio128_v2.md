@@ -329,7 +329,7 @@ aident &agrave; isoler la MIDIO128 d'autres mat&eacute;riels critiques.</p>
       <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Misc.</strong></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://forum.ucapps.de">MIDIbox Forum</a></td>
+      <td class="TABCOLOR2"><a href="https://forum.midibox.org">MIDIbox Forum</a></td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">Le support du Forum MIDIbox</td>
     </tr>

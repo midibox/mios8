@@ -113,7 +113,7 @@ Please use the navigation bar at the left side to display the informations about
 Schematics and PCB layouts are published on the MBHP pages for people who want to etch the boards at home, or customize the layouts for their own purposes.
 
 Alternatively, premade PCBs and even complete Kits can be ordered at:
-- <a href="http://www.avishowtech.com/mbhp/buy.html" target="_blank">SmashTV's MIDIbox Store</a>: located in USA (ships worldwide) - PCBs, Kits, preburned PICs and STM32, Encoders, Potentiometers, LEDs, and other MIDIbox parts.
+- <a href="https://modularaddict.com/shop-by-brand/midibox-ucapps-de" target="_blank">Modular Addict's MIDIbox Shop</a>: located in USA (ships worldwide) - PCBs, Kits, preburned PICs and STM32, Encoders, Potentiometers, LEDs, and other MIDIbox parts.
 - <a href="https://www.mikes-elektronikseite.de" target="_blank">Mikes Elektronikseite</a>: located in Germany (ships worldwide too) - PCBs, Kits, preburned PIC18F452, Parts
 
 **Compare prices and service before ordering!**

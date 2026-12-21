@@ -23,12 +23,12 @@
 
 <div><img src="https://www.midibox.org/midibox_gallery/axel_lc24_11.jpg" height="431" width="575"></div>
 
-<span class="MEDIUM"><b>MIDIbox of the Year 2003:</b> trois MIDIbox LC r&eacute;alis&eacute;e par Axel - plus de photos sur la page <a href="midibox_gallery.html">MIDIbox Gallery</a>&nbsp;, plus de d&eacute;tails dans <a href="https://www.midibox.org/forum/index.php?topic=2516.0" target="_blank">ce sujet du Forum</a>.</span>
+<span class="MEDIUM"><b>MIDIbox of the Year 2003:</b> trois MIDIbox LC r&eacute;alis&eacute;e par Axel - plus de photos sur la page <a href="midibox_gallery.html">MIDIbox Gallery</a>&nbsp;, plus de d&eacute;tails dans <a href="https://forum.midibox.org/t/redesigned-midibox-of-the-year-3xmidibox-lc-of-axel/2545" target="_blank">ce sujet du Forum</a>.</span>
 <div><img src="https://www.midibox.org/midibox_gallery/doc08.jpg" height="431" width="575"></div>
 
-<span class="MEDIUM"><b>Peut-&ecirc;tre la "MIDIbox of the Year 2004"?</b> deux MIDIbox LC r&eacute;alis&eacute;e par Doc -&nbsp;</span><span class="MEDIUM">plus de photos sur la page</span><span class="MEDIUM"> <a href="midibox_gallery.html">MIDIbox Gallery</a>,&nbsp;</span><span class="MEDIUM">plus de d&eacute;tails dans</span><span class="MEDIUM"> <a href="https://www.midibox.org/forum/index.php?topic=2699.0" target="_blank">ce sujet du Forum</a>&nbsp;.</span>
+<span class="MEDIUM"><b>Peut-&ecirc;tre la "MIDIbox of the Year 2004"?</b> deux MIDIbox LC r&eacute;alis&eacute;e par Doc -&nbsp;</span><span class="MEDIUM">plus de photos sur la page</span><span class="MEDIUM"> <a href="midibox_gallery.html">MIDIbox Gallery</a>,&nbsp;</span><span class="MEDIUM">plus de d&eacute;tails dans</span><span class="MEDIUM"> <a href="https://forum.midibox.org/t/midibox-of-the-week-midibox-lc-of-doc/2726" target="_blank">ce sujet du Forum</a>&nbsp;.</span>
 <div><img src="https://www.midibox.org/midibox_gallery/dan_lc1.jpg" height="431" width="575"></div>
 
-<span class="MEDIUM"><b>Un autre aspirant pour &ecirc;tre la "MIDIbox of the Year 2004"?</b> deux MIDIbox LC r&eacute;alis&eacute;e par D2k -&nbsp;</span><span class="MEDIUM">plus de photos sur la page</span><span class="MEDIUM"> <a href="midibox_gallery.html">MIDIbox Gallery</a>,&nbsp;</span><span class="MEDIUM">plus de d&eacute;tails dans</span><span class="MEDIUM"> <a href="https://www.midibox.org/forum/index.php?topic=2734.0" target="_blank">ce sujet du Forum</a>.</span>
+<span class="MEDIUM"><b>Un autre aspirant pour &ecirc;tre la "MIDIbox of the Year 2004"?</b> deux MIDIbox LC r&eacute;alis&eacute;e par D2k -&nbsp;</span><span class="MEDIUM">plus de photos sur la page</span><span class="MEDIUM"> <a href="midibox_gallery.html">MIDIbox Gallery</a>,&nbsp;</span><span class="MEDIUM">plus de d&eacute;tails dans</span><span class="MEDIUM"> <a href="https://forum.midibox.org/t/midibox-of-the-week-2xmidibox-lc-of-d2k/2761" target="_blank">ce sujet du Forum</a>.</span>
 
 <!-- FOOTER -->

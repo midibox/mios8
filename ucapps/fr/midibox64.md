@@ -203,7 +203,7 @@ du commun!</td>
       <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Misc.</strong></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://forum.ucapps.de">MIDIbox Forum</a></td>
+      <td class="TABCOLOR2"><a href="https://forum.midibox.org">MIDIbox Forum</a></td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">Le support du Forum MIDIbox&nbsp;</td>
     </tr>
@@ -223,7 +223,7 @@ du commun!</td>
       <td class="TABCOLOR2">Setup de la Remote Control dans Cubase pour la MIDIbox64 by <a href="mailto:torarne@utepils.com">Tor Arne</a></td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://www.avishowtech.com/midibox/wiki/index.php/Cubase" target="_blank">MIDIbox Cubase Setup</a></td>
+      <td class="TABCOLOR2"><a href="https://www.midibox.org/dokuwiki/cubase" target="_blank">MIDIbox Cubase Setup</a></td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">Quelques explications sur le setup pour Cubase, par <a href="mailto:d_devil_e@hotmail.com">Dimitris</a></td>
     </tr>

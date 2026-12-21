@@ -327,7 +327,7 @@ par&aacute;metro sin saltos..</p></td>
 </tr><tr>
   <td><p><img src="midibox64_tutor/cs08.gif" alt="PotMode" height="38" width="194"></p><p class="INFO">Comportamiento de Pote&nbsp;</p></td>
   <td>
-    <p class="INFO">(Las ideas de estos modos son de&nbsp;<a href="mailto:frankgl@cyberway.com.sg">Frank</a> y <a href="mailto:klive@smug.adelaide.edu.au">Kieran</a>. Las descripciones est&aacute;n parcialmente fusiladas del "Access Virus Synthesizer Manual". Copyright 2001 de <a href="http://www.access-music.de" target="_blank">Access Music GmbH</a>. Ver el <a href="http://forum.ucapps.de">Foro MIDIbox</a> para m&aacute;s detalles)</p>
+    <p class="INFO">(Las ideas de estos modos son de&nbsp;<a href="mailto:frankgl@cyberway.com.sg">Frank</a> y <a href="mailto:klive@smug.adelaide.edu.au">Kieran</a>. Las descripciones est&aacute;n parcialmente fusiladas del "Access Virus Synthesizer Manual". Copyright 2001 de <a href="http://www.access-music.de" target="_blank">Access Music GmbH</a>. Ver el <a href="https://forum.midibox.org">Foro MIDIbox</a> para m&aacute;s detalles)</p>
   <table align="center" cellpadding="3" cellspacing="2">
   <tbody><tr>   
      <td><img src="midibox64_tutor/cs46.gif" alt="PotMode 0" height="38" width="194"></td>

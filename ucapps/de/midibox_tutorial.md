@@ -187,7 +187,7 @@ Im folgenden eine Vorstellung der verschiedenen Untermen&uuml;s:
 <tr>
   <td><p><img src="midibox_tutor/mb_m_potmode.jpg" width="161" height="47" alt="PotMode"></p><p class="INFO">Normal, Snapper and Relative Mode</p></td>
   <td>
-    <p class="INFO">(Ideas to this modes were originated by <a href="mailto:frankgl@cyberway.com.sg">Frank</a> and <a href="mailto:klive@smug.adelaide.edu.au">Kieran</a>. The Descriptions are partly quoted from the Access Virus Synthesizer Manual. Copyright 2001 by <a href="http://www.access-music.de" target="_blank">Access Music GmbH</a>. See the <a href="http://forum.ucapps.de">MIDIbox Forum</a> for further details)</p>
+    <p class="INFO">(Ideas to this modes were originated by <a href="mailto:frankgl@cyberway.com.sg">Frank</a> and <a href="mailto:klive@smug.adelaide.edu.au">Kieran</a>. The Descriptions are partly quoted from the Access Virus Synthesizer Manual. Copyright 2001 by <a href="http://www.access-music.de" target="_blank">Access Music GmbH</a>. See the <a href="https://forum.midibox.org">MIDIbox Forum</a> for further details)</p>
   <table align="CENTER" cellspacing="2" cellpadding="3">
   <tr>   
      <td><img src="midibox_tutor/mb_pm0.jpg" width="161" height="47" alt="PotMode 0"></td>
@@ -229,6 +229,6 @@ Doch mit der MIDI Mapping Funktion von <a href="https://www.midiox.com" target="
 
 ## FAQ, Tips & Tricks
 
-Please find the collected knowledge in the [MIDIbox Wiki](https://wiki.midibox.org) and at the [MIDIbox Forum](http://forum.ucapps.de).
+Please find the collected knowledge in the [MIDIbox Wiki](https://wiki.midibox.org) and at the [MIDIbox Forum](https://forum.midibox.org).
 
 <!-- FOOTER -->

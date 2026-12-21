@@ -759,6 +759,6 @@ Vous aveze maintenant deux fa&ccedil;on de contr&ocirc;ler Reaktor:
 
 ## FAQ, Tips & Tricks
 
-Vous trouverez r&eacute;unies sur le&nbsp;[MIDIbox Wiki](https://wiki.midibox.org) et sur le [Forum](http://forum.ucapps.de/) [MIDIbox](http://forum.ucapps.de/)&nbsp;un grand nombre d'informations compl&eacute;mentaires.<a href="http://forum.ucapps.de"></a>
+Vous trouverez r&eacute;unies sur le&nbsp;[MIDIbox Wiki](https://wiki.midibox.org) et sur le [Forum](https://forum.midibox.org) [MIDIbox](https://forum.midibox.org)&nbsp;un grand nombre d'informations compl&eacute;mentaires.
 
 <!-- FOOTER -->

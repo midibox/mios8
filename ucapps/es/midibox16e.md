@@ -76,7 +76,7 @@ chassis, que se puede comprar en <a href="https://www.reichelt.de" target="_blan
       <td class="TABCOLOR2">Extensi&oacute;n de matriz 4x20 LED para LEDs RGB por Ralf Suckow</td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://forum.ucapps.de">MIDIbox Forum</a></td>
+      <td class="TABCOLOR2"><a href="https://forum.midibox.org">MIDIbox Forum</a></td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">Soporte en el Foro MIDIbox</td></tr><tr><td class="TABCOLOR2"><a href="https://wiki.midibox.org" target="_blank">MIDIbox Wiki</a></td>
       <td class="TABCOLOR2">LINK</td>

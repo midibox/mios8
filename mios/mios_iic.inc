@@ -211,7 +211,7 @@ MIOS_IIC_AckSend_Cont
 ;;	call	MIOS_IIC_Stop		; stop IIC
 ;;
 ;;  For more details about the IIC protocol (officially called I2C), see
-;;     http://www.semiconductors.philips.com/buses/i2c/
+;;     https://www.nxp.com/docs/en/user-guide/UM10204.pdf
 ;;
 ;;  An enhanced example with retry can be
 ;;  found at the MBHP_IIC_MIDI page
@@ -228,7 +228,7 @@ MIOS_IIC_AckSend_Cont
 ;;	MIOS_IIC_Stop();		// stop IIC
 ;;
 ;;  For more details about the IIC protocol (officially called I2C), see
-;;     http://www.semiconductors.philips.com/buses/i2c/
+;;     https://www.nxp.com/docs/en/user-guide/UM10204.pdf
 ;;
 ;;  An enhanced example with retry on NAK's can be
 ;;  found at the MBHP_IIC_MIDI page
@@ -288,7 +288,7 @@ MIOS_IIC_ByteSendLoop
 ;;	call	MIOS_IIC_Stop		; stop IIC
 ;;
 ;;  For more details about the IIC protocol (officially called I2C), see
-;;     http://www.semiconductors.philips.com/buses/i2c/
+;;     https://www.nxp.com/docs/en/user-guide/UM10204.pdf
 ;;  C_EXAMPLE:
 ;;
 ;;	// receive three bytes from the IIC slave with ID 0x12
@@ -308,7 +308,7 @@ MIOS_IIC_ByteSendLoop
 ;;	MIOS_IIC_Stop();		// stop IIC
 ;;
 ;;  For more details about the IIC protocol (officially called I2C), see
-;;     http://www.semiconductors.philips.com/buses/i2c/
+;;     https://www.nxp.com/docs/en/user-guide/UM10204.pdf
 ;; --------------------------------------------------------------------------
 MIOS_IIC_ByteReceive
 	SET_BSR	MIOS_IIC_BUFFER
@@ -345,7 +345,7 @@ MIOS_IIC_ByteReceiveLoop
 ;;  FUNCTION: MIOS_IIC_CtrlSet
 ;;  C_DECLARATION: void MIOS_IIC_CtrlSet(unsigned char ctrl)
 ;;  DESCRIPTION: enables the "clock stretching" like specified in 
-;;  the IIC specification http://www.semiconductors.philips.com/buses/i2c/
+;;  the IIC specification https://www.nxp.com/docs/en/user-guide/UM10204.pdf
 ;;  which is required for some IIC slaves which cannot service the bus
 ;;  immediately on a request.
 ;;  NOTE: if enabled, you have to add a 1k pull-up resistor to the SCL line (Pin #22 of the PIC)
