@@ -172,6 +172,6 @@ Forks which are kept unmerged and separate repositories are listed in the table 
 
 Did you extend a MIOS32 application, or write a new one? Please use the <a href="https://github.com/midibox/mios32/issues/new?template=beyond_the_repo.yml" target="_blank">Beyond the Repo issue template</a> in the mios32 repository: it asks for all the information which is needed for the list (project name, link, kind, base, hardware, status and a short description). You can also find it under *Issues* &rarr; *New issue* on GitHub.
 
-Your project should be publicly available on GitHub (or a similar service), and come with a short README.md which explains how to build and use it. Please respect the license of the code you are based on.
+Your project should be publicly available on GitHub (or a similar service), and come with a README.md which explains how to build and use it. Please respect the license of the code you are based on.
 
 <!-- FOOTER -->
