@@ -54,61 +54,22 @@ via MIDI.</p>
               </h2>
  <dd> </dd>
               <dd>
-                <table border="0" cellpadding="0" cellspacing="5" width="100%">
- <tbody>
-                    <tr>
-                      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">les
-mod&egrave;les de PCB peuvent &ecirc;tre ouverts,
-modifi&eacute;s et convertis avec</span><span class="fs-medium">&nbsp;<a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle
-Light</a></span></td>
- </tr>
- <tr>
- <td class="TABCOLOR1"><span class="fs-small"><strong>Module</strong></span></td>
-                      <td class="TABCOLOR1"><span class="fs-small"><strong>Sch&eacute;mas</strong></span></td>
-                      <td class="TABCOLOR1"><span class="fs-small"><strong>Layout</strong></span></td>
-                      <td class="TABCOLOR1"><span class="fs-small"><strong>Aper&ccedil;u<br>
-                      </strong></span></td>
-                    </tr>
- <tr>
- <td class="TABCOLOR2"><i>MBHP_BURNER_V1</i></td>
-                      <td class="TABCOLOR2"><a href="mbhp/mbhp_burner.pdf">mbhp_burner.pdf</a></td>
-                      <td class="TABCOLOR2"><a href="mbhp/mbhp_burner_v1.brd">mbhp_burner_v1.brd</a></td>
-                      <td class="TABCOLOR2"><a href="mbhp/mbhp_burner_v1.gif">mbhp_burner_v1.gif</a></td>
-                    </tr>
-                    <tr>
-                      <td><i>MBHP_BURNER_V1_PLUS</i></td>
-                      <td><a href="mbhp/mbhp_burner.pdf">mbhp_burner.pdf</a> + <a href="mbhp/mbhp_burner_16f88_adapter.pdf">mbhp_burner_16f88_adapter.pdf</a></td>
-                      <td><a href="mbhp/mbhp_burner_v1_plusC.brd">mbhp_burner_v1_plusC.brd</a></td>
-                      <td><a href="mbhp/mbhp_burner_v1_plus.gif">mbhp_burner_v1_plus.gif</a><br>
-                      <a href="mbhp/mbhp_burner_v1_plus.jpg">mbhp_burner_v1_plus.jpg</a></td>
-                    </tr>
-                  </tbody>
-                </table>
+                <p class="DESC"><span class="fs-medium">les mod&egrave;les de PCB peuvent &ecirc;tre ouverts, modifi&eacute;s et convertis avec</span><span class="fs-medium">&nbsp;<a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a></span></p>
+
+<!-- TABLE files bold=0 -->
+! Module | Sch&eacute;mas | Layout | Aper&ccedil;u
+<i>MBHP_BURNER_V1</i> | <a href="mbhp/mbhp_burner.pdf">mbhp_burner.pdf</a> | <a href="mbhp/mbhp_burner_v1.brd">mbhp_burner_v1.brd</a> | <a href="mbhp/mbhp_burner_v1.gif">mbhp_burner_v1.gif</a>
+<i>MBHP_BURNER_V1_PLUS</i> | <a href="mbhp/mbhp_burner.pdf">mbhp_burner.pdf</a> + <a href="mbhp/mbhp_burner_16f88_adapter.pdf">mbhp_burner_16f88_adapter.pdf</a> | <a href="mbhp/mbhp_burner_v1_plusC.brd">mbhp_burner_v1_plusC.brd</a> | <a href="mbhp/mbhp_burner_v1_plus.gif">mbhp_burner_v1_plus.gif</a><br> <a href="mbhp/mbhp_burner_v1_plus.jpg">mbhp_burner_v1_plus.jpg</a>
+<!-- /TABLE -->
               </dd>
  <dd>
-                <table border="0" cellpadding="0" cellspacing="5" width="100%">
- <tbody>
-                    <tr>
- <td colspan="4" class="TABCOLOR1"><span class="fs-medium">Informations
-Compl&eacute;mentaires</span></td>
- </tr>
- <tr>
-                      <td class="TABCOLOR1"><span class="fs-small"><strong>Fichier</strong></span></td>
-                      <td class="TABCOLOR1"><span class="fs-small"><strong>Taille</strong></span></td>
-                      <td class="TABCOLOR1" nowrap="nowrap"><span class="fs-small"><strong>Description</strong></span></td>
-                    </tr>
-    <tr>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_burner_16f88_adapter.pdf">mbhp_burner_16f88_adapter.pdf</a></td>
-      <td class="TABCOLOR2">3k</td>
-      <td class="TABCOLOR2">Adaptateur de programmation pour les PIC16F88 (utilis&eacute;s dans le projet <a href="mbhp_iic_midi.html">MBHP_IIC_MIDI</a>&nbsp;)</td>
-    </tr>
- <tr>
- <td class="TABCOLOR2"><a href="mbhp/mbhp_burner_orderlist.txt">mbhp_burner_orderlist.txt</a></td>
-                      <td class="TABCOLOR2">1k</td>
- <td class="TABCOLOR2">liste de commande chez <a href="https://www.reichelt.de/" target="_blank">Reichelt</a>&nbsp;</td>
-                    </tr>
-                  </tbody>
-                </table>
+                
+<!-- TABLE files bold=0 -->
+# Informations Compl&eacute;mentaires
+! Fichier | Taille | Description
+<a href="mbhp/mbhp_burner_16f88_adapter.pdf">mbhp_burner_16f88_adapter.pdf</a> | 3k | Adaptateur de programmation pour les PIC16F88 (utilis&eacute;s dans le projet <a href="mbhp_iic_midi.html">MBHP_IIC_MIDI</a>&nbsp;)
+<a href="mbhp/mbhp_burner_orderlist.txt">mbhp_burner_orderlist.txt</a> | 1k | liste de commande chez <a href="https://www.reichelt.de/" target="_blank">Reichelt</a>&nbsp;
+<!-- /TABLE -->
               </dd>
             </dl>
 
@@ -118,42 +79,14 @@ Compl&eacute;mentaires</span></td>
                Guide de Soudage </h2>
               <dd> </dd>
               <dd>
-                <table cellpadding="0" cellspacing="0" width="100%">
- <tbody>
-                    <tr>
-                      <td><img src="mbhp/mbhp_burner_1.jpg" border="0" height="272" width="280" alt="Commencez par souder les 2 ponts, ces derniers vous &eacute;vitent d'avoir &agrave; r&eacute;aliser un pcb double-face..."></td>
-                      <td class="TABCOLOR2">Commencez par souder les 2 ponts,
-ces derniers vous &eacute;vitent d'avoir &agrave;
-r&eacute;aliser un pcb double-face (2-layer). Utilisez pour cela le
-reste des pattes de vos r&eacute;sistances et de vos condensateurs
-que vous avez d&eacute;j&agrave; mont&eacute;s, et attendez
-d'avoir fini tous vos modules avant de les jeter! :-)</td>
- </tr>
-                    <tr>
- <td><img src="mbhp/mbhp_burner_2.jpg" border="0" height="250" width="280" alt="Montez les composants: supports pour CI, R&eacute;sistances, Condensateurs, Diodes, Transistors, Connecteurs..."></td>
-                      <td class="TABCOLOR2">Montez les composants: supports pour
-CI,
-R&eacute;sistances, Condensateurs, Diodes, Transistors,
-Connecteurs...</td>
- </tr>
-                    <tr>
- <td><img src="mbhp/mbhp_burner_3.jpg" border="0" height="195" width="281" alt="Avant d'installer les CI dans leurs supports, ajustez le voltage de programmation tel que c'est expliqu&eacute; dans la..."></td>
-                      <td class="TABCOLOR2">Avant d'installer les CI dans leurs
-supports, ajustez le voltage de programmation tel que c'est
-expliqu&eacute; dans la section "Tests".</td>
-                    </tr>
- <tr>
- <td><img src="mbhp/mbhp_burner_4.jpg" border="0" height="180" width="279" alt="Installez ensuite le PIC dans son support et lancez la programmation du PIC."></td>
-                      <td class="TABCOLOR2">Installez ensuite le PIC dans son support
-et lancez la programmation du PIC.</td>
- </tr>
- <tr>
-                      <td><img src="mbhp/mbhp_burner_5.jpg" border="0" height="203" width="281" alt="Le m&ecirc;me circuit sur une platine d'&eacute;ssai."></td>
-                      <td class="TABCOLOR2">Le m&ecirc;me circuit sur une platine
-d'&eacute;ssai.</td>
-                    </tr>
-                  </tbody>
-                </table>
+                
+<!-- TABLE steps bold=0 -->
+<img src="mbhp/mbhp_burner_1.jpg" height="272" width="280" alt="Commencez par souder les 2 ponts, ces derniers vous &eacute;vitent d'avoir &agrave; r&eacute;aliser un pcb double-face..."> | Commencez par souder les 2 ponts, ces derniers vous &eacute;vitent d'avoir &agrave; r&eacute;aliser un pcb double-face (2-layer). Utilisez pour cela le reste des pattes de vos r&eacute;sistances et de vos condensateurs que vous avez d&eacute;j&agrave; mont&eacute;s, et attendez d'avoir fini tous vos modules avant de les jeter! :-)
+<img src="mbhp/mbhp_burner_2.jpg" height="250" width="280" alt="Montez les composants: supports pour CI, R&eacute;sistances, Condensateurs, Diodes, Transistors, Connecteurs..."> | Montez les composants: supports pour CI, R&eacute;sistances, Condensateurs, Diodes, Transistors, Connecteurs...
+<img src="mbhp/mbhp_burner_3.jpg" height="195" width="281" alt="Avant d'installer les CI dans leurs supports, ajustez le voltage de programmation tel que c'est expliqu&eacute; dans la..."> | Avant d'installer les CI dans leurs supports, ajustez le voltage de programmation tel que c'est expliqu&eacute; dans la section "Tests".
+<img src="mbhp/mbhp_burner_4.jpg" height="180" width="279" alt="Installez ensuite le PIC dans son support et lancez la programmation du PIC."> | Installez ensuite le PIC dans son support et lancez la programmation du PIC.
+<img src="mbhp/mbhp_burner_5.jpg" height="203" width="281" alt="Le m&ecirc;me circuit sur une platine d'&eacute;ssai."> | Le m&ecirc;me circuit sur une platine d'&eacute;ssai.
+<!-- /TABLE -->
               </dd>
  <dd>
                 <p class="DESC">Michael Klein a r&eacute;dig&eacute; un

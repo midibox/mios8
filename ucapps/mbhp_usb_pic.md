@@ -101,55 +101,23 @@ Since this happens multiple times during the transfer of a SysEx stream, the rec
 <dl>
    <dt><h2>  Download </h2></dt>
    <dd>
-   <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
-    <tr>
-      <td colspan="4" class="TABCOLOR1">PCB data, can be viewed, modified and converted with <a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a>. The .pdf based schematic has been created with <a href="https://opencircuitdesign.com/xcircuit" target="_blank">xcircuit</a>. There are no special eagle schematics available, since components have been netlisted in the .brd file directly!</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Module</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Schematic</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Layout Data</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Quick-view</strong></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><i>MBHP_USB_PIC18F4550_V1</i></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_usb_pic18f4550.pdf">mbhp_usb_pic18f4550.pdf</a></td>
-      <td class="TABCOLOR2">-</td>
-      <td class="TABCOLOR2">-</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><i>MBHP_USB_PIC18F2550_V1</i></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_usb_pic18f2550.pdf">mbhp_usb_pic18f2550.pdf</a></td>
-      <td class="TABCOLOR2">-</td>
-      <td class="TABCOLOR2">-</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><i>MBHP_USB_PIC_WITH_IIC</i></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_usb_pic_with_iic.pdf">mbhp_usb_pic_with_iic.pdf</a></td>
-      <td class="TABCOLOR2">-</td>
-      <td class="TABCOLOR2">-</td>
-    </tr>
-  </table></dd>
-  <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
-    <tr>
-      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">Firmware and Bootloader</span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>File</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Size</strong></span></td>
-      <td nowrap class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_usb_pic_v1_1.zip">mbhp_usb_pic_v1_1.zip</a></td>
-      <td class="TABCOLOR2">42k</td>
-      <td class="TABCOLOR2">MBHP_USB_PIC firmware + source code</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><a href="mbhp/microchip_usb_bootloader.zip">microchip_usb_bootloader.zip</a></td>
-      <td class="TABCOLOR2">988k</td>
-      <td class="TABCOLOR2">The USB bootloader which I downloaded from the <a href="https://www.microchip.com" target="_blank">Microchip Website</a> anno 2005. I wasn't able to find it there anymore, but I guess that it's burried somewhere under... don't know... however, this version runs fine!</td>
-    </tr>
-  </table></dd>
+   <dd><p class="DESC">PCB data, can be viewed, modified and converted with <a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a>. The .pdf based schematic has been created with <a href="https://opencircuitdesign.com/xcircuit" target="_blank">xcircuit</a>. There are no special eagle schematics available, since components have been netlisted in the .brd file directly!</p>
+
+<!-- TABLE files bold=0 -->
+! Module | Schematic | Layout Data | Quick-view
+<i>MBHP_USB_PIC18F4550_V1</i> | <a href="mbhp/mbhp_usb_pic18f4550.pdf">mbhp_usb_pic18f4550.pdf</a> | - | -
+<i>MBHP_USB_PIC18F2550_V1</i> | <a href="mbhp/mbhp_usb_pic18f2550.pdf">mbhp_usb_pic18f2550.pdf</a> | - | -
+<i>MBHP_USB_PIC_WITH_IIC</i> | <a href="mbhp/mbhp_usb_pic_with_iic.pdf">mbhp_usb_pic_with_iic.pdf</a> | - | -
+<!-- /TABLE -->
+</dd>
+  <dd>
+<!-- TABLE files bold=0 -->
+# Firmware and Bootloader
+! File | Size | Description
+<a href="mbhp/mbhp_usb_pic_v1_1.zip">mbhp_usb_pic_v1_1.zip</a> | 42k | MBHP_USB_PIC firmware + source code
+<a href="mbhp/microchip_usb_bootloader.zip">microchip_usb_bootloader.zip</a> | 988k | The USB bootloader which I downloaded from the <a href="https://www.microchip.com" target="_blank">Microchip Website</a> anno 2005. I wasn't able to find it there anymore, but I guess that it's burried somewhere under... don't know... however, this version runs fine!
+<!-- /TABLE -->
+</dd>
   </dd>
 </dl>
 

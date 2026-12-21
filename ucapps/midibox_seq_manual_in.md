@@ -39,7 +39,7 @@ So far we only noticed a minor issue when an app changes the number of USB MIDI 
 - connect the core module to USB again
 
 Thereafter you should see an interface with the new names and the right number of USB MIDI Ports:
-<a href="mios32/macos_midi_setup.png"><img src="mios32/macos_midi_setup.png" width="550" alt="Thereafter you should see an interface with the new names and the right number of USB MIDI Ports"></a>
+<a href="mios32/macos_midi_setup.png"><img class="full" src="mios32/macos_midi_setup.png" width="1528" height="452" alt="Thereafter you should see an interface with the new names and the right number of USB MIDI Ports"></a>
 
 ## Getting SD Card ready for next steps
 

@@ -125,152 +125,65 @@ Prices and ordering numbers are from <a href="https://www.reichelt.de" target="_
 **Note:** The PIC18F4685 is a quite new microcontroller, which is unfortunately hard to find in common webshops yet.\
 <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV</a> did a batch order and provides the PIC with preburned Bootloader and MIOS for an extremely fair price to the community (**$9.95 !!!** Compare it with stock listings under [findchips.com](https://www.findchips.com) and you won't find cheaper offerings for single parts!)\
 Doc is doing the distribution for Europe for those guys who want to save shipping costs - just contact him in the <a href="https://forum.midibox.org" target="_blank">MIDIbox Forum</a>
-<table width="100%" border="0" cellspacing="5" cellpadding="0">
-    <tr>
-      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Minimal requirements</strong></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Part</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
-      <td class="TABCOLOR1" width="120"><span class="fs-small"><strong>Price</strong></span></td>
-    </tr>
-    <tr>
-    </tr><tr>
-      <td class="TABCOLOR2"><a href="mbhp_core.html">1 MBHP_CORE</a><br>module</td>
-      <td class="TABCOLOR2">the brain of MIDIbox SID<br><b>It must be stuffed with a PIC18F4685 !!!</b></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_core_orderlist.txt">Parts: ca. 20 EUR</a><br>
-                          PCB: ca. 6 EUR</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><a href="mbhp_sid.html">1 MBHP_SID</a><br>module</td>
-      <td class="TABCOLOR2">Module which is stuffed with the SID and includes an audio amplifier and the serial bus interface to the core.</td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_sid_orderlist.txt">Parts: ca. 5 EUR</a><br>
-                          PCB: ca. 5 EUR</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2">SID chip</td>
-      <td class="TABCOLOR2">Canibalized from an old C64 (e.g. purchased on EBay), or ordered from hardware resellers (keyword: Hong Kong)</td>
-      <td class="TABCOLOR2">0..20 EUR</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><a href="mbhp_bankstick.html">BankStick</a></td>
-      <td class="TABCOLOR2">at least 1 x 24LC512-I/P, Part #4915665 from <a href="https://www.farnell.com" target="_blank">Farnell</a>, Part #579-24LC512-I/P from <a href="https://www.mouser.com" target="_blank">Mouser</a>, Part #24LC512 from <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV</a>.</td>
-      <td class="TABCOLOR2">ca. 3 EUR</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2">1k resistor</td>
-      <td class="TABCOLOR2">one 1k resistor is required for the CAN receive input (J15:D3 of the core module), even when no slaves are connected to the core!</td>
-      <td class="TABCOLOR2">0.10 EUR</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2">PSU</td>
-      <td class="TABCOLOR2">A power supply unit - either AC or DC, ca. 12V for the CORE/SID module with 8580 or 15V for CORE/SID module with 6581, ca. 500 mA. Although normaly 6-9V are recommended for the core module, it can be supplied from the same source like the SID due to the low power consumption (the 7805 doesn't get too hot). See also the <a href="mbhp_sid.html">MBHP_SID</a> page how to re-use the original C64 PSU.
-</td>
-      <td class="TABCOLOR2">ca. 0..6 EUR</td>
-    </tr>
-    <tr>
-      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Stereo SID</strong></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><a href="mbhp_sid.html">+1 MBHP_SID</a><br>module</td>
-      <td class="TABCOLOR2">same like above</td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_sid_orderlist.txt">Parts: ca. 5 EUR</a><br>
-                          PCB: ca. 5 EUR</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2">+1 SID chip</td>
-      <td class="TABCOLOR2">Canibalized from an old C64 (e.g. purchased on EBay), or ordered from hardware resellers (keyword: Hong Kong)</td>
-      <td class="TABCOLOR2">0..20 EUR</td>
-    </tr>
-    <tr>
-      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Minimal Control Unit</strong></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Part</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
-      <td class="TABCOLOR1" width="120"><span class="fs-small"><strong>Price</strong></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><a href="mbhp_lcd.html">2x20 LCD</a></td>
-      <td class="TABCOLOR2">e.g. Part #LCD 202A LED from <a href="https://www.reichelt.de" target="_blank">Reichelt</a></td>
-      <td class="TABCOLOR2">ca. 10..15 EUR</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><a href="mbhp_din.html">DINX2</a><br>module</td>
-      <td class="TABCOLOR2">premade PCBs are not available for this small circuit, so you have to build it on a vectorboard. Alternatively you could use a DINX4 module</td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_dinx4_orderlist.txt">Parts: ca. 5 EUR</a><br>
-                          PCB: ca. 5 EUR</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2">1 encoder</td>
-      <td class="TABCOLOR2">A detented encoder is recommended for precise data entry, for example M-SW-ROT from <a href="https://www.voti.nl/winkel/producten.html#M-SW-ROT" target="_blank">Voti</a> or the Bourns encoders from <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV's Shop</a> </td>
-      <td class="TABCOLOR2">ca. 1..2 EUR</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2">9 buttons</td>
-      <td class="TABCOLOR2">for example "TASTER 3301D"</td>
-      <td class="TABCOLOR2">1.17 EUR</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2">Veroboard</td>
-      <td class="TABCOLOR2">buttons/encoders/LCD can be simply stuffed on a verboard, e.g. H25PR200 from <a href="https://www.reichelt.de" target="_blank">Reichelt</a></td>
-      <td class="TABCOLOR2">2.25 EUR</td>
-    </tr>
-    <tr>
-      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Multi SID solution</strong></span></td>
-    </tr>
-    <tr>
-      <td colspan="3" class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
-    </tr>
-    <tr>
-      <td colspan="3" class="TABCOLOR2">
-      Additional parts and modules:<br>
-      <ul class="CL">
-        <li>n x core modules</li>
-        <li>n x 1N4148 diodes (for CAN bus)</li>
-        <li>m x SID modules</li>
-        <li>the minimal control unit (see above)</li>
-        <li>an improved PSU (ca. 800 mA) - the C64 PSU should be preferred due to the separate +5V output for the core modules
-        </li><li>4 additional buttons</li>
-        <li>a <a href="mbhp_dout.html">DOUTX1</a> module</li>
-        <li>7 LEDs</li>
-      </ul>
-      </td>
-    </tr>
-    <tr>
-      <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Complete Control Surface (Step C)</strong></span></td>
-    </tr>
-    <tr>
-      <td colspan="3" class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
-    </tr>
-    <tr>
-      <td colspan="3" class="TABCOLOR2">
-      Additional parts and modules:<br>
-      <ul class="CL">
-        <li>n x core modules</li>
-        <li>m x SID modules</li>
-        <li>the minimal control unit (see above)</li>
-        <li>an improved PSU (ca. 1A) - the C64 PSU should be preferred due to the separate +5V output for the core module(s)
-        </li><li>3 <a href="mbhp_din.html">DINX4</a> modules</li>
-        <li>2 <a href="mbhp_dout.html">DOUTX4</a> modules</li>
-        <li>14 additional rotary encoders (in difference to the datawheel, non-detented encoders are recommended here, but detented will also work fine, for example M-SW-ROT from <a href="https://www.voti.nl/winkel/producten.html#M-SW-ROT" target="_blank">Voti</a> or the Bourns encoders from <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV's Shop</a>)</li>
-        <li>32 additional buttons</li>
-        <li>99 LEDs</li>
-        <li>ca. 2-3 veroboards for mounting the buttons/encoders/LEDs</li>
-        <li>a nice frontpanel</li>
-      </ul>
-      Costs: most expensive parts are the rotary encoders (ca. 15 EUR) and especially the frontpanel (selfmade ca. 25 EUR + a lot of time, premade ca. 100..150 EUR!)
-      </td>
-    </tr>
-  </table>
+
+<!-- TABLE parts -->
+! Part | Description | Price
+# Minimal requirements
+[1 MBHP_CORE](mbhp_core.html) module | the brain of MIDIbox SID<br>**It must be stuffed with a PIC18F4685 !!!** | [Parts: ca. 20 EUR](mbhp/mbhp_core_orderlist.txt)<br>PCB: ca. 6 EUR
+[1 MBHP_SID](mbhp_sid.html) module | Module which is stuffed with the SID and includes an audio amplifier and the serial bus interface to the core. | [Parts: ca. 5 EUR](mbhp/mbhp_sid_orderlist.txt)<br>PCB: ca. 5 EUR
+SID chip | Canibalized from an old C64 (e.g. purchased on EBay), or ordered from hardware resellers (keyword: Hong Kong) | 0..20 EUR
+[BankStick](mbhp_bankstick.html) | at least 1 x 24LC512-I/P, Part #4915665 from [Farnell](https://www.farnell.com), Part #579-24LC512-I/P from [Mouser](https://www.mouser.com), Part #24LC512 from [SmashTV](http://mbhp.coinoptech.com). | ca. 3 EUR
+1k resistor | one 1k resistor is required for the CAN receive input (J15:D3 of the core module), even when no slaves are connected to the core! | 0.10 EUR
+PSU | A power supply unit - either AC or DC, ca. 12V for the CORE/SID module with 8580 or 15V for CORE/SID module with 6581, ca. 500 mA. Although normaly 6-9V are recommended for the core module, it can be supplied from the same source like the SID due to the low power consumption (the 7805 doesn't get too hot). See also the [MBHP_SID](mbhp_sid.html) page how to re-use the original C64 PSU. | ca. 0..6 EUR
+# Stereo SID
+[+1 MBHP_SID](mbhp_sid.html) module | same like above | [Parts: ca. 5 EUR](mbhp/mbhp_sid_orderlist.txt)<br>PCB: ca. 5 EUR
++1 SID chip | Canibalized from an old C64 (e.g. purchased on EBay), or ordered from hardware resellers (keyword: Hong Kong) | 0..20 EUR
+# Minimal Control Unit
+[2x20 LCD](mbhp_lcd.html) | e.g. Part #LCD 202A LED from [Reichelt](https://www.reichelt.de) | ca. 10..15 EUR
+[DINX2](mbhp_din.html) module | premade PCBs are not available for this small circuit, so you have to build it on a vectorboard. Alternatively you could use a DINX4 module | [Parts: ca. 5 EUR](mbhp/mbhp_dinx4_orderlist.txt)<br>PCB: ca. 5 EUR
+1 encoder | A detented encoder is recommended for precise data entry, for example M-SW-ROT from [Voti](https://www.voti.nl/winkel/producten.html#M-SW-ROT) or the Bourns encoders from [SmashTV's Shop](http://mbhp.coinoptech.com) | ca. 1..2 EUR
+9 buttons | for example "TASTER 3301D" | 1.17 EUR
+Veroboard | buttons/encoders/LCD can be simply stuffed on a verboard, e.g. H25PR200 from [Reichelt](https://www.reichelt.de) | 2.25 EUR
+<!-- /TABLE -->
+
+### Multi SID solution
+
+Additional parts and modules:
+
+- n x core modules
+- n x 1N4148 diodes (for CAN bus)
+- m x SID modules
+- the minimal control unit (see above)
+- an improved PSU (ca. 800 mA) - the C64 PSU should be preferred due to the separate +5V output for the core modules
+- 4 additional buttons
+- a [DOUTX1](mbhp_dout.html) module
+- 7 LEDs
+
+### Complete Control Surface (Step C)
+
+Additional parts and modules:
+
+- n x core modules
+- m x SID modules
+- the minimal control unit (see above)
+- an improved PSU (ca. 1A) - the C64 PSU should be preferred due to the separate +5V output for the core module(s)
+- 3 [DINX4](mbhp_din.html) modules
+- 2 [DOUTX4](mbhp_dout.html) modules
+- 14 additional rotary encoders (in difference to the datawheel, non-detented encoders are recommended here, but detented will also work fine, for example M-SW-ROT from <a href="https://www.voti.nl/winkel/producten.html#M-SW-ROT" target="_blank">Voti</a> or the Bourns encoders from <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV's Shop</a>)
+- 32 additional buttons
+- 99 LEDs
+- ca. 2-3 veroboards for mounting the buttons/encoders/LEDs
+- a nice frontpanel
+
+Costs: most expensive parts are the rotary encoders (ca. 15 EUR) and especially the frontpanel (selfmade ca. 25 EUR + a lot of time, premade ca. 100..150 EUR!)
 
 ## Complete PCB
 
 The modular approach used in [MBHP](mbhp.html) has the high advantage of improved exchangeability and testability. On the other hand, MIDIbox SID V2 has reached a level, where up to 20 modules are involved, which doesn't make it easy to bring everything into a case. Not for forget, that a single PCB saves costs and makes the hardware more robust.
 
-Wilba has created a customized PCB for his MB-6582, that he has introduced in the <a href="https://www.midibox.org/dokuwiki/doku.php?id=wilba_mb_6582" target="_blank">Wiki</a>. A batch order of these PCBs has been started for those people who are interested in an all-in-one solution - details can be found in the Wiki.
+Wilba has created a customized PCB for his MB-6582, that he has introduced in the <a href="https://www.midibox.org/dokuwiki/doku.php?id=wilba_mb_6582" target="_blank">Wiki</a>. Batch orders are not handled by Wilba anymore, but for those people who are interested in an all-in-one solution, the PCBs are available at Modular Addict: <a href="https://modularaddict.com//mb6582-sid-synth-main-pcb-midibox" target="_blank">MB-6582 Main PCB</a> and <a href="https://modularaddict.com//mb6582-sid-synth-control-pcb-midibox" target="_blank">MB-6582 Control PCB</a>.
 
-**Update:** Wilba has created another project called "sammichSID", details in the <a href="https://www.midibox.org/dokuwiki/sammichsid" target="_blank">Wiki</a>
+**Note:** Wilba has also created another project called "sammichSID", details in the <a href="https://www.midibox.org/dokuwiki/sammichsid" target="_blank">Wiki</a>. The sammichSID PCBs can't be ordered anymore.
 
 ## Resources
 

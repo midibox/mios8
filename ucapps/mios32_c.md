@@ -375,10 +375,26 @@ Informations about the precompiled gcc toolchain and installation instructions c
     <td><span class="NORM">#029: Fast Scan Matrix for velocity sensitive Keyboard</span></td>
   </tr>
 </table>
-<h2>MIOS32 Flowchart</h2>
-<div><a href="mios32/mios32_flowchart.png"><img src="mios32/mios32_flowchart.png" width="550"></a></div>
+</ul>
+
+## AI Assistants
+
+MIOS32 applications can be developed together with AI coding assistants like [Claude Code](https://www.anthropic.com/claude-code) or [GitHub Copilot](https://github.com/features/copilot) (background: see [MIOS32 and AI Assistants](mios.html)). The [MIOS32 repository](https://github.com/midibox/mios32) contains the knowledge and procedures for both tools, so that also users without much programming experience can enhance an application by themselves.
+
+Just open the repository (or an application folder) in VS Code or in a terminal, and describe the change you want. The assistant reads:
+- **Knowledge files** in `.github/instructions/`: general MIOS32 facts (cores, build, memory, tasks, safety rules for physical devices), and per application, e.g. MIDIbox SEQ V4
+- **Rules of the maintainer** in `.github/copilot-instructions.md`, e.g. memory comes first: ask before a change needs more RAM
+- **Skills** in `.claude/skills/`: step by step procedures which can be started with a command, e.g. `/app-setup` (prepare an application), `/app-tests` (run and write tests), `/memcheck` (flash and RAM consumption), `/device-upload` (upload to a MIDIbox after a run in the virtual prototype)
+
+Every change is tested with `make test` in the application folder. Some applications can also run in a virtual prototype (`make test-virtual`, the original firmware in the [Renode](https://renode.io) emulator), so that a change can be checked w/o hardware before it is uploaded to the MIDIbox.
+
+The skills will be continuously enhanced with the knowledge of the authors. If your session finds something worth keeping, please add it to the matching file and share it via a pull request!
+
+Note that the AI content has been created and is used with Claude Code. It follows the GitHub Copilot conventions and should work with Copilot as well, but this is untested so far; feedback is welcome. All details can be found in <a href="https://github.com/midibox/mios32/blob/master/README_AI.md" target="_blank">README_AI.md</a>.
+
+<h2>Runtime Flow: from Reset to the APP Hooks</h2>
+<div><a href="mios32/mios32_flowchart.png"><img class="full" src="mios32/mios32_flowchart.png" width="550"></a></div>
 <h2>Doxygen Doc</h2>
 <p class="DESC">An automatically generated documentation about the APIs is available under: <a href="https://midibox.org/mios32/manual" target="_blank">https://midibox.org/mios32/manual</a></p>
-</ul>
 
 <!-- FOOTER -->

@@ -2,133 +2,63 @@
 
 # MIDIbox Hardware Platform, AOUT Module
 
-<div><img src="mbhp/mbhp_aout_main.jpg" width="600" height="390"></div>
+<div><img class="full" src="mbhp/mbhp_aout_main.jpg" width="600" height="390"></div>
 
 The AOUT module provides 8 control voltage (CV) outputs with 12 bit resolution and 2 gate outputs. It is used by various MIDIbox projects to control analog synthesizers and/or FX gear.
 <dl>
    <dt><h2>  Download </h2></dt>
    <dd>
-   <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
-    <tr>
-      <td colspan="4" class="TABCOLOR1">PCB data, can be viewed, modified and converted with <a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a>. The .pdf based schematic has been created with <a href="https://opencircuitdesign.com/xcircuit" target="_blank">xcircuit</a>. There are no special eagle schematics available, since components have been netlisted in the .brd file directly!</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Module</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Schematic</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Layout Data</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Quick-view</strong></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><i>MBHP_AOUT_V1</i></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_aout.pdf">mbhp_aout.pdf</a></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_aout_v1.brd">mbhp_aout_v1.brd</a></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_aout_v1.gif">mbhp_aout_v1.gif</a></td>
-    </tr>
-  </table></dd>
-  <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
-    <tr>
-      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">Additional informations</span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>File</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Size</strong></span></td>
-      <td nowrap class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_aout_orderlist.txt">mbhp_aout_orderlist.txt</a></td>
-      <td class="TABCOLOR2">1k</td>
-      <td class="TABCOLOR2"><a href="https://www.reichelt.de/" target="_blank">Reichelt</a> orderlist</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><a href="https://www.midibox.org/dokuwiki/doku.php?id=bipolar_12v_psu">bipolar_12v_psu</a></td>
-      <td class="TABCOLOR2">Wiki</td>
-      <td class="TABCOLOR2">Wiki article about bipolar PSUs (required to get a +/- 12V voltage)</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_aout_balanced_cv.pdf">mbhp_aout_balanced_cv.pdf</a></td>
-      <td class="TABCOLOR2">2k</td>
-      <td class="TABCOLOR2">Balanced output extension, e.g. for a CV range of -5V/+5V</td>
-    </tr>
-  </table></dd>
+   <dd><p class="DESC">PCB data, can be viewed, modified and converted with <a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a>. The .pdf based schematic has been created with <a href="https://opencircuitdesign.com/xcircuit" target="_blank">xcircuit</a>. There are no special eagle schematics available, since components have been netlisted in the .brd file directly!</p>
+
+<!-- TABLE files bold=0 -->
+! Module | Schematic | Layout Data | Quick-view
+<i>MBHP_AOUT_V1</i> | <a href="mbhp/mbhp_aout.pdf">mbhp_aout.pdf</a> | <a href="mbhp/mbhp_aout_v1.brd">mbhp_aout_v1.brd</a> | <a href="mbhp/mbhp_aout_v1.gif">mbhp_aout_v1.gif</a>
+<!-- /TABLE -->
+</dd>
+  <dd>
+<!-- TABLE files bold=0 -->
+# Additional informations
+! File | Size | Description
+<a href="mbhp/mbhp_aout_orderlist.txt">mbhp_aout_orderlist.txt</a> | 1k | <a href="https://www.reichelt.de/" target="_blank">Reichelt</a> orderlist
+<a href="https://www.midibox.org/dokuwiki/doku.php?id=bipolar_12v_psu">bipolar_12v_psu</a> | Wiki | Wiki article about bipolar PSUs (required to get a +/- 12V voltage)
+<a href="mbhp/mbhp_aout_balanced_cv.pdf">mbhp_aout_balanced_cv.pdf</a> | 2k | Balanced output extension, e.g. for a CV range of -5V/+5V
+<!-- /TABLE -->
+</dd>
   </dd>
 </dl>
 
 <dl>
    <dt><h2>  Pinning </h2></dt>
    <dd>
-   <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
+   <dd>
 <p class="INFO">Following projects support the MBHP_AOUT module - in general the MAX525 has to be connected to J10 of the core module, some applications require a different pinning if J10 is shared with other modules:<br>
    </p><dl>
-     <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
-     <tr>
-       <td class="TABCOLOR1"><span class="fs-small"><strong>Schematic</strong></span></td>
-       <td class="TABCOLOR1"><span class="fs-small"><strong>AOUT:J1:CS</strong></span></td>
-       <td class="TABCOLOR1"><span class="fs-small"><strong>AOUT:J1:SI</strong></span></td>
-       <td class="TABCOLOR1"><span class="fs-small"><strong>AOUT:J1:SC</strong></span></td>
-     </tr>
-     <tr>
-       <td class="TABCOLOR2"><a href="midibox_cv/mbcv_aout_interconnections.pdf">AOUT Example</a></td>
-       <td class="TABCOLOR2"><span class="fs-small"><strong>CORE:J10:SO (RC5)</strong></span></td>
-       <td class="TABCOLOR2"><span class="fs-small"><strong>CORE:J10:RC (RC4)</strong></span></td>
-       <td class="TABCOLOR2"><span class="fs-small"><strong>CORE:J10:MD (RD5)</strong></span></td>
-     </tr>
-     <tr>
-       <td class="TABCOLOR2"><a href="midibox_cv/mbcv_aout_interconnections.pdf">MIDIbox CV</a></td>
-       <td class="TABCOLOR2"><span class="fs-small"><strong>CORE:J10:SO (RC5)</strong></span></td>
-       <td class="TABCOLOR2"><span class="fs-small"><strong>CORE:J10:RC (RC4)</strong></span></td>
-       <td class="TABCOLOR2"><span class="fs-small"><strong>CORE:J10:MD (RD5)</strong></span></td>
-     </tr>
-     <tr>
-       <td class="TABCOLOR2"><a href="midibox_sid/mbsid_aout_interconnections.pdf">MIDIbox SID</a></td>
-       <td class="TABCOLOR2"><span class="fs-small"><strong>CORE:J6:SI (RC3)</strong></span></td>
-       <td class="TABCOLOR2"><span class="fs-small"><strong>CORE:J6:SC (RC1)</strong></span></td>
-       <td class="TABCOLOR2"><span class="fs-small"><strong>CORE:J6:RC (RC0)</strong></span></td>
-     </tr>
-     <tr>
-       <td class="TABCOLOR2"><a href="midibox_fm/mbfm_aout_interconnections.pdf">MIDIbox FM</a></td>
-       <td class="TABCOLOR2"><span class="fs-small"><strong>CORE:J6:SI (RC3)</strong></span></td>
-       <td class="TABCOLOR2"><span class="fs-small"><strong>CORE:J6:SC (RC1)</strong></span></td>
-       <td class="TABCOLOR2"><span class="fs-small"><strong>CORE:J6:RC (RC0)</strong></span></td>
-     </tr>
-     <tr>
-       <td class="TABCOLOR2"><a href="midibox_seq/mbseq_aout_interconnections.pdf">MIDIbox SEQ</a></td>
-       <td class="TABCOLOR2"><span class="fs-small"><strong>CORE:J10:SO (RC5)</strong></span></td>
-       <td class="TABCOLOR2"><span class="fs-small"><strong>CORE:J14 (RD4)</strong></span></td>
-       <td class="TABCOLOR2"><span class="fs-small"><strong>CORE:J10:MD (RD5)</strong></span></td>
-     </tr>
-     <tr>
-       <td class="TABCOLOR2"><a href="midibox/mb64_aout_interconnections.pdf">MIDIbox64 (*)</a></td>
-       <td class="TABCOLOR2"><span class="fs-small"><strong>CORE:J10:SO (RC5)</strong></span></td>
-       <td class="TABCOLOR2"><span class="fs-small"><strong>CORE:J10:RC (RC4)</strong></span></td>
-       <td class="TABCOLOR2"><span class="fs-small"><strong>CORE:J8:SO (RD0)</strong></span></td>
-     </tr>
-     <tr>
-       <td class="TABCOLOR2"><a href="midibox16e.html">MIDIbox64E</a></td>
-       <td class="TABCOLOR2" colspan="3"><span class="fs-small">planned</span></td>
-     </tr>
-     </table><p class="INFO">(*) MIDIbox64 supports also the <a href="mbhp_shx8.html">MBHP_SHX8</a> extension for up to 64 CV outputs.</p></dd>
+     <dd>
+<!-- TABLE files bold=0 -->
+! Schematic | AOUT:J1:CS | AOUT:J1:SI | AOUT:J1:SC
+<a href="midibox_cv/mbcv_aout_interconnections.pdf">AOUT Example</a> | <strong>CORE:J10:SO (RC5)</strong> | <strong>CORE:J10:RC (RC4)</strong> | <strong>CORE:J10:MD (RD5)</strong>
+<a href="midibox_cv/mbcv_aout_interconnections.pdf">MIDIbox CV</a> | <strong>CORE:J10:SO (RC5)</strong> | <strong>CORE:J10:RC (RC4)</strong> | <strong>CORE:J10:MD (RD5)</strong>
+<a href="midibox_sid/mbsid_aout_interconnections.pdf">MIDIbox SID</a> | <strong>CORE:J6:SI (RC3)</strong> | <strong>CORE:J6:SC (RC1)</strong> | <strong>CORE:J6:RC (RC0)</strong>
+<a href="midibox_fm/mbfm_aout_interconnections.pdf">MIDIbox FM</a> | <strong>CORE:J6:SI (RC3)</strong> | <strong>CORE:J6:SC (RC1)</strong> | <strong>CORE:J6:RC (RC0)</strong>
+<a href="midibox_seq/mbseq_aout_interconnections.pdf">MIDIbox SEQ</a> | <strong>CORE:J10:SO (RC5)</strong> | <strong>CORE:J14 (RD4)</strong> | <strong>CORE:J10:MD (RD5)</strong>
+<a href="midibox/mb64_aout_interconnections.pdf">MIDIbox64 (*)</a> | <strong>CORE:J10:SO (RC5)</strong> | <strong>CORE:J10:RC (RC4)</strong> | <strong>CORE:J8:SO (RD0)</strong>
+<a href="midibox16e.html">MIDIbox64E</a> | planned |  | 
+<!-- /TABLE -->
+<p class="INFO">(*) MIDIbox64 supports also the <a href="mbhp_shx8.html">MBHP_SHX8</a> extension for up to 64 CV outputs.</p></dd>
    </dl>
-  </table></dd>
+  </dd>
 </dd></dl>
 
 <dl>
   <dt><h2>  Soldering Guide </h2></dt>
   <dd>
-  <dd><table cellspacing="0" cellpadding="0">
-    <tr>
-      <td><img src="mbhp/mbhp_aout_1.jpg" width="280" height="213" border="0" alt="Start with soldering the 3 bridges which save you from creating a 2-layer board."></td>
-      <td class="TABCOLOR2">Start with soldering the 3 bridges which save you from creating a 2-layer board. You can use the cutted legs of caps and resistors, before you throw them away after you finished all the modules! :-)</td>
-    </tr>
-    <tr>
-      <td><img src="mbhp/mbhp_aout_2.jpg" width="280" height="210" border="0" alt="Mount the MAX6007B shunt at the backside of the PCB."></td>
-      <td class="TABCOLOR2">Mount the MAX6007B shunt at the backside of the PCB. The side with the single leg goes to the single copper square on your PCB. The two legs on the other side of the 6007 connect to the copper trace and the ground plane. Make sure that you heat up the ground plane with a little bit of solder before you put the 6007 in place. The ground plane will absorb an awful lot of heat, and if your 6007 is already there when you are trying to heat it up it will be fried.
-</td>
-    </tr>
-    <tr>
-      <td><img src="mbhp/mbhp_aout_3.jpg" width="280" height="219" border="0" alt="Mount all the parts except for the ICs and check the power supply voltages (see schematic)."></td>
-      <td class="TABCOLOR2">Mount all the parts except for the ICs and check the power supply voltages (see <a href="mbhp/mbhp_aout.pdf">schematic</a>).<br>Thereafter put the ICs into the socket and measure the voltages again.<br>Connect the PCB to your MIDIbox - the pinning depends on the application, see above. It's a good idea to start with the <a href="midibox_cv_v1.html">MIDIbox CV</a> application in order to test the module before using another application, since the calibration is easier.</td>
-    </tr>
-  </table></dd>
+  <dd>
+<!-- TABLE steps bold=0 -->
+<img src="mbhp/mbhp_aout_1.jpg" width="280" height="213" alt="Start with soldering the 3 bridges which save you from creating a 2-layer board."> | Start with soldering the 3 bridges which save you from creating a 2-layer board. You can use the cutted legs of caps and resistors, before you throw them away after you finished all the modules! :-)
+<img src="mbhp/mbhp_aout_2.jpg" width="280" height="210" alt="Mount the MAX6007B shunt at the backside of the PCB."> | Mount the MAX6007B shunt at the backside of the PCB. The side with the single leg goes to the single copper square on your PCB. The two legs on the other side of the 6007 connect to the copper trace and the ground plane. Make sure that you heat up the ground plane with a little bit of solder before you put the 6007 in place. The ground plane will absorb an awful lot of heat, and if your 6007 is already there when you are trying to heat it up it will be fried.
+<img src="mbhp/mbhp_aout_3.jpg" width="280" height="219" alt="Mount all the parts except for the ICs and check the power supply voltages (see schematic)."> | Mount all the parts except for the ICs and check the power supply voltages (see <a href="mbhp/mbhp_aout.pdf">schematic</a>).<br>Thereafter put the ICs into the socket and measure the voltages again.<br>Connect the PCB to your MIDIbox - the pinning depends on the application, see above. It's a good idea to start with the <a href="midibox_cv_v1.html">MIDIbox CV</a> application in order to test the module before using another application, since the calibration is easier.
+<!-- /TABLE -->
+</dd>
   </dd>
 </dl>
 

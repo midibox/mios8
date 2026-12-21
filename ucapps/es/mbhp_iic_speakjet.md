@@ -33,33 +33,20 @@ MBHP_IIC_SPEAKJET con las siguientes funciones de transmisi&oacute;n:</p>
 <dl>
    <dt></dt><h2>  Descarga </h2>
    <dd>
-   </dd><dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
-    <tbody><tr>
-      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">los datos PCB se pueden visionar, modificar y convertir con&nbsp; <a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>M&oacute;dulo</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Esquema</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Datos de base</strong></span></td><td class="TABCOLOR1"><span class="fs-small"><strong>Vista r&aacute;pida</strong></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><i>MBHP_IIC_SPEAKJET</i></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_iic_speakjet_prelim.pdf">mbhp_iic_speakjet_prelim.pdf</a></td>
-      <td class="TABCOLOR2">base final en construcci&oacute;n</td>
-      <td class="TABCOLOR2">-</td>
-    </tr>
-  </tbody></table></dd>
-  <dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
-    <tbody><tr>
-      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">Firmware</span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Archivo</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Tama&ntilde;o</strong></span></td><td class="TABCOLOR1" nowrap="nowrap"><span class="fs-small"><strong><span style="text-decoration: underline;">Descripci&oacute;n</span></strong></span></td></tr><tr><td class="TABCOLOR2"><a href="mbhp/mbhp_iic_speakjet_v1_0b.zip">mbhp_iic_speakjet_v1_0b.zip</a></td>
-      <td class="TABCOLOR2">20k</td>
-      <td class="TABCOLOR2">Este paquete contiene el firmware precompilado y el c&oacute;digo fuente para PIC16F88</td>
-    </tr>
-  </tbody></table></dd></dl>
+   </dd><dd><p class="DESC"><span class="fs-medium">los datos PCB se pueden visionar, modificar y convertir con&nbsp; <a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a></span></p>
+
+<!-- TABLE files bold=0 -->
+! M&oacute;dulo | Esquema | Datos de base | Vista r&aacute;pida
+<i>MBHP_IIC_SPEAKJET</i> | <a href="mbhp/mbhp_iic_speakjet_prelim.pdf">mbhp_iic_speakjet_prelim.pdf</a> | base final en construcci&oacute;n | -
+<!-- /TABLE -->
+</dd>
+  <dd>
+<!-- TABLE files bold=0 -->
+# Firmware
+! Archivo | Tama&ntilde;o | Descripci&oacute;n
+<a href="mbhp/mbhp_iic_speakjet_v1_0b.zip">mbhp_iic_speakjet_v1_0b.zip</a> | 20k | Este paquete contiene el firmware precompilado y el c&oacute;digo fuente para PIC16F88
+<!-- /TABLE -->
+</dd></dl>
 <p class="DESC"><b>Nota importante para usuarios del MBHP_CORE_V2:</b>
 Se necesita una resistencia pull-up adicional de 1k entre Vd y la
 l&iacute;nea SC, debe soldarse directamente en CORE::J4 para permitir

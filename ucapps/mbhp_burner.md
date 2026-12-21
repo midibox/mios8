@@ -2,7 +2,7 @@
 
 # MIDIbox Hardware Platform, PIC Burner
 
-<div><img src="mbhp/mbhp_burner.jpg" width="501" height="402"></div>
+<div><img class="full" src="mbhp/mbhp_burner.jpg" width="501" height="402"></div>
 
 <dl>
    <dt><h2>  Please note...</h2></dt>
@@ -23,77 +23,37 @@
 <dl>
    <dt><h2>  Download </h2></dt>
    <dd>
-   <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
-    <tr>
-      <td colspan="4" class="TABCOLOR1">PCB data, can be viewed, modified and converted with <a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a>. The .pdf based schematic has been created with <a href="https://opencircuitdesign.com/xcircuit" target="_blank">xcircuit</a>. There are no special eagle schematics available, since components have been netlisted in the .brd file directly!</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Module</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Schematic</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Layout Data</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Quick-view</strong></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><i>MBHP_BURNER_V1</i></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_burner.pdf">mbhp_burner.pdf</a></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_burner_v1.brd">mbhp_burner_v1.brd</a></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_burner_v1.gif">mbhp_burner_v1.gif</a></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><i>MBHP_BURNER_V1_PLUS</i></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_burner.pdf">mbhp_burner.pdf</a> + <a href="mbhp/mbhp_burner_16f88_adapter.pdf">mbhp_burner_16f88_adapter.pdf</a></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_burner_v1_plusC.brd">mbhp_burner_v1_plusC.brd</a></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_burner_v1_plus.gif">mbhp_burner_v1_plus.gif</a><br><a href="mbhp/mbhp_burner_v1_plus.jpg">mbhp_burner_v1_plus.jpg</a></td>
-    </tr>
-  </table></dd>
-  <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
-    <tr>
-      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">Additional informations</span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>File</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Size</strong></span></td>
-      <td nowrap class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_burner_16f88_adapter.pdf">mbhp_burner_16f88_adapter.pdf</a></td>
-      <td class="TABCOLOR2">3k</td>
-      <td class="TABCOLOR2">Programming Adapter for PIC16F88 (used by the <a href="mbhp_iic_midi.html">MBHP_IIC_MIDI</a> project)</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_burner_orderlist.txt">mbhp_burner_orderlist.txt</a></td>
-      <td class="TABCOLOR2">1k</td>
-      <td class="TABCOLOR2"><a href="https://www.reichelt.de/" target="_blank">Reichelt</a> orderlist</td>
-    </tr>
-  </table></dd>
+   <dd><p class="DESC">PCB data, can be viewed, modified and converted with <a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a>. The .pdf based schematic has been created with <a href="https://opencircuitdesign.com/xcircuit" target="_blank">xcircuit</a>. There are no special eagle schematics available, since components have been netlisted in the .brd file directly!</p>
+
+<!-- TABLE files bold=0 -->
+! Module | Schematic | Layout Data | Quick-view
+<i>MBHP_BURNER_V1</i> | <a href="mbhp/mbhp_burner.pdf">mbhp_burner.pdf</a> | <a href="mbhp/mbhp_burner_v1.brd">mbhp_burner_v1.brd</a> | <a href="mbhp/mbhp_burner_v1.gif">mbhp_burner_v1.gif</a>
+<i>MBHP_BURNER_V1_PLUS</i> | <a href="mbhp/mbhp_burner.pdf">mbhp_burner.pdf</a> + <a href="mbhp/mbhp_burner_16f88_adapter.pdf">mbhp_burner_16f88_adapter.pdf</a> | <a href="mbhp/mbhp_burner_v1_plusC.brd">mbhp_burner_v1_plusC.brd</a> | <a href="mbhp/mbhp_burner_v1_plus.gif">mbhp_burner_v1_plus.gif</a><br><a href="mbhp/mbhp_burner_v1_plus.jpg">mbhp_burner_v1_plus.jpg</a>
+<!-- /TABLE -->
+</dd>
+  <dd>
+<!-- TABLE files bold=0 -->
+# Additional informations
+! File | Size | Description
+<a href="mbhp/mbhp_burner_16f88_adapter.pdf">mbhp_burner_16f88_adapter.pdf</a> | 3k | Programming Adapter for PIC16F88 (used by the <a href="mbhp_iic_midi.html">MBHP_IIC_MIDI</a> project)
+<a href="mbhp/mbhp_burner_orderlist.txt">mbhp_burner_orderlist.txt</a> | 1k | <a href="https://www.reichelt.de/" target="_blank">Reichelt</a> orderlist
+<!-- /TABLE -->
+</dd>
   </dd>
 </dl>
 
 <dl>
   <dt><h2>  Soldering Guide </h2></dt>
   <dd>
-  <dd><table width="100%" cellspacing="0" cellpadding="0">
-    <tr>
-      <td><img src="mbhp/mbhp_burner_1.jpg" width="280" height="272" border="0" alt="Start with soldering the 2 bridges which save you from creating a 2-layer board."></td>
-      <td class="TABCOLOR2">Start with soldering the 2 bridges which save you from creating a 2-layer board. You can use the cutted legs of caps and resistors, before you throw them away after you finished all the modules! :-)</td>
-    </tr>
-    <tr>
-      <td><img src="mbhp/mbhp_burner_2.jpg" width="280" height="250" border="0" alt="Stuff the components: IC-socket, Resistors, Caps, Diodes, Transistors, Connectors..."></td>
-      <td class="TABCOLOR2">Stuff the components: IC-socket, Resistors, Caps, Diodes, Transistors, Connectors...</td>
-    </tr>
-    <tr>
-      <td><img src="mbhp/mbhp_burner_3.jpg" width="281" height="195" border="0" alt="Before putting the ICs into the sockets, adjust the programming voltage like described under &quot;Testing&quot;."></td>
-      <td class="TABCOLOR2">Before putting the ICs into the sockets, adjust the programming voltage like described under "Testing".</td>
-    </tr>
-    <tr>
-      <td><img src="mbhp/mbhp_burner_4.jpg" width="279" height="180" border="0" alt="Thereafter plug the PIC into the socket and try to program the chip."></td>
-      <td class="TABCOLOR2">Thereafter plug the PIC into the socket and try to program the chip.</td>
-    </tr>
-    <tr>
-      <td><img src="mbhp/mbhp_burner_5.jpg" width="281" height="203" border="0" alt="Same circuit on a vectorboard."></td>
-      <td class="TABCOLOR2">Same circuit on a vectorboard.</td>
-    </tr>
-  </table></dd>
+  <dd>
+<!-- TABLE steps bold=0 -->
+<img src="mbhp/mbhp_burner_1.jpg" width="280" height="272" alt="Start with soldering the 2 bridges which save you from creating a 2-layer board."> | Start with soldering the 2 bridges which save you from creating a 2-layer board. You can use the cutted legs of caps and resistors, before you throw them away after you finished all the modules! :-)
+<img src="mbhp/mbhp_burner_2.jpg" width="280" height="250" alt="Stuff the components: IC-socket, Resistors, Caps, Diodes, Transistors, Connectors..."> | Stuff the components: IC-socket, Resistors, Caps, Diodes, Transistors, Connectors...
+<img src="mbhp/mbhp_burner_3.jpg" width="281" height="195" alt="Before putting the ICs into the sockets, adjust the programming voltage like described under &quot;Testing&quot;."> | Before putting the ICs into the sockets, adjust the programming voltage like described under "Testing".
+<img src="mbhp/mbhp_burner_4.jpg" width="279" height="180" alt="Thereafter plug the PIC into the socket and try to program the chip."> | Thereafter plug the PIC into the socket and try to program the chip.
+<img src="mbhp/mbhp_burner_5.jpg" width="281" height="203" alt="Same circuit on a vectorboard."> | Same circuit on a vectorboard.
+<!-- /TABLE -->
+</dd>
   </dd>
    <dd>
 <p class="DESC">Michael Klein has written an alternative tutorial in german and english, which can be found under: <a href="https://www.mikes-elektronikseite.de/edrumprojekt.htm" target="_blank">https://www.mikes-elektronikseite.de/edrumprojekt.htm</a></p>

@@ -8,8 +8,6 @@
 
 [MIDIbox NG](midibox_ng.html) is flexible enough to handle almost all modules of the [MIDIbox Hardware Platform](mbhp.html) (exeptions are MBHP_SID and MBHP_OPL3 which require a synthesizer engine... ;-)
 
-**This page is under construction! It's currently only a rough draft which collects the supported modules, and will contain more detailed informations in future!**
-
 <!-- TOC -->
 
 ## MBHP_CORE_LPC17 or MBHP_CORE_STM32F4

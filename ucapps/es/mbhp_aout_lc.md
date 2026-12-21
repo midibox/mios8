@@ -66,43 +66,21 @@ un&nbsp; MIDIbox SID y un filtro CEM3378&nbsp;: <a href="https://www.midibox.org
 <dl>
    <dt></dt><h2>  Descarga </h2>
    <dd>
-   </dd><dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
-    <tbody><tr>
-      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">Los datos&nbsp;PCB &nbsp;se pueden ver, modificar y convertir con <a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>M&oacute;dulo</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Esquema</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Datos de Fondo</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Vista r&aacute;pida</strong></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><i>MBHP_AOUT_LC_V1</i></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_aout_lc.pdf">mbhp_aout_lc.pdf</a></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_aout_lc_v1.brd">mbhp_aout_lc_v1.brd</a></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_aout_lc_v1.gif">mbhp_aout_lc_v1.gif</a></td>
-    </tr>
-  </tbody></table></dd>
-<dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
-    <tbody><tr>
-      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">Informaci&oacute;n adicional</span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Archivo</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Tama&ntilde;o</strong></span></td>
-      <td class="TABCOLOR1" nowrap="nowrap"><span class="fs-small"><strong>Descripci&oacute;n</strong></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_aout_lc_orderlist.txt">mbhp_aout_lc_orderlist.txt</a></td>
-      <td class="TABCOLOR2">1k</td>
-      <td class="TABCOLOR2">Lista de pedido <a href="https://www.reichelt.de/" target="_blank">Reichelt</a>&nbsp;</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><a href="https://www.midibox.org/dokuwiki/doku.php?id=bipolar_12v_psu">bipolar_12v_psu</a></td>
-      <td class="TABCOLOR2">Wiki</td>
-      <td class="TABCOLOR2">Art&iacute;culo del Wiki sobre PSUs bipolares (necesarias para conseguir un voltaje de&nbsp; +/- 12V)</td>
-    </tr>
-  </tbody></table></dd>
+   </dd><dd><p class="DESC"><span class="fs-medium">Los datos&nbsp;PCB &nbsp;se pueden ver, modificar y convertir con <a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a></span></p>
+
+<!-- TABLE files bold=0 -->
+! M&oacute;dulo | Esquema | Datos de Fondo | Vista r&aacute;pida
+<i>MBHP_AOUT_LC_V1</i> | <a href="mbhp/mbhp_aout_lc.pdf">mbhp_aout_lc.pdf</a> | <a href="mbhp/mbhp_aout_lc_v1.brd">mbhp_aout_lc_v1.brd</a> | <a href="mbhp/mbhp_aout_lc_v1.gif">mbhp_aout_lc_v1.gif</a>
+<!-- /TABLE -->
+</dd>
+<dd>
+<!-- TABLE files bold=0 -->
+# Informaci&oacute;n adicional
+! Archivo | Tama&ntilde;o | Descripci&oacute;n
+<a href="mbhp/mbhp_aout_lc_orderlist.txt">mbhp_aout_lc_orderlist.txt</a> | 1k | Lista de pedido <a href="https://www.reichelt.de/" target="_blank">Reichelt</a>&nbsp;
+<a href="https://www.midibox.org/dokuwiki/doku.php?id=bipolar_12v_psu">bipolar_12v_psu</a> | Wiki | Art&iacute;culo del Wiki sobre PSUs bipolares (necesarias para conseguir un voltaje de&nbsp; +/- 12V)
+<!-- /TABLE -->
+</dd>
   </dl>
 
 <dl>
@@ -128,68 +106,28 @@ siguientes proyectos soportan el m&oacute;dulo MBHP_AOUT_LC&nbsp; -
 recuerda que la conexi&oacute;n de pines al m&oacute;dulo Core module
 es diferente:<br>
    </p><dl>
-     <dd></dd></dl><table border="0" cellpadding="0" cellspacing="5" width="100%">
-</table><table border="0" cellpadding="0" cellspacing="5" width="100%">
-     <tbody><tr>
-       <td class="TABCOLOR1"><span class="fs-small"><strong>Esquema</strong></span></td>
-       <td class="TABCOLOR1"><span class="fs-small"><strong>AOUT_LC:J1:SO</strong></span></td>
-       <td class="TABCOLOR1"><span class="fs-small"><strong>AOUT_LC:J1:SC</strong></span></td>
-       <td class="TABCOLOR1"><span class="fs-small"><strong>AOUT_LC:J1:RC</strong></span></td>
-     </tr>
-     <tr>
-       <td class="TABCOLOR2"><a href="midibox_cv/mbcv_aout_lc_interconnections.pdf">MIDIbox CV</a></td>
-       <td class="TABCOLOR2"><span class="fs-small"><strong>CORE:J10:RC (RC4)</strong></span></td>
-       <td class="TABCOLOR2"><span class="fs-small"><strong>CORE:J10:MD (RD5)</strong></span></td>
-       <td class="TABCOLOR2"><span class="fs-small"><strong>CORE:J10:SO (RC5)</strong></span></td>
-     </tr>
-     <tr>
-       <td class="TABCOLOR2">MIDIbox FM</td>
-       <td class="TABCOLOR2"><span class="fs-small"><strong>CORE:J6:SC (RC1)</strong></span></td>
-       <td class="TABCOLOR2"><span class="fs-small"><strong>CORE:J6:RC (RC0)</strong></span></td>
-       <td class="TABCOLOR2"><span class="fs-small"><strong>CORE:J6:SI (RC3)</strong></span></td>
-     </tr>
-     <tr>
-       <td class="TABCOLOR2"><a href="midibox_sid/mbsid_aout_lc_interconnections.pdf">MIDIbox SID (*)</a></td>
-       <td class="TABCOLOR2"><span class="fs-small"><strong>CORE:J6:SC (RC1)</strong></span></td>
-       <td class="TABCOLOR2"><span class="fs-small"><strong>CORE:J6:RC (RC0)</strong></span></td>
-       <td class="TABCOLOR2"><span class="fs-small"><strong>CORE:J6:SI (RC3)</strong></span></td>
-     </tr>
-     </tbody></table><p class="INFO">(*) MIDIbox SID V1.7303 y superiores!
+     <dd></dd></dl>
+<!-- TABLE files bold=0 -->
+! Esquema | AOUT_LC:J1:SO | AOUT_LC:J1:SC | AOUT_LC:J1:RC
+<a href="midibox_cv/mbcv_aout_lc_interconnections.pdf">MIDIbox CV</a> | <strong>CORE:J10:RC (RC4)</strong> | <strong>CORE:J10:MD (RD5)</strong> | <strong>CORE:J10:SO (RC5)</strong>
+MIDIbox FM | <strong>CORE:J6:SC (RC1)</strong> | <strong>CORE:J6:RC (RC0)</strong> | <strong>CORE:J6:SI (RC3)</strong>
+<a href="midibox_sid/mbsid_aout_lc_interconnections.pdf">MIDIbox SID (*)</a> | <strong>CORE:J6:SC (RC1)</strong> | <strong>CORE:J6:RC (RC0)</strong> | <strong>CORE:J6:SI (RC3)</strong>
+<!-- /TABLE -->
+<p class="INFO">(*) MIDIbox SID V1.7303 y superiores!
    </p></dd></dl>
 
 <dl>
   <dt></dt><h2>  Gu&iacute;a de soldadura </h2>
   <dd>
-  </dd><dd><table cellpadding="0" cellspacing="0">
-    <tbody><tr>
-      <td><img src="mbhp/mbhp_aout_lc_1.jpg" border="0" height="182" width="280" alt="Empieza soldando los 7 puentes que te evitar&aacute;n&nbsp;crear una placa de dos capas."></td>
-      <td class="TABCOLOR2">Empieza soldando los 7 puentes que te evitar&aacute;n&nbsp;crear una placa de dos capas. Puedes usar patillas cortadas de
-capacitadores y resistencias, antes de tirarlas cuando hayas acabado
-todos los m&oacute;dulos :-)</td>
-    </tr>
-    <tr>
-      <td><img src="mbhp/mbhp_aout_lc_2.jpg" border="0" height="172" width="280" alt="Monta todas las partes excepto los ICs y comprueba los voltajes de la fuente de alimentaci&oacute;n (ver esquema)"></td>
-      <td class="TABCOLOR2">Monta todas las partes excepto los ICs y comprueba los voltajes de la fuente de alimentaci&oacute;n (ver <a href="mbhp/mbhp_aout_lc.pdf">esquema</a>)</td>
-    </tr>
-    <tr>
-      <td><img src="mbhp/mbhp_aout_lc_3.jpg" border="0" height="185" width="280" alt="A&ntilde;ade el cable entre el pin&nbsp; #9 de IC2 y J2 por la parte de abajo."></td>
-      <td class="TABCOLOR2">A&ntilde;ade
-el cable entre el pin&nbsp; #9 de IC2 y J2 por la parte de abajo.
-(Recuerda que este cable solo hace falta si el m&oacute;dulo debe ser
-encadenado a otros m&oacute;dulos MBHP_AOUT_LC)</td>
-    </tr>
-    <tr>
-      <td><img src="mbhp/mbhp_aout_lc_4.jpg" border="0" height="192" width="280" alt="Monta los jumpers y el cable adicional en J3 para seleccionar la resoluci&oacute;n"></td>
-      <td class="TABCOLOR2">Monta los jumpers y el cable adicional en J3 para seleccionar la resoluci&oacute;n</td>
-    </tr>
-    <tr>
-      <td><img src="mbhp/mbhp_aout_lc_5.jpg" border="0" height="180" width="280" alt="Pon los ICs y vuelve a comprobar la alimentaci&oacute;n."></td>
-      <td class="TABCOLOR2">Pon
-los ICs y vuelve a comprobar la alimentaci&oacute;n. Ahora puedes
-conectar el m&oacute;dulo a tu MIDIbox- la conexi&oacute;n de pines
-depende de la aplicaci&oacute;n. Ver arriba.</td>
-    </tr>
-  </tbody></table></dd>
+  </dd><dd>
+<!-- TABLE steps bold=0 -->
+<img src="mbhp/mbhp_aout_lc_1.jpg" height="182" width="280" alt="Empieza soldando los 7 puentes que te evitar&aacute;n&nbsp;crear una placa de dos capas."> | Empieza soldando los 7 puentes que te evitar&aacute;n&nbsp;crear una placa de dos capas. Puedes usar patillas cortadas de capacitadores y resistencias, antes de tirarlas cuando hayas acabado todos los m&oacute;dulos :-)
+<img src="mbhp/mbhp_aout_lc_2.jpg" height="172" width="280" alt="Monta todas las partes excepto los ICs y comprueba los voltajes de la fuente de alimentaci&oacute;n (ver esquema)"> | Monta todas las partes excepto los ICs y comprueba los voltajes de la fuente de alimentaci&oacute;n (ver <a href="mbhp/mbhp_aout_lc.pdf">esquema</a>)
+<img src="mbhp/mbhp_aout_lc_3.jpg" height="185" width="280" alt="A&ntilde;ade el cable entre el pin&nbsp; #9 de IC2 y J2 por la parte de abajo."> | A&ntilde;ade el cable entre el pin&nbsp; #9 de IC2 y J2 por la parte de abajo. (Recuerda que este cable solo hace falta si el m&oacute;dulo debe ser encadenado a otros m&oacute;dulos MBHP_AOUT_LC)
+<img src="mbhp/mbhp_aout_lc_4.jpg" height="192" width="280" alt="Monta los jumpers y el cable adicional en J3 para seleccionar la resoluci&oacute;n"> | Monta los jumpers y el cable adicional en J3 para seleccionar la resoluci&oacute;n
+<img src="mbhp/mbhp_aout_lc_5.jpg" height="180" width="280" alt="Pon los ICs y vuelve a comprobar la alimentaci&oacute;n."> | Pon los ICs y vuelve a comprobar la alimentaci&oacute;n. Ahora puedes conectar el m&oacute;dulo a tu MIDIbox- la conexi&oacute;n de pines depende de la aplicaci&oacute;n. Ver arriba.
+<!-- /TABLE -->
+</dd>
   </dl>
 
 <dl>

@@ -16,48 +16,22 @@ ceci est d&eacute;taill&eacute; plus bas.
 <dl>
 <dt></dt><h2>  T&eacute;l&eacute;chargements </h2>
 <dd>
-</dd><dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
-<tbody><tr>
-<td colspan="4" class="TABCOLOR1"><span class="fs-medium">les mod&egrave;les de PCB peuvent &ecirc;tre ouverts, modifi&eacute;s et convertis avec</span><span class="fs-medium">&nbsp;<a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a></span></td>
-</tr>
-<tr>
-<td class="TABCOLOR1"><span class="fs-small"><strong>Module</strong></span></td>
-<td class="TABCOLOR1"><span class="fs-small"><strong>Sch&eacute;ma</strong></span></td>
-<td class="TABCOLOR1"><span class="fs-small"><strong>Layout</strong></span></td>
-<td class="TABCOLOR1"><span class="fs-small"><strong>Aper&ccedil;u</strong></span></td>
-</tr>
-<tr>
-<td class="TABCOLOR2"><i>MBHP_MF_V1</i></td>
-<td class="TABCOLOR2"><a href="mbhp/mbhp_mf.pdf">mbhp_mf.pdf</a></td>
-<td class="TABCOLOR2"><a href="mbhp/mbhp_mf_v1.brd">mbhp_mf_v1.brd</a></td>
-<td class="TABCOLOR2"><a href="mbhp/mbhp_mf_v1.gif">mbhp_mf_v1.gif</a></td>
-</tr>
-</tbody></table></dd>
-<dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
-<tbody><tr>
-<td colspan="4" class="TABCOLOR1"><span class="fs-medium">Informations compl&eacute;mentaires</span></td>
-</tr>
-<tr>
-<td class="TABCOLOR1"><span class="fs-small"><strong>Fichiers</strong></span></td>
-<td class="TABCOLOR1"><span class="fs-small"><strong>Taille</strong></span></td>
-<td class="TABCOLOR1" nowrap="nowrap"><span class="fs-small"><strong>Description</strong></span></td>
-</tr>
-<tr>
-<td class="TABCOLOR2"><a href="mbhp/mbhp_mf_orderlist.txt">mbhp_mf_orderlist.txt</a></td>
-<td class="TABCOLOR2">1k</td>
-<td class="TABCOLOR2">Liste de commande chez <a href="https://www.reichelt.de/" target="_blank">Reichelt</a>&nbsp;</td>
-</tr>
-<tr>
-<td class="TABCOLOR2"><a href="mbhp/mbhp_mf_interconnections.pdf">mbhp_mf_interconnections.pdf</a></td>
-<td class="TABCOLOR2">8k</td>
-<td class="TABCOLOR2">Diagramme de connection pour le module MF&nbsp;</td>
-</tr>
-<tr>
-<td class="TABCOLOR2"><a href="mbhp/mbhp_din_touchsensors.pdf">mbhp_din_touchsensors.pdf</a></td>
-<td class="TABCOLOR2">4k</td>
-<td class="TABCOLOR2">Diagramme de connection&nbsp;pour les touch-sensors</td>
-</tr>
-</tbody></table></dd>
+</dd><dd><p class="DESC"><span class="fs-medium">les mod&egrave;les de PCB peuvent &ecirc;tre ouverts, modifi&eacute;s et convertis avec</span><span class="fs-medium">&nbsp;<a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a></span></p>
+
+<!-- TABLE files bold=0 -->
+! Module | Sch&eacute;ma | Layout | Aper&ccedil;u
+<i>MBHP_MF_V1</i> | <a href="mbhp/mbhp_mf.pdf">mbhp_mf.pdf</a> | <a href="mbhp/mbhp_mf_v1.brd">mbhp_mf_v1.brd</a> | <a href="mbhp/mbhp_mf_v1.gif">mbhp_mf_v1.gif</a>
+<!-- /TABLE -->
+</dd>
+<dd>
+<!-- TABLE files bold=0 -->
+# Informations compl&eacute;mentaires
+! Fichiers | Taille | Description
+<a href="mbhp/mbhp_mf_orderlist.txt">mbhp_mf_orderlist.txt</a> | 1k | Liste de commande chez <a href="https://www.reichelt.de/" target="_blank">Reichelt</a>&nbsp;
+<a href="mbhp/mbhp_mf_interconnections.pdf">mbhp_mf_interconnections.pdf</a> | 8k | Diagramme de connection pour le module MF&nbsp;
+<a href="mbhp/mbhp_din_touchsensors.pdf">mbhp_din_touchsensors.pdf</a> | 4k | Diagramme de connection&nbsp;pour les touch-sensors
+<!-- /TABLE -->
+</dd>
 </dl>
 
 <dt></dt>
@@ -253,60 +227,15 @@ font pas partie de la liste indiqu&eacute;e plus bas, essayez d'abord
 avec un &eacute;chantillon (ne les achetez pas tous d'un coup!) et
 tenez-nous inform&eacute;s, la communaut&eacute; MIDIbox ainsi que
 moi-m&ecirc;me, des r&eacute;sultats obtenus.</p>
-<table border="0" cellpadding="0" cellspacing="5" width="100%">
-<tbody><tr>
-<td class="TABCOLOR1"><span class="fs-small"><strong>Type Number</strong></span></td>
-<td class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
-</tr>
-<tr>
-<td class="TABCOLOR2" rowspan="2"><span class="NORM"><b>ALPS<br>RSAON11M9</b><br><i>OK</i></span></td>
-<td class="TABCOLOR2"><img src="mbhp/mf/final/rsaon11m9.jpg" align="left" height="101" width="319">bruit acceptable<br>bonne r&eacute;ponse avec les touch sensor!</td>
-</tr>
-<tr>
-<td class="TABCOLOR2"><img src="mbhp/mf/final/rsaon11m9.gif" align="left" height="248" width="319">Atteint la position cible en environ<br>
-&nbsp;200 mS (dans le plus mauvais cas).<br>R&eacute;glages ad&eacute;quats:<br>v_mf = 7.5V,<br>P&eacute;riode PWM&nbsp;: 3,<br>Duty Cycle: 1<br>(<a href="mbhp/mf/final/rsaon11m9.gif">full view</a>)</td>
-</tr>
-<tr>
-<td class="TABCOLOR2" rowspan="2"><span class="NORM"><b>PANASONIC<br>EVANMKP08B14</b><br><i>OK</i></span></td>
-<td class="TABCOLOR2"><img src="mbhp/mf/final/evanmkp08b14.jpg" align="left" height="94" width="319">silencieux, r&eacute;ponse rapide (parfois trop rapide), de tr&eacute;s bonne qualit&eacute;, malheureusement sans touch sensors</td>
-</tr>
-<tr>
-<td class="TABCOLOR2"><img src="mbhp/mf/final/evanmkp08b14.gif" align="left" height="251" width="318">Atteint la position cible en environ. 200 mS (dans le&nbsp;plus mauvais cas).<br>
-R&eacute;glages ad&eacute;quats:<br>
-v_mf = 7.5V,<br>
-P&eacute;riode PWM&nbsp;: 3,<br>
-Duty Cycle: 1<br>(<a href="mbhp/mf/final/evanmkp08b14.gif">full view</a>)</td>
-</tr>
-<tr>
-<td class="TABCOLOR2" rowspan="2"><span class="NORM"><b>ALPS<br>RSAOK11VP</b><br><i>:-/</i></span></td>
-<td class="TABCOLOR2"><img src="mbhp/mf/final/rsaok11vp.jpg" align="left" height="128" width="321">similaire au RSAON11M9, mais plus chers et vraiment bruyants!!!<br></td>
-</tr>
-<tr>
-<td class="TABCOLOR2"><img src="mbhp/mf/final/rsaok11vp.gif" align="left" height="248" width="318">Atteint la position cible en environ<br>
-&nbsp;200 mS (dans le plus mauvais cas).<br>
-R&eacute;glages ad&eacute;quats:<br>
-v_mf = 7.5V,<br>
-P&eacute;riode PWM&nbsp;: 6,<br>Duty Cycle: 2<br>(<a href="mbhp/mf/final/rsaok11vp.gif">full view</a>)</td>
-</tr>
-<tr>
-<td class="TABCOLOR2" rowspan="2"><span class="NORM"><b>ALPS<br>RSAOK11W</b><br><i>:-(<br>
-INUTILISABLE</i></span></td>
-<td class="TABCOLOR2"><img src="mbhp/mf/final/rsaok11w.jpg" align="left" height="125" width="321">fader de grande qualit&eacute;, mais inutilisables avec le module MBHP_MF et le pilote MIOS &agrave; cause du moteur "coreless"<br></td>
-</tr>
-<tr>
-<td class="TABCOLOR2"><img src="mbhp/mf/final/rsaok11w.gif" align="left" height="251" width="318">Reaches
-the target position en environ 500 mS en raison de la surcharge du
-TC4427. Serait plus rapide avec un pilote MOSFET&nbsp;.<br>R&eacute;glages utilis&eacute;s:<br>v_mf = 7.5V,<br>PWM Period: 0,<br>Duty Cycle: 0<br>(<a href="mbhp/mf/final/rsaok11w.gif">full view</a>)</td>
-</tr>
-<tr>
-<td class="TABCOLOR2" rowspan="2"><span class="NORM"><b>Penny&amp;Giles<br>PGF6100</b><br><i>:-(<br>
-INUTILISABLE</i></span></td>
-<td class="TABCOLOR2"><img src="mbhp/mf/final/pgf6100.jpg" align="left" height="175" width="320">fader de grande qualit&eacute;, mais inutilisables avec le module MBHP_MF et le pilote MIOS &agrave; cause du moteur "coreless"</td>
-</tr>
-<tr>
-<td class="TABCOLOR2">Impossible &agrave; contr&ocirc;ler corectement avec le module&nbsp; MBHP_MF en raison de sa consommation trop importante</td>
-</tr>
-</tbody></table>
+
+<!-- TABLE samples bold=0 -->
+! Type Number | Description
+<b>ALPS<br>RSAON11M9</b><br><i>OK</i> | <img src="mbhp/mf/final/rsaon11m9.jpg" align="left" height="101" width="319">bruit acceptable<br>bonne r&eacute;ponse avec les touch sensor!<br clear="all"><img src="mbhp/mf/final/rsaon11m9.gif" align="left" height="248" width="319">Atteint la position cible en environ<br> &nbsp;200 mS (dans le plus mauvais cas).<br>R&eacute;glages ad&eacute;quats:<br>v_mf = 7.5V,<br>P&eacute;riode PWM&nbsp;: 3,<br>Duty Cycle: 1<br>(<a href="mbhp/mf/final/rsaon11m9.gif">full view</a>)
+<b>PANASONIC<br>EVANMKP08B14</b><br><i>OK</i> | <img src="mbhp/mf/final/evanmkp08b14.jpg" align="left" height="94" width="319">silencieux, r&eacute;ponse rapide (parfois trop rapide), de tr&eacute;s bonne qualit&eacute;, malheureusement sans touch sensors<br clear="all"><img src="mbhp/mf/final/evanmkp08b14.gif" align="left" height="251" width="318">Atteint la position cible en environ. 200 mS (dans le&nbsp;plus mauvais cas).<br> R&eacute;glages ad&eacute;quats:<br> v_mf = 7.5V,<br> P&eacute;riode PWM&nbsp;: 3,<br> Duty Cycle: 1<br>(<a href="mbhp/mf/final/evanmkp08b14.gif">full view</a>)
+<b>ALPS<br>RSAOK11VP</b><br><i>:-/</i> | <img src="mbhp/mf/final/rsaok11vp.jpg" align="left" height="128" width="321">similaire au RSAON11M9, mais plus chers et vraiment bruyants!!!<br><br clear="all"><img src="mbhp/mf/final/rsaok11vp.gif" align="left" height="248" width="318">Atteint la position cible en environ<br> &nbsp;200 mS (dans le plus mauvais cas).<br> R&eacute;glages ad&eacute;quats:<br> v_mf = 7.5V,<br> P&eacute;riode PWM&nbsp;: 6,<br>Duty Cycle: 2<br>(<a href="mbhp/mf/final/rsaok11vp.gif">full view</a>)
+<b>ALPS<br>RSAOK11W</b><br><i>:-(<br> INUTILISABLE</i> | <img src="mbhp/mf/final/rsaok11w.jpg" align="left" height="125" width="321">fader de grande qualit&eacute;, mais inutilisables avec le module MBHP_MF et le pilote MIOS &agrave; cause du moteur "coreless"<br><br clear="all"><img src="mbhp/mf/final/rsaok11w.gif" align="left" height="251" width="318">Reaches the target position en environ 500 mS en raison de la surcharge du TC4427. Serait plus rapide avec un pilote MOSFET&nbsp;.<br>R&eacute;glages utilis&eacute;s:<br>v_mf = 7.5V,<br>PWM Period: 0,<br>Duty Cycle: 0<br>(<a href="mbhp/mf/final/rsaok11w.gif">full view</a>)
+<b>Penny&amp;Giles<br>PGF6100</b><br><i>:-(<br> INUTILISABLE</i> | <img src="mbhp/mf/final/pgf6100.jpg" align="left" height="175" width="320">fader de grande qualit&eacute;, mais inutilisables avec le module MBHP_MF et le pilote MIOS &agrave; cause du moteur "coreless"<br clear="all">Impossible &agrave; contr&ocirc;ler corectement avec le module&nbsp; MBHP_MF en raison de sa consommation trop importante
+<!-- /TABLE -->
 <ul class="CL">
 <p class="INFO">Les potentiom&egrave;tres rotatifs motoris&eacute;s
 (Motorpots) ont aussi &eacute;t&eacute; test&eacute;s avec le pilote
@@ -327,35 +256,15 @@ sont beaucoup plus lents que les faders motoris&eacute;s.</p>
 <dl>
 <dt></dt><h2>  Guide De Soudage </h2>
 <dd>
-</dd><dd><table cellpadding="0" cellspacing="0">
-<tbody><tr>
-<td><img src="mbhp/mbhp_mf_1.jpg" border="0" height="230" width="280" alt="Commencez par souder les 13 ponts, ces derniers vous &eacute;vitent d'avoir &agrave; r&eacute;aliser un pcb double-face..."></td>
-<td class="TABCOLOR2">Commencez par souder les 13 ponts, ces derniers
-vous &eacute;vitent d'avoir &agrave; r&eacute;aliser un pcb double-face
-(2-layer). Utilisez pour cela le reste des pattes de vos
-r&eacute;sistances et condensateurs que vous avez d&eacute;j&agrave;
-mont&eacute;s, et attendez d'avoir fini tous vos modules avant de les
-jeter! :-)</td>
-</tr>
-<tr>
-<td><img src="mbhp/mbhp_mf_2.jpg" border="0" height="232" width="280" alt="Montez tous composants &agrave; l'exception des ICs."></td>
-<td class="TABCOLOR2">Montez tous composants &agrave; l'exception des ICs.</td>
-</tr>
-<tr>
-<td><img src="mbhp/mbhp_mf_3.jpg" border="0" height="210" width="280" alt="Notez que les diodes ont une polarit&eacute; &agrave; respecter!"></td>
-<td class="TABCOLOR2">Notez que les diodes ont une polarit&eacute; &agrave; respecter!</td>
-</tr>
-<tr>
-<td><img src="mbhp/mbhp_mf_4.jpg" border="0" height="207" width="280" alt="Connectez le module MF au module CORE module comme d&eacute;crit ici."></td>
-<td class="TABCOLOR2">Connectez le module MF au module CORE module comme d&eacute;crit <a href="mbhp/mbhp_mf_interconnections.pdf">ici</a>.<br>Non
-repr&eacute;sent&eacute; ici: alimentez vos modules et v&eacute;rifiez
-les voltages Vss/Vdd avant d'installer tout IC dans son support!</td>
-</tr>
-<tr>
-<td><img src="mbhp/mbhp_mf_5.jpg" border="0" height="210" width="280" alt="Module MF connect&eacute; au CORE et motorfaders."></td>
-<td class="TABCOLOR2">Module MF connect&eacute; au CORE et motorfaders.</td>
-</tr>
-</tbody></table></dd>
+</dd><dd>
+<!-- TABLE steps bold=0 -->
+<img src="mbhp/mbhp_mf_1.jpg" height="230" width="280" alt="Commencez par souder les 13 ponts, ces derniers vous &eacute;vitent d'avoir &agrave; r&eacute;aliser un pcb double-face..."> | Commencez par souder les 13 ponts, ces derniers vous &eacute;vitent d'avoir &agrave; r&eacute;aliser un pcb double-face (2-layer). Utilisez pour cela le reste des pattes de vos r&eacute;sistances et condensateurs que vous avez d&eacute;j&agrave; mont&eacute;s, et attendez d'avoir fini tous vos modules avant de les jeter! :-)
+<img src="mbhp/mbhp_mf_2.jpg" height="232" width="280" alt="Montez tous composants &agrave; l'exception des ICs."> | Montez tous composants &agrave; l'exception des ICs.
+<img src="mbhp/mbhp_mf_3.jpg" height="210" width="280" alt="Notez que les diodes ont une polarit&eacute; &agrave; respecter!"> | Notez que les diodes ont une polarit&eacute; &agrave; respecter!
+<img src="mbhp/mbhp_mf_4.jpg" height="207" width="280" alt="Connectez le module MF au module CORE module comme d&eacute;crit ici."> | Connectez le module MF au module CORE module comme d&eacute;crit <a href="mbhp/mbhp_mf_interconnections.pdf">ici</a>.<br>Non repr&eacute;sent&eacute; ici: alimentez vos modules et v&eacute;rifiez les voltages Vss/Vdd avant d'installer tout IC dans son support!
+<img src="mbhp/mbhp_mf_5.jpg" height="210" width="280" alt="Module MF connect&eacute; au CORE et motorfaders."> | Module MF connect&eacute; au CORE et motorfaders.
+<!-- /TABLE -->
+</dd>
 </dl>
 <dl>
 <dt></dt><h2>  Calibration </h2>

@@ -4,7 +4,7 @@
 
 Certaines applications des MIDIbox comme la
 [MIDIbox Plus](midibox_plus.html), [MIDIbox64](midibox64.html), [MIDIbox64E](midibox64e_changelog.html),
-[MIDIbox MF](midibox_mf_changelog.html) et la&nbsp; [MIDIO128](midio128.html) proposent des options de
+[MIDIbox MF](midibox_mf_changelog.html) et la&nbsp; [MIDIO128](midio128_v2.html) proposent des options de
 configuration additionelles
 integr&eacute;es aux "BANKs". A la diff&eacute;rence du code programme,
 ces "memory dumps" peuvent &ecirc;tre charg&eacute;s "on-the-fly" ,

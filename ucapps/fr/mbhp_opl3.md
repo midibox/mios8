@@ -129,132 +129,48 @@ chipsets recherch&eacute;s:<br>
 <dl>
 <dt></dt><h2>  T&eacute;l&eacute;chargements </h2>
 <dd>
-</dd><dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
-<tbody><tr>
-<td colspan="4" class="TABCOLOR1"><span class="fs-medium">Les mod&egrave;les de PCB peuvent &ecirc;tre ouverts, modifi&eacute;s et convertis avec</span><span class="fs-medium">&nbsp;<a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a></span></td>
-</tr>
-<tr>
-<td class="TABCOLOR1"><span class="fs-small"><strong>Module</strong></span></td>
-<td class="TABCOLOR1"><span class="fs-small"><strong>Sch&eacute;ma</strong></span></td>
-<td class="TABCOLOR1"><span class="fs-small"><strong>Layout</strong></span></td>
-<td class="TABCOLOR1"><span class="fs-small"><strong>Aper&ccedil;u</strong></span></td>
-</tr>
-<tr>
-<td class="TABCOLOR2"><i>MBHP_OPL3_V1</i></td>
-<td class="TABCOLOR2"><a href="mbhp/mbhp_opl3.pdf">mbhp_opl3.pdf</a></td>
-<td class="TABCOLOR2"><a href="mbhp/mbhp_opl3_v1b.brd">mbhp_opl3_v1.brd</a></td>
-<td class="TABCOLOR2"><a href="mbhp/mbhp_opl3_v1b.png">mbhp_opl3_v1.gif</a></td>
-</tr>
-</tbody></table></dd>
-<dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
-<tbody><tr>
-<td colspan="4" class="TABCOLOR1"><span class="fs-medium">Informations compl&eacute;mentaires</span></td>
-</tr>
-<tr>
-<td class="TABCOLOR1"><span class="fs-small"><strong>Fichiers</strong></span></td>
-<td class="TABCOLOR1"><span class="fs-small"><strong>Taille</strong></span></td>
-<td class="TABCOLOR1" nowrap="nowrap"><span class="fs-small"><strong>Description</strong></span></td>
-</tr>
-<tr>
-<td class="TABCOLOR2"><a href="mbhp/mbhp_opl3_orderlist.txt">mbhp_opl3_orderlist.txt</a></td>
-<td class="TABCOLOR2">1k</td>
-<td class="TABCOLOR2">Liste de commande chez <a href="https://www.reichelt.de/" target="_blank">Reichelt</a>&nbsp;</td>
-</tr>
-<tr>
-<td class="TABCOLOR2"><a href="mbhp/mbhp_opl3_interconnections.pdf">mbhp_opl3_interconnections.pdf</a></td>
-<td class="TABCOLOR2">7k</td>
-<td class="TABCOLOR2">Diagramme des interconnections des modules CORE/OPL3</td>
-</tr>
-<tr>
-<td class="TABCOLOR2"><a href="https://www.midibox.org/dokuwiki/doku.php?id=bipolar_12v_psu">bipolar_12v_psu</a></td>
-<td class="TABCOLOR2">Wiki</td>
-<td class="TABCOLOR2">Wiki article about bipolar PSUs (required to get a +/- 12V voltage)</td>
-    </tr>
-</tbody></table></dd>
+</dd><dd><p class="DESC"><span class="fs-medium">Les mod&egrave;les de PCB peuvent &ecirc;tre ouverts, modifi&eacute;s et convertis avec</span><span class="fs-medium">&nbsp;<a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a></span></p>
+
+<!-- TABLE files bold=0 -->
+! Module | Sch&eacute;ma | Layout | Aper&ccedil;u
+<i>MBHP_OPL3_V1</i> | <a href="mbhp/mbhp_opl3.pdf">mbhp_opl3.pdf</a> | <a href="mbhp/mbhp_opl3_v1b.brd">mbhp_opl3_v1.brd</a> | <a href="mbhp/mbhp_opl3_v1b.png">mbhp_opl3_v1.gif</a>
+<!-- /TABLE -->
+</dd>
+<dd>
+<!-- TABLE files bold=0 -->
+# Informations compl&eacute;mentaires
+! Fichiers | Taille | Description
+<a href="mbhp/mbhp_opl3_orderlist.txt">mbhp_opl3_orderlist.txt</a> | 1k | Liste de commande chez <a href="https://www.reichelt.de/" target="_blank">Reichelt</a>&nbsp;
+<a href="mbhp/mbhp_opl3_interconnections.pdf">mbhp_opl3_interconnections.pdf</a> | 7k | Diagramme des interconnections des modules CORE/OPL3
+<a href="https://www.midibox.org/dokuwiki/doku.php?id=bipolar_12v_psu">bipolar_12v_psu</a> | Wiki | Wiki article about bipolar PSUs (required to get a +/- 12V voltage)
+<!-- /TABLE -->
+</dd>
 </dl>
 
 <dl>
 <dt></dt><h2>  Guide de "D&eacute;ssoudage" </h2>
 <dd>
-</dd><dd><table cellpadding="0" cellspacing="0">
-<tbody><tr>
-<td><img src="mbhp/mbhp_opl3_desolder1.jpg" border="0" height="210" width="280" alt="D&eacute;ssouder les YMF262 et YAC512 d'une vieille carte Sound Blaster (ou compatible) est l'un des points les plus..."></td>
-<td class="TABCOLOR2">D&eacute;ssouder les YMF262 et YAC512 d'une
-vieille carte Sound Blaster (ou compatible) est l'un des points les
-plus critique dans la r&eacute;alisation de ce projet, et requiert une
-certaine pratique! Le moyen le plus simple que j'ai trouv&eacute;,
-c'est d'utiliser un bout de c&acirc;ble de cuivre isol&eacute; (vous
-pouvez en r&eacute;cup&eacute;rer&nbsp;sur une self ou un vieux
-transformateur), et de le glisser sous les petites pattes SMD du chip.</td>
-</tr>
-<tr>
-<td><img src="mbhp/mbhp_opl3_desolder2.jpg" border="0" height="210" width="280" alt="Ajoutez&nbsp;un peu de soudure sur les&nbsp; pins et retirez-la&nbsp;ensuite &agrave; l'aide d'une pompe &agrave; dessouder."></td>
-<td class="TABCOLOR2">Ajoutez&nbsp;un peu de soudure sur les&nbsp; pins et retirez-la&nbsp;ensuite
-&agrave; l'aide d'une pompe &agrave; dessouder. Vous aspirerez
-du coup non seulement la soudure que vous venez d'ajouter, mais aussi
-celle qui s'y trouvait d&eacute;j&agrave;. Vous pouvez maintenant tirer
-doucement sur le c&acirc;ble de cuivre tout en chauffant au fur et
-&agrave; mesure les pattes afin qu'elles se d&eacute;collent sans
-dommages du PCB!<br>
-Prenez votre temps, en faisant attention &agrave; ne pas faire chauffer de trop le chip.</td>
-<td class="TABCOLOR2"></td>
-</tr>
-<tr>
-<td><img src="mbhp/mbhp_opl3_desolder3.jpg" border="0" height="210" width="280" alt="Appliquez la m&ecirc;me m&eacute;thode pour le YAC512."></td>
-<td class="TABCOLOR2">Appliquez la m&ecirc;me m&eacute;thode pour le YAC512.<br>Vous pouvez mettre au point votre m&eacute;thode en vous entra&icirc;nant sur d'autres chips SMD. <br>
-Vraiment important (une fois de plus): ne pas faire trop chauffer les chips!</td>
-<td class="TABCOLOR2"></td>
-</tr>
-</tbody></table></dd>
+</dd><dd>
+<!-- TABLE steps bold=0 -->
+<img src="mbhp/mbhp_opl3_desolder1.jpg" height="210" width="280" alt="D&eacute;ssouder les YMF262 et YAC512 d'une vieille carte Sound Blaster (ou compatible) est l'un des points les plus..."> | D&eacute;ssouder les YMF262 et YAC512 d'une vieille carte Sound Blaster (ou compatible) est l'un des points les plus critique dans la r&eacute;alisation de ce projet, et requiert une certaine pratique! Le moyen le plus simple que j'ai trouv&eacute;, c'est d'utiliser un bout de c&acirc;ble de cuivre isol&eacute; (vous pouvez en r&eacute;cup&eacute;rer&nbsp;sur une self ou un vieux transformateur), et de le glisser sous les petites pattes SMD du chip.
+<img src="mbhp/mbhp_opl3_desolder2.jpg" height="210" width="280" alt="Ajoutez&nbsp;un peu de soudure sur les&nbsp; pins et retirez-la&nbsp;ensuite &agrave; l'aide d'une pompe &agrave; dessouder."> | Ajoutez&nbsp;un peu de soudure sur les&nbsp; pins et retirez-la&nbsp;ensuite &agrave; l'aide d'une pompe &agrave; dessouder. Vous aspirerez du coup non seulement la soudure que vous venez d'ajouter, mais aussi celle qui s'y trouvait d&eacute;j&agrave;. Vous pouvez maintenant tirer doucement sur le c&acirc;ble de cuivre tout en chauffant au fur et &agrave; mesure les pattes afin qu'elles se d&eacute;collent sans dommages du PCB!<br> Prenez votre temps, en faisant attention &agrave; ne pas faire chauffer de trop le chip.
+<img src="mbhp/mbhp_opl3_desolder3.jpg" height="210" width="280" alt="Appliquez la m&ecirc;me m&eacute;thode pour le YAC512."> | Appliquez la m&ecirc;me m&eacute;thode pour le YAC512.<br>Vous pouvez mettre au point votre m&eacute;thode en vous entra&icirc;nant sur d'autres chips SMD. <br> Vraiment important (une fois de plus): ne pas faire trop chauffer les chips!
+<!-- /TABLE -->
+</dd>
 </dl>
 
 <dl>
 <dt></dt><h2>  Guide de Soudage </h2>
 <dd>
-</dd><dd><table cellpadding="0" cellspacing="0">
-<tbody><tr>
-<td><img src="mbhp/mbhp_opl3_1.jpg" border="0" height="210" width="280" alt="Commencez par souder les chips SMD sur la face inf&eacute;rieure du PCB."></td>
-<td class="TABCOLOR2">Commencez par souder les chips SMD sur la face
-inf&eacute;rieure du PCB. D&eacute;posez juste un peu de soudure sur
-chacune des pattes, en prenant garde &agrave; ce qu'il n'y ait pas de
-surplus entre elles(!), Placez le chip sur le PCB et chauffez
-rapidement chaque patte.<br><b>Note:</b> un fer &agrave; souder avec une panne tr&eacute;s fine est vraiment n&eacute;cessaire ici!</td>
-</tr>
-<tr>
-<td><img src="mbhp/mbhp_opl3_2.jpg" border="0" height="210" width="280" alt="Le second chip YAC512 est optionnel, il permet de disposer de deux canaux audio suppl&eacute;mentaires."></td>
-<td class="TABCOLOR2">Le second chip YAC512 est optionnel, il permet de
-disposer de deux canaux audio suppl&eacute;mentaires. Sur une carte son
-Sound Blaster classique, vous ne trouverez qu'un seul YAC512, ce qui
-veux dire que vous devez en acheter deux si vous voulez quatre canaux
-audio. Si vous ne poss&eacute;dez qu'un seul chip, laissez simplement
-les pads du PCB pour le second YAC512 ouverts.</td>
-</tr>
-<tr>
-<td><img src="mbhp/mbhp_opl3_3.jpg" border="0" height="210" width="280" alt="Ajoutez maintenant les 8 ponts sur l'autre face du PCB."></td>
-<td class="TABCOLOR2">Ajoutez maintenant les 8 ponts sur l'autre face du PCB.</td>
-</tr>
-<tr>
-<td><img src="mbhp/mbhp_opl3_4.jpg" border="0" height="210" width="280" alt="Montez tous les composants, except&eacute;s les&nbsp;TL074, vous devez avant v&eacute;rifier les voltages: Connectez tout..."></td>
-<td class="TABCOLOR2">Montez tous les composants, except&eacute;s
-les&nbsp;TL074, vous devez avant v&eacute;rifier les voltages:
-Connectez tout d'abord l'alimentation +5V prise sur J2 du module CORE
-et v&eacute;rifiez que la LED verte s'&eacute;claire. Si ce n'est pas
-le cas, vous avez probablement un court-circuit sur le PCB! Retirez <b>imm&eacute;diatement</b> l'alimentation et v&eacute;rifiez visuellement pour d&eacute;tecter les erreurs.<br>Connectez ensuite l'alimentation +12V/-12V&nbsp;. Si la LED devient plus brillante, d&eacute;branchez <b>imm&eacute;diatement</b>
-l'alimentation et cherchez les erreurs dans vos soudures. Mesurez les
-voltages aux pins 4 et 11 des TL074 (voir le sch&eacute;ma).</td>
-</tr>
-<tr>
-<td><img src="mbhp/mbhp_opl3_5.jpg" border="0" height="218" width="280" alt="Pour finir, d&eacute;connectez les alimentations, installez les TL074s dans leurs supports, et terminez les connections avec..."></td>
-<td class="TABCOLOR2">Pour finir, d&eacute;connectez les alimentations,
-installez les TL074s dans leurs supports, et terminez les connections
-avec le module CORE comme indiqu&eacute; dans le fichier&nbsp;<a href="http://www.ucapps.de/mbhp/mbhp_opl3_interconnections.pdf">mbhp_opl3_interconnections.pdf</a>
-.<br>Vous trouverez &agrave; la section <a href="mios_download.html">MIOS Download</a>
-un programme pour tester votre module et les interconnections (suivez
-les instructions du fichier main.asm). Ce programme permet
-&eacute;galement de g&eacute;n&eacute;rer un signal test &agrave; 1kHz
-sur&nbsp;les 4 canaux audio.</td>
-</tr>
-</tbody></table></dd>
+</dd><dd>
+<!-- TABLE steps bold=0 -->
+<img src="mbhp/mbhp_opl3_1.jpg" height="210" width="280" alt="Commencez par souder les chips SMD sur la face inf&eacute;rieure du PCB."> | Commencez par souder les chips SMD sur la face inf&eacute;rieure du PCB. D&eacute;posez juste un peu de soudure sur chacune des pattes, en prenant garde &agrave; ce qu'il n'y ait pas de surplus entre elles(!), Placez le chip sur le PCB et chauffez rapidement chaque patte.<br><b>Note:</b> un fer &agrave; souder avec une panne tr&eacute;s fine est vraiment n&eacute;cessaire ici!
+<img src="mbhp/mbhp_opl3_2.jpg" height="210" width="280" alt="Le second chip YAC512 est optionnel, il permet de disposer de deux canaux audio suppl&eacute;mentaires."> | Le second chip YAC512 est optionnel, il permet de disposer de deux canaux audio suppl&eacute;mentaires. Sur une carte son Sound Blaster classique, vous ne trouverez qu'un seul YAC512, ce qui veux dire que vous devez en acheter deux si vous voulez quatre canaux audio. Si vous ne poss&eacute;dez qu'un seul chip, laissez simplement les pads du PCB pour le second YAC512 ouverts.
+<img src="mbhp/mbhp_opl3_3.jpg" height="210" width="280" alt="Ajoutez maintenant les 8 ponts sur l'autre face du PCB."> | Ajoutez maintenant les 8 ponts sur l'autre face du PCB.
+<img src="mbhp/mbhp_opl3_4.jpg" height="210" width="280" alt="Montez tous les composants, except&eacute;s les&nbsp;TL074, vous devez avant v&eacute;rifier les voltages: Connectez tout..."> | Montez tous les composants, except&eacute;s les&nbsp;TL074, vous devez avant v&eacute;rifier les voltages: Connectez tout d'abord l'alimentation +5V prise sur J2 du module CORE et v&eacute;rifiez que la LED verte s'&eacute;claire. Si ce n'est pas le cas, vous avez probablement un court-circuit sur le PCB! Retirez <b>imm&eacute;diatement</b> l'alimentation et v&eacute;rifiez visuellement pour d&eacute;tecter les erreurs.<br>Connectez ensuite l'alimentation +12V/-12V&nbsp;. Si la LED devient plus brillante, d&eacute;branchez <b>imm&eacute;diatement</b> l'alimentation et cherchez les erreurs dans vos soudures. Mesurez les voltages aux pins 4 et 11 des TL074 (voir le sch&eacute;ma).
+<img src="mbhp/mbhp_opl3_5.jpg" height="218" width="280" alt="Pour finir, d&eacute;connectez les alimentations, installez les TL074s dans leurs supports, et terminez les connections avec..."> | Pour finir, d&eacute;connectez les alimentations, installez les TL074s dans leurs supports, et terminez les connections avec le module CORE comme indiqu&eacute; dans le fichier&nbsp;<a href="http://www.ucapps.de/mbhp/mbhp_opl3_interconnections.pdf">mbhp_opl3_interconnections.pdf</a> .<br>Vous trouverez &agrave; la section <a href="mios_download.html">MIOS Download</a> un programme pour tester votre module et les interconnections (suivez les instructions du fichier main.asm). Ce programme permet &eacute;galement de g&eacute;n&eacute;rer un signal test &agrave; 1kHz sur&nbsp;les 4 canaux audio.
+<!-- /TABLE -->
+</dd>
 </dl>
 
 <!-- FOOTER -->

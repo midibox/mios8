@@ -29,76 +29,36 @@ PIC18F452 o el PIC18F4620, es muy recomendable que compreis
 <dl>
    <dt></dt><h2>  Descarga </h2>
    <dd>
-   </dd><dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
-    <tbody><tr><td colspan="4" class="TABCOLOR1"><span class="fs-medium">Los datos&nbsp;PCB &nbsp;se pueden ver, modificar y convertir con <a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a></span></td></tr>
-    <tr>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>M&oacute;dulo</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Esquema</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Datos de fondo</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Vista R&aacute;pida</strong></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><i>MBHP_BURNER_V1</i></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_burner.pdf">mbhp_burner.pdf</a></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_burner_v1.brd">mbhp_burner_v1.brd</a></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_burner_v1.gif">mbhp_burner_v1.gif</a></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><i>MBHP_BURNER_V1_PLUS</i></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_burner.pdf">mbhp_burner.pdf</a> + <a href="mbhp/mbhp_burner_16f88_adapter.pdf">mbhp_burner_16f88_adapter.pdf</a></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_burner_v1_plusC.brd">mbhp_burner_v1_plusC.brd</a></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_burner_v1_plus.gif">mbhp_burner_v1_plus.gif</a><br><a href="mbhp/mbhp_burner_v1_plus.jpg">mbhp_burner_v1_plus.jpg</a></td>
-    </tr>
-  </tbody></table></dd>
-  <dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
-    <tbody><tr>
-      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">Informaci&oacute;n adicional</span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Archivo</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Tama&ntilde;o</strong></span></td>
-      <td class="TABCOLOR1" nowrap="nowrap"><span class="fs-small"><strong>Descripci&oacute;n</strong></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_burner_16f88_adapter.pdf">mbhp_burner_16f88_adapter.pdf</a></td>
-      <td class="TABCOLOR2">3k</td>
-      <td class="TABCOLOR2">Adaptador de Programaci&oacute;n para PIC16F88 (usado en el proyecto <a href="mbhp_iic_midi.html">MBHP_IIC_MIDI</a>)</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_burner_orderlist.txt">mbhp_burner_orderlist.txt</a></td>
-      <td class="TABCOLOR2">1k</td>
-      <td class="TABCOLOR2">Lista de pedido de <a href="https://www.reichelt.de/" target="_blank">Reichelt</a></td>
-    </tr>
-  </tbody></table></dd>
+   </dd><dd><p class="DESC"><span class="fs-medium">Los datos&nbsp;PCB &nbsp;se pueden ver, modificar y convertir con <a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a></span></p>
+
+<!-- TABLE files bold=0 -->
+! M&oacute;dulo | Esquema | Datos de fondo | Vista R&aacute;pida
+<i>MBHP_BURNER_V1</i> | <a href="mbhp/mbhp_burner.pdf">mbhp_burner.pdf</a> | <a href="mbhp/mbhp_burner_v1.brd">mbhp_burner_v1.brd</a> | <a href="mbhp/mbhp_burner_v1.gif">mbhp_burner_v1.gif</a>
+<i>MBHP_BURNER_V1_PLUS</i> | <a href="mbhp/mbhp_burner.pdf">mbhp_burner.pdf</a> + <a href="mbhp/mbhp_burner_16f88_adapter.pdf">mbhp_burner_16f88_adapter.pdf</a> | <a href="mbhp/mbhp_burner_v1_plusC.brd">mbhp_burner_v1_plusC.brd</a> | <a href="mbhp/mbhp_burner_v1_plus.gif">mbhp_burner_v1_plus.gif</a><br><a href="mbhp/mbhp_burner_v1_plus.jpg">mbhp_burner_v1_plus.jpg</a>
+<!-- /TABLE -->
+</dd>
+  <dd>
+<!-- TABLE files bold=0 -->
+# Informaci&oacute;n adicional
+! Archivo | Tama&ntilde;o | Descripci&oacute;n
+<a href="mbhp/mbhp_burner_16f88_adapter.pdf">mbhp_burner_16f88_adapter.pdf</a> | 3k | Adaptador de Programaci&oacute;n para PIC16F88 (usado en el proyecto <a href="mbhp_iic_midi.html">MBHP_IIC_MIDI</a>)
+<a href="mbhp/mbhp_burner_orderlist.txt">mbhp_burner_orderlist.txt</a> | 1k | Lista de pedido de <a href="https://www.reichelt.de/" target="_blank">Reichelt</a>
+<!-- /TABLE -->
+</dd>
 </dl>
 
 <dl>
   <dt></dt><h2>  Gu&iacute;a de soldadura </h2>
   <dd>
-  </dd><dd><table cellpadding="0" cellspacing="0" width="100%">
-    <tbody><tr>
-      <td><img src="mbhp/mbhp_burner_1.jpg" border="0" height="272" width="280" alt="Empieza soldando los 2&nbsp;puentes que te evitar&aacute;n&nbsp;crear una placa de dos capas."></td>
-      <td class="TABCOLOR2">Empieza soldando los 2&nbsp;puentes que te evitar&aacute;n&nbsp;crear una placa de dos capas. Puedes usar patillas cortadas de
-capacitadores y resistencias, antes de tirarlas cuando hayas acabado
-todos los m&oacute;dulos :-)</td>
-    </tr>
-    <tr>
-      <td><img src="mbhp/mbhp_burner_2.jpg" border="0" height="250" width="280" alt="Coloca los componente: IC-socket, Resistencias, Capacitadores, Diodos, Transistores, Conectores..."></td>
-      <td class="TABCOLOR2">Coloca los componente: IC-socket, Resistencias, Capacitadores, Diodos, Transistores, Conectores...</td>
-    </tr>
-    <tr>
-      <td><img src="mbhp/mbhp_burner_3.jpg" border="0" height="195" width="281" alt="Antes de poner los ICs en los sockets, ajusta la programaci&oacute;n del voltaje como se describe en &quot;Probando&quot;."></td>
-      <td class="TABCOLOR2">Antes de poner los ICs en los sockets, ajusta la programaci&oacute;n del voltaje como se describe en "Probando".</td>
-    </tr>
-    <tr>
-      <td><img src="mbhp/mbhp_burner_4.jpg" border="0" height="180" width="279" alt="Despu&eacute;s, enchufa el PIC en el socket e intenta programar el chip."></td>
-      <td class="TABCOLOR2">Despu&eacute;s, enchufa el PIC en el socket e intenta programar el chip.</td>
-    </tr>
-    <tr>
-      <td><img src="mbhp/mbhp_burner_5.jpg" border="0" height="203" width="281" alt="El mismo circuito en una tabla de vectores."></td>
-      <td class="TABCOLOR2">El mismo circuito en una tabla de vectores.</td>
-    </tr>
-  </tbody></table></dd>
+  </dd><dd>
+<!-- TABLE steps bold=0 -->
+<img src="mbhp/mbhp_burner_1.jpg" height="272" width="280" alt="Empieza soldando los 2&nbsp;puentes que te evitar&aacute;n&nbsp;crear una placa de dos capas."> | Empieza soldando los 2&nbsp;puentes que te evitar&aacute;n&nbsp;crear una placa de dos capas. Puedes usar patillas cortadas de capacitadores y resistencias, antes de tirarlas cuando hayas acabado todos los m&oacute;dulos :-)
+<img src="mbhp/mbhp_burner_2.jpg" height="250" width="280" alt="Coloca los componente: IC-socket, Resistencias, Capacitadores, Diodos, Transistores, Conectores..."> | Coloca los componente: IC-socket, Resistencias, Capacitadores, Diodos, Transistores, Conectores...
+<img src="mbhp/mbhp_burner_3.jpg" height="195" width="281" alt="Antes de poner los ICs en los sockets, ajusta la programaci&oacute;n del voltaje como se describe en &quot;Probando&quot;."> | Antes de poner los ICs en los sockets, ajusta la programaci&oacute;n del voltaje como se describe en "Probando".
+<img src="mbhp/mbhp_burner_4.jpg" height="180" width="279" alt="Despu&eacute;s, enchufa el PIC en el socket e intenta programar el chip."> | Despu&eacute;s, enchufa el PIC en el socket e intenta programar el chip.
+<img src="mbhp/mbhp_burner_5.jpg" height="203" width="281" alt="El mismo circuito en una tabla de vectores."> | El mismo circuito en una tabla de vectores.
+<!-- /TABLE -->
+</dd>
    <dd>
 <p class="DESC">Michael Klein ha escrito un tutorial alternativo en alem&aacute;n e ingl&eacute;s, que puedes encontrar en&nbsp;: <a href="https://www.mikes-elektronikseite.de/edrumprojekt.htm" target="_blank">https://www.mikes-elektronikseite.de/edrumprojekt.htm</a></p>
   </dd>

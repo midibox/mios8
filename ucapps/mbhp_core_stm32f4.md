@@ -2,7 +2,7 @@
 
 # MIDIbox Hardware Platform, CORE_STM32F4 Module
 
-<div><img src="mbhp/mbhp_core_stm32f4.jpg" width="550" height="324"></div>
+<div><img class="full" src="mbhp/mbhp_core_stm32f4.jpg" width="550" height="324"></div>
 
 MBHP_CORE_STM32F4 is the successor of the [MBHP_CORE_STM32](mbhp_core_stm32.html) module, and an alternative solution to the [MBHP_CORE_LPC17](mbhp_core_lpc17.html) module.
 
@@ -38,59 +38,19 @@ However, although some of these limitations are really annoying, the STM32F4 bas
 <dl>
   <dt><h2>  Installing the MIOS32 Bootloader </h2></dt>
   <dd>
-  <dd><table cellspacing="2" cellpadding="2" width="640">
-    <tr>
-      <td><img src="mbhp/mbhp_core_stm32f4_prog.jpg" width="280" border="0" alt="The STM32F407G-DISC1 board is equipped with an on-board debugger (right side) which is called ST-LINK/V2."></td>
-      <td class="TABCOLOR2">The STM32F407G-DISC1 board is equipped with an on-board debugger (right side) which is called ST-LINK/V2. It has to be connected via a Mini-USB cable to your PC, and allows to program the flash of the target device (the STM32F407VE chip).<br>
-      We use ST-LINK to install the MIOS32 Bootloader, so that a MIOS32 application can be flashed via USB-MIDI later with the Micro-USB connector at the left side. This approach will allow you to update an application on-the-fly without the need for a second USB port on your MIDIbox, it's even faster than via ST-LINK, and it will work under MacOS and Linux as well by using <a href="mios_studio.html">MIOS Studio</a> instead of the Windows propritary ST-LINK utility.! :-)
-      </td>
-    </tr>
-    <tr>
-      <td><img src="mbhp/mbhp_core_stm32f4_prog_win.png" width="280" border="0" alt="STM provides a Windows tool for ST-LINK/V2 which can be downloaded from this webpage."></td>
-      <td class="TABCOLOR2">STM provides a Windows tool for ST-LINK/V2 which can be downloaded from <a href="http://www.st.com/web/catalog/tools/FM146/CL1984/SC724/SS1677/PF251168" target="_blank">this webpage</a>. You should also download the Windows driver, and install it before starting the ST-Link utility.<br>
-Linux and Mac Users could run the ST-LINK utility on a virtual machine like <a href="https://www.virtualbox.org" target="_blank">VirtualBox</a> (this is what I did). Alternatively, they could try alternative debugging tools like <a href="https://openocd.sourceforge.net" target="_blank">OpenOCD</a> or <a href="https://code.google.com/p/qstlink2/" target="_blank">qstlink2</a>. However, using the "official" utility is the most simple solution, especially because it's ready-to-go (no compile orgies, no hunting for missing libraries, etc...).<br>
-You only need to install the MIOS32 bootloader once, thereafter you can continue with the platform independent <a href="mios_studio.html">MIOS Studio</a>!
-      </td>
-    </tr>
-    <tr>
-      <td><a href="mbhp/mbhp_core_stm32f4_prog_win1.png"><img src="mbhp/mbhp_core_stm32f4_prog_win1.png" width="280" border="0" alt="After the STM32F407G-DISC1 board has been connected to your PC, the driver has been installed, and the ST-LINK utility has..."></a></td>
-      <td class="TABCOLOR2">After the STM32F407G-DISC1 board has been connected to your PC, the driver has been installed, and the ST-LINK utility has been opened, try to connect to the ST-LINK by pushing the appr. button.
-      </td>
-    </tr>
-    <tr>
-      <td><a href="mbhp/mbhp_core_stm32f4_prog_win2.png"><img src="mbhp/mbhp_core_stm32f4_prog_win2.png" width="280" border="0" alt="The target device should be displayed."></a></td>
-      <td class="TABCOLOR2">The target device should be displayed.
-      </td>
-    </tr>
-    <tr>
-      <td><a href="mbhp/mbhp_core_stm32f4_prog_win3.png"><img src="mbhp/mbhp_core_stm32f4_prog_win3.png" width="280" border="0" alt="Click on the small &quot;Program and Verify&quot; icon."></a></td>
-      <td class="TABCOLOR2">Click on the small "Program and Verify" icon. Click on the "Browse" button and search for the project.hex binary of the STM32F407G-DISC1 directory which comes with the <a href="mios32_download.html">MIOS32 Bootloader</a> application.
-      </td>
-    </tr>
-    <tr>
-      <td><a href="mbhp/mbhp_core_stm32f4_prog_win4.png"><img src="mbhp/mbhp_core_stm32f4_prog_win4.png" width="280" border="0" alt="The success message should show up after the programming procedure."></a></td>
-      <td class="TABCOLOR2">The success message should show up after the programming procedure.
-      </td>
-    </tr>
-    <tr>
-      <td><a href="mbhp/mbhp_core_stm32f4_prog_led.jpg"><img src="mbhp/mbhp_core_stm32f4_prog_led.jpg" width="280" border="0" alt="Finally press the (black) Reset button on the STM32F407G-DISC1 board."></a></td>
-      <td class="TABCOLOR2">Finally press the (black) Reset button on the STM32F407G-DISC1 board. The green status LED should flash two times (effect via PWM modulation) - the MIOS32 bootloader is up and running!
-      </td>
-    </tr>
-    <tr>
-      <td><a href="mbhp/mbhp_core_stm32f4_2usb.jpg"><img src="mbhp/mbhp_core_stm32f4_2usb.jpg" width="280" border="0" alt="The bootloader doesn't work through the USB port of ST-LINK."></a></td>
-      <td class="TABCOLOR2">The bootloader doesn't work through the USB port of ST-LINK. Instead, a second USB cable has to be connected to the Micro-USB socket at the left side of the board!<br>
-        After the cable has been plugged in, wait until your operating system has found the interface and installed the legacy USB MIDI driver (typically works immediately under MacOS and Linux, but could take several seconds under Windows).<br>
-        <a href="mios32_bootstrap_newbies.html">More informations about the bootloader can be found here</a>.
-      </td>
-    </tr>
-    <tr>
-      <td><a href="mbhp/mbhp_core_stm32f4_prog_miosstudio.png"><img src="mbhp/mbhp_core_stm32f4_prog_miosstudio.png" width="280" border="0" alt="Now start MIOS Studio, select the correct MIDI IN and OUT ports (called &quot;MIOS32&quot; or &quot;MIOS32 Bootloader&quot;)."></a></td>
-      <td class="TABCOLOR2">
-        Now start <a href="mios_studio.html">MIOS Studio</a>, select the correct MIDI IN and OUT ports (called "MIOS32" or "MIOS32 Bootloader"). MIOS Studio should be able to query the device parameters as shown at the left picture.
-      </td>
-    </tr>
-  </table></dd>
+  <dd>
+<!-- TABLE steps bold=0 -->
+<img src="mbhp/mbhp_core_stm32f4_prog.jpg" width="280" alt="The STM32F407G-DISC1 board is equipped with an on-board debugger (right side) which is called ST-LINK/V2."> | The STM32F407G-DISC1 board is equipped with an on-board debugger (right side) which is called ST-LINK/V2. It has to be connected via a Mini-USB cable to your PC, and allows to program the flash of the target device (the STM32F407VE chip).<br> We use ST-LINK to install the MIOS32 Bootloader, so that a MIOS32 application can be flashed via USB-MIDI later with the Micro-USB connector at the left side. This approach will allow you to update an application on-the-fly without the need for a second USB port on your MIDIbox, it's even faster than via ST-LINK, and it will work under MacOS and Linux as well by using <a href="mios_studio.html">MIOS Studio</a> instead of the Windows propritary ST-LINK utility.! :-)
+<img src="mbhp/mbhp_core_stm32f4_prog_win.png" width="280" alt="STM provides a Windows tool for ST-LINK/V2 which can be downloaded from this webpage."> | STM provides a Windows tool for ST-LINK/V2 which can be downloaded from <a href="http://www.st.com/web/catalog/tools/FM146/CL1984/SC724/SS1677/PF251168" target="_blank">this webpage</a>. You should also download the Windows driver, and install it before starting the ST-Link utility.<br> Linux and Mac Users could run the ST-LINK utility on a virtual machine like <a href="https://www.virtualbox.org" target="_blank">VirtualBox</a> (this is what I did). Alternatively, they could try alternative debugging tools like <a href="https://openocd.sourceforge.net" target="_blank">OpenOCD</a> or <a href="https://code.google.com/p/qstlink2/" target="_blank">qstlink2</a>. However, using the "official" utility is the most simple solution, especially because it's ready-to-go (no compile orgies, no hunting for missing libraries, etc...).<br> You only need to install the MIOS32 bootloader once, thereafter you can continue with the platform independent <a href="mios_studio.html">MIOS Studio</a>!
+<a href="mbhp/mbhp_core_stm32f4_prog_win1.png"><img src="mbhp/mbhp_core_stm32f4_prog_win1.png" width="280" alt="After the STM32F407G-DISC1 board has been connected to your PC, the driver has been installed, and the ST-LINK utility has..."></a> | After the STM32F407G-DISC1 board has been connected to your PC, the driver has been installed, and the ST-LINK utility has been opened, try to connect to the ST-LINK by pushing the appr. button.
+<a href="mbhp/mbhp_core_stm32f4_prog_win2.png"><img src="mbhp/mbhp_core_stm32f4_prog_win2.png" width="280" alt="The target device should be displayed."></a> | The target device should be displayed.
+<a href="mbhp/mbhp_core_stm32f4_prog_win3.png"><img src="mbhp/mbhp_core_stm32f4_prog_win3.png" width="280" alt="Click on the small &quot;Program and Verify&quot; icon."></a> | Click on the small "Program and Verify" icon. Click on the "Browse" button and search for the project.hex binary of the STM32F407G-DISC1 directory which comes with the <a href="mios32_download.html">MIOS32 Bootloader</a> application.
+<a href="mbhp/mbhp_core_stm32f4_prog_win4.png"><img src="mbhp/mbhp_core_stm32f4_prog_win4.png" width="280" alt="The success message should show up after the programming procedure."></a> | The success message should show up after the programming procedure.
+<a href="mbhp/mbhp_core_stm32f4_prog_led.jpg"><img src="mbhp/mbhp_core_stm32f4_prog_led.jpg" width="280" alt="Finally press the (black) Reset button on the STM32F407G-DISC1 board."></a> | Finally press the (black) Reset button on the STM32F407G-DISC1 board. The green status LED should flash two times (effect via PWM modulation) - the MIOS32 bootloader is up and running!
+<a href="mbhp/mbhp_core_stm32f4_2usb.jpg"><img src="mbhp/mbhp_core_stm32f4_2usb.jpg" width="280" alt="The bootloader doesn't work through the USB port of ST-LINK."></a> | The bootloader doesn't work through the USB port of ST-LINK. Instead, a second USB cable has to be connected to the Micro-USB socket at the left side of the board!<br> After the cable has been plugged in, wait until your operating system has found the interface and installed the legacy USB MIDI driver (typically works immediately under MacOS and Linux, but could take several seconds under Windows).<br> <a href="mios32_bootstrap_newbies.html">More informations about the bootloader can be found here</a>.
+<a href="mbhp/mbhp_core_stm32f4_prog_miosstudio.png"><img src="mbhp/mbhp_core_stm32f4_prog_miosstudio.png" width="280" alt="Now start MIOS Studio, select the correct MIDI IN and OUT ports (called &quot;MIOS32&quot; or &quot;MIOS32 Bootloader&quot;)."></a> | Now start <a href="mios_studio.html">MIOS Studio</a>, select the correct MIDI IN and OUT ports (called "MIOS32" or "MIOS32 Bootloader"). MIOS Studio should be able to query the device parameters as shown at the left picture.
+<!-- /TABLE -->
+</dd>
   </dd>
 </dl>
 
@@ -113,35 +73,19 @@ You only need to install the MIOS32 bootloader once, thereafter you can continue
 <dl>
    <dt><h2>  Download </h2></dt>
    <dd>
-   <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
-    <tr>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Module</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Schematic</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Layout Data</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Quick-view</strong></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><i>MBHP_CORE_STM32F4_V1</i></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_core_stm32f4.pdf">mbhp_core_stm32f4.pdf</a></td>
-      <td class="TABCOLOR2" colspan="1">under construction</td>
-      <td class="TABCOLOR2" colspan="1"><a href="mbhp/mbhp_core_stm32f4_0.jpg">mbhp_core_stm32f4_0.jpg</a></td>
-    </tr>
-  </table></dd>
-  <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
-    <tr>
-      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">Additional informations</span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>File</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Size</strong></span></td>
-      <td nowrap class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_core_stm32f4_orderlist.txt">mbhp_core_stm32f4_orderlist.txt</a></td>
-      <td class="TABCOLOR2">1k</td>
-      <td class="TABCOLOR2"><a href="https://www.reichelt.de/" target="_blank">Reichelt</a> orderlist</td>
-    </tr>
-  </table></dd>
+   <dd>
+<!-- TABLE files bold=0 -->
+! Module | Schematic | Layout Data | Quick-view
+<i>MBHP_CORE_STM32F4_V1</i> | <a href="mbhp/mbhp_core_stm32f4.pdf">mbhp_core_stm32f4.pdf</a> | under construction | <a href="mbhp/mbhp_core_stm32f4_0.jpg">mbhp_core_stm32f4_0.jpg</a>
+<!-- /TABLE -->
+</dd>
+  <dd>
+<!-- TABLE files bold=0 -->
+# Additional informations
+! File | Size | Description
+<a href="mbhp/mbhp_core_stm32f4_orderlist.txt">mbhp_core_stm32f4_orderlist.txt</a> | 1k | <a href="https://www.reichelt.de/" target="_blank">Reichelt</a> orderlist
+<!-- /TABLE -->
+</dd>
   </dd>
 </dl>
 
@@ -149,166 +93,40 @@ You only need to install the MIOS32 bootloader once, thereafter you can continue
    <dt><h2>  Available Ports </h2></dt>
    <dd>
 <p class="DESC">Following interfaces are provided by the core module:
-  <dd></dd></p><table class="BOX" width="100%" border="1" cellspacing="5" cellpadding="0">
-    <tr>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Name</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>No. of pins</strong></span></td>
-      <td nowrap class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2">J17</td>
-      <td class="TABCOLOR2">2</td>
-      <td class="TABCOLOR2">This jumper enables power supply via USB (it connects PA9 with 5V, the same as recommended for the standalone version above). Before closing the jumper, ensure that any other supply sources (e.g. at J2) are removed to avoid shorts or backcurrents to your PC!</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2">Micro-USB</td>
-      <td class="TABCOLOR2">6</td>
-      <td class="TABCOLOR2">Alternatively the core module can be supplied via USB (prefered solution).<br>
-Once multiple LEDs and/or backlit LCDs are connected to the core module, it's recommended to use a "selfpowered" USB Hub like <a href="https://www.reichelt.de/USB-Hubs/MAXXTRO-MX-UAP/index.html?;ACTION=3;LA=444;GROUP=EU3;GROUPID=4831;ARTICLE=99781;START=0;SORT=artnr;OFFSET=16;SID=11TVLbZ38AAAIAAG9MIgIec1e46ae3eb4fc2fe4e011f269170227" target="_blank">this one from Reichelt</a>. Advantage: it has a power-switch!<br>
-Using a hub has another advantage: it can be used to power multiple core modules even when no PC is available - this saves you from buying dedicated PSUs (therefore powering via J1 is obsolete).<br>
-The USB port provides the "MIDI USB" protocol by default, which works more than 50..100 times faster than a common MIDI IN/OUT connection. Also protocols like "Mass Storage Device" (MSD) to access a SD Card directly from a computer are provided by most MIOS32 based firmwares.<br>
-Applications can be updated quickly via USB port as <a href="mios32_bootstrap_newbies.html">explained here</a>.</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2">J2</td>
-      <td class="TABCOLOR2">2</td>
-      <td class="TABCOLOR2"><b>When used as +5V output:</b> to supply modules which are not connected to a Jxx port which already provides a 5V output. Note that the 7805 gets very hot when it delivers currents above 500 mA. Maximum current drain is 1A!<br>
-      <b>When used as +5V input: </b> for supplying the core from an external stabilized Power Supply Unit (PSU).</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2">J4A<br>J4B</td>
-      <td class="TABCOLOR2">4</td>
-      <td class="TABCOLOR2">Two IIC ports. Interface to <a href="mbhp_bankstick.html">BankSticks</a> or to MBHP_IIC_* modules like <a href="mbhp_iic_midi.html">MBHP_IIC_MIDI</a>.</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2">J5a/b</td>
-      <td class="TABCOLOR2">2*10</td>
-      <td class="TABCOLOR2">Analog sources (like pots) can be connected to this port (8 pots maximum). If more analog pins should be scanned, please use the <a href="mbhp_ainser64.html">MBHP_AINSER64</a> module! There are also some application which use this pin as digital in- or output (mostly described in README.txt file).<br>
-Alternatively J5 pins can also be used as digital input and/or output pins (MIOS32_BOARD_J5_*, see tutorial applications).
-And J5B.A6 (MIDI IN3) and J5B.A7 (MIDI OUT3) provide an alternative MIDI IO port as well if "#define MIOS32_UART_NUM 3" has been added to the mios32_config.h file (defines the number of UART ports).</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2">J8/J9</td>
-      <td class="TABCOLOR2">10</td>
-      <td class="TABCOLOR2">DMA driven SPI port which works at 5V level. J8 is the interface to the <a href="mbhp_dout.html">DOUT module</a> chain, whereas J9 is the interface to the <a href="mbhp_din.html">DIN module</a> chain.</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2">J11E</td>
-      <td class="TABCOLOR2">10</td>
-      <td class="TABCOLOR2">This port provides four MIDI IOs at ca. 5V level (the pin is configured in open-drain mode, so that a resistor connected between the MOx pins and 5V can pull the output level to 3V or 5V. Normally this pull-up resistor is not required if an opto coupler is used at the receiver side)<br>
-  Interface to the <a href="mbhp_midi_io.html">MBHP_MIDI_IO</a> breakout board.</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2">J15a/b</td>
-      <td class="TABCOLOR2">16</td>
-      <td class="TABCOLOR2">Interface to one or two <a href="mbhp_lcd.html">LC display module(s)</a>.<br>
-Please note that the pinout is different compared to the <a href="mbhp_core.html">MBHP_CORE</a> module!<br>
-See also special section at the end of this page!
-</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2">J15_S</td>
-      <td class="TABCOLOR2">3</td>
-      <td class="TABCOLOR2">Allows to select between 5V and 3.3V based LCDs.<br>
-      For common LCDs (5V based) please stuff the jumper between the middle and 5V pin - the LCD won't be supplied (= won't work) without this jumper!
-</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2">J16</td>
-      <td class="TABCOLOR2">10</td>
-      <td class="TABCOLOR2">DMA driven SPI port at 3.3V level for <a href="mbhp_sdcard.html">SD Card</a> and <a href="mbhp_eth.html">MBHP_ETH</a>, and additional fast serial interfaces in future. Two chip select lines are available, additional chip selects could be provided by other free pins.<br>
-Note: the MBHP_CORE_STM32F4 module has an on-board SD Card Socket, which is directly connected to J16!
-</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2">J18</td>
-      <td class="TABCOLOR2">2</td>
-      <td class="TABCOLOR2">CAN interface at TTL level as used by <a href="midibox_network.html">MBNet</a>.</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2">J19</td>
-      <td class="TABCOLOR2">8</td>
-      <td class="TABCOLOR2">SPI interface to application specific module extensions at 5V level like the <a href="mbhp_ainser8.html">AINSER8</a>, <a href="mbhp_ainser64.html">AINSER64</a> and <a href="mbhp_aout.html">AOUT</a> module. Two chip select lines are available, additional select lines can be taken from free pins.</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2">J10A<br>J10B</td>
-      <td class="TABCOLOR2">10</td>
-      <td class="TABCOLOR2">General purpose IO ports with 8 pins each, accessible via MIOS32_BOARD_J10* functions. J10A is mostly used for the "Standard Control Surface" (SCS, see the appr. tutorial application and <a href="mbhp/mbhp_scs_for_j10.pdf">this schematic</a>) to connect buttons and encoders without the need for a DIN Shift Register.</td>
-    </tr>
-  </table></dd>
+  <dd></dd></p>
+<!-- TABLE pins -->
+! Name | No. of pins | Description
+J17 | 2 | This jumper enables power supply via USB (it connects PA9 with 5V, the same as recommended for the standalone version above). Before closing the jumper, ensure that any other supply sources (e.g. at J2) are removed to avoid shorts or backcurrents to your PC!
+Micro-USB | 6 | Alternatively the core module can be supplied via USB (prefered solution).<br> Once multiple LEDs and/or backlit LCDs are connected to the core module, it's recommended to use a "selfpowered" USB Hub like <a href="https://www.reichelt.de/USB-Hubs/MAXXTRO-MX-UAP/index.html?;ACTION=3;LA=444;GROUP=EU3;GROUPID=4831;ARTICLE=99781;START=0;SORT=artnr;OFFSET=16;SID=11TVLbZ38AAAIAAG9MIgIec1e46ae3eb4fc2fe4e011f269170227" target="_blank">this one from Reichelt</a>. Advantage: it has a power-switch!<br> Using a hub has another advantage: it can be used to power multiple core modules even when no PC is available - this saves you from buying dedicated PSUs (therefore powering via J1 is obsolete).<br> The USB port provides the "MIDI USB" protocol by default, which works more than 50..100 times faster than a common MIDI IN/OUT connection. Also protocols like "Mass Storage Device" (MSD) to access a SD Card directly from a computer are provided by most MIOS32 based firmwares.<br> Applications can be updated quickly via USB port as <a href="mios32_bootstrap_newbies.html">explained here</a>.
+J2 | 2 | <b>When used as +5V output:</b> to supply modules which are not connected to a Jxx port which already provides a 5V output. Note that the 7805 gets very hot when it delivers currents above 500 mA. Maximum current drain is 1A!<br> <b>When used as +5V input: </b> for supplying the core from an external stabilized Power Supply Unit (PSU).
+J4A<br>J4B | 4 | Two IIC ports. Interface to <a href="mbhp_bankstick.html">BankSticks</a> or to MBHP_IIC_* modules like <a href="mbhp_iic_midi.html">MBHP_IIC_MIDI</a>.
+J5a/b | 2*10 | Analog sources (like pots) can be connected to this port (8 pots maximum). If more analog pins should be scanned, please use the <a href="mbhp_ainser64.html">MBHP_AINSER64</a> module! There are also some application which use this pin as digital in- or output (mostly described in README.txt file).<br> Alternatively J5 pins can also be used as digital input and/or output pins (MIOS32_BOARD_J5_*, see tutorial applications). And J5B.A6 (MIDI IN3) and J5B.A7 (MIDI OUT3) provide an alternative MIDI IO port as well if "#define MIOS32_UART_NUM 3" has been added to the mios32_config.h file (defines the number of UART ports).
+J8/J9 | 10 | DMA driven SPI port which works at 5V level. J8 is the interface to the <a href="mbhp_dout.html">DOUT module</a> chain, whereas J9 is the interface to the <a href="mbhp_din.html">DIN module</a> chain.
+J11E | 10 | This port provides four MIDI IOs at ca. 5V level (the pin is configured in open-drain mode, so that a resistor connected between the MOx pins and 5V can pull the output level to 3V or 5V. Normally this pull-up resistor is not required if an opto coupler is used at the receiver side)<br> Interface to the <a href="mbhp_midi_io.html">MBHP_MIDI_IO</a> breakout board.
+J15a/b | 16 | Interface to one or two <a href="mbhp_lcd.html">LC display module(s)</a>.<br> Please note that the pinout is different compared to the <a href="mbhp_core.html">MBHP_CORE</a> module!<br> See also special section at the end of this page!
+J15_S | 3 | Allows to select between 5V and 3.3V based LCDs.<br> For common LCDs (5V based) please stuff the jumper between the middle and 5V pin - the LCD won't be supplied (= won't work) without this jumper!
+J16 | 10 | DMA driven SPI port at 3.3V level for <a href="mbhp_sdcard.html">SD Card</a> and <a href="mbhp_eth.html">MBHP_ETH</a>, and additional fast serial interfaces in future. Two chip select lines are available, additional chip selects could be provided by other free pins.<br> Note: the MBHP_CORE_STM32F4 module has an on-board SD Card Socket, which is directly connected to J16!
+J18 | 2 | CAN interface at TTL level as used by <a href="midibox_network.html">MBNet</a>.
+J19 | 8 | SPI interface to application specific module extensions at 5V level like the <a href="mbhp_ainser8.html">AINSER8</a>, <a href="mbhp_ainser64.html">AINSER64</a> and <a href="mbhp_aout.html">AOUT</a> module. Two chip select lines are available, additional select lines can be taken from free pins.
+J10A<br>J10B | 10 | General purpose IO ports with 8 pins each, accessible via MIOS32_BOARD_J10* functions. J10A is mostly used for the "Standard Control Surface" (SCS, see the appr. tutorial application and <a href="mbhp/mbhp_scs_for_j10.pdf">this schematic</a>) to connect buttons and encoders without the need for a DIN Shift Register.
+<!-- /TABLE -->
+</dd>
 </dl>
 
 <dl>
   <dt><h2>  Soldering Guide</h2></dt>
   <dd>
-  <dd><table cellspacing="2" cellpadding="2">
-    <tr>
-      <td><img src="mbhp/mbhp_core_stm32f4_1.jpg" width="280" height="208" border="0" alt="It's always a good idea to start with the smallest components to simplify mounting."></td>
-      <td class="TABCOLOR2">It's always a good idea to start with the smallest components to simplify mounting.<br>
-So, start with the resistors and diodes:
-<ul class="CL">
-<li>R7a, R7b, R8a, R8b: 2.2k
-</li><li>R11, R13: 1k
-</li><li>R12: 10k
-</li><li>R33: 4x1k resistor array (polarity!)
-</li><li>D1: 1N4148 (polarity!)
-<ul>
-      </ul></li></ul></td>
-    </tr>
-    <tr>
-      <td><img src="mbhp/mbhp_core_stm32f4_2.jpg" width="280" height="207" border="0" alt="Continue with caps, transistor and trimpots: C14, C15 = 100 nF ceramic caps T1: BC337 transistor P1, P2: 10k trimpots"></td>
-      <td class="TABCOLOR2">Continue with caps, transistor and trimpots:
-<ul class="CL">
-<li>C14, C15 = 100 nF ceramic caps
-</li><li>T1: BC337 transistor
-</li><li>P1, P2: 10k trimpots
-</li></ul>
-      </td>
-    </tr>
-    <tr>
-      <td><img src="mbhp/mbhp_core_stm32f4_3.jpg" width="280" height="213" border="0" alt="Mount the IC sockets and DIL headers: IC1: 20 pin socket IC2: 16 pin socket 10 2x5 DIL headers 2 2x8 DIL headers"></td>
-      <td class="TABCOLOR2">Mount the IC sockets and DIL headers:
-<ul class="CL">
-<li>IC1: 20 pin socket
-</li><li>IC2: 16 pin socket
-</li><li>10 2x5 DIL headers
-</li><li>2 2x8 DIL headers
-</li></ul>
-      </td>
-    </tr>
-    <tr>
-      <td><img src="mbhp/mbhp_core_stm32f4_4.jpg" width="280" height="211" border="0" alt="And then the remaining headers: 2 2x25 female SIL headers for the STM32F407G-DISC1 module 3 1x2 male SIL header 1 1x3 male..."></td>
-      <td class="TABCOLOR2">And then the remaining headers:
-<ul class="CL">
-<li>2 2x25 female SIL headers for the STM32F407G-DISC1 module
-</li><li>3 1x2 male SIL header
-</li><li>1 1x3 male SIL header
-</li><li>2 jumpers stuffed on J17 (USB PWR) and J15_S to select the LCD voltage (5V or 3.3V)
-</li><li>SD Card socket
-</li></ul>
-      </td>
-    </tr>
-    <tr>
-      <td><img src="mbhp/mbhp_core_stm32f4_5.jpg" width="280" height="196" border="0" alt="And finally put the ICs, and then the STM32F407G-DISC1 module into the sockets: IC1: 74HCT541 IC2: 74HC595 STM32F407G-DISC1"></td>
-      <td class="TABCOLOR2">And finally put the ICs, and then the STM32F407G-DISC1 module into the sockets:
-<ul class="CL">
-<li>IC1: 74HCT541
-</li><li>IC2: 74HC595
-</li><li>STM32F407G-DISC1
-</li></ul>
-      </td>
-    </tr>
-    <tr>
-      <td><img src="mbhp/mbhp_core_stm32f4_6.jpg" width="280" height="160" border="0" alt="The bootloader can be installed on the STM32F4 chip by connecting a Mini-USB cable at the right side of the module (see also..."></td>
-      <td class="TABCOLOR2">The bootloader can be installed on the STM32F4 chip by connecting a Mini-USB cable at the right side of the module (see also description in the "Installing the MIOS32 Bootloader" section of this page) - this only has to be done once, thereafter updates are possible via MIOS Studio. This Mini-USB socket can't be used for USB MIDI based connections!
-      </td>
-    </tr>
-    <tr>
-      <td><img src="mbhp/mbhp_core_stm32f4_7.jpg" width="280" height="152" border="0" alt="Applications (and bootloader updates) can be installed via MIOS Studio by connecting a Micro-USB cable at the left side of..."></td>
-      <td class="TABCOLOR2">Applications (and bootloader updates) can be installed via MIOS Studio by connecting a Micro-USB cable at the left side of the module. This USB port is also used for common USB MIDI connections.
-      </td>
-    </tr>
-  </table></dd>
+  <dd>
+<!-- TABLE steps bold=0 -->
+<img src="mbhp/mbhp_core_stm32f4_1.jpg" width="280" height="208" alt="It's always a good idea to start with the smallest components to simplify mounting."> | It's always a good idea to start with the smallest components to simplify mounting.<br> So, start with the resistors and diodes: <ul class="CL"> <li>R7a, R7b, R8a, R8b: 2.2k </li><li>R11, R13: 1k </li><li>R12: 10k </li><li>R33: 4x1k resistor array (polarity!) </li><li>D1: 1N4148 (polarity!) <ul> </ul></li></ul>
+<img src="mbhp/mbhp_core_stm32f4_2.jpg" width="280" height="207" alt="Continue with caps, transistor and trimpots: C14, C15 = 100 nF ceramic caps T1: BC337 transistor P1, P2: 10k trimpots"> | Continue with caps, transistor and trimpots: <ul class="CL"> <li>C14, C15 = 100 nF ceramic caps </li><li>T1: BC337 transistor </li><li>P1, P2: 10k trimpots </li></ul>
+<img src="mbhp/mbhp_core_stm32f4_3.jpg" width="280" height="213" alt="Mount the IC sockets and DIL headers: IC1: 20 pin socket IC2: 16 pin socket 10 2x5 DIL headers 2 2x8 DIL headers"> | Mount the IC sockets and DIL headers: <ul class="CL"> <li>IC1: 20 pin socket </li><li>IC2: 16 pin socket </li><li>10 2x5 DIL headers </li><li>2 2x8 DIL headers </li></ul>
+<img src="mbhp/mbhp_core_stm32f4_4.jpg" width="280" height="211" alt="And then the remaining headers: 2 2x25 female SIL headers for the STM32F407G-DISC1 module 3 1x2 male SIL header 1 1x3 male..."> | And then the remaining headers: <ul class="CL"> <li>2 2x25 female SIL headers for the STM32F407G-DISC1 module </li><li>3 1x2 male SIL header </li><li>1 1x3 male SIL header </li><li>2 jumpers stuffed on J17 (USB PWR) and J15_S to select the LCD voltage (5V or 3.3V) </li><li>SD Card socket </li></ul>
+<img src="mbhp/mbhp_core_stm32f4_5.jpg" width="280" height="196" alt="And finally put the ICs, and then the STM32F407G-DISC1 module into the sockets: IC1: 74HCT541 IC2: 74HC595 STM32F407G-DISC1"> | And finally put the ICs, and then the STM32F407G-DISC1 module into the sockets: <ul class="CL"> <li>IC1: 74HCT541 </li><li>IC2: 74HC595 </li><li>STM32F407G-DISC1 </li></ul>
+<img src="mbhp/mbhp_core_stm32f4_6.jpg" width="280" height="160" alt="The bootloader can be installed on the STM32F4 chip by connecting a Mini-USB cable at the right side of the module (see also..."> | The bootloader can be installed on the STM32F4 chip by connecting a Mini-USB cable at the right side of the module (see also description in the "Installing the MIOS32 Bootloader" section of this page) - this only has to be done once, thereafter updates are possible via MIOS Studio. This Mini-USB socket can't be used for USB MIDI based connections!
+<img src="mbhp/mbhp_core_stm32f4_7.jpg" width="280" height="152" alt="Applications (and bootloader updates) can be installed via MIOS Studio by connecting a Micro-USB cable at the left side of..."> | Applications (and bootloader updates) can be installed via MIOS Studio by connecting a Micro-USB cable at the left side of the module. This USB port is also used for common USB MIDI connections.
+<!-- /TABLE -->
+</dd>
   </dd>
 <p></p><div><img src="mbhp/mbhp_midi_io_chain.jpg" width="550" height="174"></div>
 <p class="DESC">
@@ -330,7 +148,7 @@ Following picture illustrates the orientation of the IDC connectors:
 
 <dl>
   <dt><h2>  Credits </h2></dt>
-  <dd><p class="DESC">Thanks to Tim aka. SmashTV for creating the PCB layout. PCBs are available in <a href="https://modularaddict.com/manufacturer/midibox" target="_blank">Modular Addict's MIDIbox Shop</a>.</p><p>
+  <dd><p class="DESC">Thanks to Tim aka. SmashTV for creating the PCB layout. PCBs are available at <a href="https://modularaddict.com//core-stm32f4-pcb-midibox" target="_blank">Modular Addict</a>.</p><p>
   </p></dd>
 </dl>
 

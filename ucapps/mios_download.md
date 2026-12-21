@@ -107,7 +107,7 @@
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mios/midio128_v2_2c.zip">midio128_v2_2c.zip</a></td>
-      <td class="TABCOLOR2">The complete PIC18F port of <a href="midio128.html">MIDIO128</a></td>
+      <td class="TABCOLOR2">The complete PIC18F port of <a href="midio128_v2.html">MIDIO128</a></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mios/midimon_v2_0d.zip">midimon_v2_0d.zip</a></td>

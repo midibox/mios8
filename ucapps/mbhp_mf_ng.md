@@ -11,7 +11,7 @@ The MF_NG module is the successor of the [MBHP_MF](mbhp_mf.html) module and has 
 - find a solution which can be easily tested and troubleshooted (no need to learn new processes)
 
 And this module is the result:
-<div><img src="http://www.ucapps.de/mbhp/mbhp_mf_ng_final1.jpg" width="550"></div>
+<div><img class="full" src="mbhp/mbhp_mf_ng_final1.jpg" width="800" height="600"></div>
 
 - a dedicated PIC controller controls the motorfaders directly.
 - the firmware can be updated via MIDI!
@@ -28,59 +28,28 @@ And this module is the result:
 <dl>
   <dt><h2>  Download </h2></dt>
   <dd>
-  <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
-    <tr>
-      <td colspan="4" class="TABCOLOR1">PCB data, can be viewed, modified and converted with <a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a>. The .pdf based schematic has been created with <a href="https://opencircuitdesign.com/xcircuit" target="_blank">xcircuit</a>. There are no special eagle schematics available, since components have been netlisted in the .brd file directly!</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Module</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Schematic</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Layout Data</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Quick-view</strong></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><i>MBHP_MF_NG</i></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_mf_ng.pdf">mbhp_mf_ng.pdf</a></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_mf_ng_v1.brd">mbhp_mf_ng_v1.brd</a></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_mf_ng.png">mbhp_mf_ng.png</a></td>
-    </tr>
-  </table></dd>
-  <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
-    <tr>
-      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">Firmware</span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>File</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Size</strong></span></td>
-      <td nowrap class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_mf_ng_v1_005.zip">mbhp_mf_ng_v1_005.zip</a></td>
-      <td class="TABCOLOR2">49k</td>
-      <td class="TABCOLOR2">This package contains the precompiled MIOS application and the source code for PIC18F452<br>
-                          Please <a href="mios_bootstrap_newbies.html">install</a> <a href="mios_download.html">MIOS</a> before downloading this app via <a href="mios_studio.html">MIOS Studio</a>!</td>
-    </tr>
-  </table></dd>
-  <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
-    <tr>
-      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">Additional informations</span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>File</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Size</strong></span></td>
-      <td nowrap class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_mf_ng_orderlist.txt">mbhp_mf_ng_orderlist.txt</a></td>
-      <td class="TABCOLOR2">1k</td>
-      <td class="TABCOLOR2"><a href="https://www.reichelt.de/" target="_blank">Reichelt</a> orderlist</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><a href="mbhp/MF_NG_connection_diagram.pdf">MF_NG_connection_diagram.pdf</a></td>
-      <td class="TABCOLOR2">406k</td>
-      <td class="TABCOLOR2">Connection Diagram for ALPS RASON11M9 faders</td>
-    </tr>
-  </table></dd>
+  <dd><p class="DESC">PCB data, can be viewed, modified and converted with <a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a>. The .pdf based schematic has been created with <a href="https://opencircuitdesign.com/xcircuit" target="_blank">xcircuit</a>. There are no special eagle schematics available, since components have been netlisted in the .brd file directly!</p>
+
+<!-- TABLE files bold=0 -->
+! Module | Schematic | Layout Data | Quick-view
+<i>MBHP_MF_NG</i> | <a href="mbhp/mbhp_mf_ng.pdf">mbhp_mf_ng.pdf</a> | <a href="mbhp/mbhp_mf_ng_v1.brd">mbhp_mf_ng_v1.brd</a> | <a href="mbhp/mbhp_mf_ng.png">mbhp_mf_ng.png</a>
+<!-- /TABLE -->
+</dd>
+  <dd>
+<!-- TABLE files bold=0 -->
+# Firmware
+! File | Size | Description
+<a href="mbhp/mbhp_mf_ng_v1_005.zip">mbhp_mf_ng_v1_005.zip</a> | 49k | This package contains the precompiled MIOS application and the source code for PIC18F452<br> Please <a href="mios_bootstrap_newbies.html">install</a> <a href="mios_download.html">MIOS</a> before downloading this app via <a href="mios_studio.html">MIOS Studio</a>!
+<!-- /TABLE -->
+</dd>
+  <dd>
+<!-- TABLE files bold=0 -->
+# Additional informations
+! File | Size | Description
+<a href="mbhp/mbhp_mf_ng_orderlist.txt">mbhp_mf_ng_orderlist.txt</a> | 1k | <a href="https://www.reichelt.de/" target="_blank">Reichelt</a> orderlist
+<a href="mbhp/MF_NG_connection_diagram.pdf">MF_NG_connection_diagram.pdf</a> | 406k | Connection Diagram for ALPS RASON11M9 faders
+<!-- /TABLE -->
+</dd>
 </dd></dl>
 
 More informations (e.g. recommended motor voltages and fader comparison) will follow soon.

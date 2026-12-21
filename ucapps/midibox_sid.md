@@ -36,6 +36,155 @@
 [Link to old MIDIbox SID V1 page](midibox_sid_v1.html)
 <div><img src="midibox_sid/midibox_sid_v2_inside.jpg" width="575" height="431" style="display:block;width:100%;height:auto"><br><i>The home of 4xPIC18F4685 and 8xSIDs</i></div>
 
+## Application Overview
+
+The overview shows how MIDIbox SID V2 fits into your setup: on the left what you play it with, in the middle how the synthesizer creates its sounds, and on the right what you hear.
+
+<div class="arch">
+<svg viewBox="0 0 960 757" width="960" height="757" role="img" aria-labelledby="sid-title sid-desc" xmlns="http://www.w3.org/2000/svg">
+<title id="sid-title">MIDIbox SID V2 from the user point of view</title>
+<desc id="sid-desc">Left: what you play it with (MIDI keyboard, control surface, knobs and CV inputs, MIDI clock, computer). Middle: MIDIbox SID V2 with the Lead, Bassline, Drum and Multi engines, the SID sound, the modulation system and ensembles. Right: what you hear (SID audio, external analog filters, CV outputs for analog synths, SysEx dumps). Bottom: patches and ensembles on BankSticks, and the PIC18F4685 based core modules.</desc>
+<rect x="0" y="0" width="222" height="569" rx="8" class="band"/>
+<rect x="0" y="0" width="6" height="569" rx="3" fill="#1d6f9a"/>
+<text x="20" y="26" class="t">What you play</text>
+<rect x="14" y="44" width="194" height="105" rx="6" class="sub"/>
+<rect x="14" y="44" width="4" height="105" rx="2" fill="#1d6f9a"/>
+<text x="28" y="65" class="b">MIDI keyboard</text>
+<text x="28" y="83" class="d">notes, velocity, aftertouch,</text>
+<text x="28" y="101" class="d">modwheel, pitch bender;</text>
+<text x="28" y="119" class="d">channels and split zones</text>
+<text x="28" y="137" class="d">per instrument</text>
+<rect x="14" y="159" width="194" height="87" rx="6" class="sub"/>
+<rect x="14" y="159" width="4" height="87" rx="2" fill="#1d6f9a"/>
+<text x="28" y="180" class="b">Control surface</text>
+<text x="28" y="198" class="d">LCD, encoders, buttons and</text>
+<text x="28" y="216" class="d">a modulation matrix with</text>
+<text x="28" y="234" class="d">LEDs, on the master core</text>
+<rect x="14" y="256" width="194" height="87" rx="6" class="sub"/>
+<rect x="14" y="256" width="4" height="87" rx="2" fill="#1d6f9a"/>
+<text x="28" y="277" class="b">Knobs and CV inputs</text>
+<text x="28" y="295" class="d">5 knob functions, each</text>
+<text x="28" y="313" class="d">controls 2 of up to 256</text>
+<text x="28" y="331" class="d">sound parameters</text>
+<rect x="14" y="353" width="194" height="87" rx="6" class="sub"/>
+<rect x="14" y="353" width="4" height="87" rx="2" fill="#1d6f9a"/>
+<text x="28" y="374" class="b">MIDI clock</text>
+<text x="28" y="392" class="d">master or slave, 96 ppqn:</text>
+<text x="28" y="410" class="d">syncs sequences, arps,</text>
+<text x="28" y="428" class="d">LFOs and envelopes</text>
+<rect x="14" y="450" width="194" height="105" rx="6" class="sub"/>
+<rect x="14" y="450" width="4" height="105" rx="2" fill="#1d6f9a"/>
+<text x="28" y="471" class="b">Computer</text>
+<text x="28" y="489" class="d">editor panels (Ctrlr), all</text>
+<text x="28" y="507" class="d">parameters via NRPN, CC</text>
+<text x="28" y="525" class="d">and SysEx; C64 tunes</text>
+<text x="28" y="543" class="d">via the ASID protocol</text>
+<rect x="252" y="0" width="456" height="569" rx="8" class="band"/>
+<rect x="252" y="0" width="6" height="569" rx="3" fill="#9bb21e"/>
+<text x="272" y="26" class="t">MIDIbox SID V2</text>
+<text x="418" y="26" class="d">up to 4 cores with 2 SIDs each</text>
+<text x="266" y="58" class="b">Every patch selects one of four sound engines</text>
+<rect x="266" y="68" width="209" height="69" rx="6" class="sub"/>
+<rect x="266" y="68" width="4" height="69" rx="2" fill="#9bb21e"/>
+<text x="280" y="89" class="b">Lead Engine</text>
+<text x="280" y="107" class="d">stereo leads with 6 OSCs,</text>
+<text x="280" y="125" class="d">superpoly over several cores</text>
+<rect x="485" y="68" width="209" height="69" rx="6" class="sub"/>
+<rect x="485" y="68" width="4" height="69" rx="2" fill="#9bb21e"/>
+<text x="499" y="89" class="b">Bassline Engine</text>
+<text x="499" y="107" class="d">303ish basslines with internal</text>
+<text x="499" y="125" class="d">sequencer, 2 per core (L/R)</text>
+<rect x="266" y="150" width="209" height="69" rx="6" class="sub"/>
+<rect x="266" y="150" width="4" height="69" rx="2" fill="#9bb21e"/>
+<text x="280" y="171" class="b">Drum Engine</text>
+<text x="280" y="189" class="d">16 instruments, 20 models,</text>
+<text x="280" y="207" class="d">sequencer with 8 tracks</text>
+<rect x="485" y="150" width="209" height="69" rx="6" class="sub"/>
+<rect x="485" y="150" width="4" height="69" rx="2" fill="#9bb21e"/>
+<text x="499" y="171" class="b">Multi Engine</text>
+<text x="499" y="189" class="d">polyphonic, 6 instruments on</text>
+<text x="499" y="207" class="d">different channels or zones</text>
+<rect x="266" y="234" width="428" height="87" rx="6" class="sub"/>
+<rect x="266" y="234" width="4" height="87" rx="2" fill="#9bb21e"/>
+<text x="280" y="255" class="b">The SID sound</text>
+<text x="280" y="273" class="d">3 oscillators per SID with triangle, saw, pulse, noise and</text>
+<text x="280" y="291" class="d">mixed waveforms, sync and ring modulation, 12 dB multimode</text>
+<text x="280" y="309" class="d">filter, calibrated for 6581 and 8580/6582</text>
+<rect x="266" y="331" width="428" height="117" rx="6" class="sub"/>
+<rect x="266" y="331" width="4" height="117" rx="2" fill="#8a5cb8"/>
+<text x="280" y="352" class="b">Modulation (Lead Engine)</text>
+<text x="280" y="370" class="d">updated every 2 mS with 24 bit resolution</text>
+<rect x="280" y="380" width="58" height="24" rx="4" class="chip" stroke="#8a5cb8"/>
+<text x="309" y="396" class="c" text-anchor="middle">6 LFOs</text>
+<rect x="344" y="380" width="94" height="24" rx="4" class="chip" stroke="#8a5cb8"/>
+<text x="391" y="396" class="c" text-anchor="middle">2 envelopes</text>
+<rect x="444" y="380" width="94" height="24" rx="4" class="chip" stroke="#8a5cb8"/>
+<text x="491" y="396" class="c" text-anchor="middle">8 mod paths</text>
+<rect x="544" y="380" width="116" height="24" rx="4" class="chip" stroke="#8a5cb8"/>
+<text x="602" y="396" class="c" text-anchor="middle">trigger matrix</text>
+<rect x="280" y="410" width="101" height="24" rx="4" class="chip" stroke="#8a5cb8"/>
+<text x="330" y="426" class="c" text-anchor="middle">4 wavetables</text>
+<rect x="387" y="410" width="116" height="24" rx="4" class="chip" stroke="#8a5cb8"/>
+<text x="445" y="426" class="c" text-anchor="middle">6 arpeggiators</text>
+<rect x="509" y="410" width="86" height="24" rx="4" class="chip" stroke="#8a5cb8"/>
+<text x="552" y="426" class="c" text-anchor="middle">portamento</text>
+<rect x="266" y="458" width="428" height="87" rx="6" class="sub"/>
+<rect x="266" y="458" width="4" height="87" rx="2" fill="#9bb21e"/>
+<text x="280" y="479" class="b">Patches, ensembles and tools</text>
+<text x="280" y="497" class="d">ensembles store the MIDI, clock and instrument setup</text>
+<text x="280" y="515" class="d">of all cores; random patch generator, non-destructive</text>
+<text x="280" y="533" class="d">parameter changes from all control sources</text>
+<rect x="738" y="0" width="222" height="569" rx="8" class="band"/>
+<rect x="738" y="0" width="6" height="569" rx="3" fill="#a5793a"/>
+<text x="758" y="26" class="t">What you hear</text>
+<rect x="752" y="44" width="194" height="105" rx="6" class="sub"/>
+<rect x="752" y="44" width="4" height="105" rx="2" fill="#a5793a"/>
+<text x="766" y="65" class="b">SID audio</text>
+<text x="766" y="83" class="d">up to 8 SID chips: 6581,</text>
+<text x="766" y="101" class="d">8580/6582 or SwinSID,</text>
+<text x="766" y="119" class="d">stereo with 2 SIDs per</text>
+<text x="766" y="137" class="d">core</text>
+<rect x="752" y="159" width="194" height="105" rx="6" class="sub"/>
+<rect x="752" y="159" width="4" height="105" rx="2" fill="#a5793a"/>
+<text x="766" y="180" class="b">External filters and FX</text>
+<text x="766" y="198" class="d">analog filters like Moog,</text>
+<text x="766" y="216" class="d">SSM, CEM or TB303 circuits,</text>
+<text x="766" y="234" class="d">controlled by envelopes</text>
+<text x="766" y="252" class="d">and LFOs</text>
+<rect x="752" y="274" width="194" height="87" rx="6" class="sub"/>
+<rect x="752" y="274" width="4" height="87" rx="2" fill="#a5793a"/>
+<text x="766" y="295" class="b">Analog synths</text>
+<text x="766" y="313" class="d">up to 8 CV outputs with</text>
+<text x="766" y="331" class="d">12 bit and 8 digital</text>
+<text x="766" y="349" class="d">switches per core</text>
+<rect x="752" y="371" width="194" height="69" rx="6" class="sub"/>
+<rect x="752" y="371" width="4" height="69" rx="2" fill="#a5793a"/>
+<text x="766" y="392" class="b">Your DAW</text>
+<text x="766" y="410" class="d">patch and bank dumps</text>
+<text x="766" y="428" class="d">via SysEx</text>
+<line x1="224" y1="284" x2="242" y2="284" stroke="#1d6f9a" stroke-width="3"/>
+<path d="M240,277 L250,284 L240,291 Z" fill="#1d6f9a"/>
+<line x1="710" y1="284" x2="728" y2="284" stroke="#a5793a" stroke-width="3"/>
+<path d="M726,277 L736,284 L726,291 Z" fill="#a5793a"/>
+<rect x="0" y="583" width="960" height="96" rx="8" class="band"/>
+<rect x="0" y="583" width="6" height="96" rx="3" fill="#13958f"/>
+<text x="20" y="609" class="t">BankSticks</text>
+<text x="20" y="633" class="d">Up to 7 BankSticks (64k EEPROMs) store 896 patches for any engine, one more BankStick stores 128 ensembles.</text>
+<text x="20" y="651" class="d">Preset sound banks (e.g. vintage, basslines, arpeggios) are included as SysEx files.</text>
+<rect x="0" y="693" width="960" height="64" rx="8" fill="#5d6b78"/>
+<text x="20" y="719" class="t w">Hardware</text>
+<text x="20" y="740" class="d w">MIOS8, PIC18F4685</text>
+<text x="230" y="721" class="c w b">Master core</text>
+<text x="230" y="739" class="c w">control surface, 2 SIDs</text>
+<text x="475" y="721" class="c w b">Up to 3 slave cores</text>
+<text x="475" y="739" class="c w">linked via MBNet (CAN)</text>
+<text x="720" y="721" class="c w b">Complete solutions</text>
+<text x="720" y="739" class="c w">MB-6582, sammichSID</text>
+</svg>
+</div>
+
+## Features
+
 MIDIbox SID is a non-commercial & "DIY-only" project. Beside of the common SID functions (three oscillators, triangle/saw/pulse/noise and mixed waveforms, independent envelope generators for the amplitudes, sync & ringmodulation, 12db multistate low/band/highpass/notch filter) it features four different software based synthesizer engine implementations:
 
 **Lead Engine:**

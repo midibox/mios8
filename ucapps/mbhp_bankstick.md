@@ -2,7 +2,7 @@
 
 # MIDIbox Hardware Platform, BankStick
 
-<div><img src="mbhp/mbhp_bankstick.jpg" width="442" height="188"></div>
+<div><img class="full" src="mbhp/mbhp_bankstick.jpg" width="442" height="188"></div>
 
 The BankStick is supported by many MIDIbox projects as exchangeable, hot plug&playable storage device. It consists of a 32k or 64k I2C EEPROM (24LC256, resp. 24LC512).
 

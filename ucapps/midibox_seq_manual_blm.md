@@ -87,6 +87,40 @@ Once selected, MIDIbox SEQ V4 will start an auto-detection at this MIDI port and
 
 **Sidenote:** the term "BLM_SCALAR" is sometimes used instead of BLM16x16+X to highlight the scalability of the hardware concept - in future different BLM dimensions could be provided, MBSEQ V4 is prepared for detecting the size w/o the need for additional configurations.
 
+## MatriX by midiphy
+
+<div><a href="https://www.midiphy.com/en/matrix/" target="_blank"><img class="full" src="midibox_blm/midiphy_matrix.jpg" width="1600" height="1067" alt="midiphy MatriX">midiphy MatriX (picture: midiphy)</a></div>
+
+The <a href="https://www.midiphy.com/en/matrix/" target="_blank">MatriX</a> from midiphy is a mechanical grid controller with a 17x17 button/LED matrix for graphical sequencing. It's fully compatible with the BLM16x16+X protocol, and therefore supports the midiphy SEQ V4+ and MIDIbox SEQ V4. It can also be used with midiphy's LoopA.
+
+Features:
+- 289 (17x17) RGB-backlit mechanical keys with custom keycaps for optimal light dispersion
+- full-color 128x128 OLED display (60 Hz) for info and graphical sequence/clip previewing
+- six analog sliders, extra buttons and a navigation joystick
+- two bidirectional BLM ports (BLM1 and BLM2) to connect two sequencers, e.g. a SEQ V4+ and a LoopA. A dedicated button switches between them at any time
+- STM32F4 microcontroller; the firmware can be updated via USB with MIOS Studio
+- powered by a 12V/5A power supply (5.5/2.5mm barrel connector, positive center)
+
+**Connection to the SEQ V4+:** connect a DIN cable between a MatriX BLM port and the O4/BLM port of the SEQ V4+ (a slimline 5-pin DIN cable works, as long as all pins are wired through), and select IN4 as BLM port in the MIDI->Misc menu like described above. A "found" message indicates a successful connection. It might be necessary to save the session to store the configuration.
+
+Notes entered or changed on the MatriX appear on the SEQ track and vice versa. While the sequencer is running, a cursor steps across the 16x16 key area. The extra row shows the active step view and allows to jump to other regions of the track (the number of views depends on the track length, e.g. 16 views for a 256-step track). The extra column selects the track. With SHIFT held, the extra column provides additional functions and modes:
+
+<!-- TABLE buttons -->
+! Key | Function (with SHIFT held)
+1 | Start sequencer
+2 | Stop sequencer
+3 | Toggle mutes: the extra column mutes/unmutes tracks
+4 | Toggle solos: the extra column solos tracks
+11 | 303 mode (for monophonic note tracks): the lower twelve rows are mapped to notes, the upper four rows control accent, glide and transpose (+2 and +1 octave)
+12 | Keyboard mode: columns play notes of the current scale, velocity is mapped to the y-axis
+13 | Patterns mode: four blocks of 4x16 keys select one of 64 patterns for each pattern group
+14 | 16-Tracks mode: all 16 tracks are displayed at once, one track per row
+15 | Single-track mode: all note triggers of a track are displayed, incl. chords; note pitch increases vertically
+16 | Alt key (e.g. to store the pattern info in Patterns mode)
+<!-- /TABLE -->
+
+Details can be found in the <a href="https://www.midiphy.com/files/6f5/midiphy%20MatriX%20User%20Manual%20v101.pdf" target="_blank">MatriX User Manual</a>, the build documentation is available at the <a href="https://www.midiphy.com/en/building-matrix/" target="_blank">Building MatriX</a> page. Kits, PCBs, parts and cases are available in the <a href="https://www.midiphy.com/en/shop/192/midiphy-MatriX" target="_blank">midiphy shop</a>, support in the <a href="https://forum.midiphy.com" target="_blank">midiphy forum</a>.
+
 ## Virtual BLM16x16+X
 
 The virtual MIDIbox BLM16x16+X runs on a Windows PC or Mac and allows you to evaluate the new possibilities before building the hardware:

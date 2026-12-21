@@ -2,7 +2,7 @@
 
 # MIDIbox Hardware Platform, Motorfader Module
 
-<div><img src="mbhp/mbhp_mf.jpg" alt="MBHP MF Module" width="600" height="370"></div>
+<div><img class="full" src="mbhp/mbhp_mf.jpg" alt="MBHP MF Module" width="600" height="370"></div>
 
 **This module is [expired](mbhp_expired.html), as a better and less expensive solution has been developed: [MBHP_MF_NG](mbhp_mf_ng.html)**
 
@@ -13,48 +13,22 @@ The MF module allows the [CORE](mbhp_core.html) to control 8 motorfaders (or mot
 <dl>
   <dt><h2>  Download </h2></dt>
   <dd>
-  <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
-    <tr>
-      <td colspan="4" class="TABCOLOR1">PCB data, can be viewed, modified and converted with <a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a>. The .pdf based schematic has been created with <a href="https://opencircuitdesign.com/xcircuit" target="_blank">xcircuit</a>. There are no special eagle schematics available, since components have been netlisted in the .brd file directly!</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Module</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Schematic</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Layout Data</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Quick-view</strong></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><i>MBHP_MF_V1</i></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_mf.pdf">mbhp_mf.pdf</a></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_mf_v1.brd">mbhp_mf_v1.brd</a></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_mf_v1.gif">mbhp_mf_v1.gif</a></td>
-    </tr>
-  </table></dd>
-  <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
-    <tr>
-      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">Additional informations</span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>File</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Size</strong></span></td>
-      <td nowrap class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_mf_orderlist.txt">mbhp_mf_orderlist.txt</a></td>
-      <td class="TABCOLOR2">1k</td>
-      <td class="TABCOLOR2"><a href="https://www.reichelt.de/" target="_blank">Reichelt</a> orderlist</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_mf_interconnections.pdf">mbhp_mf_interconnections.pdf</a></td>
-      <td class="TABCOLOR2">8k</td>
-      <td class="TABCOLOR2">connection diagram for the MF module</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_din_touchsensors.pdf">mbhp_din_touchsensors.pdf</a></td>
-      <td class="TABCOLOR2">4k</td>
-      <td class="TABCOLOR2">connection diagram for the touch sensor detection</td>
-    </tr>
-  </table></dd>
+  <dd><p class="DESC">PCB data, can be viewed, modified and converted with <a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a>. The .pdf based schematic has been created with <a href="https://opencircuitdesign.com/xcircuit" target="_blank">xcircuit</a>. There are no special eagle schematics available, since components have been netlisted in the .brd file directly!</p>
+
+<!-- TABLE files bold=0 -->
+! Module | Schematic | Layout Data | Quick-view
+<i>MBHP_MF_V1</i> | <a href="mbhp/mbhp_mf.pdf">mbhp_mf.pdf</a> | <a href="mbhp/mbhp_mf_v1.brd">mbhp_mf_v1.brd</a> | <a href="mbhp/mbhp_mf_v1.gif">mbhp_mf_v1.gif</a>
+<!-- /TABLE -->
+</dd>
+  <dd>
+<!-- TABLE files bold=0 -->
+# Additional informations
+! File | Size | Description
+<a href="mbhp/mbhp_mf_orderlist.txt">mbhp_mf_orderlist.txt</a> | 1k | <a href="https://www.reichelt.de/" target="_blank">Reichelt</a> orderlist
+<a href="mbhp/mbhp_mf_interconnections.pdf">mbhp_mf_interconnections.pdf</a> | 8k | connection diagram for the MF module
+<a href="mbhp/mbhp_din_touchsensors.pdf">mbhp_din_touchsensors.pdf</a> | 4k | connection diagram for the touch sensor detection
+<!-- /TABLE -->
+</dd>
 </dd></dl>
 
 [List of components](mbhp/mbhp_mf_orderlist.txt)
@@ -94,47 +68,15 @@ The MF driver switches automatically to PWM mode, once the distance between curr
   <dt><h2>  Qualified Motorfaders </h2></dt>
   <dd>
   <p class="INFO">Another important point which should be highlighted here is that not every motorfader is qualified for the MIOS driver. In fact only three types have been found yet which are working ok, all other tested motorfaders cannot be controlled properly.<br>If you are planning to use a motorfader which is not listed here, please test a sample first (don't buy them all at once!) and inform me, respecively the MIDIbox community, about the results.</p>
-  <table width="100%" border="0" cellspacing="5" cellpadding="0">
-    <tr>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Type Number</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2" rowspan="2"><span class="NORM"><b>ALPS<br>RSAON11M9</b><br><i>OK</i></span></td>
-      <td class="TABCOLOR2"><img src="mbhp/mf/final/rsaon11m9.jpg" width="319" height="101" align="left">acceptable noise<br>good response<br>with touch sensor!</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><img src="mbhp/mf/final/rsaon11m9.gif" width="319" height="248" align="left">Reaches the target position after ca. 200 mS (worst case).<br>Adequate settings:<br>v_mf = 7.5V,<br>PWM Period: 3,<br>Duty Cycle: 1<br>(<a href="mbhp/mf/final/rsaon11m9.gif">full view</a>)</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2" rowspan="2"><span class="NORM"><b>PANASONIC<br>EVANMKP08B14</b><br><i>OK</i></span></td>
-      <td class="TABCOLOR2"><img src="mbhp/mf/final/evanmkp08b14.jpg" width="319" height="94" align="left">silent<br>fast response (sometimes too fast), very good value, unfortunately no touch sensors!</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><img src="mbhp/mf/final/evanmkp08b14.gif" width="318" height="251" align="left">Reaches the target position after ca. 200 mS (worst case).<br>Adequate settings:<br>v_mf = 7.5V,<br>PWM Period: 3,<br>Duty Cycle: 1<br>(<a href="mbhp/mf/final/evanmkp08b14.gif">full view</a>)</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2" rowspan="2"><span class="NORM"><b>ALPS<br>RSAOK11VP</b><br><i>:-/</i></span></td>
-      <td class="TABCOLOR2"><img src="mbhp/mf/final/rsaok11vp.jpg" width="321" height="128" align="left">similar to RSAON11M9, but more expensive and<br>very loud!!!<br></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><img src="mbhp/mf/final/rsaok11vp.gif" width="318" height="248" align="left">Reaches the target position after ca. 200 mS (worst case).<br>Adequate settings:<br>v_mf = 7.5V,<br>PWM Period: 6,<br>Duty Cycle: 2<br>(<a href="mbhp/mf/final/rsaok11vp.gif">full view</a>)</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2" rowspan="2"><span class="NORM"><b>ALPS<br>RSAOK11W</b><br><i>:-(</i></span></td>
-      <td class="TABCOLOR2"><img src="mbhp/mf/final/rsaok11w.jpg" width="321" height="125" align="left">high quality fader, but due to coreless motor not qualified for MBHP_MF module and MIOS driver<br></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><img src="mbhp/mf/final/rsaok11w.gif" width="318" height="251" align="left">Reaches the target position after ca. 500 mS due to overloaded TC4427. Would move much faster with additional MOSFET driver.<br>Used settings:<br>v_mf = 7.5V,<br>PWM Period: 0,<br>Duty Cycle: 0<br>(<a href="mbhp/mf/final/rsaok11w.gif">full view</a>)</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2" rowspan="2"><span class="NORM"><b>Penny&amp;Giles<br>PGF6100</b><br><i>:-(</i></span></td>
-      <td class="TABCOLOR2"><img src="mbhp/mf/final/pgf6100.jpg" width="320" height="175" align="left">high quality fader, but due to coreless motor not qualified for MBHP_MF module and MIOS driver<br></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2">due to high power consumption it wasn't possible to control the motor properly with the MBHP_MF module</td>
-    </tr>
-  </table>
+
+<!-- TABLE samples bold=0 -->
+! Type Number | Description
+<b>ALPS<br>RSAON11M9</b><br><i>OK</i> | <img src="mbhp/mf/final/rsaon11m9.jpg" width="319" height="101" align="left">acceptable noise<br>good response<br>with touch sensor!<br clear="all"><img src="mbhp/mf/final/rsaon11m9.gif" width="319" height="248" align="left">Reaches the target position after ca. 200 mS (worst case).<br>Adequate settings:<br>v_mf = 7.5V,<br>PWM Period: 3,<br>Duty Cycle: 1<br>(<a href="mbhp/mf/final/rsaon11m9.gif">full view</a>)
+<b>PANASONIC<br>EVANMKP08B14</b><br><i>OK</i> | <img src="mbhp/mf/final/evanmkp08b14.jpg" width="319" height="94" align="left">silent<br>fast response (sometimes too fast), very good value, unfortunately no touch sensors!<br clear="all"><img src="mbhp/mf/final/evanmkp08b14.gif" width="318" height="251" align="left">Reaches the target position after ca. 200 mS (worst case).<br>Adequate settings:<br>v_mf = 7.5V,<br>PWM Period: 3,<br>Duty Cycle: 1<br>(<a href="mbhp/mf/final/evanmkp08b14.gif">full view</a>)
+<b>ALPS<br>RSAOK11VP</b><br><i>:-/</i> | <img src="mbhp/mf/final/rsaok11vp.jpg" width="321" height="128" align="left">similar to RSAON11M9, but more expensive and<br>very loud!!!<br><br clear="all"><img src="mbhp/mf/final/rsaok11vp.gif" width="318" height="248" align="left">Reaches the target position after ca. 200 mS (worst case).<br>Adequate settings:<br>v_mf = 7.5V,<br>PWM Period: 6,<br>Duty Cycle: 2<br>(<a href="mbhp/mf/final/rsaok11vp.gif">full view</a>)
+<b>ALPS<br>RSAOK11W</b><br><i>:-(</i> | <img src="mbhp/mf/final/rsaok11w.jpg" width="321" height="125" align="left">high quality fader, but due to coreless motor not qualified for MBHP_MF module and MIOS driver<br><br clear="all"><img src="mbhp/mf/final/rsaok11w.gif" width="318" height="251" align="left">Reaches the target position after ca. 500 mS due to overloaded TC4427. Would move much faster with additional MOSFET driver.<br>Used settings:<br>v_mf = 7.5V,<br>PWM Period: 0,<br>Duty Cycle: 0<br>(<a href="mbhp/mf/final/rsaok11w.gif">full view</a>)
+<b>Penny&amp;Giles<br>PGF6100</b><br><i>:-(</i> | <img src="mbhp/mf/final/pgf6100.jpg" width="320" height="175" align="left">high quality fader, but due to coreless motor not qualified for MBHP_MF module and MIOS driver<br><br clear="all">due to high power consumption it wasn't possible to control the motor properly with the MBHP_MF module
+<!-- /TABLE -->
   <ul class="CL">
   <p class="INFO">Motorpots have also been tested with the MIOS MF driver (ALPS 10KBX2). They are working without problems, since they are very slow compared to faders.</p>
    </ul></dd>
@@ -155,28 +97,15 @@ The MF driver switches automatically to PWM mode, once the distance between curr
 <dl>
   <dt><h2>  Soldering Guide </h2></dt>
   <dd>
-  <dd><table cellspacing="0" cellpadding="0">
-    <tr>
-      <td><img src="mbhp/mbhp_mf_1.jpg" width="280" height="230" border="0" alt="Start with soldering the 13 bridges which save you from creating a 2-layer board."></td>
-      <td class="TABCOLOR2">Start with soldering the 13 bridges which save you from creating a 2-layer board. You can use the cutted legs of caps and resistors, before you throw them away after you finished all the modules!</td>
-    </tr>
-    <tr>
-      <td><img src="mbhp/mbhp_mf_2.jpg" width="280" height="232" border="0" alt="Mount all components except for the ICs."></td>
-      <td class="TABCOLOR2">Mount all components except for the ICs.</td>
-    </tr>
-    <tr>
-      <td><img src="mbhp/mbhp_mf_3.jpg" width="280" height="210" border="0" alt="Note that diodes have a direction which has to be taken into account!"></td>
-      <td class="TABCOLOR2">Note that diodes have a direction which has to be taken into account!</td>
-    </tr>
-    <tr>
-      <td><img src="mbhp/mbhp_mf_4.jpg" width="280" height="207" border="0" alt="Connect the MF module with the CORE module like described here."></td>
-      <td class="TABCOLOR2">Connect the MF module with the CORE module like described <a href="mbhp/mbhp_mf_interconnections.pdf">here</a>.<br>Not shown here: apply power to the modules and check the Vss/Vdd voltage levels before you plug any IC into a socket!</td>
-    </tr>
-    <tr>
-      <td><img src="mbhp/mbhp_mf_5.jpg" width="280" height="210" border="0" alt="MF module connected with CORE and motorfaders."></td>
-      <td class="TABCOLOR2">MF module connected with CORE and motorfaders.</td>
-    </tr>
-  </table></dd>
+  <dd>
+<!-- TABLE steps bold=0 -->
+<img src="mbhp/mbhp_mf_1.jpg" width="280" height="230" alt="Start with soldering the 13 bridges which save you from creating a 2-layer board."> | Start with soldering the 13 bridges which save you from creating a 2-layer board. You can use the cutted legs of caps and resistors, before you throw them away after you finished all the modules!
+<img src="mbhp/mbhp_mf_2.jpg" width="280" height="232" alt="Mount all components except for the ICs."> | Mount all components except for the ICs.
+<img src="mbhp/mbhp_mf_3.jpg" width="280" height="210" alt="Note that diodes have a direction which has to be taken into account!"> | Note that diodes have a direction which has to be taken into account!
+<img src="mbhp/mbhp_mf_4.jpg" width="280" height="207" alt="Connect the MF module with the CORE module like described here."> | Connect the MF module with the CORE module like described <a href="mbhp/mbhp_mf_interconnections.pdf">here</a>.<br>Not shown here: apply power to the modules and check the Vss/Vdd voltage levels before you plug any IC into a socket!
+<img src="mbhp/mbhp_mf_5.jpg" width="280" height="210" alt="MF module connected with CORE and motorfaders."> | MF module connected with CORE and motorfaders.
+<!-- /TABLE -->
+</dd>
   </dd>
 </dl>
 

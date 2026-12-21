@@ -117,34 +117,20 @@ Despu&eacute;s de que la programaci&oacute;n est&eacute; hecha, tu PIC estar&aac
 <dl>
    <dt></dt><h2>  Descarga </h2>
    <dd>
-   </dd><dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
-    <tbody><tr>
-      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">los datos PCB se pueden visionar, modificar y convertir con&nbsp;<a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>M&oacute;dulo&nbsp;</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Esquema</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Datos de Base</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Vista r&aacute;pida</strong></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><i>MBHP_JDM_V2</i></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_jdm_v2_sm.gif">mbhp_jdm_v2_sm.gif</a></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_jdm_v2.brd">mbhp_jdm_v2.brd</a></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_jdm_v2.gif">mbhp_jdm_v2.gif</a></td>
-    </tr>
-  </tbody></table></dd>
-  <dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
-    <tbody><tr>
-      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">Informaci&oacute;n adicional</span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Archivo</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Tama&ntilde;o</strong></span></td><td class="TABCOLOR1" nowrap="nowrap"><span class="fs-small"><strong><span style="text-decoration: underline;">Descripci&oacute;n</span></strong></span></td></tr><tr><td class="TABCOLOR2"><a href="mbhp/mbhp_jdm_orderlist.txt">mbhp_jdm_orderlist.txt</a></td>
-      <td class="TABCOLOR2">1k</td>
-      <td class="TABCOLOR2"><a href="https://www.reichelt.de/" target="_blank">Lista de pedido para Reichelt</a></td>
-    </tr>
-  </tbody></table></dd>
+   </dd><dd><p class="DESC"><span class="fs-medium">los datos PCB se pueden visionar, modificar y convertir con&nbsp;<a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a></span></p>
+
+<!-- TABLE files bold=0 -->
+! M&oacute;dulo&nbsp; | Esquema | Datos de Base | Vista r&aacute;pida
+<i>MBHP_JDM_V2</i> | <a href="mbhp/mbhp_jdm_v2_sm.gif">mbhp_jdm_v2_sm.gif</a> | <a href="mbhp/mbhp_jdm_v2.brd">mbhp_jdm_v2.brd</a> | <a href="mbhp/mbhp_jdm_v2.gif">mbhp_jdm_v2.gif</a>
+<!-- /TABLE -->
+</dd>
+  <dd>
+<!-- TABLE files bold=0 -->
+# Informaci&oacute;n adicional
+! Archivo | Tama&ntilde;o | Descripci&oacute;n
+<a href="mbhp/mbhp_jdm_orderlist.txt">mbhp_jdm_orderlist.txt</a> | 1k | <a href="https://www.reichelt.de/" target="_blank">Lista de pedido para Reichelt</a>
+<!-- /TABLE -->
+</dd>
 </dl>
 
 <dl>
@@ -156,23 +142,13 @@ Despu&eacute;s de que la programaci&oacute;n est&eacute; hecha, tu PIC estar&aac
    <dt></dt><h2>  Puertos Disponibles </h2>
    <dd>
 <p class="DESC">El m&oacute;dulo JDM proporciona las siguientes interfaces:</p>
-  </dd><dd><table class="BOX" border="1" cellpadding="0" cellspacing="5" width="100%">
-    <tbody><tr>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Nombre</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>N&ordm;. de pins</strong></span></td>
-      <td class="TABCOLOR1" nowrap="nowrap"><span class="fs-small"><strong>Descripci&oacute;n</strong></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2">J1</td>
-      <td class="TABCOLOR2">9</td>
-      <td class="TABCOLOR2">Esta es la interfaz para el puerto COM de tu PC. Hay que usar un socket 9-pole sub-d (hembra).</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2">J2</td>
-      <td class="TABCOLOR2">10</td>
-      <td class="TABCOLOR2">Esto es la interfaz de programaci&oacute;n en-circuito para&nbsp;J3 del m&oacute;dulo MBHP.</td>
-    </tr>
-  </tbody></table></dd>
+  </dd><dd>
+<!-- TABLE pins -->
+! Nombre | N&ordm;. de pins | Descripci&oacute;n
+J1 | 9 | Esta es la interfaz para el puerto COM de tu PC. Hay que usar un socket 9-pole sub-d (hembra).
+J2 | 10 | Esto es la interfaz de programaci&oacute;n en-circuito para&nbsp;J3 del m&oacute;dulo MBHP.
+<!-- /TABLE -->
+</dd>
 </dl>
 
 <dl>
@@ -187,47 +163,19 @@ si&eacute;ntete libre de publicarlo en esta p&aacute;gina!</p>
 <dl>
   <dt></dt><h2>  Gu&iacute;a de Soldadura </h2>
   <dd>
-  </dd><dd><table cellpadding="0" cellspacing="0" width="100%">
-    <tbody><tr>
-      <td><img src="mbhp/mbhp_jdm_1.jpg" border="0" height="146" width="280" alt="Empieza soldando los dos puentes que te evitar&aacute;n tener que hacer una placa de dos capas."></td>
-      <td class="TABCOLOR2">Empieza
-soldando los dos puentes que te evitar&aacute;n tener que hacer una
-placa de dos capas. Puedes usar las patillas cortadas de capacitadores
-y resistencias antes de tirarlas! :-)</td>
-    </tr>
-    <tr>
-      <td><img src="mbhp/mbhp_jdm_2.jpg" border="0" height="142" width="280" alt="Coloca los componentes: socket-IC, Resistencias, Capacitadores, Diodos, Transistores, Conectores..."></td>
-      <td class="TABCOLOR2">Coloca los componentes: socket-IC, Resistencias, Capacitadores, Diodos, Transistores, Conectores...</td>
-    </tr>
-    <tr>
-      <td><img src="mbhp/mbhp_jdm_3.jpg" border="0" height="116" width="280" alt="Esta imagen muestra los dos puentes adicionales en el conector de programaci&oacute;n en-circuito , hecho con cables..."></td>
-      <td class="TABCOLOR2">Esta imagen muestra los dos puentes adicionales en el conector de programaci&oacute;n en-circuito , hecho con cables aislados.</td>
-    </tr>
-    <tr>
-      <td><img src="mbhp/mbhp_jdm_4.jpg" border="0" height="267" width="280" alt="Conecta el programador a tu PC y mide los voltajes como se describe arriba."></td>
-      <td class="TABCOLOR2">Conecta el programador a tu PC y mide los voltajes como se describe arriba.</td>
-    </tr>
-    <tr>
-      <td><img src="mbhp/mbhp_jdm_5.jpg" border="0" height="295" width="280" alt="Despu&eacute;s, enchufa el PIC en el socket e intenta programar el chip."></td>
-      <td class="TABCOLOR2">Despu&eacute;s, enchufa el PIC en el socket e intenta programar el chip.</td>
-    </tr>
-    <tr>
-      <td><img src="mbhp/mbhp_jdm_6.jpg" border="0" height="193" width="280" alt="Tambi&eacute;n puedes programar el PIC con un Adaptador de Programaci&oacute;n En- Circuito."></td>
-      <td class="TABCOLOR2">Tambi&eacute;n puedes programar el PIC con un Adaptador de Programaci&oacute;n En- Circuito.</td>
-    </tr>
-    <tr>
-      <td><img src="mbhp/mbhp_jdm_7.jpg" border="0" height="206" width="280" alt="Esto es un conector PCB 1:1 2-filas de fabricaci&oacute;n propia , como los componentes de PC."></td>
-      <td class="TABCOLOR2">Esto es un conector PCB 1:1 2-filas de fabricaci&oacute;n propia , como los componentes de PC.</td>
-    </tr>
-    <tr>
-      <td><img src="mbhp/mbhp_jdm_8.jpg" border="0" height="98" width="280" alt="Otra vista del conector casero."></td>
-      <td class="TABCOLOR2">Otra vista del conector casero. Mira la p&aacute;gina <a href="mbhp_lcd.html">LCD</a>, para ver c&oacute;mo se hace este conector.</td>
-    </tr>
-    <tr>
-      <td><img src="mbhp/mbhp_jdm_9.jpg" border="0" height="76" width="280" alt="El mismo circuito en una placa de vectores."></td>
-      <td class="TABCOLOR2">El mismo circuito en una placa de vectores.</td>
-    </tr>
-  </tbody></table></dd>
+  </dd><dd>
+<!-- TABLE steps bold=0 -->
+<img src="mbhp/mbhp_jdm_1.jpg" height="146" width="280" alt="Empieza soldando los dos puentes que te evitar&aacute;n tener que hacer una placa de dos capas."> | Empieza soldando los dos puentes que te evitar&aacute;n tener que hacer una placa de dos capas. Puedes usar las patillas cortadas de capacitadores y resistencias antes de tirarlas! :-)
+<img src="mbhp/mbhp_jdm_2.jpg" height="142" width="280" alt="Coloca los componentes: socket-IC, Resistencias, Capacitadores, Diodos, Transistores, Conectores..."> | Coloca los componentes: socket-IC, Resistencias, Capacitadores, Diodos, Transistores, Conectores...
+<img src="mbhp/mbhp_jdm_3.jpg" height="116" width="280" alt="Esta imagen muestra los dos puentes adicionales en el conector de programaci&oacute;n en-circuito , hecho con cables..."> | Esta imagen muestra los dos puentes adicionales en el conector de programaci&oacute;n en-circuito , hecho con cables aislados.
+<img src="mbhp/mbhp_jdm_4.jpg" height="267" width="280" alt="Conecta el programador a tu PC y mide los voltajes como se describe arriba."> | Conecta el programador a tu PC y mide los voltajes como se describe arriba.
+<img src="mbhp/mbhp_jdm_5.jpg" height="295" width="280" alt="Despu&eacute;s, enchufa el PIC en el socket e intenta programar el chip."> | Despu&eacute;s, enchufa el PIC en el socket e intenta programar el chip.
+<img src="mbhp/mbhp_jdm_6.jpg" height="193" width="280" alt="Tambi&eacute;n puedes programar el PIC con un Adaptador de Programaci&oacute;n En- Circuito."> | Tambi&eacute;n puedes programar el PIC con un Adaptador de Programaci&oacute;n En- Circuito.
+<img src="mbhp/mbhp_jdm_7.jpg" height="206" width="280" alt="Esto es un conector PCB 1:1 2-filas de fabricaci&oacute;n propia , como los componentes de PC."> | Esto es un conector PCB 1:1 2-filas de fabricaci&oacute;n propia , como los componentes de PC.
+<img src="mbhp/mbhp_jdm_8.jpg" height="98" width="280" alt="Otra vista del conector casero."> | Otra vista del conector casero. Mira la p&aacute;gina <a href="mbhp_lcd.html">LCD</a>, para ver c&oacute;mo se hace este conector.
+<img src="mbhp/mbhp_jdm_9.jpg" height="76" width="280" alt="El mismo circuito en una placa de vectores."> | El mismo circuito en una placa de vectores.
+<!-- /TABLE -->
+</dd>
 </dl>
 
 <dl>

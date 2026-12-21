@@ -7,7 +7,7 @@
 # User Manual --- Frontpanel
 
 This chapter introduces the frontpanel of the MIDIbox SID V2. It should give you a feeling about the minimum requirements and an oversight about possible options, which are provided by the firmware.
-<div><a href="midibox_sid/cs2/fp/mbsidv2_front_full.gif"><img src="midibox_sid/cs2/fp/mbsidv2_front.gif" width="550" height="178" alt="MIDIbox SID V2 Frontpanel"></a></div>
+<div><a href="midibox_sid/cs2/fp/mbsidv2_front_full.gif"><img class="full" src="midibox_sid/cs2/fp/mbsidv2_front_full.gif" width="1270" height="412" alt="MIDIbox SID V2 Frontpanel"></a></div>
 
 <!-- TOC -->
 

@@ -2,7 +2,7 @@
 
 # MIDIbox NG Change Log
 
-### Last Release: 2026-03-12
+### Last Release: 2026-03-13
 
 Current firmware, schematics, additional infos are located at [http://www.uCApps.de/midibox_ng.html](midibox_ng.html).
 

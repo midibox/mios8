@@ -104,163 +104,53 @@ carte-son d'occasion avec des ports MIDI int&eacute;gr&eacute;s.
 <dl>
 <dt></dt><h2>  T&eacute;l&eacute;chargements </h2>
 <dd>
-</dd><dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
-<tbody><tr>
-<td colspan="4" class="TABCOLOR1"><span class="fs-medium">Les mod&egrave;les de PCB peuvent &ecirc;tre ouverts, modifi&eacute;s et convertis avec</span><span class="fs-medium">&nbsp;<a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a></span></td>
-</tr>
-<tr>
-<td class="TABCOLOR1"><span class="fs-small"><strong>Module</strong></span></td>
-<td class="TABCOLOR1"><span class="fs-small"><strong>Sch&eacute;ma</strong></span></td>
-<td class="TABCOLOR1"><span class="fs-small"><strong>Layout</strong></span></td>
-<td class="TABCOLOR1"><span class="fs-small"><strong>Aper&ccedil;u</strong></span></td>
-</tr>
-<tr>
-<td class="TABCOLOR2"><i>MBHP_USB_V1</i></td>
-<td class="TABCOLOR2"><a href="mbhp/mbhp_usb.pdf">mbhp_usb.pdf</a></td>
-<td class="TABCOLOR2"><a href="mbhp/mbhp_usb_v1b.brd">mbhp_usb_v1b.brd</a></td>
-<td class="TABCOLOR2"><a href="mbhp/mbhp_usb_v1b.gif">mbhp_usb_v1b.gif</a></td>
-</tr>
-<tr>
-<td colspan="4" class="TABCOLOR2"><b>Note:</b>
-la diff&eacute;rence entre les versions mbhp_usb_v1 et
-mbhp_usb_v1b: nous avions oubli&eacute; d'ex&eacute;cuter la commande
-"ratsnest" avant d'enregistrer le fichier, du coup la masse et les
-connections entre les pins 3 et 4 de l'
-IC2 n'&eacute;taient pas visibles. si vous gravez vous
-m&ecirc;me le PCB, assurez-vous que ces pins sont
-connect&eacute;s &agrave; la masse. Si vous commandez un PCB
-sur le site de Mike, vous constaterez que ces connections y sont
-d&eacute;j&agrave;.</td></tr>
-<tr>
-<td class="TABCOLOR2"><i>MBHP_USB mini</i></td>
-<td class="TABCOLOR2"><a href="mbhp/mbhp_usb_mini.pdf">mbhp_usb_mini.pdf</a></td>
-<td class="TABCOLOR2">---</td>
-<td class="TABCOLOR2">---</td>
-</tr>
-</tbody></table></dd>
-<dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
-<tbody><tr>
-<td colspan="4" class="TABCOLOR1"><span class="fs-medium">Firmware</span></td>
-</tr>
-<tr>
-<td class="TABCOLOR1"><span class="fs-small"><strong>Fichier</strong></span></td>
-<td class="TABCOLOR1"><span class="fs-small"><strong>Taille</strong></span></td>
-<td class="TABCOLOR1" nowrap="nowrap"><span class="fs-small"><strong>Description</strong></span></td>
-</tr>
-<tr>
-<td class="TABCOLOR2"><a href="mbhp/mbhp_usb_v1_2.zip">mbhp_usb_v1_2.zip</a></td>
-<td class="TABCOLOR2">453k</td>
-<td class="TABCOLOR2">Cette archive contient le firmware pr&eacute;compil&eacute;, le code-source et le panneau de contr&ocirc;le
-EZ-USB. Notez que l'application EZ-USB ne vous permet de "br&ucirc;ler" l' EEPROM que sous Windows.<br>Nouveau:
-la version v1_2 contient un fichier .syx qui peut &ecirc;tre
-charg&eacute; via un Core MIOS. Une description des
-diff&eacute;rents fichiers pr&eacute;sents dans l'archive a
-&eacute;t&eacute; ajout&eacute;e. Diff&eacute;rence
-entre v1_1 et v1_2: chaque
-port est maintenant "buffris&eacute;" avec 128 bytes&nbsp;!</td>
-</tr>
-</tbody></table></dd>
-<dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
-<tbody><tr>
-<td colspan="4" class="TABCOLOR1"><span class="fs-medium">Informations Compl&eacute;mentaires</span></td>
-</tr>
-<tr>
-<td class="TABCOLOR1"><span class="fs-small"><strong>Fichier</strong></span></td>
-<td class="TABCOLOR1"><span class="fs-small"><strong>Taille</strong></span></td>
-<td class="TABCOLOR1" nowrap="nowrap"><span class="fs-small"><strong>Description</strong></span></td>
-</tr>
-<tr>
-<td class="TABCOLOR2"><a href="mbhp/mbhp_usb_orderlist.txt">mbhp_usb_orderlist.txt</a></td>
-<td class="TABCOLOR2">1k</td>
-<td class="TABCOLOR2">Liste de commande chez <a href="https://www.reichelt.de/" target="_blank">Reichelt</a>&nbsp;</td>
-</tr>
-<tr>
-<td class="TABCOLOR2"><a href="mbhp/mbhp_usb_connections_case1.pdf">mbhp_usb_connections_case1.pdf</a></td>
-<td class="TABCOLOR2">5k</td>
-<td class="TABCOLOR2">Comment connecter un module CORE et un clavier MIDI</td>
-</tr>
-<tr>
-<td class="TABCOLOR2"><a href="mbhp/mbhp_usb_connections_case2.pdf">mbhp_usb_connections_case2.pdf</a></td>
-<td class="TABCOLOR2">5k</td>
-<td class="TABCOLOR2">Comment connecter&nbsp;2 modules CORE</td>
-</tr>
-<tr>
-<td class="TABCOLOR2"><a href="mbhp/mbhp_usb_connections_case3.pdf">mbhp_usb_connections_case3.pdf</a></td>
-<td class="TABCOLOR2">5k</td>
-<td class="TABCOLOR2">Comment utiliser le module en "standalone"</td>
-</tr>
-<tr>
-<td class="TABCOLOR2"><a href="mbhp/mbhp_usb_connections_case4.pdf">mbhp_usb_connections_case4.pdf</a></td>
-<td class="TABCOLOR2">5k</td>
-<td class="TABCOLOR2">Comment alimenter un module CORE via USB</td>
-</tr>
-</tbody></table></dd>
+</dd><dd><p class="DESC"><span class="fs-medium">Les mod&egrave;les de PCB peuvent &ecirc;tre ouverts, modifi&eacute;s et convertis avec</span><span class="fs-medium">&nbsp;<a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a></span></p>
+
+<!-- TABLE files bold=0 -->
+! Module | Sch&eacute;ma | Layout | Aper&ccedil;u
+<i>MBHP_USB_V1</i> | <a href="mbhp/mbhp_usb.pdf">mbhp_usb.pdf</a> | <a href="mbhp/mbhp_usb_v1b.brd">mbhp_usb_v1b.brd</a> | <a href="mbhp/mbhp_usb_v1b.gif">mbhp_usb_v1b.gif</a>
+<i>MBHP_USB mini</i> | <a href="mbhp/mbhp_usb_mini.pdf">mbhp_usb_mini.pdf</a> | --- | ---
+<!-- /TABLE -->
+<p class="DESC"><b>Note:</b> la diff&eacute;rence entre les versions mbhp_usb_v1 et mbhp_usb_v1b: nous avions oubli&eacute; d'ex&eacute;cuter la commande "ratsnest" avant d'enregistrer le fichier, du coup la masse et les connections entre les pins 3 et 4 de l' IC2 n'&eacute;taient pas visibles. si vous gravez vous m&ecirc;me le PCB, assurez-vous que ces pins sont connect&eacute;s &agrave; la masse. Si vous commandez un PCB sur le site de Mike, vous constaterez que ces connections y sont d&eacute;j&agrave;.</p>
+</dd>
+<dd>
+<!-- TABLE files bold=0 -->
+# Firmware
+! Fichier | Taille | Description
+<a href="mbhp/mbhp_usb_v1_2.zip">mbhp_usb_v1_2.zip</a> | 453k | Cette archive contient le firmware pr&eacute;compil&eacute;, le code-source et le panneau de contr&ocirc;le EZ-USB. Notez que l'application EZ-USB ne vous permet de "br&ucirc;ler" l' EEPROM que sous Windows.<br>Nouveau: la version v1_2 contient un fichier .syx qui peut &ecirc;tre charg&eacute; via un Core MIOS. Une description des diff&eacute;rents fichiers pr&eacute;sents dans l'archive a &eacute;t&eacute; ajout&eacute;e. Diff&eacute;rence entre v1_1 et v1_2: chaque port est maintenant "buffris&eacute;" avec 128 bytes&nbsp;!
+<!-- /TABLE -->
+</dd>
+<dd>
+<!-- TABLE files bold=0 -->
+# Informations Compl&eacute;mentaires
+! Fichier | Taille | Description
+<a href="mbhp/mbhp_usb_orderlist.txt">mbhp_usb_orderlist.txt</a> | 1k | Liste de commande chez <a href="https://www.reichelt.de/" target="_blank">Reichelt</a>&nbsp;
+<a href="mbhp/mbhp_usb_connections_case1.pdf">mbhp_usb_connections_case1.pdf</a> | 5k | Comment connecter un module CORE et un clavier MIDI
+<a href="mbhp/mbhp_usb_connections_case2.pdf">mbhp_usb_connections_case2.pdf</a> | 5k | Comment connecter&nbsp;2 modules CORE
+<a href="mbhp/mbhp_usb_connections_case3.pdf">mbhp_usb_connections_case3.pdf</a> | 5k | Comment utiliser le module en "standalone"
+<a href="mbhp/mbhp_usb_connections_case4.pdf">mbhp_usb_connections_case4.pdf</a> | 5k | Comment alimenter un module CORE via USB
+<!-- /TABLE -->
+</dd>
 </dl>
 
 <dl>
 <dt></dt><h2>  Ports Disponibles </h2>
 <dd>
 <p class="DESC">Les interfaces suivantes sont disponibles sur le module USB:</p>
-</dd><dd><table class="BOX" border="1" cellpadding="0" cellspacing="5" width="100%">
-<tbody><tr>
-<td class="TABCOLOR1"><span class="fs-small"><strong>Nom</strong></span></td>
-<td class="TABCOLOR1"><span class="fs-small"><strong>Nbre de pins</strong></span></td>
-<td class="TABCOLOR1" nowrap="nowrap"><span class="fs-small"><strong>Description</strong></span></td>
-</tr>
-<tr>
-<td class="TABCOLOR2">J1</td>
-<td class="TABCOLOR2">2</td>
-<td class="TABCOLOR2">Port pour une alimentation externe. Il peut
-&ecirc;tre utilis&eacute; pour alimenter le module USB depuis une
-source externe si le Vout de votre ordinateur (pour les portables en
-particulier)n'est pas suffisant (dans ce cas le jumper "Power Supply"
-&agrave; c&ocirc;t&eacute; du port USB doit &ecirc;tre ouvert!)
-ou&nbsp;servir &agrave; alimenter un module CORE&nbsp;(dans ce cas le jumper "Power Supply" &agrave; c&ocirc;t&eacute; du port USB doit &ecirc;tre ferm&eacute;!)</td>
-</tr>
-<tr>
-<td class="TABCOLOR2">J2</td>
-<td class="TABCOLOR2">2</td>
-<td class="TABCOLOR2">Connection pour une Power-LED. Recommend&eacute; pour le d&eacute;bogage!</td>
-</tr>
-<tr>
-<td class="TABCOLOR2">J3</td>
-<td class="TABCOLOR2">4</td>
-<td class="TABCOLOR2">Port IIC pour de futures extensions (e.g un mat&eacute;riel audio)</td>
-</tr>
-<tr>
-<td class="TABCOLOR2">J4</td>
-<td class="TABCOLOR2">2</td>
-<td class="TABCOLOR2">LED d'activit&eacute; pour le MIDI-In du port #1</td>
-</tr>
-<tr>
-<td class="TABCOLOR2">J5</td>
-<td class="TABCOLOR2">2</td>
-<td class="TABCOLOR2">LED d'activit&eacute; pour le MIDI-Out du port #1</td>
-</tr>
-<tr>
-<td class="TABCOLOR2">J6</td>
-<td class="TABCOLOR2">2</td>
-<td class="TABCOLOR2">LED d'activit&eacute; pour le MIDI-In du port #2</td>
-</tr>
-<tr>
-<td class="TABCOLOR2">J7</td>
-<td class="TABCOLOR2">2</td>
-<td class="TABCOLOR2">LED d'activit&eacute; pour le MIDI-Out du port #2</td>
-</tr>
-<tr>
-<td class="TABCOLOR2">J8</td>
-<td class="TABCOLOR2">4</td>
-<td class="TABCOLOR2">Lien direct vers le port #1 @ J11&nbsp;du module
-CORE. Note: le pin Vd (+5V) ne doit pas &ecirc;tre connect&eacute; afin
-d'&eacute;viter d'&eacute;ventuels probl&egrave;mes. Si vous
-d&eacute;sirez alimenter le&nbsp;module CORE, utilisez J1.</td>
-</tr>
-<tr>
-<td class="TABCOLOR2">J9</td>
-<td class="TABCOLOR2">4</td>
-<td class="TABCOLOR2">Lien direct vers le port #2 @ J11&nbsp;du module CORE</td>
-</tr>
-</tbody></table></dd>
+</dd><dd>
+<!-- TABLE pins -->
+! Nom | Nbre de pins | Description
+J1 | 2 | Port pour une alimentation externe. Il peut &ecirc;tre utilis&eacute; pour alimenter le module USB depuis une source externe si le Vout de votre ordinateur (pour les portables en particulier)n'est pas suffisant (dans ce cas le jumper "Power Supply" &agrave; c&ocirc;t&eacute; du port USB doit &ecirc;tre ouvert!) ou&nbsp;servir &agrave; alimenter un module CORE&nbsp;(dans ce cas le jumper "Power Supply" &agrave; c&ocirc;t&eacute; du port USB doit &ecirc;tre ferm&eacute;!)
+J2 | 2 | Connection pour une Power-LED. Recommend&eacute; pour le d&eacute;bogage!
+J3 | 4 | Port IIC pour de futures extensions (e.g un mat&eacute;riel audio)
+J4 | 2 | LED d'activit&eacute; pour le MIDI-In du port #1
+J5 | 2 | LED d'activit&eacute; pour le MIDI-Out du port #1
+J6 | 2 | LED d'activit&eacute; pour le MIDI-In du port #2
+J7 | 2 | LED d'activit&eacute; pour le MIDI-Out du port #2
+J8 | 4 | Lien direct vers le port #1 @ J11&nbsp;du module CORE. Note: le pin Vd (+5V) ne doit pas &ecirc;tre connect&eacute; afin d'&eacute;viter d'&eacute;ventuels probl&egrave;mes. Si vous d&eacute;sirez alimenter le&nbsp;module CORE, utilisez J1.
+J9 | 4 | Lien direct vers le port #2 @ J11&nbsp;du module CORE
+<!-- /TABLE -->
+</dd>
 </dl>
 
 <dl>
@@ -287,47 +177,19 @@ publi&eacute;e ici.</p>
 le layout final "mbhp_usb_v1" est un peu diff&eacute;rent. Des
 commentaires seront ajout&eacute;s d&eacute;s que j'aurais soud&eacute;
 le PCB de Mike.</p>
-</dd><dd><table cellpadding="0" cellspacing="0">
-<tbody><tr>
-<td><img src="mbhp/mbhp_usb_1.jpg" alt="" border="0" height="384" width="512"></td>
-</tr>
-<tr>
-<td><img src="mbhp/mbhp_usb_2.jpg" alt="" border="0" height="384" width="512"></td>
-</tr>
-<tr>
-<td><img src="mbhp/mbhp_usb_3.jpg" alt="" border="0" height="384" width="512"></td>
-</tr>
-<tr>
-<td><img src="mbhp/mbhp_usb_4.jpg" alt="" border="0" height="384" width="512"></td>
-</tr>
-<tr>
-<td><img src="mbhp/mbhp_usb_5.jpg" alt="" border="0" height="384" width="512"></td>
-</tr>
-<tr>
-<td><img src="mbhp/mbhp_usb_6.jpg" alt="" border="0" height="384" width="512"></td>
-</tr>
-<tr>
-<td><img src="mbhp/mbhp_usb_7.jpg" alt="" border="0" height="384" width="512"></td>
-</tr>
-<tr>
-<td><img src="mbhp/mbhp_usb_8.jpg" alt="" border="0" height="384" width="512"></td>
-</tr>
-<tr>
-<td><img src="mbhp/mbhp_usb_9.jpg" alt="" border="0" height="384" width="512"></td>
-</tr>
-<tr>
-<td><img src="mbhp/mbhp_usb_10.jpg" alt="" border="0" height="384" width="512"></td>
-</tr>
-<tr>
-<td><img src="mbhp/mbhp_usb_11.jpg" alt="" border="0" height="384" width="512"></td>
-</tr>
-<tr>
-<td><img src="mbhp/mbhp_usb_12.jpg" alt="" border="0" height="384" width="512"></td>
-</tr>
-<tr>
-<td><img src="mbhp/mbhp_usb_13.jpg" alt="" border="0" height="384" width="512"></td>
-</tr>
-</tbody></table></dd>
+</dd><dd><p><img src="mbhp/mbhp_usb_1.jpg" alt="" border="0" height="384" width="512"></p>
+<p><img src="mbhp/mbhp_usb_2.jpg" alt="" border="0" height="384" width="512"></p>
+<p><img src="mbhp/mbhp_usb_3.jpg" alt="" border="0" height="384" width="512"></p>
+<p><img src="mbhp/mbhp_usb_4.jpg" alt="" border="0" height="384" width="512"></p>
+<p><img src="mbhp/mbhp_usb_5.jpg" alt="" border="0" height="384" width="512"></p>
+<p><img src="mbhp/mbhp_usb_6.jpg" alt="" border="0" height="384" width="512"></p>
+<p><img src="mbhp/mbhp_usb_7.jpg" alt="" border="0" height="384" width="512"></p>
+<p><img src="mbhp/mbhp_usb_8.jpg" alt="" border="0" height="384" width="512"></p>
+<p><img src="mbhp/mbhp_usb_9.jpg" alt="" border="0" height="384" width="512"></p>
+<p><img src="mbhp/mbhp_usb_10.jpg" alt="" border="0" height="384" width="512"></p>
+<p><img src="mbhp/mbhp_usb_11.jpg" alt="" border="0" height="384" width="512"></p>
+<p><img src="mbhp/mbhp_usb_12.jpg" alt="" border="0" height="384" width="512"></p>
+<p><img src="mbhp/mbhp_usb_13.jpg" alt="" border="0" height="384" width="512"></p></dd>
             </dl>
 
 <dl>
