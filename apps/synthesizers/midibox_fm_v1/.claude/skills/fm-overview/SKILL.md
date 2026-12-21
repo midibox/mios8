@@ -14,8 +14,8 @@ other programming details. What you play left, MIDIbox FM in the middle, what
 you hear right, BankSticks and hardware at the bottom.
 
 1. Check the facts: the feature lists of the page itself ("Sound Architecture",
-   "Additional features"), `ucapps/midibox_fm_manual.md`, `README.txt`,
-   `CHANGELOG.md`, `presets/README.txt`, `doc/` (CC, ensemble and SysEx
+   "Additional features"), `ucapps/midibox_fm_manual.md`, `README.md`,
+   `CHANGELOG.md`, `presets/README.md`, `doc/` (CC, ensemble and SysEx
    parameters) and the `setup_*.asm` files (supported PICs, AOUT interfaces,
    sammichFM).
 2. Change the data in `fm_overview.pl` (cards, grid, chip lists, hardware).

@@ -36,7 +36,7 @@ void Init(void) __wparam
   // send SysEx message to MIOS Terminal (part of MIOS Studio)
   // this is a very useful debugging help - it can be removed (or optionally
   // disabled) if the SysEx messages are disturbing you
-  // see $MIOS_PATH/modules/debug_msg/README.txt for available functions
+  // see $MIOS_PATH/modules/debug_msg/README.md for available functions
   DEBUG_MSG_SendHeader();
   DEBUG_MSG_SendCString("Application ready.");
   DEBUG_MSG_SendFooter();

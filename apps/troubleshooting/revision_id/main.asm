@@ -3,7 +3,7 @@
 ;  This program displays the Revision ID of a PIC18F and sends it
 ;  also via MIDI as CC# event
 ;
-;  see also README.txt for more info
+;  see also README.md for more info
 ;
 ; ==========================================================================
 ;

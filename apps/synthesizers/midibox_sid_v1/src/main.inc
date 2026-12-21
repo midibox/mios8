@@ -3,7 +3,7 @@
 ; MIOS Application
 ; MIDIbox SID
 ;
-; -> see README.txt for details
+; -> see README.md for details
 ;
 ; ==========================================================================
 ;

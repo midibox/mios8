@@ -475,7 +475,7 @@ const unsigned char __at(0x7052) USBDSC_CFG[] = {
 
 
 // prevent that more than 256 bytes are allocated
-// see also README.txt (current GM5 firmware can only read out the lower 256 byte
+// see also README.md (current GM5 firmware can only read out the lower 256 byte
 // bank - for later firmwares, we could locate the blocker at 0x7200)
 
 // TK: meanwhile most people should use the newer firmware, therefore

@@ -5,7 +5,7 @@
  * Note: hardware settings (e.g. number of pots, muxed/unmuxed mode)
  *       are specified in main.h
  * 
- * See also the README.txt for additional informations
+ * See also the README.md for additional informations
  *
  * ==========================================================================
  *

@@ -222,7 +222,7 @@ FRAM_WriteBuf
 ;; -- of data needed depends on the data you will read).
 ;; -- Note that you have to take care not to call any other functions that
 ;; -- use the same pins as the FRAM-devices between FRAM_Begin and FRAM_End. 
-;; --Refer README.txt for more information.
+;; --Refer README.md for more information.
 ;; -- Always start a transaction with FRAM_Start and end it with FRAM_Stop. 
 ;; --------------------------------------------------------------------------
 
@@ -232,7 +232,7 @@ FRAM_WriteBuf
 ;;  start address. After this call, subsequent reads/writes according to the
 ;;  selected mode (r/w) can be performed.
 ;;  If you share the IIC port (FRAM_MIOS_IIC==1), you have to call FRAM_End
-;;  before you call some other IIC related function! (see also README.txt)
+;;  before you call some other IIC related function! (see also README.md)
 ;;
 ;;  IN:  chip select address and r/w mode in WREG 
 ;;       (<5:4>multiplex <3:1>chip select <0:0>mode, 1 for read, 0 for write)

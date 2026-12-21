@@ -73,7 +73,7 @@ DEBUG_MSG_SendChar
 ;; --------------------------------------------------------------------------
 ;;  FUNCTION: DEBUG_MSG_SendASMString
 ;;  DESCRIPTION: used in assembly programs to send a string
-;;               see example in README.txt for usage
+;;               see example in README.md for usage
 ;;  IN:	  zero-terminated string after call instruction
 ;;  OUT:  -
 ;;  USES: BSR, FSR1, TBLPTR[LHU], TABLAT

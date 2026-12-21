@@ -1,7 +1,7 @@
 // $Id$
 /*
  * Syx Dump Demonstration
- * See README.txt for details
+ * See README.md for details
  *
  * ==========================================================================
  *
@@ -88,7 +88,7 @@ void DISPLAY_Init(void) __wparam
 {
   MIOS_LCD_Clear();
   MIOS_LCD_CursorSet(0x00);
-  MIOS_LCD_PrintCString("see README.txt");
+  MIOS_LCD_PrintCString("see README.md");
   MIOS_LCD_CursorSet(0x40);
   MIOS_LCD_PrintCString("for details");
 }

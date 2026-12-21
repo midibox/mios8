@@ -163,7 +163,7 @@ void MPROC_NotifyReceivedEvnt(unsigned char evnt0, unsigned char evnt1, unsigned
   // 0x40..0x5f: red LED on
   // 0x60..0x7f: both LEDs on
 
-  // MIDI event assignments: see README.txt
+  // MIDI event assignments: see README.md
 
   if( (event_type == 0x8 || event_type == 0x9) ) {
     unsigned char led_row_ix = 0;
