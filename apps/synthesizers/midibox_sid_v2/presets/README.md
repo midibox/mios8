@@ -1,26 +1,22 @@
-$Id$
-
 This package contains the preset patches for MIDIbox SID V2:
 
-   o bank1__v2_vintage_bank.syx:
-     Based on "midibox_sid_presets_8580.syx" of the MBSID V1 preset library,
-     converted with the patch converter which can be found in the tools/
-     directory. The results have been manually improved by TK to take new
-     V2 features into account.
+- bank1_\_v2_vintage_bank.syx:
+  Based on "midibox_sid_presets_8580.syx" of the MBSID V1 preset library,
+  converted with the patch converter which can be found in the tools/
+  directory. The results have been manually improved by TK to take new
+  V2 features into account.
 
+- bank2_\_tk2_soundbank.syx
+  A nice collection of bassline sequences created by Thorsten Klose (2010-2017)
+  See also http://midibox.org/forums/topic/15119-midibox-sid-v2-patches/
 
-   o bank2__tk2_soundbank.syx
-     A nice collection of bassline sequences created by Thorsten Klose (2010-2017)
-     See also http://midibox.org/forums/topic/15119-midibox-sid-v2-patches/
+- bank3_\_127_arps.syx
+  A collection of arp patterns
+  See also http://midibox.org/forums/topic/13345-127-arps/
 
-   o bank3__127_arps.syx
-     A collection of arp patterns
-     See also http://midibox.org/forums/topic/13345-127-arps/
-
-   o bank4__Midibox_SammichSiD_Patches-chiptraxxx.syx
-     A full bank of cool patches created by Chiptraxxx
-     See also http://chiptraxxx.blogspot.de/search?q=midibox
-
+- bank4_\_Midibox_SammichSiD_Patches-chiptraxxx.syx
+  A full bank of cool patches created by Chiptraxxx
+  See also http://chiptraxxx.blogspot.de/search?q=midibox
 
 Uploading the patches:
 
@@ -29,9 +25,9 @@ Uploading the patches:
 - alternative choice: use a SysEx tool which supports delays between SysEx blocks.
 The delay should be 750 mS after each F7
 
+# Following preset patches are available in bank1_\_v2_vintage_bank.syx:
 
-Following preset patches are available in bank1__v2_vintage_bank.syx:
---------------------------------------------------------------------------------------------
+```
 001 Internal Patch      033 Drum Kit 1          065 ARPSEQ One B        097 Monty Lead3
 002 Techno PWM          034 Drum Kit 2          066 ARPSEQ One C        098 Monty Lead4
 003 Techno Saw          035 Drum Kit 3          067 SEQ TranceBass      099 Bassline Demo1
@@ -63,18 +59,19 @@ Following preset patches are available in bank1__v2_vintage_bank.syx:
 029 Cymbal              061 Poly Saw            093 Monty Bass2         125 Accomp1
 030 Klick               062 Step by Step        094 Monty Bass3         126 Casio Drums
 031 Metal               063 Slow Intro          095 Monty Lead1         127 Classic Zelda
-032 Deep Bass 9         064 ARPSEQ One A        096 Monty Lead2         128 Neo Zelda
---------------------------------------------------------------------------------------------
+```
 
-Patch 001-107 made by Thorsten Klose (2002-2004)
-Patch 108-125 made by Matteo Bosi (2003-2004)
+```
+032 Deep Bass 9         064 ARPSEQ One A        096 Monty Lead2         128 Neo Zelda
+```
+
+Patch 001-107 made by Thorsten Klose (2002-2004)\
+Patch 108-125 made by Matteo Bosi (2003-2004)\
 Patch 126-128 made by David Panseri (2004)
 
---------------------------------------------------------------------------------------------
+## 127_arps_\*.syx
 
-127_arps_*.syx:
-
-
+```
 | Arp | Sound         | Dir   | Sort | Hold | Speed | GLen | Range | Sync | CAC | One | Easy | Comments
 +-----+---------------+-------+------+-------+------+-------+------+-----+-----+------+------+-----------
 | 002 | Simple Pulse  | Up    |   *  |  -   |   32  |   6  |   1   |   *  |  o  |  o  |   *  |
@@ -127,74 +124,78 @@ Patch 126-128 made by David Panseri (2004)
 | 047 | 3OSC Tri/Puls | Up    |   *  |  -   |   32  |   3  |   9   |   *  |  o  |  o  |   *  | play multiple keys!
 | 048 | 3OSC Tri/Puls | Down  |   *  |  -   |   32  |   2  |   9   |   *  |  o  |  o  |   *  | play multiple keys!
 | 049 | 3OSC Tri/Puls | Down  |   *  |  -   |   32  |   3  |   9   |   *  |  o  |  o  |   *  | play multiple keys!
-| 050 | 3OSC Pulse    | Mixed |   *  |  -   |   32  | Mixed| Mixed |   *  |  o  |  o  |   *  | play multiple keys! 
+| 050 | 3OSC Pulse    | Mixed |   *  |  -   |   32  | Mixed| Mixed |   *  |  o  |  o  |   *  | play multiple keys!
+```
 
 ...feel free to add more!
 
+## ChangeLog:
 
-ChangeLog:
-~~~~~~~~~~
+## 2018-04-30
 
-2018-04-30:
-   o added bank2__tk2_soundbank.syx
-   o added bank3__127_arps.syx (original name: 127_arps__050.syx since only 50 arps are provided yet)
-   o added bank4__Midibox_SammichSiD_Patches-chiptraxxx.syx from http://chiptraxxx.blogspot.de/search?q=midibox
+- added bank2_\_tk2_soundbank.syx
+- added bank3_\_127_arps.syx (original name: 127_arps_\_050.syx since only 50 arps are provided yet)
+- added bank4_\_Midibox_SammichSiD_Patches-chiptraxxx.syx from http://chiptraxxx.blogspot.de/search?q=midibox
 
-   See following MIDIbox forum threads for further details:
-       
-       
-
+See following MIDIbox forum threads for further details:
 
 2008-07-26:
-   o overworked patches for v2.0RC24 engine
+
+- overworked patches for v2.0RC24 engine
 
 2008-03-27:
-   o replaced Placeholders A035 and A036 by new Drum Kits
-   o replaced Placeholders A037..A044 by new trigger and modulation matrix examples
-   o Patch A089-A91 (not working "Miami1"..3) replaced by "SEQ Bass 4"..6
-   o Patch A103 and A104 (not working "WT Pseudo S&H") replaced by "Sample&Hold 1" and 2
-   o Patch A107 (not working "WT Flip LFO") replaced by "Poly Trancegate"
+
+- replaced Placeholders A035 and A036 by new Drum Kits
+- replaced Placeholders A037..A044 by new trigger and modulation matrix examples
+- Patch A089-A91 (not working "Miami1"..3) replaced by "SEQ Bass 4"..6
+- Patch A103 and A104 (not working "WT Pseudo S&H") replaced by "Sample&Hold 1" and 2
+- Patch A107 (not working "WT Flip LFO") replaced by "Poly Trancegate"
 
 2007-09-29:
-   o Patch A033 and A034 replaced by Drum Kits + Sequences
-   o Patch A035..A044 (expired WT drum patches) replaced by placeholders
 
+- Patch A033 and A034 replaced by Drum Kits + Sequences
+- Patch A035..A044 (expired WT drum patches) replaced by placeholders
 
 2007-07-22:
-   o Patch A099 and A100 replaced by Bassline demo sequences
-     Recommented Ensemble configuration (Ensemble->INS)
-       - Ins1 and Ins2 assigned to same MIDI channel
-       - Ins1 splitpoints SpL: c-2, SpU: B-3
-       - Ins2 splitpoints SpL: C-4, SpU: G-8
-     Note that the second bassline can only be played if
-     a second MBHP_SID module is connected to the core.
 
-     Optionally within Ensemble->Clk the MIDI Slave function 
-     can be activated.
+- Patch A099 and A100 replaced by Bassline demo sequences
+  Recommented Ensemble configuration (Ensemble->INS)
+  - Ins1 and Ins2 assigned to same MIDI channel
+  - Ins1 splitpoints SpL: c-2, SpU: B-3
+  - Ins2 splitpoints SpL: C-4, SpU: G-8
+  Note that the second bassline can only be played if
+  a second MBHP_SID module is connected to the core.
+
+  Optionally within Ensemble->Clk the MIDI Slave function
+  can be activated.
 
 2007-06-30:
-   o released converted bank A for MIDIbox SID V2
-	
+
+- released converted bank A for MIDIbox SID V2
+
 2006-08-20:
-   o new Patches C038-C048 made by Sebastian (aka Rio)
-   o new Patches C049-C055 made by TK (they demonstrate the
-     possibilities of the V1.7303 sound engine)
-   o A018 (Arpeggio): changed Arp speed from 110 to 70
-   o A019 (Arpeggio2): changed Arp speed from 110 to 70/90
+
+- new Patches C038-C048 made by Sebastian (aka Rio)
+- new Patches C049-C055 made by TK (they demonstrate the
+  possibilities of the V1.7303 sound engine)
+- A018 (Arpeggio): changed Arp speed from 110 to 70
+- A019 (Arpeggio2): changed Arp speed from 110 to 70/90
 
 2006-02-27:
-   o new Patches C006-C037 made by Sebastian (aka Rio)
+
+- new Patches C006-C037 made by Sebastian (aka Rio)
 
 2005-11-09:
-   o A018 (Arpeggio): changed Arp speed from 99 to 110
-   o A052 (Nice Lead): changed Portamento speed from 66 to 30
-   o A067 (SEQ TranceBass): optimized Attack/Decay/Curve of ENV1,
-                            activated HP filter in addition
-   o A074 (ARPSEQ Three): activated oscillator phase synchronization
-   o A076 (SEQ Mighty Bass): changed ENV1 depth from 14 to 33
-   o A078 (Analog Dream 2): increased Release of VCA ENVs
-   o A080 (Analog Dream 4): increased Release of VCA ENVs
-   o A089-A091 (Miami *): set volume to 80
-   o A093/A094 (Monty Bass *): increased CutOff
-   o A105 (Curve Filter D): increased CutOff
-   o added Patch C006-C011 made by Sebastian (aka Rio)
+
+- A018 (Arpeggio): changed Arp speed from 99 to 110
+- A052 (Nice Lead): changed Portamento speed from 66 to 30
+- A067 (SEQ TranceBass): optimized Attack/Decay/Curve of ENV1,
+  activated HP filter in addition
+- A074 (ARPSEQ Three): activated oscillator phase synchronization
+- A076 (SEQ Mighty Bass): changed ENV1 depth from 14 to 33
+- A078 (Analog Dream 2): increased Release of VCA ENVs
+- A080 (Analog Dream 4): increased Release of VCA ENVs
+- A089-A091 (Miami \*): set volume to 80
+- A093/A094 (Monty Bass \*): increased CutOff
+- A105 (Curve Filter D): increased CutOff
+- added Patch C006-C011 made by Sebastian (aka Rio)

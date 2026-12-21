@@ -1,8 +1,6 @@
-$Id$
+# DOUT Test
 
-DOUT Test
-
-Drives exactly one DOUT at the same time, the DOUT pin has to be 
+Drives exactly one DOUT at the same time, the DOUT pin has to be
 selected with two buttons (Dec/Inc) at DIN #0 and #1
 (note: every "even" pin acts as a DEC button, every "odd" pin acts
 as an INC button, so you can also use buttons which are not connected

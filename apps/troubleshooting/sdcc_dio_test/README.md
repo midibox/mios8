@@ -1,31 +1,32 @@
+# DIO Test
 
-DIO Test
-===============================================================================
-Copyright (C) 2008 Matthias Mächler (maechler@mm-computing.ch/thismaechler@gmx.ch)
-Licensed for personal non-commercial use only.
+Copyright (C) 2008 Matthias Mächler (maechler@mm-computing.ch/thismaechler@gmx.ch)\
+Licensed for personal non-commercial use only.\
 All other rights reserved.
-===============================================================================
 
 A precompiled binary is already part of this package:
-   o project.hex (can be loaded into MIOS Studio)
+
+- project.hex (can be loaded into MIOS Studio)
 
 Following tools are required to recompile the code:
-   o SDCC
-   o gputils
+
+- SDCC
+- gputils
 
 The details are described under
-   http://www.midibox.org/dokuwiki/application_development
 
-===============================================================================
+```
+http://www.midibox.org/dokuwiki/application_development
+```
 
-Required hardware:
-   o one MBHP_CORE module
-   o any number of DIN's / DOUT's
+## Required hardware
+
+- one MBHP_CORE module
+- any number of DIN's / DOUT's
 
 Optional hardware:
-   o Character LCD
 
-===============================================================================
+- Character LCD
 
 Test Application for DIN's and DOUT's. After bootup,
 alls DOUTS will be walked, change "#define num_douts 32" in main.c
@@ -38,6 +39,4 @@ will be done with DOUT_SRSet (always one DOUT).
 After the testruns, you can push buttons connected to DIN's, and
 the PIN-number will be displayed on the LCD. If "#define din_to_dout 1" is
 set to 1, on DIN PIN = 0 (button down), the DOUT with PIN=DIN-PIN will
-be switched. 
-
-===============================================================================
+be switched.

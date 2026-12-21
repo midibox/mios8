@@ -1,31 +1,31 @@
-$Id$
+# SysEx Dump Demonstration (and template)
 
-SysEx Dump Demonstration (and template)
-===============================================================================
-Copyright 2008 Thorsten Klose (tk@midibox.org)
-Licensed for personal non-commercial use only.
+Copyright 2008 Thorsten Klose (tk@midibox.org)\
+Licensed for personal non-commercial use only.\
 All other rights reserved.
-===============================================================================
 
 A precompiled binary is already part of this package:
-   o project.hex (can be loaded into MIOS Studio)
+
+- project.hex (can be loaded into MIOS Studio)
 
 Following tools are required to recompile the code:
-   o SDCC
-   o gputils
+
+- SDCC
+- gputils
 
 The details are described under
-   http://www.midibox.org/dokuwiki/application_development
 
-===============================================================================
+```
+http://www.midibox.org/dokuwiki/application_development
+```
 
-Required hardware:
-   o one MBHP_CORE module
+## Required hardware
+
+- one MBHP_CORE module
 
 Optional hardware:
-   o one or more 32k BankStick (external IIC EEPROMs)
 
-===============================================================================
+- one or more 32k BankStick (external IIC EEPROMs)
 
 This application contains a SysEx parser for handling "patch dumps", which are
 stored into the internal, or an external EEPROM (BankStick).
@@ -43,30 +43,25 @@ code than a slight solution, which might already fit your needs. On the other
 hand, it will make your application more user-friendly, as erroneous MIDI
 streams are detected, and acknowledged with an error message.
 
-===============================================================================
+## Description about the most important files
 
-Description about the most important files:
+- main.c: the main program with all MIOS hooks and branches to SYSEX_\*
+  routines.
+  In additional, a small button/LCD interface is provided (Exec/Inc/Dec button)
+  which allows to send a SysEx dump of a selected patch manually.
 
-   - main.c: the main program with all MIOS hooks and branches to SYSEX_*
-     routines.
-     In additional, a small button/LCD interface is provided (Exec/Inc/Dec button)
-     which allows to send a SysEx dump of a selected patch manually.
+- sysex.c: SysEx parser and sender routine
 
-   - sysex.c: SysEx parser and sender routine
+- sysex.h: check the compile options
 
-   - sysex.h: check the compile options
+- patch.c: abstraction layer for patch read/write from RAM, and load/store
+  from EEPROM.
+  The patch_structure[] array is usually replaced by the data structure(s)
+  used in your application.
 
-   - patch.c: abstraction layer for patch read/write from RAM, and load/store
-     from EEPROM. 
-     The patch_structure[] array is usually replaced by the data structure(s)
-     used in your application.
+- preload.asm: preload data for the internal EEPROM ("default patch")
 
-   - preload.asm: preload data for the internal EEPROM ("default patch")
-
-===============================================================================
-
-Dump Format
-~~~~~~~~~~~
+## Dump Format
 
 SysEx streams are starting with F0, and ending with F7
 Inside such streams, only 7bit values can be sent, because once the 8th bit
@@ -87,22 +82,19 @@ are always 0
 c) you could scramble/serialize the data dump, so that all 7bits are utilized
 for 8bit values
 
-
-This application supports method a) and b)
+This application supports method a) and b)\
 (-> sysex.h, SYSEX_FORMAT constant)
 
-Method c) - which is used by MIOS for optimized data exchange - is not 
-supported here, as it would make the handler even bigger (code would look 
+Method c) - which is used by MIOS for optimized data exchange - is not
+supported here, as it would make the handler even bigger (code would look
 more complicated for a programmer newbie...). Another disadvantage: this
 format is only editable with a decoder/encoder at the PC side
 
-
-Checksum
-~~~~~~~~
+## Checksum
 
 In order to provide some extra protection against a bad MIDI connection (e.g.
 caused by flaws of a MIDI interface or driver), a checksum can be optionally
-inserted at the end of a SysEx dump. 
+inserted at the end of a SysEx dump.
 
 Advantage: a certain protection, that corrupted (wrong) data values will be
 detected.
@@ -111,66 +103,58 @@ Disadvantage: if a SysEx dump should be edited with a common editor at the PC
 side, the checksum has to be recalculated, otherwise the dump won't be accepted
 by the application anymore (-> checksum error)
 
-Checksum calculation: (<sum of all bytes> & 0x7f) ^ 0x7f
+Checksum calculation: (\<sum of all bytes> & 0x7f) ^ 0x7f\
 (so called "2s complement")
 
+## SysEx Header
 
-SysEx Header
-~~~~~~~~~~~~
+## Following SysEx structure is used
 
-Following SysEx structure is used:
+\<header> \<command> \<bank> \<patch> \<dump> [\<checksum>] \<footer>
+or\
+\<header> \<command> \<bank> \<patch> \<footer>
+or\
+\<header> \<command> \<your data> \<footer>
 
-<header> <command> <bank> <patch> <dump> [<checksum>] <footer>
-or
-<header> <command> <bank> <patch> <footer>
-or
-<header> <command> <your data> <footer>
-
-
-
-<header>: F0 00 00 7E 7F by default. In order to make the SysEx stream header
-of your application unique (to avoid incompatibilities with other apps), please 
+\<header>: F0 00 00 7E 7F by default. In order to make the SysEx stream header
+of your application unique (to avoid incompatibilities with other apps), please
 change the numbers after F0
 "F0 00 00 7E" is used by TK's MIDIbox firmwares. Others could use the same
 header where only the last value is changed, but this should be documented under
 http://svnmios.midibox.org/filedetails.php?repname=svn.mios&path=%2Ftrunk%2Fdoc%2FSYSEX_HEADERS
 
-<command>: see next chapter
+\<command>: see next chapter
 
-<bank>: as preparation for BankStick accesses, will be forwarded to the
+\<bank>: as preparation for BankStick accesses, will be forwarded to the
 Load/Store functions in patch.c
 
-<patch>: dito
+\<patch>: dito
 
-<dump>: the data dump, either 256 bytes (7bit format) or 512 bytes (2*4bit format)
+\<dump>: the data dump, either 256 bytes (7bit format) or 512 bytes (2\*4bit format)
 depending on your selection in sysex.h
 The size can be optionally decreased by changing the SYSEX_PATCH_SIZE constant in sysex.h
 
-<checksum>: can be optionally enabled in sysex.h
+\<checksum>: can be optionally enabled in sysex.h
 
-<footer>: always F7
+\<footer>: always F7
 
-<your-data>: for the case that your Command handler interprets the data on
+\<your-data>: for the case that your Command handler interprets the data on
 a different way
 
+## SysEx Commands
 
-
-SysEx Commands
-~~~~~~~~~~~~~~
-
-The SysEx header is followed by a command which allows to select a SYSEX_Cmd_*
+The SysEx header is followed by a command which allows to select a SYSEX_Cmd_\*
 function in sysex.c - by doing so, one header can be used for multiple purposes
 
- - 01: Request dump:
-   F0 00 00 7E 7F 01 <bank> <patch> F7
-   Sends back the specified patch in the given bank
+- 01: Request dump:
+  F0 00 00 7E 7F 01 \<bank> \<patch> F7
+  Sends back the specified patch in the given bank
 
-   The dump itself contains command number 02 (so that it can be sent back to
-   store the patch)
-
+  The dump itself contains command number 02 (so that it can be sent back to
+  store the patch)
 
   - 02: Write dump:
-    F0 00 00 7E 7F 02 <bank> <patch> <dump> [<checksum>] F7
+    F0 00 00 7E 7F 02 \<bank> \<patch> \<dump> [\<checksum>] F7
     Writes a dump into EEPROM. Dump size and optional checksum depends on settings
     in sysex.h
 
@@ -178,30 +162,35 @@ function in sysex.c - by doing so, one header can be used for multiple purposes
     F0 00 00 7E 7F 0F F7
     Sends back an acknowledge to say "I'm here"
 
-
-Error Codes
-~~~~~~~~~~~
+## Error Codes
 
 Commands will be acknowledged (ok) or disacknowledged (error)
 
 Acknowledge string:
-    F0 00 00 7E 7F 0F 00 F7
+
+```
+F0 00 00 7E 7F 0F 00 F7
+```
 
 Disacknowledge String:
-    F0 00 00 7E 7F 0E <error> F7
 
-Error Codes are documented in sysex.h:
-SYSEX_DISACK_LESS_BYTES_THAN_EXP  0x01
+```
+F0 00 00 7E 7F 0E <error> F7
+```
+
+Error Codes are documented in sysex.h:\
+SYSEX_DISACK_LESS_BYTES_THAN_EXP  0x01\
 SYSEX_DISACK_MORE_BYTES_THAN_EXP  0x02
+
+```
 SYSEX_DISACK_WRONG_CHECKSUM       0x03
 SYSEX_DISACK_BS_NOT_AVAILABLE     0x0a
 SYSEX_DISACK_INVALID_COMMAND      0x0c
+```
 
+## Recommented Adaptions
 
-Recommented Adaptions
-~~~~~~~~~~~~~~~~~~~~~
-
-patch.c has to be adapted to your application. 
+patch.c has to be adapted to your application.
 
 Especially the patch_structure[] array should be replaced by an already
 existing data structure, or you have to store the informations there
@@ -210,31 +199,28 @@ to avoid redundancy (unnecessary RAM allocation)
 preload.asm should contain the default data which matches with the
 requirements of your application.
 
+## Optional Adaptions
 
-Optional Adaptions
-~~~~~~~~~~~~~~~~~~
+## sysex.h
 
-sysex.h:
-SYSEX_CHECKSUM_PROTECTION
-SYSEX_FORMAT
+SYSEX_CHECKSUM_PROTECTION\
+SYSEX_FORMAT\
 SYSEX_PATCH_SIZE
 
-patch.h:
+patch.h:\
 PATCH_USE_BANKSTICK
 
-sysex.c:
+sysex.c:\
 more commands can be hooked into the SYSEX_Cmd() function
 
-patch.c:
-access layer to data structures (PATCH_ReadByte/WriteByte) and
+patch.c:\
+access layer to data structures (PATCH_ReadByte/WriteByte) and\
 EEPROM store operations (PATCH_Load/Store) can be changed as desired
 
-
-Warning
-~~~~~~~
+## Warning
 
 EEPROM store operations are blocking operations. The PIC won't be able
-to receive additional MIDI data while programming is in progress. 
+to receive additional MIDI data while programming is in progress.
 
 There are two possibilities to overcome this limitation:
 
@@ -247,9 +233,8 @@ tools like MIDI-Ox and SysEx Librarian allow you to insert delays after
 the F7 (SysEx footer byte) has been sent.
 Recommented delay is 750 mS to be at the secure side.
 
-
 b) write a tool which uses the acknowledge message for handshaking.
-The acknowledge is sent *after* the EEPROM has been programmed. Since this
+The acknowledge is sent \*after\* the EEPROM has been programmed. Since this
 time is variable - e.g., if to be programmed bytes are already located in
 EEPROM, they won't be written again to save time (and lifetime)) - programming
 could be much shorter.
@@ -259,7 +244,7 @@ another. It can reduce the download time dramatically.
 
 The tool could also handle the error messages, e.g. retry to send a patch
 if an error has been received, or at least print the error out in human
-readable form. 
+readable form.
 
 Example: MIOS Studio (smart mode) and MIDIbox SID V2 Editor - both are Java
 applications.
