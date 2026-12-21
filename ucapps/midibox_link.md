@@ -26,7 +26,7 @@ And now the best: on this way, not only common MIDI events, but also other infor
 
 **PIC16F:** MIDIbox Link has been integrated into following firmwares: [MIDIbox64](midibox64.html), [MIDIbox16e](midibox16e.html), [MIDIbox MF](mbhp_mf.html).
 
-**PIC18F (MIOS)**: MIDIbox Link is part of the operating system. See also the functional description of [MIOS_MIDI_MergerSet](http://www.ucapps.de/mios_fun.html#MIOS_MIDI_MergerSet).
+**PIC18F (MIOS)**: MIDIbox Link is part of the operating system. See also the functional description of [MIOS_MIDI_MergerSet](mios8_fun.html#MIOS_MIDI_MergerSet).
 
 It can be enabled in the MIDI config menu, with the <a href="https://miostools.midibox.org" target="_blank">Editor GUI</a> or with the [mk_syx](midibox/mk_syx.zip) script. All boxes before the last box have to be configured as "MIDIbox Link Forwarding Point", and the last box as "MIDIbox Link Endpoint".
 

@@ -13,23 +13,13 @@ The main differences:
 <dl>
   <dt><h2>  Download </h2></dt>
   <dd>
-  <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
-    <tr>
-      <td colspan="4" class="TABCOLOR1">PCB data, can be viewed, modified and converted with <a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a>. The .pdf based schematic has been created with <a href="https://opencircuitdesign.com/xcircuit" target="_blank">xcircuit</a>. There are no special eagle schematics available, since components have been netlisted in the .brd file directly!</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Module</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Schematic</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Layout Data</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Quick-view</strong></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><i>MBHP_SID_V2</i></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_sid_v2.pdf">mbhp_sid_v2.pdf</a></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_sid_v2.brd">mbhp_sid_v2.brd</a></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_sid_v2.gif">mbhp_sid_v2.gif</a></td>
-    </tr>
-  </table></dd>
+  <dd><p class="DESC">PCB data, can be viewed, modified and converted with <a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a>. The .pdf based schematic has been created with <a href="https://opencircuitdesign.com/xcircuit" target="_blank">xcircuit</a>. There are no special eagle schematics available, since components have been netlisted in the .brd file directly!</p>
+
+<!-- TABLE files bold=0 -->
+! Module | Schematic | Layout Data | Quick-view
+<i>MBHP_SID_V2</i> | <a href="mbhp/mbhp_sid_v2.pdf">mbhp_sid_v2.pdf</a> | <a href="mbhp/mbhp_sid_v2.brd">mbhp_sid_v2.brd</a> | <a href="mbhp/mbhp_sid_v2.gif">mbhp_sid_v2.gif</a>
+<!-- /TABLE -->
+</dd>
   </dd>
 </dl>
 
@@ -44,32 +34,15 @@ The main differences:
 <dl>
   <dt><h2>  Soldering Guide </h2></dt>
   <dd>
-  <dd><table cellspacing="0" cellpadding="0">
-    <tr>
-      <td><img src="mbhp/mbhp_sid_1.jpg" width="280" height="332" border="0" alt="Start with soldering the 5 bridges which save you from creating a 2-layer board."></td>
-      <td class="TABCOLOR2">Start with soldering the 5 bridges which save you from creating a 2-layer board. You can use the cutted legs of caps and resistors, before you throw them away after you finished all the modules! :-)</td>
-    </tr>
-    <tr>
-      <td><img src="mbhp/mbhp_sid_6.jpg" width="280" height="206" border="0" alt="Add also the two additional Bypass Caps between Vdd and ground (Vss) of each 74HC595 on the bottom side of the PCB as close..."></td>
-      <td class="TABCOLOR2">Add also the two additional Bypass Caps between Vdd and ground (Vss) of each 74HC595 on the bottom side of the PCB as close to the +5V power input of the 74HC595 as possible. They improve the power integrity.</td>
-    </tr>
-    <tr>
-      <td><img src="mbhp/mbhp_sid_2.jpg" width="280" height="265" border="0" alt="Mount all the parts with the exception of the three ICs."></td>
-      <td class="TABCOLOR2">Mount all the parts with the exception of the three ICs. Apply power to the module and check the voltage level between pin IC1:Vdd(28) and IC1:Vss(14) - it must be 12V for the 6581 SID, 9V for the 8580 SID.</td>
-    </tr>
-    <tr>
-      <td><img src="mbhp/mbhp_sid_3.jpg" width="280" height="290" border="0" alt="Now connect port J2 of the SID module with port J10 of the core module like described above - no 1:1 connection!"></td>
-      <td class="TABCOLOR2">Now connect port J2 of the SID module with port J10 of the core module like described <b>above - no 1:1 connection!</b><br>Ensure the following voltage levels:<br>
-IC1:Vcc(25) - IC1:Vss(14) = 5V<br>
-IC2:Vdd(16) - IC2:Vss(8) = 5V<br>
-IC3:Vdd(16) - IC3:Vss(8) = 5V<br>
-</td>
-    </tr>
-    <tr>
-      <td><img src="mbhp/mbhp_sid_4.jpg" width="280" height="365" border="0" alt="As descriped above, the clock must be supplied from Core::J7:SO (PIC Pin #17, which is configured as 1MHz PWM output with..."></td>
-      <td class="TABCOLOR2">As descriped above, the clock must be supplied from Core::J7:SO (PIC Pin #17, which is configured as 1MHz PWM output with 1:1 duty cycle) - this requires an additional cross connection between MBHP_SID and MBHP_CORE.</td>
-    </tr>
-  </table></dd>
+  <dd>
+<!-- TABLE steps bold=0 -->
+<img src="mbhp/mbhp_sid_1.jpg" width="280" height="332" alt="Start with soldering the 5 bridges which save you from creating a 2-layer board."> | Start with soldering the 5 bridges which save you from creating a 2-layer board. You can use the cutted legs of caps and resistors, before you throw them away after you finished all the modules! :-)
+<img src="mbhp/mbhp_sid_6.jpg" width="280" height="206" alt="Add also the two additional Bypass Caps between Vdd and ground (Vss) of each 74HC595 on the bottom side of the PCB as close..."> | Add also the two additional Bypass Caps between Vdd and ground (Vss) of each 74HC595 on the bottom side of the PCB as close to the +5V power input of the 74HC595 as possible. They improve the power integrity.
+<img src="mbhp/mbhp_sid_2.jpg" width="280" height="265" alt="Mount all the parts with the exception of the three ICs."> | Mount all the parts with the exception of the three ICs. Apply power to the module and check the voltage level between pin IC1:Vdd(28) and IC1:Vss(14) - it must be 12V for the 6581 SID, 9V for the 8580 SID.
+<img src="mbhp/mbhp_sid_3.jpg" width="280" height="290" alt="Now connect port J2 of the SID module with port J10 of the core module like described above - no 1:1 connection!"> | Now connect port J2 of the SID module with port J10 of the core module like described <b>above - no 1:1 connection!</b><br>Ensure the following voltage levels:<br> IC1:Vcc(25) - IC1:Vss(14) = 5V<br> IC2:Vdd(16) - IC2:Vss(8) = 5V<br> IC3:Vdd(16) - IC3:Vss(8) = 5V<br>
+<img src="mbhp/mbhp_sid_4.jpg" width="280" height="365" alt="As descriped above, the clock must be supplied from Core::J7:SO (PIC Pin #17, which is configured as 1MHz PWM output with..."> | As descriped above, the clock must be supplied from Core::J7:SO (PIC Pin #17, which is configured as 1MHz PWM output with 1:1 duty cycle) - this requires an additional cross connection between MBHP_SID and MBHP_CORE.
+<!-- /TABLE -->
+</dd>
   </dd>
 </dl>
 

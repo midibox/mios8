@@ -192,34 +192,34 @@ All available conditions and options are described in the <i>if\_\*</i> descript
 ## EVENT\_\*
 
 The EVENT\_\* commands confgure "virtual control elements" which will act as a MIDI event source and/or destination:
-<table width="100%" border="0" cellspacing="5" cellpadding="0">
+<table class="ref" width="100%" border cellspacing="0" cellpadding="0">
   <tr>
-    <th width="150">EVENT Command
+    <th>EVENT Command
     </th><th>Description
   </th></tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>EVENT_BUTTON</i></td>
-    <td class="TABCOLOR2">A button can send a MIDI event whenever it's pressed or depressed. If pressed, the maximum value of the specified range will be sent (typically 127), if depressed the minimum value (typically 0). In toggle mode, the on/off state will be updated when it receives the same event.
+    <td><i>EVENT_BUTTON</i></td>
+    <td>A button can send a MIDI event whenever it's pressed or depressed. If pressed, the maximum value of the specified range will be sent (typically 127), if depressed the minimum value (typically 0). In toggle mode, the on/off state will be updated when it receives the same event.
   </td></tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>EVENT_LED</i></td>
-    <td class="TABCOLOR2">A LED can receive a MIDI event. It's turned on if the received value is >= the mid value of the specified range, otherwise it's turned off.
+    <td><i>EVENT_LED</i></td>
+    <td>A LED can receive a MIDI event. It's turned on if the received value is >= the mid value of the specified range, otherwise it's turned off.
     </td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>EVENT_RGBLED</i></td>
-    <td class="TABCOLOR2">A WS2812 based RGB LED can receive a MIDI event. By default the received velocity controls the brightness of a pre-configured colour, but it's also possible to control the colour instead. Configuration examples can be found in <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/rgbled_1.ngc" target="_blank">rgbled_1.ngc</a>
+    <td><i>EVENT_RGBLED</i></td>
+    <td>A WS2812 based RGB LED can receive a MIDI event. By default the received velocity controls the brightness of a pre-configured colour, but it's also possible to control the colour instead. Configuration examples can be found in <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/rgbled_1.ngc" target="_blank">rgbled_1.ngc</a>
     </td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>EVENT_BUTTON_MATRIX</i></td>
-    <td class="TABCOLOR2">A button matrix is a hardware option where one or more DIN/DOUT shift registers scan a network of buttons. The corresponding EVENT_BUTTON_MATRIX command sends a value from the specified key or CC number upwards. Toggle mode is not supported! If this is desired, or if individual MIDI events should be sent from the matrix, the events have to be configured with <i>BUTTON_MATRIX button_emu_id_offset=&lt;offset&gt;</i> instead. In this case, the button matrix won't react on EVENT_BUTTON_MATRIX anymore, but on EVENT_BUTTON instead!<br>
+    <td><i>EVENT_BUTTON_MATRIX</i></td>
+    <td>A button matrix is a hardware option where one or more DIN/DOUT shift registers scan a network of buttons. The corresponding EVENT_BUTTON_MATRIX command sends a value from the specified key or CC number upwards. Toggle mode is not supported! If this is desired, or if individual MIDI events should be sent from the matrix, the events have to be configured with <i>BUTTON_MATRIX button_emu_id_offset=&lt;offset&gt;</i> instead. In this case, the button matrix won't react on EVENT_BUTTON_MATRIX anymore, but on EVENT_BUTTON instead!<br>
       In order to avoid conflicts with buttons which are directly connected to DIN pins (and which are accessed with BUTTON:1 .. BUTTON:256), it's recommended specify emulated ids outside this range, e.g. <i>button_emu_id_offset=1001</i>.
     </td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>EVENT_LED_MATRIX</i></td>
-    <td class="TABCOLOR2">A LED matrix is a hardware option where multiple DOUT shift registers scan a network of LEDs. The corresponding EVENT_LED_MATRIX command allows to assign a MIDI event to control individual LEDs of the matrix, or to set a row in the LED matrix to a specified pattern:
+    <td><i>EVENT_LED_MATRIX</i></td>
+    <td>A LED matrix is a hardware option where multiple DOUT shift registers scan a network of LEDs. The corresponding EVENT_LED_MATRIX command allows to assign a MIDI event to control individual LEDs of the matrix, or to set a row in the LED matrix to a specified pattern:
       <ul class="CL">
         <li>MIDI events from <i>key/cc=&lt;value&gt;</i> upwards will turn on/off the LEDs of the matrix
         </li><li>if <i>led_matrix_pattern</i> is specified, MIDI events will set a whole LED row of a matrix with the incoming MIDI event value (for LED Rings, Meters, etc...)
@@ -229,39 +229,39 @@ The EVENT\_\* commands confgure "virtual control elements" which will act as a M
     </td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>EVENT_ENC</i></td>
-    <td class="TABCOLOR2">An encoder can send and receive MIDI events. In "absolute mode" it will handle a value internally, in incremental modes it will just send an inc/dec event and expects the handling of the resulting value at the host site. In conjunction with a LED Ring (specified via DOUT_MATRIX) it can display the handled value. It's possible to specify individual <i>led_matrix_pattern</i> for each encoder event.
+    <td><i>EVENT_ENC</i></td>
+    <td>An encoder can send and receive MIDI events. In "absolute mode" it will handle a value internally, in incremental modes it will just send an inc/dec event and expects the handling of the resulting value at the host site. In conjunction with a LED Ring (specified via DOUT_MATRIX) it can display the handled value. It's possible to specify individual <i>led_matrix_pattern</i> for each encoder event.
     </td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>EVENT_AIN</i></td>
-    <td class="TABCOLOR2">An AIN (core baed analog input) can send and receive MIDI events. Various modes are available, such as "Snap" and "Parallax" to avoid jumping values if a host has notified a value change.
+    <td><i>EVENT_AIN</i></td>
+    <td>An AIN (core baed analog input) can send and receive MIDI events. Various modes are available, such as "Snap" and "Parallax" to avoid jumping values if a host has notified a value change.
     </td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>EVENT_AINSER</i></td>
-    <td class="TABCOLOR2">Similar to EVENT_AIN, the AINSER event can send and receive MIDI events. Various modes are available, such as "Snap" and "Parallax" to avoid jumping values if a host has notified a value change.
+    <td><i>EVENT_AINSER</i></td>
+    <td>Similar to EVENT_AIN, the AINSER event can send and receive MIDI events. Various modes are available, such as "Snap" and "Parallax" to avoid jumping values if a host has notified a value change.
     </td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>EVENT_MF</i></td>
-    <td class="TABCOLOR2">A MF (motorfader) event can send and receive MIDI events, and forward them to a <a href="mbhp_mf_ng.html">MBHP_MF_NG</a> module via MIDI.
+    <td><i>EVENT_MF</i></td>
+    <td>A MF (motorfader) event can send and receive MIDI events, and forward them to a <a href="mbhp_mf_ng.html">MBHP_MF_NG</a> module via MIDI.
     </td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>EVENT_CV</i></td>
-    <td class="TABCOLOR2">A CV channel can receive a MIDI event and forward the value to the <a href="mbhp_aout.html">MBHP_AOUT</a>, <a href="mbhp_aout_lc.html">MBHP_AOUT_LC</a> or <a href="https://www.midibox.org/dokuwiki/aout_ng">MBHP_AOUT_NG</a> module(s). Up to 4 modules are supported, which means that up to 32 channels are available!<br><b>Note:</b> it isn't possible to mix the module types - so, either 4 MBHP_AOUT, or 4 MBHP_AOUT_LC, or 4 MBHP_AOUT_NG modules can be used!<br>There is a special handling for note events: they are processed through note stacks (each channel has its own) so that MBNG can also be used to play synths from a MIDI keyboard.
+    <td><i>EVENT_CV</i></td>
+    <td>A CV channel can receive a MIDI event and forward the value to the <a href="mbhp_aout.html">MBHP_AOUT</a>, <a href="mbhp_aout_lc.html">MBHP_AOUT_LC</a> or <a href="https://www.midibox.org/dokuwiki/aout_ng">MBHP_AOUT_NG</a> module(s). Up to 4 modules are supported, which means that up to 32 channels are available!<br><b>Note:</b> it isn't possible to mix the module types - so, either 4 MBHP_AOUT, or 4 MBHP_AOUT_LC, or 4 MBHP_AOUT_NG modules can be used!<br>There is a special handling for note events: they are processed through note stacks (each channel has its own) so that MBNG can also be used to play synths from a MIDI keyboard.
     </td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>EVENT_RECEIVER</i></td>
-    <td class="TABCOLOR2">A receiver is a generic destination which can receive MIDI events and process them according to the specified parameters. It's especially useful as a "forwarding device" to pass received MIDI event values to any other component.<br>
+    <td><i>EVENT_RECEIVER</i></td>
+    <td>A receiver is a generic destination which can receive MIDI events and process them according to the specified parameters. It's especially useful as a "forwarding device" to pass received MIDI event values to any other component.<br>
     A receiver won't send MIDI events.
     </td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>EVENT_SENDER</i></td>
-    <td class="TABCOLOR2">A sender is a generic source which can send MIDI events when it gets a forwarded event from any other device. This one is especially useful in conjunction with <i>EVENT_RECEIVER</i> for converting or just 1:1 forwarding incoming MIDI event values.<br>
+    <td><i>EVENT_SENDER</i></td>
+    <td>A sender is a generic source which can send MIDI events when it gets a forwarded event from any other device. This one is especially useful in conjunction with <i>EVENT_RECEIVER</i> for converting or just 1:1 forwarding incoming MIDI event values.<br>
     A sender won't react on incoming MIDI events.
     </td>
   </tr>
@@ -277,35 +277,35 @@ Each EVENT\_\*:
 - etc... etc...
 
 List of parameters:
-<table width="100%" border="0" cellspacing="5" cellpadding="0">
+<table class="ref" width="100%" border cellspacing="0" cellpadding="0">
   <tr>
-    <th width="150">EVENT_* Parameter
+    <th>EVENT_* Parameter
     </th><th>Description
   </th></tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>id=&lt;1..4095&gt;</i></td>
-    <td class="TABCOLOR2">Specifies the ID of the event which can range from 1..4095.<br>
+    <td><i>id=&lt;1..4095&gt;</i></td>
+    <td>Specifies the ID of the event which can range from 1..4095.<br>
        Each EVENT_* element requires a unique ID in the configuration file!<br>
        The EVENT_&lt;type&gt; is part of the ID, which means that BUTTON, LED, ENC, AINSER can have the same id number.
     </td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>hw_id=&lt;1..4095&gt;</i></td>
-    <td class="TABCOLOR2">Optionally specifies the <i>hw_id</i> (hardware controller) to which the EVENT definition is assigned.<br>
+    <td><i>hw_id=&lt;1..4095&gt;</i></td>
+    <td>Optionally specifies the <i>hw_id</i> (hardware controller) to which the EVENT definition is assigned.<br>
        If not specified, the <i>hw_id</i> will match with the <i>id</i><br>
        It's possible to trigger multiple events from the same control element (e.g. button or encoder) by assigning them to the same <i>hw_id</i>. The <i>bank</i> and <i>if_*</i> conditions allow to filter the processing.
     </td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>bank=&lt;0..255&gt;</i></td>
-    <td class="TABCOLOR2">Specifies the bank to which the <i>hw_id</i> is assigned. See also the detailed description in the previous chapter.<br>
+    <td><i>bank=&lt;0..255&gt;</i></td>
+    <td>Specifies the bank to which the <i>hw_id</i> is assigned. See also the detailed description in the previous chapter.<br>
        With <i>bank=0</i> the controller won't be assigned to any bank, with <i>bank=1..255</i> it will be assigned, so that the EVENT definition is only active if the selected bank matches with the given number.
     </td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>if_*=&lt;value&gt;</i><br>
+    <td><i>if_*=&lt;value&gt;</i><br>
                                   <i>if_*=&lt;element&gt;:&lt;hw_id&gt;:&lt;value&gt;</i></td>
-    <td class="TABCOLOR2">Specifies a conditional event which either compares the "own" event value, or the event value of another event, with a constant.<br>
+    <td>Specifies a conditional event which either compares the "own" event value, or the event value of another event, with a constant.<br>
       Following conditional checks are available:
       <ul class="CL">
          <li><i>if_equal</i>: event will be processed if the specified constant is matching
@@ -322,7 +322,7 @@ List of parameters:
       The conditions will be checked for all events assigned to the same <i>hw_id</i>.<br>
       In some usecases it's required to stop the search for events when a condition matched.<br>
       Just add the <i>_stop_on_match</i> flag in such cases:
-<tt><pre style="margin-left:50px; font-size:8pt">
+<tt><pre>
 # the first encoder should send CC#16 over channel 1 if the value is <64
 EVENT_ENC  id=1    hw_id=1  if_less_stop_on_match=64  type=CC cc=16 chn=1
 # and CC#32 over channel 2 if the previous condition didn't stop the processing
@@ -338,8 +338,8 @@ EVENT_ENC  id=101  hw_id=1                            type=CC cc=32 chn=2
     </td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>fwd_id=&lt;target:id&gt;</i><br><i>fwd_id=&lt;target:id:value&gt;</i></td>
-    <td class="TABCOLOR2">Whenever an matching MIDI event has been received, the value can be forwarded to another EVENT element with a specific <i>hw_id</i>:
+    <td><i>fwd_id=&lt;target:id&gt;</i><br><i>fwd_id=&lt;target:id:value&gt;</i></td>
+    <td>Whenever an matching MIDI event has been received, the value can be forwarded to another EVENT element with a specific <i>hw_id</i>:
       <ul class="CL">
         <li><i>BUTTON:&lt;1..4095&gt;</i>
         </li><li><i>LED:&lt;1..4095&gt;</i>
@@ -356,11 +356,11 @@ EVENT_ENC  id=101  hw_id=1                            type=CC cc=32 chn=2
       In conjunction with EVENT_RECEIVER and EVENT_SENDER it's also possible to convert MIDI events, even from "simple" to SysEx and vice versa. Some examples can be found in the <a href="midibox_ng_manual_fs.html">First Steps</a> chapter.<br>
       Multiple events can be chained this way, but the maximum chain length is limited to 4!<br>
       If a value is passed to an unspecified EVENT id (because you want to avoid unnecessary writing effort), it's assumed that it will have the same parameters like the EVENT which forwards the value. E.g.:
-<tt><pre style="margin-left:50px; font-size:8pt">EVENT_ENC id=1 fwd_id=LED_MATRIX:1 led_matrix_pattern=1</pre></tt>
+<tt><pre>EVENT_ENC id=1 fwd_id=LED_MATRIX:1 led_matrix_pattern=1</pre></tt>
       will forward the received value to an EVENT_LED_MATRIX entry with id=1. If this entry hasn't been specified, then it will inherit the parameters of the ENC element. Since the ENC element specified led_matrix_pattern=1, the LED Ring will display the value with pattern #1<br>
       Alternatively, it's also possible to forward a constant value. A typical usecase for this option: multiple EVENTs forward to a single, central event to send a specific MIDI command.<br>
       Example:
-<tt><pre style="margin-left:20px; font-size:8pt">
+<tt><pre>
 # whenever CC#16, CC#17 or CC#18 is received, we want to send CC#1 with value 100, 101 or 102 via SENDER:1
 EVENT_RECEIVER id=1  fwd_id=SENDER:1:101  type=CC chn= 1  cc= 16
 EVENT_RECEIVER id=2  fwd_id=SENDER:1:102  type=CC chn= 1  cc= 17
@@ -371,13 +371,13 @@ EVENT_SENDER   id=1                       type=CC chn= 1  cc=  1
     </td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>fwd_to_lcd=&lt;1|0&gt;</i></td>
-    <td class="TABCOLOR2">Whenever an matching MIDI event has been received, and a label is assigned to the EVENT, and the EVENT is not part of a bank, or the bank is selected, the label will be print on screen.<br>Use this option to display value changes from external on the LCD.
+    <td><i>fwd_to_lcd=&lt;1|0&gt;</i></td>
+    <td>Whenever an matching MIDI event has been received, and a label is assigned to the EVENT, and the EVENT is not part of a bank, or the bank is selected, the label will be print on screen.<br>Use this option to display value changes from external on the LCD.
     </td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>type=&lt;event-type&gt;</i></td>
-    <td class="TABCOLOR2">Specifies the MIDI event type which should be sent and/or received.<br>
+    <td><i>type=&lt;event-type&gt;</i></td>
+    <td>Specifies the MIDI event type which should be sent and/or received.<br>
        <ul class="CL">
          <li><i>NoteOff</i>: will send/receive a Note Off event with the specified key value
          </li><li><i>NoteOn</i>: will send/receive a Note On event with the specified key value. Please consider that the MIDI protocol handles a NoteOn with value 0 like a Note Off event, therefore <i>type=NoteOff</i> is actually redundant.
@@ -398,39 +398,39 @@ EVENT_SENDER   id=1                       type=CC chn= 1  cc=  1
     </td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>chn=&lt;1..16&gt;</i></td>
-    <td class="TABCOLOR2">Specifies the MIDI channel number (1..16) for <i>NoteOff, NoteOn, PolyPressure, CC, ProgramChange, Aftertouch, PitchBend and NRPN</i> events
+    <td><i>chn=&lt;1..16&gt;</i></td>
+    <td>Specifies the MIDI channel number (1..16) for <i>NoteOff, NoteOn, PolyPressure, CC, ProgramChange, Aftertouch, PitchBend and NRPN</i> events
     </td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>key=&lt;0..127&gt;</i><br><i>key=any</i></td>
-    <td class="TABCOLOR2">Specifies the key number (0..127) for <i>type=NoteOff, NoteOn, PolyPressure and Aftertouch</i> events.<br>
+    <td><i>key=&lt;0..127&gt;</i><br><i>key=any</i></td>
+    <td>Specifies the key number (0..127) for <i>type=NoteOff, NoteOn, PolyPressure and Aftertouch</i> events.<br>
     With <i>key=any</i> the event will take any key number. In combination with the <i>use_key_number</i> flag it's possible to process the received key number instead of the velocity value.
     </td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>kb_transpose=&lt;-128..127&gt;</i></td>
-    <td class="TABCOLOR2">Only valid for <i>EVENT_KB</i>: specifies the transpose value for the played key from -128..127
+    <td><i>kb_transpose=&lt;-128..127&gt;</i></td>
+    <td>Only valid for <i>EVENT_KB</i>: specifies the transpose value for the played key from -128..127
     </td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>kb_velocity_map=map&lt;1..255&gt;</i></td>
-    <td class="TABCOLOR2">Allows to convert the velocity of a <i>EVENT_KB</i> with a map which consists of 128 values.<br>
+    <td><i>kb_velocity_map=map&lt;1..255&gt;</i></td>
+    <td>Allows to convert the velocity of a <i>EVENT_KB</i> with a map which consists of 128 values.<br>
     A usage example can be found in <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/kb_2.ngc" target="_blank">cfg/tests/kb_2.ngc</a>.
     </td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>cc=&lt;0..127&gt;</i><br><i>cc=any</i></td>
-    <td class="TABCOLOR2">Specifies the CC number (0..127) for <i>type=CC</i> events.<br>
+    <td><i>cc=&lt;0..127&gt;</i><br><i>cc=any</i></td>
+    <td>Specifies the CC number (0..127) for <i>type=CC</i> events.<br>
     With <i>cc=any</i> the event will take any CC number. In combination with the <i>use_cc_number</i> flag it's possible to process the received CC number instead of the CC value.
     </td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>use_key_number=&lt;0|1&gt;</i><br><i>use_cc_number=&lt;0|1&gt;</i></td>
-    <td class="TABCOLOR2">By default, a Note or CC event will process the velocity or CC value.<br>
+    <td><i>use_key_number=&lt;0|1&gt;</i><br><i>use_cc_number=&lt;0|1&gt;</i></td>
+    <td>By default, a Note or CC event will process the velocity or CC value.<br>
     With <i>use_key_number=1</i> or <i>use_cc_number=1</i> the key/CC number will be processed instead.<br>
     This is especially useful for EVENT_CV to handle the note stack:
-<tt><pre style="margin-left:50px; font-size:8pt">
+<tt><pre>
 # these two events listen to any key on channel 1
 # the first event uses the "key" as value, sets CV Channel #1 and the CV Gate #1 (at J5A.A0)
 # the second event uses velocity as value (default) and sets CV Channel #2
@@ -440,26 +440,26 @@ EVENT_CV  id= 2  type=NoteOn  chn= 1 key=any use_key_number=0
     </td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>fwd_gate_to_dout_pin=&lt;1..32&gt;.D&lt;7..0&gt;</i></td>
-    <td class="TABCOLOR2">Only supported by EVENT_CV: sets the given DOUT pin on Note events.<br>
+    <td><i>fwd_gate_to_dout_pin=&lt;1..32&gt;.D&lt;7..0&gt;</i></td>
+    <td>Only supported by EVENT_CV: sets the given DOUT pin on Note events.<br>
       The first number specifies the DOUT shift register (1..32), and the second number the data pin (D7..D0).<br>
       Example: <i>fwd_gate_to_dout_pin=2.D4</i> will forward the gate to the D4 pin of the second shift register.
     </td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>nrpn=&lt;0..16383&gt;</i></td>
-    <td class="TABCOLOR2">Specifies the NRPN number (0..16383) for <i>type=NRPN</i> events
+    <td><i>nrpn=&lt;0..16383&gt;</i></td>
+    <td>Specifies the NRPN number (0..16383) for <i>type=NRPN</i> events
     </td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>nrpn_format=&lt;Unsigned|Signed&gt;</i></td>
-    <td class="TABCOLOR2">Specifies the NRPN format for a <i>type=NRPN</i> event: <i>Unsigned</i>, <i>Signed</i> or <i>MsbOnly</i>.
+    <td><i>nrpn_format=&lt;Unsigned|Signed&gt;</i></td>
+    <td>Specifies the NRPN format for a <i>type=NRPN</i> event: <i>Unsigned</i>, <i>Signed</i> or <i>MsbOnly</i>.
     </td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>stream=&lt;...&gt;</i></td>
-    <td class="TABCOLOR2">Specifies the SysEx stream of a <i>type=SysEx</i> event. The stream is specified as a string with decimal and/or hexadecimal numbers. It can also contain variables which are identified with a Caret (^):<br>
-<tt><pre style="margin-left:50px; font-size:8pt">stream="0xf0 0x11 0x22 0x33 ^dev 0x00 ^val 0xf7"</pre></tt>
+    <td><i>stream=&lt;...&gt;</i></td>
+    <td>Specifies the SysEx stream of a <i>type=SysEx</i> event. The stream is specified as a string with decimal and/or hexadecimal numbers. It can also contain variables which are identified with a Caret (^):<br>
+<tt><pre>stream="0xf0 0x11 0x22 0x33 ^dev 0x00 ^val 0xf7"</pre></tt>
         This example sends and receives a SysEx string starting with "0xf0 0x11 0x22 0x33", then we send/expect the device number, 0x00, the value (which will be passed or send to/from the control element) and 0xf7.<br>
         Following SysEx variables are available:
         <ul class="CL">
@@ -490,8 +490,8 @@ EVENT_CV  id= 2  type=NoteOn  chn= 1 key=any use_key_number=0
     </td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>meta=&lt;...&gt;</i></td>
-    <td class="TABCOLOR2">Specifies an operation for <i>type=Meta</i> event:
+    <td><i>meta=&lt;...&gt;</i></td>
+    <td>Specifies an operation for <i>type=Meta</i> event:
       <ul class="CL">
         <li><i>SetBank</i>: sets the bank according to the EVENT value (1..16). If buttons are used to select the bank, please specify <i>meta=SetBank range=1:1 button_mode=OnOnly</i> to select the first bank. If an encoder, pot, etc... is used, please specify <i>meta=SetBank range=1:16</i>.
         </li><li><i>IncBank</i>: increments the bank number
@@ -512,11 +512,11 @@ If an encoder, pot, etc... is used, please specify <i>meta=SetSnapshot range=0:1
         </li><li><i>SaveDelayedSnapshot:&lt;seconds&gt;</i>: this command will request to store the currently selected snapshot after at least the given seconds.<br>Usage should be prefered over SaveSnapshot whenever multiple EVENTs could trigger the store operation to avoid unwanted delays.
         </li><li><i>DumpSnapshot</i>: dumps the values of all control elements which haven't specified no_dump=1.<br>
         Note that multiple meta commands can be assigned to an event, e.g. to set, auto-load and dump a snapshot from an encoder write:
-<tt><pre style="margin-left:20px; font-size:8pt">
+<tt><pre>
 EVENT_ENC ... type=Meta meta=SetSnapshot meta=LoadSnapshot meta=DumpSnapshot
 </pre></tt>
         It's also possible to use DumpSnapshot independent from the values stored in a .NGS file:
-<tt><pre style="margin-left:20px; font-size:8pt">
+<tt><pre>
 EVENT_BUTTON ... type=Meta meta=DumpSnapshot
 </pre></tt>
         will just dump the current values without a load operation.
@@ -554,7 +554,7 @@ EVENT_BUTTON ... type=Meta meta=DumpSnapshot
       command: <i>set kb &lt;keyboard-number&gt; break_is_make &lt;on|off&gt;</i> (e.g. <i>set kb 1 break_is_make on</i>).
         </li><li><i>SendEvent&lt;controller&gt;:&lt;id&gt;:&lt;min&gt;:&lt;max&gt;</i>: allows to remote control one or more events from a single event within a given value range and direction.<br>
            Usage Examples:
-           <tt><pre style="margin-left:20px; font-size:8pt">
+           <tt><pre>
 # MetaA sends EVENT_ENC id=3, 4, 5, 6 in different ranges
 EVENT_ENC    id=  1  hw_id =  1          fwd_id=LED_MATRIX:1    fwd_to_lcd=1  \
              type=Meta \
@@ -581,7 +581,7 @@ EVENT_ENC    id=  2  hw_id =  2          fwd_id=LED_MATRIX:2    fwd_to_lcd=1  \
         </li><li><i>RgbLedSetHsv:&lt;led&gt;:&lt;h&gt;:&lt;s&gt;:&lt;v&gt;</i>: (led=1..64, h=0..359, s=0..100, v=0..100)
         </li><li><i>RgbLedRainbow:&lt;speed&gt;:&lt;brightness&gt;</i>: (speed=1..255, brightness=0..100)<br>
            Most simple way to test a LED strip: enter following command in MIOS Terminal:
-           <tt><pre style="margin-left:20px; font-size:8pt">
+           <tt><pre>
               ngr exec_meta RgbLedRainbow:9:100
            </pre></tt>
            (don't forget to wear sunglasses, or start with brightness 20!!! ;-)</li>
@@ -597,7 +597,7 @@ EVENT_ENC    id=  2  hw_id =  2          fwd_id=LED_MATRIX:2    fwd_to_lcd=1  \
         </li><li><i>ScsShift</i>: emulates the SHIFT button of the SCS
         </li><li><i>ScsMenu</i>: emulates the MENU button of the SCS<br>
            Here a complete configuration example for 8 emulated SCS buttons:
-<tt><pre style="margin-left:20px; font-size:8pt">
+<tt><pre>
 EVENT_BUTTON id=  1  type=Meta   meta=ScsSoft1 range=0:1
 EVENT_BUTTON id=  2  type=Meta   meta=ScsSoft2 range=0:1
 EVENT_BUTTON id=  3  type=Meta   meta=ScsSoft3 range=0:1
@@ -611,7 +611,7 @@ EVENT_BUTTON id=  7  type=Meta   meta=ScsEnc   range=63:63 button_mode=OnOnly
 EVENT_BUTTON id=  8  type=Meta   meta=ScsEnc   range=65:65 button_mode=OnOnly
 </pre></tt>
            Here a complete configuration example for 6 emulated SCS buttons + 1 SCS encoder:
-<tt><pre style="margin-left:20px; font-size:8pt">
+<tt><pre>
 EVENT_BUTTON id=  1  type=Meta   meta=ScsSoft1 range=0:1
 EVENT_BUTTON id=  2  type=Meta   meta=ScsSoft2 range=0:1
 EVENT_BUTTON id=  3  type=Meta   meta=ScsSoft3 range=0:1
@@ -624,13 +624,13 @@ EVENT_ENC    id=  1  type=Meta   meta=ScsEnc   range=0:127 enc_mode=40Speed
 </pre></tt>
       </li></ul>
       It's allowed to specify multiple <i>meta=&lt;...&gt;</i> parameters for a single EVENT element, e.g.:
-<tt><pre style="margin-left:50px; font-size:8pt">meta=SetBank  meta=DoAnythingElse:42</pre></tt>
+<tt><pre>meta=SetBank  meta=DoAnythingElse:42</pre></tt>
       This is just a starting point, much more meta events will be available in future!<br>
     </td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>range=&lt;min-value&gt;:&lt;max-value&gt;</i><br><i>range=map&lt;1..255&gt;</i></td>
-    <td class="TABCOLOR2">The received/sent value will be scaled to the specified, colon separated, range.<br>
+    <td><i>range=&lt;min-value&gt;:&lt;max-value&gt;</i><br><i>range=map&lt;1..255&gt;</i></td>
+    <td>The received/sent value will be scaled to the specified, colon separated, range.<br>
       For 7bit types such as <i>NoteOn, CC, ...</i> it typically ranges from 0..127<br>
       For 14bit types such as <i>PitchBend, NRPN but also SysEx</i> it can also range between -16384..16383 -&gt; try it out! ;-)<br>
       It's also allowed to specify an ranges such as <i>range=127:0</i> to invert values.<br>
@@ -639,32 +639,32 @@ EVENT_ENC    id=  1  type=Meta   meta=ScsEnc   range=0:127 enc_mode=40Speed
     </td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>value=&lt;0..16383&gt;</i></td>
-    <td class="TABCOLOR2">Specifies the initial value of the event.</td>
+    <td><i>value=&lt;0..16383&gt;</i></td>
+    <td>Specifies the initial value of the event.</td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>no_dump=&lt;0 or 1&gt;</i></td>
-    <td class="TABCOLOR2">Specifies if the current value of the control element should be sent during DumpSnapshot.<br>
+    <td><i>no_dump=&lt;0 or 1&gt;</i></td>
+    <td>Specifies if the current value of the control element should be sent during DumpSnapshot.<br>
      <i>no_dump=1</i> is set automatically for EVENT_RECEIVER and EVENT_KB and events which are using type=Meta by default. If such events should be part of the dump, set <i>no_dump=0</i>.<br>
      For all other events/types <i>no_dump=0</i> is set by default, set <i>no_dump=1</i> if they shouldn't send MIDI events on a snapshot dump.
      </td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>offset=&lt;-16384..16383&gt;</i></td>
-    <td class="TABCOLOR2">Specifies the value offset at which the received value will be displayed in the range of -16384..16383<br>
+    <td><i>offset=&lt;-16384..16383&gt;</i></td>
+    <td>Specifies the value offset at which the received value will be displayed in the range of -16384..16383<br>
        Only relevant in conjunction with LCD <i>label</i>.<br>
        Usage example: the received CC value ranges from 0:127, but it should be displayed from -64..63: in this case specify <i>offset=-64</i>
     </td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>syxdump_pos</i></td>
-    <td class="TABCOLOR2"><i>type=SysEx</i> events are able to start a ^dump for starting the collection of incoming values. The syxdump_pos parameter selects the value position within the ^dump.<br>
+    <td><i>syxdump_pos</i></td>
+    <td><i>type=SysEx</i> events are able to start a ^dump for starting the collection of incoming values. The syxdump_pos parameter selects the value position within the ^dump.<br>
        Syntax: <i>syxdump_pos=&lt;receiver-id&gt;:&lt;syxdump-pos&gt;</i>. A usage example can be found under <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/templates/blofeld.ngc" target="_blank">cfg/templates/blofeld.ngc</a>.
     </td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>button_mode=&lt;mode&gt;</i></td>
-    <td class="TABCOLOR2">Following button modes are supported for EVENT_BUTTON:
+    <td><i>button_mode=&lt;mode&gt;</i></td>
+    <td>Following button modes are supported for EVENT_BUTTON:
       <ul class="CL">
         <li><i>OnOff</i> (default): the button will send the maximum value of the specified <i>range</i> when pressed, and the mimimum value when depressed
         </li><li><i>OnOnly</i>: the button will only send the maximum value of the specified <i>range</i> when pressed, it won't send a value when depressed
@@ -673,10 +673,10 @@ EVENT_ENC    id=  1  type=Meta   meta=ScsEnc   range=0:127 enc_mode=40Speed
     </td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>radio_group=&lt;0..63&gt;</i></td>
-    <td class="TABCOLOR2"><i>EVENT_BUTTON</i>, <i>EVENT_LED</i>, <i>EVENT_SENDER</i> and <i>EVENT_RECEIVER</i> elements can be assigned to groups, which handle the same value over multiple elements.<br>
+    <td><i>radio_group=&lt;0..63&gt;</i></td>
+    <td><i>EVENT_BUTTON</i>, <i>EVENT_LED</i>, <i>EVENT_SENDER</i> and <i>EVENT_RECEIVER</i> elements can be assigned to groups, which handle the same value over multiple elements.<br>
       E.g. let's say, that 8 buttons should send different CC#16 values, and the related LEDs should display the button state. Only one LED should turn on depending on the value which has been sent:
-<pre style="margin-left:10px; font-size:8pt; font-size:8pt">
+<pre>
 EVENT_BUTTON id=1  fwd_id=LED:1  type=CC chn=1 cc=16  button_mode=OnOnly range= 0:0 radio_group=1
 EVENT_BUTTON id=2  fwd_id=LED:2  type=CC chn=1 cc=16  button_mode=OnOnly range= 1:1 radio_group=1
 EVENT_BUTTON id=3  fwd_id=LED:3  type=CC chn=1 cc=16  button_mode=OnOnly range= 2:2 radio_group=1
@@ -687,7 +687,7 @@ EVENT_BUTTON id=7  fwd_id=LED:7  type=CC chn=1 cc=16  button_mode=OnOnly range= 
 EVENT_BUTTON id=8  fwd_id=LED:8  type=CC chn=1 cc=16  button_mode=OnOnly range= 7:7 radio_group=1
 </pre>
       This also works if only LEDs are used, and it's allowed to use larger ranges:
-<pre style="margin-left:50px; font-size:8pt">
+<pre>
 EVENT_LED    id=  9                type=CC chn=1 cc= 1  range= 0:9  radio_group=2
 EVENT_LED    id= 10                type=CC chn=1 cc= 1  range=10:19 radio_group=2
 EVENT_LED    id= 11                type=CC chn=1 cc= 1  range=20:29 radio_group=2
@@ -706,12 +706,12 @@ EVENT_LED    id= 16                type=CC chn=1 cc= 1  range=70:79 radio_group=
     </td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>ain_mode=&lt;mode&gt;</i></td>
-    <td class="TABCOLOR2">Following ain modes are supported for EVENT_AIN and EVENT_AINSER:
+    <td><i>ain_mode=&lt;mode&gt;</i></td>
+    <td>Following ain modes are supported for EVENT_AIN and EVENT_AINSER:
       <ul class="CL">
         <li><i>Direct</i>: the output value jumps directly to the new conversion value whenever the pot/fader is moved
         </li><li><i>Switch</i>: Can be used if buttons are connected to analog inputs. The event will send the min value if a 30% threshold is reached, and the max value if a 70% threshold is reached (hysteresis behaviour).
-           <tt><pre style="margin-left:50px; font-size:8pt">Schematic:  Ground |----o Button o-----> analog input + 10k Pull-Up resistor to 3.3V (AIN) resp. 5V (AINSER)</pre></tt>
+           <tt><pre>Schematic:  Ground |----o Button o-----> analog input + 10k Pull-Up resistor to 3.3V (AIN) resp. 5V (AINSER)</pre></tt>
         </li><li><i>Toggle</i>: Similar to Switch it can be used if buttons are connected to analog inputs. The event will toggle between the min and max value.
         </li><li><i>Snap</i>: (in literature also called "Soft-Takeover") whenever a new value is received from external, pot/fader movements won't generate MIDI events until it passed beyond the new position.
         </li><li><i>Relative</i>: whenever a new value is received from external, pot/fader movements will increment the received value instead of setting it to the absolute position
@@ -720,8 +720,8 @@ EVENT_LED    id= 16                type=CC chn=1 cc= 1  range=70:79 radio_group=
     </td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>ain_sensor_mode=&lt;mode&gt;</i></td>
-    <td class="TABCOLOR2">Following sensor modes are supported for EVENT_AIN and EVENT_AINSER:
+    <td><i>ain_sensor_mode=&lt;mode&gt;</i></td>
+    <td>Following sensor modes are supported for EVENT_AIN and EVENT_AINSER:
       <ul class="CL">
         <li><i>None</i>: (default if no sensor mode specified): Note events will be generated as continuous stream like CCs
         </li><li><i>NoteOnOff</i>: AIN and AINSER events, which are assigned to Note events, send velocity 0 before a new Note is sent with velocity > 0 to avoid hanging notes.
@@ -729,13 +729,13 @@ EVENT_LED    id= 16                type=CC chn=1 cc= 1  range=70:79 radio_group=
     </td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>ain_filter_delay_ms=&lt;delay&gt;</i></td>
-    <td class="TABCOLOR2">Experimental option for sensors. See also <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/ain_fsr.ngc" target="_blank">ain_fsr.ngc</a>
+    <td><i>ain_filter_delay_ms=&lt;delay&gt;</i></td>
+    <td>Experimental option for sensors. See also <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/ain_fsr.ngc" target="_blank">ain_fsr.ngc</a>
     </td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>enc_mode=&lt;mode&gt;</i></td>
-    <td class="TABCOLOR2">Following encoder modes are supported for EVENT_ENC:
+    <td><i>enc_mode=&lt;mode&gt;</i></td>
+    <td>Following encoder modes are supported for EVENT_ENC:
       <ul class="CL">
         <li><i>Absolute</i>: the encoder will send/receive an absolute value in the specified <i>range</i>
         </li><li><i>40Speed</i>: the encoder will send 0x40+&lt;speed&gt; when moved clockwise, and 0x40-&lt;speed&gt; when moved counter-clockwise
@@ -748,8 +748,8 @@ EVENT_LED    id= 16                type=CC chn=1 cc= 1  range=70:79 radio_group=
     </td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>enc_speed_mode=&lt;mode:par&gt;</i></td>
-    <td class="TABCOLOR2">The encoder speed mode allows to modify the speed response of an EVENT_ENC:
+    <td><i>enc_speed_mode=&lt;mode:par&gt;</i></td>
+    <td>The encoder speed mode allows to modify the speed response of an EVENT_ENC:
       <ul class="CL">
         <li><i>Auto</i>: speed automatically adapted according to the value <i>range</i>. It isn't required to specify a value after Auto
         </li><li><i>Slow:0 .. Slow:7</i>: divides the increments
@@ -760,8 +760,8 @@ EVENT_LED    id= 16                type=CC chn=1 cc= 1  range=70:79 radio_group=
     </td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>emu_enc_mode=&lt;mode&gt;</i></td>
-    <td class="TABCOLOR2">Encoder events can also be emulated from external via MIDI by using an EVENT_RECEIVER, and setting the <i>emu_enc_mode</i> and <i>emu_enc_hw_id</i>. See also following configuration example: <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/emu_enc.ngc" target="_blank">emu_enc.ngc</a>.<br>
+    <td><i>emu_enc_mode=&lt;mode&gt;</i></td>
+    <td>Encoder events can also be emulated from external via MIDI by using an EVENT_RECEIVER, and setting the <i>emu_enc_mode</i> and <i>emu_enc_hw_id</i>. See also following configuration example: <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/emu_enc.ngc" target="_blank">emu_enc.ngc</a>.<br>
       Following encoder modes can be emulated by a EVENT_RECEIVER:
       <ul class="CL">
         <li><i>Absolute</i>: just forwards the received value to the EVENT_ENC
@@ -775,13 +775,13 @@ EVENT_LED    id= 16                type=CC chn=1 cc= 1  range=70:79 radio_group=
     </td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>emu_enc_hw_id=&lt;1..128&gt;</i></td>
-    <td class="TABCOLOR2">Specifies the encoder hw_id which should be incremented by a EVENT_RECEIVER. See also <i>emu_enc_mode</i>.
+    <td><i>emu_enc_hw_id=&lt;1..128&gt;</i></td>
+    <td>Specifies the encoder hw_id which should be incremented by a EVENT_RECEIVER. See also <i>emu_enc_mode</i>.
     </td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>led_matrix_pattern=&lt;pattern-number&gt;</i></td>
-    <td class="TABCOLOR2">LED patterns can be specified if an event should forward its value to a LED_MATRIX element:
+    <td><i>led_matrix_pattern=&lt;pattern-number&gt;</i></td>
+    <td>LED patterns can be specified if an event should forward its value to a LED_MATRIX element:
       <ul class="CL">
         <li><i>1</i>: the first LED pattern specified with <i>LED_MATRIX_PATTERN n=1</i> commands
         </li><li><i>2</i>: the second LED pattern specified with <i>LED_MATRIX_PATTERN n=2</i> commands
@@ -797,8 +797,8 @@ EVENT_LED    id= 16                type=CC chn=1 cc= 1  range=70:79 radio_group=
     </li></ul></td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>colour=&lt;0..2&gt;</i></td>
-    <td class="TABCOLOR2">Specifies the color layer of the LED_MATRIX:
+    <td><i>colour=&lt;0..2&gt;</i></td>
+    <td>Specifies the color layer of the LED_MATRIX:
       <ul class="CL">
         <li><i>colour=0</i>: (default) the first "red" layer
         </li><li><i>colour=1</i>: (default) the second "green" layer
@@ -808,8 +808,8 @@ EVENT_LED    id= 16                type=CC chn=1 cc= 1  range=70:79 radio_group=
     </td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>dimmed=&lt;0 or 1&gt;</i></td>
-    <td class="TABCOLOR2">LEDs can now be dimmed with 16 brightness levels over the value range. This feature has to be enabled with <i>dimmed=1</i> in the EVENT_* definition.<br>
+    <td><i>dimmed=&lt;0 or 1&gt;</i></td>
+    <td>LEDs can now be dimmed with 16 brightness levels over the value range. This feature has to be enabled with <i>dimmed=1</i> in the EVENT_* definition.<br>
      Configuration example: <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/dimled.ngc" target="_blank">cfg/test/dimled.ngc</a>.<br>
      LEDs in a matrix configuration can be dimmed as well. The dim range is the same (0..15), but the effective dim level is limited by the number of scanned rows:
      <ul class="CL">
@@ -821,8 +821,8 @@ EVENT_LED    id= 16                type=CC chn=1 cc= 1  range=70:79 radio_group=
     </td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>rgb=&lt;red&gt;:&lt;green&gt;&lt;blue&gt;</i></td>
-    <td class="TABCOLOR2">In distance to the <i>dimmed</i> option, the <i>rgb</i> parameter allows to set preconfigured brightness levels for the three LED layers of a LED matrix.<br>
+    <td><i>rgb=&lt;red&gt;:&lt;green&gt;&lt;blue&gt;</i></td>
+    <td>In distance to the <i>dimmed</i> option, the <i>rgb</i> parameter allows to set preconfigured brightness levels for the three LED layers of a LED matrix.<br>
     All three values range from 0..15.<br>
      Configuration Examples:
      <ul class="CL">
@@ -835,8 +835,8 @@ EVENT_LED    id= 16                type=CC chn=1 cc= 1  range=70:79 radio_group=
     </td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>hsv=&lt;hue&gt;:&lt;saturation&gt;&lt;brightness&gt;</i></td>
-    <td class="TABCOLOR2">This command will only work for WS2812 based RGBLEDs!<br>
+    <td><i>hsv=&lt;hue&gt;:&lt;saturation&gt;&lt;brightness&gt;</i></td>
+    <td>This command will only work for WS2812 based RGBLEDs!<br>
                         Sets the hue/saturation/value colour code of a WS2812 based RGBLED. H ranges from 0..359 (grad); saturation and value (brightness) range from 0..100 (percentage)<br>
      Configuration Example:
      <ul class="CL">
@@ -845,16 +845,16 @@ EVENT_LED    id= 16                type=CC chn=1 cc= 1  range=70:79 radio_group=
     </td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>inverted=&lt;0|1&gt;</i></td>
-    <td class="TABCOLOR2">Only relevant for EVENT_BUTTON and EVENT_LED: with <i>inverted=1</i> the DIN input resp. DOUT output will be inverted.</td>
+    <td><i>inverted=&lt;0|1&gt;</i></td>
+    <td>Only relevant for EVENT_BUTTON and EVENT_LED: with <i>inverted=1</i> the DIN input resp. DOUT output will be inverted.</td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>cv_inverted=&lt;0|1&gt;</i></td>
-    <td class="TABCOLOR2">Only relevant for EVENT_CV: with <i>cv_inverted=1</i> the CV output will be inverted.</td>
+    <td><i>cv_inverted=&lt;0|1&gt;</i></td>
+    <td>Only relevant for EVENT_CV: with <i>cv_inverted=1</i> the CV output will be inverted.</td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>cv_hz_v=&lt;0|1&gt;</i></td>
-    <td class="TABCOLOR2">Only relevant for EVENT_CV:
+    <td><i>cv_hz_v=&lt;0|1&gt;</i></td>
+    <td>Only relevant for EVENT_CV:
     <ul class="CL">
       <li><i>cv_hz_v=0</i>: (default) the CV output will change with 1V per octave (if correctly calibrated)
       </li><li><i>cv_hz_v=1</i>: The V/Hz scaling is suitable for synths like the Korg MS-20.
@@ -862,12 +862,12 @@ EVENT_LED    id= 16                type=CC chn=1 cc= 1  range=70:79 radio_group=
     </td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>cv_gate_inverted=&lt;0|1&gt;</i></td>
-    <td class="TABCOLOR2">Only relevant for EVENT_CV: with <i>cv_gate_inverted=1</i> the CV gate output (specified with <i>fwd_gate_to_dout_pin</i> will be inverted.</td>
+    <td><i>cv_gate_inverted=&lt;0|1&gt;</i></td>
+    <td>Only relevant for EVENT_CV: with <i>cv_gate_inverted=1</i> the CV gate output (specified with <i>fwd_gate_to_dout_pin</i> will be inverted.</td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>ports=&lt;port-selections&gt;</i></td>
-    <td class="TABCOLOR2">Expects a 16bit binary value (0|1) to select the MIDI ports over which the event should send and receive:
+    <td><i>ports=&lt;port-selections&gt;</i></td>
+    <td>Expects a 16bit binary value (0|1) to select the MIDI ports over which the event should send and receive:
        <ul class="CL">
           <li>the first 4 digits enable/disable USB1..USB4
           </li><li>the next 4 digits enable/disable MIDI1..MIDI4
@@ -876,27 +876,27 @@ EVENT_LED    id= 16                type=CC chn=1 cc= 1  range=70:79 radio_group=
           </li><li>the last 4 digits enable/disable SPI1..SPI4 (requires that the spi_midi flag has been enabled in the <a href="mios32_bootstrap_newbies.html">MIOS32 Bootloader configuration</a>.
        </li></ul>
        Example: following binary value (which is the default value)
-<tt><pre style="margin-left:50px; font-size:8pt">ports=10001000000010000000</pre></tt>
+<tt><pre>ports=10001000000010000000</pre></tt>
        will enable USB1, MIDI1 (IN1 and OUT1) and OSC1, and following binary:
-<tt><pre style="margin-left:50px; font-size:8pt">ports=00001100000000000000</pre></tt>
+<tt><pre>ports=00001100000000000000</pre></tt>
        will only enable MIDI1 and MIDI2
-<tt><pre style="margin-left:50px; font-size:8pt">ports=00000000000000001000</pre></tt>
+<tt><pre>ports=00000000000000001000</pre></tt>
        will enable SPI1
     </td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>lcd_pos=&lt;lcd&gt;:&lt;X&gt;:&lt;Y&gt;</i></td>
-    <td class="TABCOLOR2">Each event can output a label whenever a value has been received via MIDI, or the control element has been moved (e.g. button has been pushed, encoder/motorfader/pot has been moved).<br>
+    <td><i>lcd_pos=&lt;lcd&gt;:&lt;X&gt;:&lt;Y&gt;</i></td>
+    <td>Each event can output a label whenever a value has been received via MIDI, or the control element has been moved (e.g. button has been pushed, encoder/motorfader/pot has been moved).<br>
       <i>lcd</i> specifies the LCD number which should be used to output the label, <i>X</i> the column and <i>Y</i> the line. E.g.:
-<tt><pre style="margin-left:50px; font-size:8pt">lcd_pos=1:1:1</pre></tt>
+<tt><pre>lcd_pos=1:1:1</pre></tt>
         will output the label on the first LCD, first character in the first line. And:
-<tt><pre style="margin-left:50px; font-size:8pt">lcd_pos=1:1:2</pre></tt>
+<tt><pre>lcd_pos=1:1:2</pre></tt>
         will output the label on the first LCD, first character in the second line.
     </td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>label=&lt;string&gt;</i></td>
-    <td class="TABCOLOR2">Specifies the label (string) which should be output at the specified <i>lcd_pos</i>. The string can contain printf-linke control characters to output formatted values or strings, and it can contain references to globally defined labels of the <a href="midibox_ng_manual_ngl.html">.NGL file</a>.
+    <td><i>label=&lt;string&gt;</i></td>
+    <td>Specifies the label (string) which should be output at the specified <i>lcd_pos</i>. The string can contain printf-linke control characters to output formatted values or strings, and it can contain references to globally defined labels of the <a href="midibox_ng_manual_ngl.html">.NGL file</a>.
       <ul class="CL">
         <li><i>%d</i>: will output the value (minus specified <i>offset</i>) in decimal format
         </li><li><i>%u</i>: same like %d, but value always in unsigned format
@@ -931,9 +931,9 @@ EVENT_LED    id= 16                type=CC chn=1 cc= 1  range=70:79 radio_group=
         </li><li><i>%03d</i>: the value will be padded with zeroes to 3 characters, and it will be output right-aligned, e.g. "001", "010", "100"
       </li></ul>
       Examples:
-<tt><pre style="margin-left:50px; font-size:8pt">lcd_pos=1:1:1  label="ENC #%3i    %3d%B"</pre></tt>
+<tt><pre>lcd_pos=1:1:1  label="ENC #%3i    %3d%B"</pre></tt>
       will output at the first LCD, first column, first line a string with 20 characters. It starts with "ENC #", followed by the ID of the EVENT_ENC (3 digits), some spaces, the EVENT value (3 digits right-aligned) and a vertical bar.
-<tt><pre style="margin-left:50px; font-size:8pt">lcd_pos=1:1:1  label="FIL1 Type ^fil_type"</pre></tt>
+<tt><pre>lcd_pos=1:1:1  label="FIL1 Type ^fil_type"</pre></tt>
       will output "FIL1 Type " and then a conditional label called ^fil_type which has been specified in the <a href="midibox_ng_manual_ngl.html">.NGL file</a>.<br>
       GLCDs can output different fonts which are selected with the ampersant (&amp;) character:
       <ul class="CL">
@@ -955,7 +955,7 @@ EVENT_LED    id= 16                type=CC chn=1 cc= 1  range=70:79 radio_group=
         <li><i>@(&lt;lcd&gt;:&lt;X&gt;:&lt;Y&gt;)</i>: changes to the given lcd, X and Y position.
       </li></ul>
       Example:
-<tt><pre style="margin-left:50px; font-size:8pt">lcd_pos=1:1:1  label="Enc%3i&amp;k@(1:1:2)%B&amp;n@(1:18:1)%3d"</pre></tt>
+<tt><pre>lcd_pos=1:1:1  label="Enc%3i&amp;k@(1:1:2)%B&amp;n@(1:18:1)%3d"</pre></tt>
       No, this is not an encrypted message, because the processing rules are well documented! ;-) - it will output "ENC" + the ID number. Then it will select the "knob" icon, jump to position X=1 Y=2 and output the knob icon based on the EVENT value. Thereafter it will select the normal font, jump to position X=18 Y=1 and output the MIDI value in decimal format.
     </td>
   </tr>
@@ -978,44 +978,44 @@ EVENT_ENC    id=  1  fwd_id=LED_MATRIX:1  fwd_to_lcd=1 \
 
 Up to 255 maps can be defined (*MAP1* .. *MAP255*).
 Four different types are available:
-<table width="100%" border="0" cellspacing="5" cellpadding="0">
+<table class="ref" width="100%" border cellspacing="0" cellpadding="0">
   <tr>
-    <th width="150">MAP
+    <th>MAP
     </th><th>Description
   </th></tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>MAP&lt;n&gt; or MAP&lt;n&gt;/BYTE</i></td>
-    <td class="TABCOLOR2">Up to 256 values can be specified, the value range is 0..255 (8bit)<br>
+    <td><i>MAP&lt;n&gt; or MAP&lt;n&gt;/BYTE</i></td>
+    <td>Up to 256 values can be specified, the value range is 0..255 (8bit)<br>
 Example:
-<tt><pre style="margin-left:50px; font-size:8pt">
+<tt><pre>
 MAP1/BYTE 1 2 4 8 32 64
 </pre></tt>
 </td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>MAP&lt;n&gt;/HWORD</i></td>
-    <td class="TABCOLOR2">Up to 128 values can be specified, the value range is -16384..16383 (16bit)<br>
+    <td><i>MAP&lt;n&gt;/HWORD</i></td>
+    <td>Up to 128 values can be specified, the value range is -16384..16383 (16bit)<br>
 Example:
-<tt><pre style="margin-left:50px; font-size:8pt">
+<tt><pre>
 MAP1/HWORD 1 2 4 8 32 64 128 256 512 1024 4096 8192
 </pre></tt>
 </td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>MAP&lt;n&gt;/BYTEI</i></td>
-    <td class="TABCOLOR2">Applies linear interpolation between data points. This allows to quickly define curves without the need to enter the values for the complete range. E.g. with MAP/BYTE it is required to enter 256 values to create a curve for a CC controller, with MAP/BYTEI it's mostly sufficient to define the same with 3..4 data points. MBNG will interpolate the values between these points. Up to 128 datapoints can be specified, the value range is 0..255 (8bit).<br>
+    <td><i>MAP&lt;n&gt;/BYTEI</i></td>
+    <td>Applies linear interpolation between data points. This allows to quickly define curves without the need to enter the values for the complete range. E.g. with MAP/BYTE it is required to enter 256 values to create a curve for a CC controller, with MAP/BYTEI it's mostly sufficient to define the same with 3..4 data points. MBNG will interpolate the values between these points. Up to 128 datapoints can be specified, the value range is 0..255 (8bit).<br>
 Example:
-<tt><pre style="margin-left:50px; font-size:8pt">
+<tt><pre>
 # using an interpolation map to define the velocity curve
 MAP1/BYTEI  0:0  64:30  96:80  127:127
 </pre></tt>
 </td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>MAP&lt;n&gt;/HWORDI</i></td>
-    <td class="TABCOLOR2">Applies linear interpolation between data points. Up to 64 datapoints can be specified, the value range is -16384..16383 (16bit).<br>
+    <td><i>MAP&lt;n&gt;/HWORDI</i></td>
+    <td>Applies linear interpolation between data points. Up to 64 datapoints can be specified, the value range is -16384..16383 (16bit).<br>
 Example:
-<tt><pre style="margin-left:50px; font-size:8pt">
+<tt><pre>
 # pot is working at 12bit resolution (0..4095)
 # 0..2048 should send CC value 127..0 downwards,
 # and 2049..4095 (the second half) should send 0..127 upwards.
@@ -1035,30 +1035,30 @@ The various control elements use maps the following way:
 ## SYSEX_VAR
 
 This command specifies the default values of various SysEx variables, which are available for *EVENT\_\* stream="..."*:
-<table width="100%" border="0" cellspacing="5" cellpadding="0">
+<table class="ref" width="100%" border cellspacing="0" cellpadding="0">
   <tr>
-    <th width="150">SYSEX_VAR Parameter
+    <th>SYSEX_VAR Parameter
     </th><th>Description
   </th></tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>dev=&lt;0..127&gt;</i></td>
-    <td class="TABCOLOR2">the Device ID (<i>^dev</i>)</td>
+    <td><i>dev=&lt;0..127&gt;</i></td>
+    <td>the Device ID (<i>^dev</i>)</td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>pat=&lt;0..127&gt;</i></td>
-    <td class="TABCOLOR2">the Patch number (<i>^pat</i>)</td>
+    <td><i>pat=&lt;0..127&gt;</i></td>
+    <td>the Patch number (<i>^pat</i>)</td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>bnk=&lt;0..127&gt;</i></td>
-    <td class="TABCOLOR2">the Bank number (<i>^bnk</i>)</td>
+    <td><i>bnk=&lt;0..127&gt;</i></td>
+    <td>the Bank number (<i>^bnk</i>)</td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>ins=&lt;0..127&gt;</i></td>
-    <td class="TABCOLOR2">the Instrument number (<i>^ins</i>)</td>
+    <td><i>ins=&lt;0..127&gt;</i></td>
+    <td>the Instrument number (<i>^ins</i>)</td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>chn=&lt;0..127&gt;</i></td>
-    <td class="TABCOLOR2">the Channel number (<i>^chn</i>)</td>
+    <td><i>chn=&lt;0..127&gt;</i></td>
+    <td>the Channel number (<i>^chn</i>)</td>
   </tr>
 </table>
 
@@ -1067,22 +1067,22 @@ The variables could also be used for other purposes of course, they are only pla
 ## ENC
 
 The ENC command configures rotary encoders which are connected to a [MBHP_DIN](mbhp_din.html) module:
-<table width="100%" border="0" cellspacing="5" cellpadding="0">
+<table class="ref" width="100%" border cellspacing="0" cellpadding="0">
   <tr>
-    <th width="150">ENC Parameter
+    <th>ENC Parameter
     </th><th>Description
   </th></tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>n=&lt;1..128&gt;</i></td>
-    <td class="TABCOLOR2">Specifies the encoder number which should be configured; it can range from 1..128</td>
+    <td><i>n=&lt;1..128&gt;</i></td>
+    <td>Specifies the encoder number which should be configured; it can range from 1..128</td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>sr=&lt;1..16&gt;</i></td>
-    <td class="TABCOLOR2">Sets the DIN shift register to which the encoder is connected. 1 stands for the first DIN in the chain, 2 for the second, etc...</td>
+    <td><i>sr=&lt;1..16&gt;</i></td>
+    <td>Sets the DIN shift register to which the encoder is connected. 1 stands for the first DIN in the chain, 2 for the second, etc...</td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>pins=&lt;pin-a&gt;:&lt;pin-b&gt;</i></td>
-    <td class="TABCOLOR2">Sets the pair of digital input pins of the DIN shift register to which the encoder is connected. The allowed pinning is restricted to following combinations:
+    <td><i>pins=&lt;pin-a&gt;:&lt;pin-b&gt;</i></td>
+    <td>Sets the pair of digital input pins of the DIN shift register to which the encoder is connected. The allowed pinning is restricted to following combinations:
       <ul class="CL">
         <li><i>0:1</i> encoder connected to input pin D0 and D1
         </li><li><i>2:3</i> encoder connected to input pin D2 and D3
@@ -1093,8 +1093,8 @@ The ENC command configures rotary encoders which are connected to a [MBHP_DIN](m
     </td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>type=&lt;name&gt;</i></td>
-    <td class="TABCOLOR2">Sets the encoder type: <i>non_detented</i>, <i>detented1</i>, <i>detented2</i> or <i>detented3</i>.<br>
+    <td><i>type=&lt;name&gt;</i></td>
+    <td>Sets the encoder type: <i>non_detented</i>, <i>detented1</i>, <i>detented2</i> or <i>detented3</i>.<br>
       A documentation about these types can be found in <a href="https://www.midibox.org/dokuwiki/doku.php?id=encoders" target="_blank">this Wiki article</a>.
     </td>
   </tr>
@@ -1103,18 +1103,18 @@ The ENC command configures rotary encoders which are connected to a [MBHP_DIN](m
 ## DIN_MATRIX
 
 The DIN_MATRIX command configures button matrices which are connected between DIN/DOUT shift registers. Please note that all assigned shift registers can't be used for common button or LED functions anymore:
-<table width="100%" border="0" cellspacing="5" cellpadding="0">
+<table class="ref" width="100%" border cellspacing="0" cellpadding="0">
   <tr>
-    <th width="150">DIN_MATRIX Parameter
+    <th>DIN_MATRIX Parameter
     </th><th>Description
   </th></tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>n=&lt;1..8&gt;</i></td>
-    <td class="TABCOLOR2">Specifies the matrix number which should be configured; it can range from 1..8</td>
+    <td><i>n=&lt;1..8&gt;</i></td>
+    <td>Specifies the matrix number which should be configured; it can range from 1..8</td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>rows=&lt;4|8|16&gt;</i></td>
-    <td class="TABCOLOR2">Sets the number of rows which should be scanned:
+    <td><i>rows=&lt;4|8|16&gt;</i></td>
+    <td>Sets the number of rows which should be scanned:
       <ul class="CL">
         <li><i>rows=4</i>: 4 selection pulses are output by the DOUT register specified with <i>sr_dout_sel1</i>. The pulses are available twice: at D7:D4 and D3:D0.<br>This configuration allows to scan up to 4x8 buttons with a single DIN, or 4x16 buttons with two DINs.
         </li><li><i>rows=8</i>: 8 selection pulses are output by the DOUT register specified with <i>sr_dout_sel1</i>. The pulses are available at D7:D0<br>This configuration allows to scan up to 8x8 buttons with a single DIN, or 8x16 buttons with two DINs.
@@ -1122,8 +1122,8 @@ The DIN_MATRIX command configures button matrices which are connected between DI
       </li></ul>
   </td></tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>inverted=&lt;1|0&gt;<br>inverted_sel=&lt;1|0&gt;</i></td>
-    <td class="TABCOLOR2">DOUT selection lines will be inverted with <i>inverted=1</i> or <i>inverted_sel=1</i>. This is required if the diodes of the button matrix have been connected in the opposite order:
+    <td><i>inverted=&lt;1|0&gt;<br>inverted_sel=&lt;1|0&gt;</i></td>
+    <td>DOUT selection lines will be inverted with <i>inverted=1</i> or <i>inverted_sel=1</i>. This is required if the diodes of the button matrix have been connected in the opposite order:
        <ul class="CL">
           <li><i>inverted=0</i>: Cathodes are connected to the DOUT selection lines, see also <a href="midio128/midio128_v3_scanmatrix.pdf" target="_blank">this schematic</a>.
           </li><li><i>inverted=1</i>: Inverting sink drivers have been added to the DOUT register.
@@ -1132,32 +1132,32 @@ The DIN_MATRIX command configures button matrices which are connected between DI
     </td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>inverted_row=&lt;1|0&gt;</i></td>
-    <td class="TABCOLOR2">DIN row patterns can be inverted with <i>inverted_row=1</i>
+    <td><i>inverted_row=&lt;1|0&gt;</i></td>
+    <td>DIN row patterns can be inverted with <i>inverted_row=1</i>
   </td></tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>sr_dout_sel1=&lt;0..16&gt;</i></td>
-    <td class="TABCOLOR2">Sets the first DOUT shift register which should output the row selection signals.</td>
+    <td><i>sr_dout_sel1=&lt;0..16&gt;</i></td>
+    <td>Sets the first DOUT shift register which should output the row selection signals.</td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>sr_dout_sel2=&lt;0..16&gt;</i></td>
-    <td class="TABCOLOR2">Sets the second DOUT shift register which should output the row selection signals in a <i>row=16</i> setup.<br>Set this parameter to 0 if a second DOUT is not required.</td>
+    <td><i>sr_dout_sel2=&lt;0..16&gt;</i></td>
+    <td>Sets the second DOUT shift register which should output the row selection signals in a <i>row=16</i> setup.<br>Set this parameter to 0 if a second DOUT is not required.</td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>sr_din1=&lt;0..16&gt;</i></td>
-    <td class="TABCOLOR2">Sets the first DIN shift register of the button matrix.</td>
+    <td><i>sr_din1=&lt;0..16&gt;</i></td>
+    <td>Sets the first DIN shift register of the button matrix.</td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>sr_din2=&lt;0..16&gt;</i></td>
-    <td class="TABCOLOR2">Sets the (optional) second DIN shift register of the button matrix.</td>
+    <td><i>sr_din2=&lt;0..16&gt;</i></td>
+    <td>Sets the (optional) second DIN shift register of the button matrix.</td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>mirrored_row=&lt;1|0&gt;</i></td>
-    <td class="TABCOLOR2">The pins of a DIN row can be mirrored. This happens only for the shift register value itself. Means: if two DIN shift registers are assigned to the row, they won't be swapped. If this is desired, just change the <i>sr_din1</i>/<i>sr_din2</i> assignments.
+    <td><i>mirrored_row=&lt;1|0&gt;</i></td>
+    <td>The pins of a DIN row can be mirrored. This happens only for the shift register value itself. Means: if two DIN shift registers are assigned to the row, they won't be swapped. If this is desired, just change the <i>sr_din1</i>/<i>sr_din2</i> assignments.
   </td></tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>button_emu_id_offset=&lt;1..4095&gt;</i></td>
-    <td class="TABCOLOR2">With a value &gt;0, the button matrix will trigger EVENT_BUTTON events instead of EVENT_BUTTON_MATRIX, starting with the specified ID. A matrix of 8x8 buttons can emulate 64 buttons with individual event assignments this way.<br>
+    <td><i>button_emu_id_offset=&lt;1..4095&gt;</i></td>
+    <td>With a value &gt;0, the button matrix will trigger EVENT_BUTTON events instead of EVENT_BUTTON_MATRIX, starting with the specified ID. A matrix of 8x8 buttons can emulate 64 buttons with individual event assignments this way.<br>
       In order to avoid conflicts with buttons which are directly connected to DIN pins (and which are accessed with BUTTON:1 .. BUTTON:256), it's recommended specify emulated ids outside this range, e.g. <i>button_emu_id_offset=1001</i>.
   </td></tr>
 </table>
@@ -1176,18 +1176,18 @@ Usecases:
   - [Interconnections for MTC and Status LED Digits of a Logic Control Emulation](midibox_ng/mbng_led_digits_mtc.pdf) (<a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/leddig2.ngc" target="_blank">cfg/test/leddig2.ngc</a>)
 
 Available configuration parameters:
-<table width="100%" border="0" cellspacing="5" cellpadding="0">
+<table class="ref" width="100%" border cellspacing="0" cellpadding="0">
   <tr>
-    <th width="150">DOUT_MATRIX Parameter
+    <th>DOUT_MATRIX Parameter
     </th><th>Description
   </th></tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>n=&lt;1..8&gt;</i></td>
-    <td class="TABCOLOR2">Specifies the matrix number which should be configured; it can range from 1..8</td>
+    <td><i>n=&lt;1..8&gt;</i></td>
+    <td>Specifies the matrix number which should be configured; it can range from 1..8</td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>rows=&lt;4|8|16&gt;</i></td>
-    <td class="TABCOLOR2">Sets the number of rows which should be scanned:
+    <td><i>rows=&lt;4|8|16&gt;</i></td>
+    <td>Sets the number of rows which should be scanned:
       <ul class="CL">
         <li><i>rows=4</i>: 4 selection pulses are output by the DOUT register specified with <i>sr_dout_sel1</i>. The pulses are available twice: at D7:D4 and D3:D0.<br>This configuration allows to scan up to 4x8 LEDs with two DOUTs, or 4x16 LEDs with three DOUTs.
         </li><li><i>rows=8</i>: 8 selection pulses are output by the DOUT register specified with <i>sr_dout_sel1</i>. The pulses are available at D7:D0<br>This configuration allows to scan up to 8x8 LED with two DOUTs, or 8x16 LEDs with three DOUTs.
@@ -1195,8 +1195,8 @@ Available configuration parameters:
       </li></ul>
   </td></tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>inverted=&lt;1|0&gt;</i></td>
-    <td class="TABCOLOR2">DOUT selection lines will be inverted with <i>inverted=1</i>. This is required if the LEDs of the matrix have been connected in the opposite order:
+    <td><i>inverted=&lt;1|0&gt;</i></td>
+    <td>DOUT selection lines will be inverted with <i>inverted=1</i>. This is required if the LEDs of the matrix have been connected in the opposite order:
        <ul class="CL">
           <li><i>inverted=0</i>: Cathodes are connected to the DOUT selection lines, see also <a href="mbhp/mbhp_blm_map.pdf" target="_blank">this schematic</a>.
           </li><li><i>inverted=1</i>: Inverting sink drivers have been added to the DOUT register.
@@ -1205,45 +1205,45 @@ Available configuration parameters:
     </td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>inverted_row=&lt;1|0&gt;</i></td>
-    <td class="TABCOLOR2">DOUT row patterns can be inverted with <i>inverted_row=1</i>
+    <td><i>inverted_row=&lt;1|0&gt;</i></td>
+    <td>DOUT row patterns can be inverted with <i>inverted_row=1</i>
   </td></tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>sr_dout_sel1=&lt;0..16&gt;</i></td>
-    <td class="TABCOLOR2">Sets the first DOUT shift register which should output the row selection signals.</td>
+    <td><i>sr_dout_sel1=&lt;0..16&gt;</i></td>
+    <td>Sets the first DOUT shift register which should output the row selection signals.</td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>sr_dout_sel2=&lt;0..16&gt;</i></td>
-    <td class="TABCOLOR2">Sets the second DOUT shift register which should output the row selection signals in a <i>row=16</i> setup.<br>Set this parameter to 0 if a second DOUT is not required.</td>
+    <td><i>sr_dout_sel2=&lt;0..16&gt;</i></td>
+    <td>Sets the second DOUT shift register which should output the row selection signals in a <i>row=16</i> setup.<br>Set this parameter to 0 if a second DOUT is not required.</td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>sr_dout_r1=&lt;0..16&gt;</i></td>
-    <td class="TABCOLOR2">Sets the first DOUT shift register of the LED matrix row.</td>
+    <td><i>sr_dout_r1=&lt;0..16&gt;</i></td>
+    <td>Sets the first DOUT shift register of the LED matrix row.</td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>sr_dout_r2=&lt;0..16&gt;</i></td>
-    <td class="TABCOLOR2">Sets the (optional) second DOUT shift register of the LED matrix row.</td>
+    <td><i>sr_dout_r2=&lt;0..16&gt;</i></td>
+    <td>Sets the (optional) second DOUT shift register of the LED matrix row.</td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>sr_dout_g1=&lt;0..16&gt;</i><br><i>sr_dout_g2=&lt;0..16&gt;</i></td>
-    <td class="TABCOLOR2">These parameters allow to drive duo-colour or RGB LEDs by using a second set of DOUTs connected to the green LEDs.</td>
+    <td><i>sr_dout_g1=&lt;0..16&gt;</i><br><i>sr_dout_g2=&lt;0..16&gt;</i></td>
+    <td>These parameters allow to drive duo-colour or RGB LEDs by using a second set of DOUTs connected to the green LEDs.</td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>sr_dout_b1=&lt;0..16&gt;</i><br><i>sr_dout_b2=&lt;0..16&gt;</i></td>
-    <td class="TABCOLOR2">These parameters allow to drive RGB LEDs by using a third set of DOUTs connected to the blue LEDs.</td>
+    <td><i>sr_dout_b1=&lt;0..16&gt;</i><br><i>sr_dout_b2=&lt;0..16&gt;</i></td>
+    <td>These parameters allow to drive RGB LEDs by using a third set of DOUTs connected to the blue LEDs.</td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>mirrored_row=&lt;1|0&gt;</i></td>
-    <td class="TABCOLOR2">The pins of the DOUT rows can be mirrored. This happens only for the shift register value itself. Means: if two DOUT shift registers are assigned to the row, they won't be swapped. If this is desired, just change the <i>sr_dout_r1</i>/<i>sr_dout_r2</i> assignments.
+    <td><i>mirrored_row=&lt;1|0&gt;</i></td>
+    <td>The pins of the DOUT rows can be mirrored. This happens only for the shift register value itself. Means: if two DOUT shift registers are assigned to the row, they won't be swapped. If this is desired, just change the <i>sr_dout_r1</i>/<i>sr_dout_r2</i> assignments.
   </td></tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>led_emu_id_offset=&lt;1..4095&gt;</i></td>
-    <td class="TABCOLOR2">With a value &gt;0, the LED matrix will listen on EVENT_LED events instead of EVENT_LED_MATRIX, starting with the specified ID. A matrix of 8x8 LED can emulate 64 LEDs with individual event assignments this way.<br>
+    <td><i>led_emu_id_offset=&lt;1..4095&gt;</i></td>
+    <td>With a value &gt;0, the LED matrix will listen on EVENT_LED events instead of EVENT_LED_MATRIX, starting with the specified ID. A matrix of 8x8 LED can emulate 64 LEDs with individual event assignments this way.<br>
       In order to avoid conflicts with LEDs which are directly connected to DOUT pins (and which are accessed with LED:1 .. LED:256), it's recommended specify emulated ids outside this range, e.g. <i>led_emu_id_offset=1001</i>.
   </td></tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>lc_meter_port=&lt;USB1..USB4|IN1..IN4&gt;</i></td>
-    <td class="TABCOLOR2">Special option for the Logic/Mackie Control emulation. It allows to transfer incoming Poly Preasure events (which are used by the protocol to trigger the meters) to LED bars. An usage example can be found in following template (search for "meter"):  <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/templates/logictrl.ngc" target="_blank">logictrl.ngc</a>
+    <td><i>lc_meter_port=&lt;USB1..USB4|IN1..IN4&gt;</i></td>
+    <td>Special option for the Logic/Mackie Control emulation. It allows to transfer incoming Poly Preasure events (which are used by the protocol to trigger the meters) to LED bars. An usage example can be found in following template (search for "meter"):  <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/templates/logictrl.ngc" target="_blank">logictrl.ngc</a>
   </td></tr>
 </table>
 
@@ -1312,40 +1312,40 @@ LED_MATRIX_PATTERN n= 3  pos=14  pattern=0000000001000000
 LED_MATRIX_PATTERN n= 3  pos=15  pattern=0000000000100000
 </pre></div>
 
-<table width="100%" border="0" cellspacing="5" cellpadding="0">
+<table class="ref" width="100%" border cellspacing="0" cellpadding="0">
   <tr>
-    <th width="150">LED_MATRIX_PATTERN Parameter
+    <th>LED_MATRIX_PATTERN Parameter
     </th><th>Description
   </th></tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>n=&lt;1..4&gt;</i></td>
-    <td class="TABCOLOR2">Specifies the pattern-set number; it can range from 1..4</td>
+    <td><i>n=&lt;1..4&gt;</i></td>
+    <td>Specifies the pattern-set number; it can range from 1..4</td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>pos=&lt;0..15|M&gt;</i></td>
-    <td class="TABCOLOR2">Specifies the position for the following pattern (0..15, or M for middle position)
+    <td><i>pos=&lt;0..15|M&gt;</i></td>
+    <td>Specifies the position for the following pattern (0..15, or M for middle position)
   </td></tr><tr>
   </tr><tr>
-    <td class="TABCOLOR2" width="150"><i>pattern=&lt;16-bit-binary&gt;</i></td>
-    <td class="TABCOLOR2">Sets the pattern for the given position. It consists of 16 binary digits (0 or 1 for LED off/on)
+    <td><i>pattern=&lt;16-bit-binary&gt;</i></td>
+    <td>Sets the pattern for the given position. It consists of 16 binary digits (0 or 1 for LED off/on)
   </td></tr><tr>
 </tr></table>
 
 ## SRIO
 
-<table width="100%" border="0" cellspacing="5" cellpadding="0">
+<table class="ref" width="100%" border cellspacing="0" cellpadding="0">
   <tr>
-    <th width="150">SRIO Command
+    <th>SRIO Command
     </th><th>Description
   </th></tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>num_sr=&lt;1..32&gt;</i></td>
-    <td class="TABCOLOR2">By default 32 DIN and DOUT shift registers are scanned, which result into an update rate of ca. 420 uS on a STM32F4 based core.<br>
+    <td><i>num_sr=&lt;1..32&gt;</i></td>
+    <td>By default 32 DIN and DOUT shift registers are scanned, which result into an update rate of ca. 420 uS on a STM32F4 based core.<br>
     With (for example) <i>SRIO sr_num=8</i> only up to 8 DIN and 8 DOUT SRs will be scanned anymore, but the update rate is reduced to ca. 110..120 uS (a little bit more than a quarter due to SR handling overhead).</td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>debounce_cycles=&lt;0..65535&gt;</i></td>
-    <td class="TABCOLOR2">This command allows to enable a debouncing mechanism for digital inputs (buttons). The number specifies the dead time in SRIO cycles at which button events will be rejected.<br>
+    <td><i>debounce_cycles=&lt;0..65535&gt;</i></td>
+    <td>This command allows to enable a debouncing mechanism for digital inputs (buttons). The number specifies the dead time in SRIO cycles at which button events will be rejected.<br>
 The time of a SRIO cycle depends on the num_sr configuration, typically it's around 420 uS for 32 SRs, which means that with debounce_cycles=20 the debouncing dead time is 8.4 mS.</td>
   </tr>
 </table>
@@ -1353,27 +1353,27 @@ The time of a SRIO cycle depends on the num_sr configuration, typically it's aro
 ## DIO
 
 The DIO command has been added for [MBHP_CORE_STM32F4](mbhp_core_stm32f4.html) users who want to start with a very simple MIDIbox NG setup and only need a small number of digital inputs and outputs (e.g. for buttons, encoders and/or LEDs), and don't want to connect serial shift registers (MBHP_DINX4, MBHP_DOUTX4, MBHP_DIO_MATRIX). In this case, J10A and J10B can be used for up to 16 digital pins. Each J10 port can overrule a DIN or DOUT shift register.
-<table width="100%" border="0" cellspacing="5" cellpadding="0">
+<table class="ref" width="100%" border cellspacing="0" cellpadding="0">
   <tr>
-    <th width="150">DIO Parameter
+    <th>DIO Parameter
     </th><th>Description
   </th></tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>port=&lt;port-name&gt;</i></td>
-    <td class="TABCOLOR2">Specifies the IO port which should be configured:
+    <td><i>port=&lt;port-name&gt;</i></td>
+    <td>Specifies the IO port which should be configured:
 <ul class="CL">
   <li><b>STM32F4:</b> <i>port=&lt;J10A or J10B&gt;</i><br>
   </li><li><b>LPC17:</b> <i>port=&lt;J10 or J28&gt;
 </i></li></ul></td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>emu_din_sr=&lt;1..32&gt;</i></td>
-    <td class="TABCOLOR2">The selected port will overrule a DIN shift register position, so that 8 inputs are available. Note that internal pull-up devices will be enabled, which means that buttons could be connected directly between J10 pins and ground.<br>
+    <td><i>emu_din_sr=&lt;1..32&gt;</i></td>
+    <td>The selected port will overrule a DIN shift register position, so that 8 inputs are available. Note that internal pull-up devices will be enabled, which means that buttons could be connected directly between J10 pins and ground.<br>
 Note that you can't specify emu_dout_sr in addition for the same port. The entire port is either configured for inputs our outputs!</td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>emu_dout_sr=&lt;1..32&gt;</i></td>
-    <td class="TABCOLOR2">The selected port will overrule a DOUT shift register position, so that 8 outputs at 3.3V are available.<br>
+    <td><i>emu_dout_sr=&lt;1..32&gt;</i></td>
+    <td>The selected port will overrule a DOUT shift register position, so that 8 outputs at 3.3V are available.<br>
 Note that you can't specify emu_din_sr in addition for the same port. The entire port is either configured for inputs our outputs!</td>
   </tr>
 </table>
@@ -1445,32 +1445,32 @@ It spreads the deadband around the center position by +/- 40 (in 12bit resolutio
 ## AINSER
 
 The AINSER command configures the [MBHP_AINSER64](mbhp_ainser64.html) resp. [MBHP_AINSER8](mbhp_ainser64.html) module:
-<table width="100%" border="0" cellspacing="5" cellpadding="0">
+<table class="ref" width="100%" border cellspacing="0" cellpadding="0">
   <tr>
-    <th width="150">AINSER Parameter
+    <th>AINSER Parameter
     </th><th>Description
   </th></tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>n=&lt;1..2&gt;</i></td>
-    <td class="TABCOLOR2">Specifies the AINSER module which should be configured (1 or 2)</td>
+    <td><i>n=&lt;1..2&gt;</i></td>
+    <td>Specifies the AINSER module which should be configured (1 or 2)</td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>enabled=&lt;0|1&gt;</i></td>
-    <td class="TABCOLOR2">Enables the module with 1, disables the module with 0 so that it doesn't generate EVENT_AINSER events.</td>
+    <td><i>enabled=&lt;0|1&gt;</i></td>
+    <td>Enables the module with 1, disables the module with 0 so that it doesn't generate EVENT_AINSER events.</td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>muxed=&lt;0|1&gt;</i></td>
-    <td class="TABCOLOR2">Enables the multiplexers of a AINSER64 module with muxed=1 (default).<br>
+    <td><i>muxed=&lt;0|1&gt;</i></td>
+    <td>Enables the multiplexers of a AINSER64 module with muxed=1 (default).<br>
                         Use muxed=0 for the AINSER8 module.<br>
                         Please note that regardless of the muxed setting, the pin number (and accordingly hw_id) of the second module always starts at offset 65.</td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>cs=&lt;0|1&gt;</i></td>
-    <td class="TABCOLOR2">Specifies the "chip select" line which is jumpered with J4 of the module. Each module has to be configured for a dedicated chip select line!<br><i>cs=0</i> selects CS1, <i>cs=1</i> selects CS2 (sorry for the confusion...)</td>
+    <td><i>cs=&lt;0|1&gt;</i></td>
+    <td>Specifies the "chip select" line which is jumpered with J4 of the module. Each module has to be configured for a dedicated chip select line!<br><i>cs=0</i> selects CS1, <i>cs=1</i> selects CS2 (sorry for the confusion...)</td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>resolution=&lt;4..12bit&gt;</i></td>
-    <td class="TABCOLOR2">Specifies the resolution at which the analog inputs should be scanned.<br>
+    <td><i>resolution=&lt;4..12bit&gt;</i></td>
+    <td>Specifies the resolution at which the analog inputs should be scanned.<br>
     By default the pins are scanned at 7bit resolution. Up to 12bit is supported, but in this case there won't be any (deadband based) jitter rejection.<br>
     So, the recommended values are:
       <ul class="CL">
@@ -1482,14 +1482,14 @@ The AINSER command configures the [MBHP_AINSER64](mbhp_ainser64.html) resp. [MBH
       Please note that the resolution setting is independent from the resolution sent by a MIDI event. This one will be scaled automatically to the target resolution depending on the specified range!
   </td></tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>num_pins=&lt;1..64&gt;</i></td>
-    <td class="TABCOLOR2">Specifies the number of scanned analog input pins.<br>
+    <td><i>num_pins=&lt;1..64&gt;</i></td>
+    <td>Specifies the number of scanned analog input pins.<br>
       By default all 64 pins of the MBHP_AINSER module will be scanned. It makes sense to specify a lower number of the upper analog inputs are not connected (even not to ground) to avoid the generation of random values due to the floating inputs.</td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>pinrange=&lt;pin&gt;:&lt;min&gt;:&lt;max&gt;[&lt;:spread_center&gt;]</i></td>
-    <td class="TABCOLOR2">Specifies the physical min/max limits for each individual input pin with this command, example:
-<tt><pre style="margin-left:50px; font-size:8pt">
+    <td><i>pinrange=&lt;pin&gt;:&lt;min&gt;:&lt;max&gt;[&lt;:spread_center&gt;]</i></td>
+    <td>Specifies the physical min/max limits for each individual input pin with this command, example:
+<tt><pre>
 AINSER pinrange=1:18:4065
 AINSER pinrange=2:18:4065
 </pre></tt>
@@ -1497,7 +1497,7 @@ AINSER pinrange=2:18:4065
 In order to find out the value range of a pot, please activate the debug mode by entering <b>set debug on</b> in the MIOS Terminal. This mode will output the original conversion values whenever the pot is moved. The minimum/maximum displayed values are the ones which have to be specified with the <i>pinrange</i> parameter.<br>
 If a Pitchwheel (a pot which snaps to the center position) is connected, you may notice that the middle value won't always be reached due to mechanical reasons.<br>
 In order to solve this issue, the <i>:spread_center</i> option can be used:
-<tt><pre style="margin-left:50px; font-size:8pt">
+<tt><pre>
 AINSER pinrange=1:18:4065:spread_center
 </pre></tt>
 It spreads the deadband around the center position by +/- 40 (in 12bit resolution) to ensure a reliable middle value when the Pitchwheel snaps back.
@@ -1510,38 +1510,38 @@ The MF command configures the [MBHP_MF_NG](mbhp_mf_ng.html) module. The module h
 <div><img src="mios_studio/mios_studio_mbhp_mf_ng_tool.png" width="702" height="680"></div>
 
 List of parameters:
-<table width="100%" border="0" cellspacing="5" cellpadding="0">
+<table class="ref" width="100%" border cellspacing="0" cellpadding="0">
   <tr>
-    <th width="150">MF Parameter
+    <th>MF Parameter
     </th><th>Description
   </th></tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>n=&lt;1..4&gt;</i></td>
-    <td class="TABCOLOR2">Specifies the MF module which should be configured (1..4)</td>
+    <td><i>n=&lt;1..4&gt;</i></td>
+    <td>Specifies the MF module which should be configured (1..4)</td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>enabled=&lt;0|1&gt;</i></td>
-    <td class="TABCOLOR2">Enables the module with 1, disables the module with 0 so that it doesn't generate EVENT_MF events.</td>
+    <td><i>enabled=&lt;0|1&gt;</i></td>
+    <td>Enables the module with 1, disables the module with 0 so that it doesn't generate EVENT_MF events.</td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>midi_in_port=&lt;IN1..IN4&gt;</i></td>
-    <td class="TABCOLOR2">Sets the MIDI IN port to which the module is connected (IN1..IN4)<br>Please ensure that this port is not used by the <i>MIDI_ROUTER.</i></td>
+    <td><i>midi_in_port=&lt;IN1..IN4&gt;</i></td>
+    <td>Sets the MIDI IN port to which the module is connected (IN1..IN4)<br>Please ensure that this port is not used by the <i>MIDI_ROUTER.</i></td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>midi_out_port=&lt;OUT1..OUT4&gt;</i></td>
-    <td class="TABCOLOR2">Sets the MIDI OUT port to which the module is connected (OUT1..OUT4)<br>Please ensure that this port is not used by the <i>MIDI_ROUTER.</i></td>
+    <td><i>midi_out_port=&lt;OUT1..OUT4&gt;</i></td>
+    <td>Sets the MIDI OUT port to which the module is connected (OUT1..OUT4)<br>Please ensure that this port is not used by the <i>MIDI_ROUTER.</i></td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>config_port=&lt;USB1..USB4&gt;</i></td>
-    <td class="TABCOLOR2">Sets the USB port over which the MBHP_MF_NG module should be configured (with the MIOS Studio based tool described above). It's recommended not to use USB1 for SysEx accesses (including firmware updates), since MIOS32 listens to the same port for firmware updates if it's assigned to the same SysEx Device ID. Any other USB port (USB2..USB4) will work without such potential collisions.</td>
+    <td><i>config_port=&lt;USB1..USB4&gt;</i></td>
+    <td>Sets the USB port over which the MBHP_MF_NG module should be configured (with the MIOS Studio based tool described above). It's recommended not to use USB1 for SysEx accesses (including firmware updates), since MIOS32 listens to the same port for firmware updates if it's assigned to the same SysEx Device ID. Any other USB port (USB2..USB4) will work without such potential collisions.</td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>chn=&lt;1..16&gt;</i></td>
-    <td class="TABCOLOR2">Sets the MIDI channel over which the MBHP_MF_NG module will send and receive fader movements</td>
+    <td><i>chn=&lt;1..16&gt;</i></td>
+    <td>Sets the MIDI channel over which the MBHP_MF_NG module will send and receive fader movements</td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>ts_first_button_id=&lt;0..4095&gt;</i></td>
-    <td class="TABCOLOR2">With a value &gt;0, touch sensor events generated by the MBHP_MF_NG module will trigger EVENT_BUTTON elements with the specified ID upwards. This allows to convert these events into any over MIDI output (and/or to display them on the LCD)</td>
+    <td><i>ts_first_button_id=&lt;0..4095&gt;</i></td>
+    <td>With a value &gt;0, touch sensor events generated by the MBHP_MF_NG module will trigger EVENT_BUTTON elements with the specified ID upwards. This allows to convert these events into any over MIDI output (and/or to display them on the LCD)</td>
   </tr>
 </table>
 
@@ -1550,14 +1550,14 @@ List of parameters:
 This command configures the AOUT module:
 
 List of parameters:
-<table width="100%" border="0" cellspacing="5" cellpadding="0">
+<table class="ref" width="100%" border cellspacing="0" cellpadding="0">
   <tr>
-    <th width="150">AOUT Parameter
+    <th>AOUT Parameter
     </th><th>Description
   </th></tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>type=&lt;aout-type&gt;</i></td>
-    <td class="TABCOLOR2">Specifies the AOUT module which is connected to port J19 of the <a href="mbhp_core_lpc17.html">MBHP_CORE_LPC17</a> module:
+    <td><i>type=&lt;aout-type&gt;</i></td>
+    <td>Specifies the AOUT module which is connected to port J19 of the <a href="mbhp_core_lpc17.html">MBHP_CORE_LPC17</a> module:
       <ul class="CL">
         <li><i>type=none</i>: disables the AOUT modules -&gt; no CV channels available!
         </li><li><i>type=AOUT</i>: selects the <a href="mbhp_aout.html">MBHP_AOUT</a> module
@@ -1566,8 +1566,8 @@ List of parameters:
       </li></ul>
   </td></tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>cs=&lt;0|1&gt;</i></td>
-    <td class="TABCOLOR2">Specifies the "chip select" line which to which the AOUT module is connected:
+    <td><i>cs=&lt;0|1&gt;</i></td>
+    <td>Specifies the "chip select" line which to which the AOUT module is connected:
       <ul class="CL">
         <li><i>cs=0</i>: CS line connected to J19.RC1
         </li><li><i>cs=1</i>: CS line connected to J19.RC2
@@ -1575,8 +1575,8 @@ List of parameters:
       Please take care that the CS line doesn't conflict with the AINSER configuration, which uses the same serial port!
   </td></tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>num_channels=&lt;1..32&gt;</i></td>
-    <td class="TABCOLOR2">Specifies the number of channels which should be controlled via EVENT_CV events. The channel number corresponds with the EVENT id
+    <td><i>num_channels=&lt;1..32&gt;</i></td>
+    <td>Specifies the number of channels which should be controlled via EVENT_CV events. The channel number corresponds with the EVENT id
   </td></tr>
 </table>
 
@@ -1598,13 +1598,13 @@ SCS stands for "Standard Control Surface" which is explained in the [SCS chapter
 The SCS command allows to define the emulated button and encoder IDs which are used when the SCS is in the main page.
 
 List of parameters:
-<table width="100%" border="0" cellspacing="5" cellpadding="0">
+<table class="ref" width="100%" border cellspacing="0" cellpadding="0">
   <tr>
-    <th width="200">AOUT Parameter
+    <th>AOUT Parameter
     </th><th>Description
   </th></tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>soft1_button_emu_id=&lt;0..4095&gt;</i><br>
+    <td><i>soft1_button_emu_id=&lt;0..4095&gt;</i><br>
                                   <i>soft2_button_emu_id=&lt;0..4095&gt;</i><br>
                                   <i>soft3_button_emu_id=&lt;0..4095&gt;</i><br>
                                   <i>soft4_button_emu_id=&lt;0..4095&gt;</i><br>
@@ -1613,28 +1613,28 @@ List of parameters:
                                   <i>soft7_button_emu_id=&lt;0..4095&gt;</i><br>
                                   <i>soft8_button_emu_id=&lt;0..4095&gt;</i><br>
                                   <i>shift_button_emu_id=&lt;0..4095&gt;</i></td>
-    <td class="TABCOLOR2">A SCS button will emulate the specified BUTTON ID if the SCS is in the main page.<br>If the id is set to 0, the button function won't have any effect!</td>
+    <td>A SCS button will emulate the specified BUTTON ID if the SCS is in the main page.<br>If the id is set to 0, the button function won't have any effect!</td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>enc_emu_id=&lt;0..4095&gt;</i></td>
-    <td class="TABCOLOR2">A SCS encoder will emulate the specified ENC ID if the SCS is in the main page.<br>If the id is set to 0, the encoder function won't have any effect!</td>
+    <td><i>enc_emu_id=&lt;0..4095&gt;</i></td>
+    <td>A SCS encoder will emulate the specified ENC ID if the SCS is in the main page.<br>If the id is set to 0, the encoder function won't have any effect!</td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>lcd_pos=&lt;lcd&gt;:&lt;X&gt;:&lt;Y&gt;</i></td>
-    <td class="TABCOLOR2">Specifies the LCD position at which the SCS menu page will be print when the MENU button is pressed.
+    <td><i>lcd_pos=&lt;lcd&gt;:&lt;X&gt;:&lt;Y&gt;</i></td>
+    <td>Specifies the LCD position at which the SCS menu page will be print when the MENU button is pressed.
                         The SCS allocates two lines on the LCD.<br>
                         The width of the SCS page depends on the number of items: each item consumes 5 characters.<br>
                         With the default value num_items=4 the page spans over a 2x20 screen.</td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>num_items=&lt;1..8&gt;</i></td>
-    <td class="TABCOLOR2">Specifies the number of items which are handled in a SCS page. This also defines the screen size which is alloctated by the SCS when the menu system is active (MENU button pressed).<br>
+    <td><i>num_items=&lt;1..8&gt;</i></td>
+    <td>Specifies the number of items which are handled in a SCS page. This also defines the screen size which is alloctated by the SCS when the menu system is active (MENU button pressed).<br>
                         Meaningful values:
                         <ul class="CL">
                           <li><i>num_items=3</i>: for a 2x16 LCD (15 characters allocated)
                           </li><li><i>num_items=4</i>: for a 2x20 LCD (default and recommended)
                           </li><li><i>num_items=8</i>: for a 2x40 LCD.<br>Potential problem with this configuration: only 4 soft buttons can be connected to J10 of the core module. The 4 remaining soft buttons (to select and change item 5..8) have to be connected to a MBHP_DIN module, and have to generate following meta events:
-<tt><pre style="margin-left:20px; font-size:8pt">
+<tt><pre>
 # define 4 addtional SCS soft buttons which can't be connected to J10:
 EVENT_BUTTON id=  5  type=Meta   meta=ScsSoft5 range=0:1
 EVENT_BUTTON id=  6  type=Meta   meta=ScsSoft6 range=0:1
@@ -1674,18 +1674,18 @@ EVENT_ENC    id=2000  type=Meta   meta=SetBank   range=1:4
 The integrated MIDI router consists of 16 "nodes". Each node can be connected to an individual source and destination port. A node is activated by selecting a source MIDI channel != "--", e.g. 1..16 or All (for all channels). The node will forward a MIDI event to the destination port. Either to the original channel ("All"), or to a changed channel (1..16).
 
 List of parameters:
-<table width="100%" border="0" cellspacing="5" cellpadding="0">
+<table class="ref" width="100%" border cellspacing="0" cellpadding="0">
   <tr>
-    <th width="150">ROUTER Parameter
+    <th>ROUTER Parameter
     </th><th>Description
   </th></tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>n=&lt;1..16&gt;</i></td>
-    <td class="TABCOLOR2">Specifies the ROUTER node which should be configured (1..16)</td>
+    <td><i>n=&lt;1..16&gt;</i></td>
+    <td>Specifies the ROUTER node which should be configured (1..16)</td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>src_port=&lt;port&gt;</i></td>
-    <td class="TABCOLOR2">Specifies the source port from which MIDI events should be forwarded:
+    <td><i>src_port=&lt;port&gt;</i></td>
+    <td>Specifies the source port from which MIDI events should be forwarded:
       <ul class="CL">
         <li><i>USB1..USB4</i>: for USB ports
         </li><li><i>IN1..IN4</i>: for MIDI ports
@@ -1694,8 +1694,8 @@ List of parameters:
     </td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>src_chn=&lt;0..17&gt;</i></td>
-    <td class="TABCOLOR2">Allows to select a dedicated channel which should be forwarded:
+    <td><i>src_chn=&lt;0..17&gt;</i></td>
+    <td>Allows to select a dedicated channel which should be forwarded:
       <ul class="CL">
         <li><i>0 or Off</i>: no channel will be forwarded (node disabled)
         </li><li><i>1..16</i>: only the specified MIDI channel will be forwarded, all others will be filtered
@@ -1704,8 +1704,8 @@ List of parameters:
     </td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>dst_port=&lt;port&gt;</i></td>
-    <td class="TABCOLOR2">Specifies the destination port to which MIDI events should be forwarded:
+    <td><i>dst_port=&lt;port&gt;</i></td>
+    <td>Specifies the destination port to which MIDI events should be forwarded:
       <ul class="CL">
         <li><i>USB1..USB4</i>: for USB ports
         </li><li><i>OUT1..OUT4</i>: for MIDI ports
@@ -1714,8 +1714,8 @@ List of parameters:
     </td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>dst_chn=&lt;0..17&gt;</i></td>
-    <td class="TABCOLOR2">Allows to convert the incoming MIDI channel:
+    <td><i>dst_chn=&lt;0..17&gt;</i></td>
+    <td>Allows to convert the incoming MIDI channel:
       <ul class="CL">
         <li><i>0 or Off</i>: no channel will be forwarded (node disabled)
         </li><li><i>1..16</i>: the incoming MIDI channel(s) will be changed to the specified channel
@@ -1730,26 +1730,26 @@ List of parameters:
 ## ETH
 
 The ETH command allows to configure the ethernet interface of the MBHP_CORE_LPC17 module:
-<table width="100%" border="0" cellspacing="5" cellpadding="0">
+<table class="ref" width="100%" border cellspacing="0" cellpadding="0">
   <tr>
-    <th width="150">ETH Command
+    <th>ETH Command
     </th><th>Description
   </th></tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>dhcp=&lt;0|1&gt;</i></td>
-    <td class="TABCOLOR2">if enabled (default), the Host IP, Network Mask and Gateway address will be requested from a DHCP Daemon (e.g. your wireless router) automatically whenever the ethernet cable is connected. The configuration could take some seconds depending on the responsiveness of your router.</td>
+    <td><i>dhcp=&lt;0|1&gt;</i></td>
+    <td>if enabled (default), the Host IP, Network Mask and Gateway address will be requested from a DHCP Daemon (e.g. your wireless router) automatically whenever the ethernet cable is connected. The configuration could take some seconds depending on the responsiveness of your router.</td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>local_ip=&lt;ip&gt;</i></td>
-    <td class="TABCOLOR2">Sets the IP address of your MIDIbox NG directly if <i>dhcp=0</i></td>
+    <td><i>local_ip=&lt;ip&gt;</i></td>
+    <td>Sets the IP address of your MIDIbox NG directly if <i>dhcp=0</i></td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>netmask=&lt;mask&gt;</i></td>
-    <td class="TABCOLOR2">Sets the netmask of your MIDIbox NG directly if <i>dhcp=0</i></td>
+    <td><i>netmask=&lt;mask&gt;</i></td>
+    <td>Sets the netmask of your MIDIbox NG directly if <i>dhcp=0</i></td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>gateway=&lt;ip&gt;</i></td>
-    <td class="TABCOLOR2">Sets the IP address of the gateway (typically your router) directly if <i>dhcp=0</i></td>
+    <td><i>gateway=&lt;ip&gt;</i></td>
+    <td>Sets the IP address of the gateway (typically your router) directly if <i>dhcp=0</i></td>
   </tr>
 </table>
 
@@ -1758,30 +1758,30 @@ The ETH command allows to configure the ethernet interface of the MBHP_CORE_LPC1
 The OSC command configures the OSC ports. More details about the MIOS32 based OSC implementation can be found [at this page](midibox_osc.html).\
 List of parameters:
 Each OSC port has an individual remote IP, a remote port (to which OSC packets will be sent) and a local port (from which OSC packets will be received):
-<table width="100%" border="0" cellspacing="5" cellpadding="0">
+<table class="ref" width="100%" border cellspacing="0" cellpadding="0">
   <tr>
-    <th width="150">OSC Command
+    <th>OSC Command
     </th><th>Description
   </th></tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>n=&lt;1..4&gt;</i></td>
-    <td class="TABCOLOR2">Specifies the OSC port which should be configured (1..4)</td>
+    <td><i>n=&lt;1..4&gt;</i></td>
+    <td>Specifies the OSC port which should be configured (1..4)</td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>remote_ip=&lt;ip&gt;</i></td>
-    <td class="TABCOLOR2">Sets the remote IP assigned to the OSC port (e.g. the IP of your iPad)</td>
+    <td><i>remote_ip=&lt;ip&gt;</i></td>
+    <td>Sets the remote IP assigned to the OSC port (e.g. the IP of your iPad)</td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>remote_port=&lt;ip&gt;</i></td>
-    <td class="TABCOLOR2">Sets the remote port to which OSC packets will be sent</td>
+    <td><i>remote_port=&lt;ip&gt;</i></td>
+    <td>Sets the remote port to which OSC packets will be sent</td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>local_port=&lt;ip&gt;</i></td>
-    <td class="TABCOLOR2">Sets the local port from which OSC packets will be received</td>
+    <td><i>local_port=&lt;ip&gt;</i></td>
+    <td>Sets the local port from which OSC packets will be received</td>
   </tr>
   <tr>
-    <td class="TABCOLOR2" width="150"><i>transfer_mode=&lt;format&gt;</i></td>
-    <td class="TABCOLOR2">Following transfer formats are currently supported:
+    <td><i>transfer_mode=&lt;format&gt;</i></td>
+    <td>Following transfer formats are currently supported:
       <ul class="CL">
         <li><i>MIDI</i>: MIDI events are bundled into MIDI elements
         </li><li><i>Int</i>: uses human readable pathes, values are in integer format

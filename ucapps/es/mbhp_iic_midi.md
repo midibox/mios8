@@ -208,93 +208,26 @@ implementaci&oacute;n de un MIDI merger, ya que para todos los paquetes
 aparte de SysEx, las corrientes de redirecci&oacute;n no tienen que ser
 bloqueadas - MBHP_IIC_MIDI
 transmite el evento MIDI completo:<br>
-s    </p><table border="0" cellpadding="1" cellspacing="1" width="100%">
-  <tbody><tr>
-    <td class="TABCOLOR1"><span class="fs-small"><strong>Tipo</strong></span></td>
-    <td class="TABCOLOR1"><span class="fs-small"><strong>Tama&ntilde;o</strong></span></td>
-    <td class="TABCOLOR1"><span class="fs-small"><strong>Descripci&oacute;n</strong></span></td>
-  </tr>
-  <tr>
-    <td class="TABCOLOR2">0x00</td>
-    <td class="TABCOLOR2">3</td>
-    <td class="TABCOLOR2">No paquete - todo los bytes son cero</td>
-  </tr><tr>
-  </tr><tr>
-    <td class="TABCOLOR2">0x01</td>
-    <td class="TABCOLOR2">3</td>
-    <td class="TABCOLOR2">reservado</td>
-  </tr><tr>
-  </tr><tr>
-    <td class="TABCOLOR2">0x02</td>
-    <td class="TABCOLOR2">2</td>
-    <td class="TABCOLOR2">mensajes de dos bytes comunes de sistema como MTC, Song Select, etc.</td>
-  </tr><tr>
-  </tr><tr>
-    <td class="TABCOLOR2">0x03</td>
-    <td class="TABCOLOR2">3</td>
-    <td class="TABCOLOR2">mensajes de tres bytes comunes de sistema como SPP, etc.</td>
-  </tr><tr>
-  </tr><tr>
-    <td class="TABCOLOR2">0x04</td>
-    <td class="TABCOLOR2">3</td>
-    <td class="TABCOLOR2">SysEx comienza o contin&uacute;a</td>
-  </tr><tr>
-  </tr><tr>
-    <td class="TABCOLOR2">0x05</td>
-<td class="TABCOLOR2">1</td>
-    <td class="TABCOLOR2">mensaje de un solo byte com&uacute;n de sistema o que env&iacute;a sysex con el siguiente byte solo</td>
-  </tr><tr>
-  </tr><tr>
-    <td class="TABCOLOR2">0x06</td>
-    <td class="TABCOLOR2">2</td>
-    <td class="TABCOLOR2">SysEx env&iacute;a con los siguientes dos bytes</td>
-  </tr><tr>
-  </tr><tr>
-    <td class="TABCOLOR2">0x07</td>
-    <td class="TABCOLOR2">3</td>
-    <td class="TABCOLOR2">SysEx&nbsp;env&iacute;a con los siguientes tres bytes</td>
-  </tr><tr>
-  </tr><tr>
-    <td class="TABCOLOR2">0x08</td>
-    <td class="TABCOLOR2">3</td>
-    <td class="TABCOLOR2">Nota Off</td>
-  </tr><tr>
-  </tr><tr>
-    <td class="TABCOLOR2">0x09</td>
-    <td class="TABCOLOR2">3</td>
-    <td class="TABCOLOR2">Nota On</td>
-  </tr><tr>
-  </tr><tr>
-    <td class="TABCOLOR2">0x0a</td>
-    <td class="TABCOLOR2">3</td>
-    <td class="TABCOLOR2">Presi&oacute;n multi-tecla</td>
-  </tr><tr>
-  </tr><tr>
-    <td class="TABCOLOR2">0x0b</td>
-    <td class="TABCOLOR2">3</td>
-    <td class="TABCOLOR2">Cambio de Control</td>
-  </tr><tr>
-  </tr><tr>
-    <td class="TABCOLOR2">0x0c</td>
-    <td class="TABCOLOR2">2</td>
-    <td class="TABCOLOR2">Cambio de programa</td>
-  </tr><tr>
-  </tr><tr>
-    <td class="TABCOLOR2">0x0d</td>
-    <td class="TABCOLOR2">2</td>
-    <td class="TABCOLOR2">Presi&oacute;n de Canal</td>
-  </tr><tr>
-  </tr><tr>
-    <td class="TABCOLOR2">0x0e</td>
-    <td class="TABCOLOR2">3</td>
-    <td class="TABCOLOR2">Cambio de PitchBend</td>
-  </tr><tr>
-  </tr><tr>
-    <td class="TABCOLOR2">0x0f</td>
-    <td class="TABCOLOR2">1</td>
-    <td class="TABCOLOR2">&Uacute;nico Byte</td>
-  </tr><tr>
-</tr></tbody></table>
+s    </p>
+<!-- TABLE files bold=0 -->
+! Tipo | Tama&ntilde;o | Descripci&oacute;n
+0x00 | 3 | No paquete - todo los bytes son cero
+0x01 | 3 | reservado
+0x02 | 2 | mensajes de dos bytes comunes de sistema como MTC, Song Select, etc.
+0x03 | 3 | mensajes de tres bytes comunes de sistema como SPP, etc.
+0x04 | 3 | SysEx comienza o contin&uacute;a
+0x05 | 1 | mensaje de un solo byte com&uacute;n de sistema o que env&iacute;a sysex con el siguiente byte solo
+0x06 | 2 | SysEx env&iacute;a con los siguientes dos bytes
+0x07 | 3 | SysEx&nbsp;env&iacute;a con los siguientes tres bytes
+0x08 | 3 | Nota Off
+0x09 | 3 | Nota On
+0x0a | 3 | Presi&oacute;n multi-tecla
+0x0b | 3 | Cambio de Control
+0x0c | 2 | Cambio de programa
+0x0d | 2 | Presi&oacute;n de Canal
+0x0e | 3 | Cambio de PitchBend
+0x0f | 1 | &Uacute;nico Byte
+<!-- /TABLE -->
   </dd>
 </dl>
 
@@ -341,59 +274,28 @@ segundo:<br>
 <dl>
    <dt></dt><h2>  Descarga </h2>
    <dd>
-   </dd><dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
-    <tbody><tr>
-      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">los datos PCB se pueden visionar, modificar y convertir con <a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>M&oacute;dulo</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Esquema</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Datos de base</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Vista R&aacute;pida</strong></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><i>MBHP_IIC_MIDI</i></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_iic_midi.pdf">mbhp_iic_midi.pdf</a></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_iic_midi_v3.brd">mbhp_iic_midi_v3.brd</a></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_iic_midi_v3.gif">mbhp_iic_midi_v3.gif</a></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><i>MBHP_IIC_MIDI</i></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_iic_midi_out_only.pdf">mbhp_iic_midi_out_only.pdf</a></td>
-      <td class="TABCOLOR2">no planeado</td>
-      <td class="TABCOLOR2">-</td>
-    </tr>
-  </tbody></table></dd>
-  <dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
-    <tbody><tr>
-      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">Firmware</span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Archivo</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Tama&ntilde;o</strong></span></td>
-      <td class="TABCOLOR1" nowrap="nowrap"><span class="fs-small"><strong>Descripci&oacute;n</strong></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_iic_midi_v1_0c.zip">mbhp_iic_midi_v1_0c.zip</a></td>
-      <td class="TABCOLOR2">23k</td>
-      <td class="TABCOLOR2">Este paquete contiene el firmware precompilado y el c&oacute;digo fuente de para el PIC16F88</td>
-    </tr>
-  </tbody></table></dd>
-  <dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
-    <tbody><tr>
-      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">Informaci&oacute;n adicional</span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Archivo</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Tama&ntilde;o</strong></span></td>
-      <td class="TABCOLOR1" nowrap="nowrap"><span class="fs-small"><strong>Descripci&oacute;n</strong></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_iic_midi_orderlist.txt">mbhp_iic_midi_orderlist.txt</a></td>
-      <td class="TABCOLOR2">1k</td>
-      <td class="TABCOLOR2"><a href="https://www.reichelt.de/" target="_blank">lista de pedido Reichelt</a></td>
-    </tr>
-  </tbody></table></dd></dl>
+   </dd><dd><p class="DESC"><span class="fs-medium">los datos PCB se pueden visionar, modificar y convertir con <a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a></span></p>
+
+<!-- TABLE files bold=0 -->
+! M&oacute;dulo | Esquema | Datos de base | Vista R&aacute;pida
+<i>MBHP_IIC_MIDI</i> | <a href="mbhp/mbhp_iic_midi.pdf">mbhp_iic_midi.pdf</a> | <a href="mbhp/mbhp_iic_midi_v3.brd">mbhp_iic_midi_v3.brd</a> | <a href="mbhp/mbhp_iic_midi_v3.gif">mbhp_iic_midi_v3.gif</a>
+<i>MBHP_IIC_MIDI</i> | <a href="mbhp/mbhp_iic_midi_out_only.pdf">mbhp_iic_midi_out_only.pdf</a> | no planeado | -
+<!-- /TABLE -->
+</dd>
+  <dd>
+<!-- TABLE files bold=0 -->
+# Firmware
+! Archivo | Tama&ntilde;o | Descripci&oacute;n
+<a href="mbhp/mbhp_iic_midi_v1_0c.zip">mbhp_iic_midi_v1_0c.zip</a> | 23k | Este paquete contiene el firmware precompilado y el c&oacute;digo fuente de para el PIC16F88
+<!-- /TABLE -->
+</dd>
+  <dd>
+<!-- TABLE files bold=0 -->
+# Informaci&oacute;n adicional
+! Archivo | Tama&ntilde;o | Descripci&oacute;n
+<a href="mbhp/mbhp_iic_midi_orderlist.txt">mbhp_iic_midi_orderlist.txt</a> | 1k | <a href="https://www.reichelt.de/" target="_blank">lista de pedido Reichelt</a>
+<!-- /TABLE -->
+</dd></dl>
 
 <dl>
   <dt></dt><h2>  Probando </h2>

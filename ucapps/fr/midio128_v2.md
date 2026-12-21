@@ -287,7 +287,7 @@ aident &agrave; isoler la MIDIO128 d'autres mat&eacute;riels critiques.</p>
       <td class="TABCOLOR2">Firmware pour le PIC16F877 (d&eacute;pass&eacute;, n'utilisez pas ce micro-contr&ocirc;leur pour de nouvelles MIDIbox!)</td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="midio128_changelog.html">ChangeLog</a></td>
+      <td class="TABCOLOR2"><a href="midio128_v2_changelog.html">ChangeLog</a></td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">Le ChangeLog de la MIDIO128&nbsp;</td>
     </tr>

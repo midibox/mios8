@@ -3,8 +3,6 @@
 # Work in progress
 
 Following MIDIbox projects are currently under development:
-- **[MIDIbox NG](midibox_ng.html)**\
-  Will replace various PIC based MIDIbox controller projects.
 - **<a href="https://forum.midibox.org/t/midibox-kb/16560" target="_blank">MIDIbox KB</a>**\
   Keyboard controller, could also be merged with MIDIbox NG later.
 - **[MIDIbox CV V2](midibox_cv_v2.html)**\

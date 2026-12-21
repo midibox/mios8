@@ -2,7 +2,7 @@
 
 # MIDIbox Hardware Platform, USB Module
 
-<div><img src="mbhp/mbhp_usb.jpg" width="512" height="384"></div>
+<div><img class="full" src="mbhp/mbhp_usb.jpg" width="512" height="384"></div>
 
 Note that meanwhile a better solution has been found: [MBHP_USB_GM5](mbhp_usb_gm5.html)
 
@@ -38,81 +38,33 @@ If you are searching for a cheap alternative, buy a <a href="https://www.m-audio
 <dl>
    <dt><h2>  Download </h2></dt>
    <dd>
-   <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
-    <tr>
-      <td colspan="4" class="TABCOLOR1">PCB data, can be viewed, modified and converted with <a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a>. The .pdf based schematic has been created with <a href="https://opencircuitdesign.com/xcircuit" target="_blank">xcircuit</a>. There are no special eagle schematics available, since components have been netlisted in the .brd file directly!</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Module</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Schematic</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Layout Data</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Quick-view</strong></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><i>MBHP_USB_V1</i></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_usb.pdf">mbhp_usb.pdf</a></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_usb_v1b.brd">mbhp_usb_v1b.brd</a></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_usb_v1b.gif">mbhp_usb_v1b.gif</a></td>
-    </tr>
-    <tr>
-      <td colspan="4" class="TABCOLOR2"><b>Note:</b> the difference between mbhp_usb_v1 and mbhp_usb_v1b: we forgot to enter the "ratsnest" command before saving the file, therefore the ground plane wasn't visible as well as the connection between pin 3 and 4 of IC2. If you've created your own PCB, check that these pins are connected to ground. If you've ordered a premade PCB from Mike, you will notice that this connection is already there.</td></tr>
-    <tr>
-      <td class="TABCOLOR2"><i>MBHP_USB mini</i></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_usb_mini.pdf">mbhp_usb_mini.pdf</a></td>
-      <td class="TABCOLOR2">---</td>
-      <td class="TABCOLOR2">---</td>
-    </tr>
-  </table></dd>
-  <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
-    <tr>
-      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">Firmware</span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>File</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Size</strong></span></td>
-      <td nowrap class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_usb_v1_2.zip">mbhp_usb_v1_2.zip</a></td>
-      <td class="TABCOLOR2">453k</td>
-      <td class="TABCOLOR2">This package contains the precompiled firmware, the source code and the EZ-USB control panel. Note that the EEPROM can only be burned under Windows with the EZ-USB application.<br>New: v1_2 contains a .syx file which can be downloaded via a MIOS core. A description about the various files has been added. Difference between v1_1 and v1_2: each port is buffered with 128 bytes now!</td>
-    </tr>
-  </table></dd>
-  <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
-    <tr>
-      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">Additional informations</span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>File</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Size</strong></span></td>
-      <td nowrap class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_usb_orderlist.txt">mbhp_usb_orderlist.txt</a></td>
-      <td class="TABCOLOR2">1k</td>
-      <td class="TABCOLOR2"><a href="https://www.reichelt.de/" target="_blank">Reichelt</a> orderlist</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_usb_connections_case1.pdf">mbhp_usb_connections_case1.pdf</a></td>
-      <td class="TABCOLOR2">5k</td>
-      <td class="TABCOLOR2">How to connect 1 core module and one MIDI keyboard</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_usb_connections_case2.pdf">mbhp_usb_connections_case2.pdf</a></td>
-      <td class="TABCOLOR2">5k</td>
-      <td class="TABCOLOR2">How to connect 2 core modules</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_usb_connections_case3.pdf">mbhp_usb_connections_case3.pdf</a></td>
-      <td class="TABCOLOR2">5k</td>
-      <td class="TABCOLOR2">How to use the module standalone</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_usb_connections_case4.pdf">mbhp_usb_connections_case4.pdf</a></td>
-      <td class="TABCOLOR2">5k</td>
-      <td class="TABCOLOR2">How to power a core module via USB</td>
-    </tr>
-  </table></dd>
+   <dd><p class="DESC">PCB data, can be viewed, modified and converted with <a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a>. The .pdf based schematic has been created with <a href="https://opencircuitdesign.com/xcircuit" target="_blank">xcircuit</a>. There are no special eagle schematics available, since components have been netlisted in the .brd file directly!</p>
+
+<!-- TABLE files bold=0 -->
+! Module | Schematic | Layout Data | Quick-view
+<i>MBHP_USB_V1</i> | <a href="mbhp/mbhp_usb.pdf">mbhp_usb.pdf</a> | <a href="mbhp/mbhp_usb_v1b.brd">mbhp_usb_v1b.brd</a> | <a href="mbhp/mbhp_usb_v1b.gif">mbhp_usb_v1b.gif</a>
+<i>MBHP_USB mini</i> | <a href="mbhp/mbhp_usb_mini.pdf">mbhp_usb_mini.pdf</a> | --- | ---
+<!-- /TABLE -->
+<p class="DESC"><b>Note:</b> the difference between mbhp_usb_v1 and mbhp_usb_v1b: we forgot to enter the "ratsnest" command before saving the file, therefore the ground plane wasn't visible as well as the connection between pin 3 and 4 of IC2. If you've created your own PCB, check that these pins are connected to ground. If you've ordered a premade PCB from Mike, you will notice that this connection is already there.</p>
+</dd>
+  <dd>
+<!-- TABLE files bold=0 -->
+# Firmware
+! File | Size | Description
+<a href="mbhp/mbhp_usb_v1_2.zip">mbhp_usb_v1_2.zip</a> | 453k | This package contains the precompiled firmware, the source code and the EZ-USB control panel. Note that the EEPROM can only be burned under Windows with the EZ-USB application.<br>New: v1_2 contains a .syx file which can be downloaded via a MIOS core. A description about the various files has been added. Difference between v1_1 and v1_2: each port is buffered with 128 bytes now!
+<!-- /TABLE -->
+</dd>
+  <dd>
+<!-- TABLE files bold=0 -->
+# Additional informations
+! File | Size | Description
+<a href="mbhp/mbhp_usb_orderlist.txt">mbhp_usb_orderlist.txt</a> | 1k | <a href="https://www.reichelt.de/" target="_blank">Reichelt</a> orderlist
+<a href="mbhp/mbhp_usb_connections_case1.pdf">mbhp_usb_connections_case1.pdf</a> | 5k | How to connect 1 core module and one MIDI keyboard
+<a href="mbhp/mbhp_usb_connections_case2.pdf">mbhp_usb_connections_case2.pdf</a> | 5k | How to connect 2 core modules
+<a href="mbhp/mbhp_usb_connections_case3.pdf">mbhp_usb_connections_case3.pdf</a> | 5k | How to use the module standalone
+<a href="mbhp/mbhp_usb_connections_case4.pdf">mbhp_usb_connections_case4.pdf</a> | 5k | How to power a core module via USB
+<!-- /TABLE -->
+</dd>
   </dd>
 </dl>
 
@@ -120,58 +72,20 @@ If you are searching for a cheap alternative, buy a <a href="https://www.m-audio
    <dt><h2>  Available Ports </h2></dt>
    <dd>
 <p class="DESC">Following interfaces are provided by the USB module:</p>
-  <dd><table class="BOX" width="100%" border="1" cellspacing="5" cellpadding="0">
-    <tr>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Name</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>No. of pins</strong></span></td>
-      <td nowrap class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2">J1</td>
-      <td class="TABCOLOR2">2</td>
-      <td class="TABCOLOR2">External power supply port. Can either be used to power the USB module from external if the Vout of your computer or especially laptop is not "strong" enough (in this case the Power Supply Jumper near by the USB port should be opened!) or this port can be used to power a core module (in this case the Power Supply Jumper near by the USB port should be closed!)</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2">J2</td>
-      <td class="TABCOLOR2">2</td>
-      <td class="TABCOLOR2">Connection to a Power-LED. Recommented for debugging!</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2">J3</td>
-      <td class="TABCOLOR2">4</td>
-      <td class="TABCOLOR2">IIC port for future extensions (e.g an Audio Device)</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2">J4</td>
-      <td class="TABCOLOR2">2</td>
-      <td class="TABCOLOR2">MIDI-In indicator LED for port #1</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2">J5</td>
-      <td class="TABCOLOR2">2</td>
-      <td class="TABCOLOR2">MIDI-Out indicator LED for port #1</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2">J6</td>
-      <td class="TABCOLOR2">2</td>
-      <td class="TABCOLOR2">MIDI-In indicator LED for port #2</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2">J7</td>
-      <td class="TABCOLOR2">2</td>
-      <td class="TABCOLOR2">MIDI-Out indicator LED for port #2</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2">J8</td>
-      <td class="TABCOLOR2">4</td>
-      <td class="TABCOLOR2">Direct link to J11 of a core module, port #1. Note: the Vd pin (+5V) should not be connected to avoid power problems. If you would like to supply the core module, use J1 instead.</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2">J9</td>
-      <td class="TABCOLOR2">4</td>
-      <td class="TABCOLOR2">Direct link to J11 of a core module, port #2</td>
-    </tr>
-  </table></dd>
+  <dd>
+<!-- TABLE pins -->
+! Name | No. of pins | Description
+J1 | 2 | External power supply port. Can either be used to power the USB module from external if the Vout of your computer or especially laptop is not "strong" enough (in this case the Power Supply Jumper near by the USB port should be opened!) or this port can be used to power a core module (in this case the Power Supply Jumper near by the USB port should be closed!)
+J2 | 2 | Connection to a Power-LED. Recommented for debugging!
+J3 | 4 | IIC port for future extensions (e.g an Audio Device)
+J4 | 2 | MIDI-In indicator LED for port #1
+J5 | 2 | MIDI-Out indicator LED for port #1
+J6 | 2 | MIDI-In indicator LED for port #2
+J7 | 2 | MIDI-Out indicator LED for port #2
+J8 | 4 | Direct link to J11 of a core module, port #1. Note: the Vd pin (+5V) should not be connected to avoid power problems. If you would like to supply the core module, use J1 instead.
+J9 | 4 | Direct link to J11 of a core module, port #2
+<!-- /TABLE -->
+</dd>
   </dd>
 </dl>
 
@@ -186,47 +100,20 @@ If you are searching for a cheap alternative, buy a <a href="https://www.m-audio
   <dt><h2>  Soldering Guide </h2></dt>
   <dd>
 <p class="DESC">Here are some photos made with the first protype. Note that the final layout "mbhp_usb_v1" looks different. Comments will be added as soon as I've soldered the PCB from Mike.</p>
-  <dd><table cellspacing="0" cellpadding="0">
-    <tr>
-      <td><img src="mbhp/mbhp_usb_1.jpg" width="512" height="384" border="0" alt=""></td>
-    </tr>
-    <tr>
-      <td><img src="mbhp/mbhp_usb_2.jpg" width="512" height="384" border="0" alt=""></td>
-    </tr>
-    <tr>
-      <td><img src="mbhp/mbhp_usb_3.jpg" width="512" height="384" border="0" alt=""></td>
-    </tr>
-    <tr>
-      <td><img src="mbhp/mbhp_usb_4.jpg" width="512" height="384" border="0" alt=""></td>
-    </tr>
-    <tr>
-      <td><img src="mbhp/mbhp_usb_5.jpg" width="512" height="384" border="0" alt=""></td>
-    </tr>
-    <tr>
-      <td><img src="mbhp/mbhp_usb_6.jpg" width="512" height="384" border="0" alt=""></td>
-    </tr>
-    <tr>
-      <td><img src="mbhp/mbhp_usb_7.jpg" width="512" height="384" border="0" alt=""></td>
-    </tr>
-    <tr>
-      <td><img src="mbhp/mbhp_usb_8.jpg" width="512" height="384" border="0" alt=""></td>
-    </tr>
-    <tr>
-      <td><img src="mbhp/mbhp_usb_9.jpg" width="512" height="384" border="0" alt=""></td>
-    </tr>
-    <tr>
-      <td><img src="mbhp/mbhp_usb_10.jpg" width="512" height="384" border="0" alt=""></td>
-    </tr>
-    <tr>
-      <td><img src="mbhp/mbhp_usb_11.jpg" width="512" height="384" border="0" alt=""></td>
-    </tr>
-    <tr>
-      <td><img src="mbhp/mbhp_usb_12.jpg" width="512" height="384" border="0" alt=""></td>
-    </tr>
-    <tr>
-      <td><img src="mbhp/mbhp_usb_13.jpg" width="512" height="384" border="0" alt=""></td>
-    </tr>
-  </table></dd>
+  <dd><p><img src="mbhp/mbhp_usb_1.jpg" width="512" height="384" border="0" alt=""></p>
+<p><img src="mbhp/mbhp_usb_2.jpg" width="512" height="384" border="0" alt=""></p>
+<p><img src="mbhp/mbhp_usb_3.jpg" width="512" height="384" border="0" alt=""></p>
+<p><img src="mbhp/mbhp_usb_4.jpg" width="512" height="384" border="0" alt=""></p>
+<p><img src="mbhp/mbhp_usb_5.jpg" width="512" height="384" border="0" alt=""></p>
+<p><img src="mbhp/mbhp_usb_6.jpg" width="512" height="384" border="0" alt=""></p>
+<p><img src="mbhp/mbhp_usb_7.jpg" width="512" height="384" border="0" alt=""></p>
+<p><img src="mbhp/mbhp_usb_8.jpg" width="512" height="384" border="0" alt=""></p>
+<p><img src="mbhp/mbhp_usb_9.jpg" width="512" height="384" border="0" alt=""></p>
+<p><img src="mbhp/mbhp_usb_10.jpg" width="512" height="384" border="0" alt=""></p>
+<p><img src="mbhp/mbhp_usb_11.jpg" width="512" height="384" border="0" alt=""></p>
+<p><img src="mbhp/mbhp_usb_12.jpg" width="512" height="384" border="0" alt=""></p>
+<p><img src="mbhp/mbhp_usb_13.jpg" width="512" height="384" border="0" alt=""></p>
+</dd>
   </dd>
 </dl>
 

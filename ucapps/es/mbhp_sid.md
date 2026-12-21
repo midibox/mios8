@@ -78,138 +78,65 @@ En cualquier caso, se pueden seguir usando los m&oacute;dulos viejos. Se ha crea
 <dl>
   <dt></dt><h2>  Descarga </h2>
   <dd>
-  </dd><dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
-    <tbody><tr>
-      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">Los datos PCB se pueden ver, modificar y convertir con <a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>M&oacute;dulo</strong></span></td><td class="TABCOLOR1"><span class="fs-small"><strong>Esquema</strong></span></td><td class="TABCOLOR1"><span class="fs-small"><strong>Datos de Base</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Vista r&aacute;pida</strong></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><i>MBHP_SID_V3</i></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_sid_v3.pdf">mbhp_sid_v3.pdf</a></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_sid_v3.brd">mbhp_sid_v3.brd</a></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_sid_v3.gif">mbhp_sid_v3.gif</a></td>
-    </tr>
-  </tbody></table></dd>
-  <dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
-    <tbody><tr>
-      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">Informaci&oacute;n adicional</span></td></tr><tr><td class="TABCOLOR1"><span class="fs-small"><strong>Archivo</strong></span></td><td class="TABCOLOR1"><span class="fs-small"><strong>Tama&ntilde;o</strong></span></td><td class="TABCOLOR1" nowrap="nowrap"><span class="fs-small"><strong><span style="text-decoration: underline;">Descripci&oacute;n</span></strong></span></td></tr><tr><td class="TABCOLOR2"><a href="mbhp/mbhp_sid_orderlist.txt">mbhp_sid_orderlist.txt</a></td>
-      <td class="TABCOLOR2">1k</td>
-      <td class="TABCOLOR2"><a href="https://www.reichelt.de/" target="_blank">Lista de pedido para Reichelt</a></td></tr><tr><td class="TABCOLOR2"><a href="mbhp/mbhp_sid_c64_psu.pdf">mbhp_sid_c64_psu.pdf</a></td>
-      <td class="TABCOLOR2">5k</td>
-      <td class="TABCOLOR2">C&oacute;mo conectar la unidad de alimentaci&oacute;n C64 con el core y el m&oacute;dulo SID</td></tr><tr><td class="TABCOLOR2"><a href="mbhp/mbhp_4xsid_c64_psu_optimized.pdf">mbhp_4xsid_c64_psu_optimized.pdf</a></td>
-      <td class="TABCOLOR2">5k</td>
-      <td class="TABCOLOR2">Como conectar la unidad de alimentaci&oacute;n C64 con el <a href="midibox_sid_csB.html">MIDIbox SID CS Step B</a> (versi&oacute;n optimizada para mejor se&ntilde;al/ratio de ruido)</td>
-    </tr>
-  </tbody></table></dd>
+  </dd><dd><p class="DESC"><span class="fs-medium">Los datos PCB se pueden ver, modificar y convertir con <a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a></span></p>
+
+<!-- TABLE files bold=0 -->
+! M&oacute;dulo | Esquema | Datos de Base | Vista r&aacute;pida
+<i>MBHP_SID_V3</i> | <a href="mbhp/mbhp_sid_v3.pdf">mbhp_sid_v3.pdf</a> | <a href="mbhp/mbhp_sid_v3.brd">mbhp_sid_v3.brd</a> | <a href="mbhp/mbhp_sid_v3.gif">mbhp_sid_v3.gif</a>
+<!-- /TABLE -->
+</dd>
+  <dd>
+<!-- TABLE files bold=0 -->
+# Informaci&oacute;n adicional
+! Archivo | Tama&ntilde;o | Descripci&oacute;n
+<a href="mbhp/mbhp_sid_orderlist.txt">mbhp_sid_orderlist.txt</a> | 1k | <a href="https://www.reichelt.de/" target="_blank">Lista de pedido para Reichelt</a>
+<a href="mbhp/mbhp_sid_c64_psu.pdf">mbhp_sid_c64_psu.pdf</a> | 5k | C&oacute;mo conectar la unidad de alimentaci&oacute;n C64 con el core y el m&oacute;dulo SID
+<a href="mbhp/mbhp_4xsid_c64_psu_optimized.pdf">mbhp_4xsid_c64_psu_optimized.pdf</a> | 5k | Como conectar la unidad de alimentaci&oacute;n C64 con el <a href="midibox_sid_csB.html">MIDIbox SID CS Step B</a> (versi&oacute;n optimizada para mejor se&ntilde;al/ratio de ruido)
+<!-- /TABLE -->
+</dd>
 </dl>
 
 <dl>
    <dt></dt><h2>  Puertos disponibles </h2>
    <dd>
 <p class="DESC">El m&oacute;dulo SID da las siguientes interfaces:</p>
-  </dd><dd><table class="BOX" border="1" cellpadding="0" cellspacing="5" width="100%">
-    <tbody><tr>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Nombre</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>No.de pins</strong></span></td>
-      <td class="TABCOLOR1" nowrap="nowrap"><span class="fs-small"><strong>Descripci&oacute;n</strong></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2">J1</td>
-      <td class="TABCOLOR2">2</td>
-      <td class="TABCOLOR2">Conexi&oacute;n
-a la fuente de alimentaci&oacute;n. Se pueden usar indistintamente la
-salida de un transformador de 15V o un cargador . No importa si es AC o
-DC, ya que el rectificador de detr&aacute;s de J1 convierte a DC.
-Tampoco hay que tener en cuenta la polaridad&nbsp;. </td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2">J2</td>
-      <td class="TABCOLOR2">8</td>
-      <td class="TABCOLOR2">J2
-suministra al m&oacute;dulo SID 5V del m&oacute;dulo core y recibe las
-se&ntilde;ales seriales. Recuerda que para obtener el mejor ratio
-se&ntilde;al-ruido hay que conectar los pines de &nbsp;Tierra +5V
-directamente a J2 del m&oacute;dulo core, como se muestra en estos
-esquemas: <a href="mbhp/mbhp_sid_c64_psu.pdf">mbhp_sid_c64_psu.pdf</a> y <a href="mbhp/mbhp_4xsid_c64_psu_optimized.pdf">mbhp_4xsid_c64_psu_optimized.pdf</a>
-. </td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2">J3</td>
-      <td class="TABCOLOR2">2</td>
-      <td class="TABCOLOR2">El Audio Out del m&oacute;dulo SID (ver descripci&oacute;n arriba).</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2">J4</td>
-      <td class="TABCOLOR2">2</td>
-      <td class="TABCOLOR2">El Audio In&nbsp;del m&oacute;dulo SID (ver descripci&oacute;n arriba).</td>
-    </tr>
-  </tbody></table></dd>
+  </dd><dd>
+<!-- TABLE pins -->
+! Nombre | No.de pins | Descripci&oacute;n
+J1 | 2 | Conexi&oacute;n a la fuente de alimentaci&oacute;n. Se pueden usar indistintamente la salida de un transformador de 15V o un cargador . No importa si es AC o DC, ya que el rectificador de detr&aacute;s de J1 convierte a DC. Tampoco hay que tener en cuenta la polaridad&nbsp;.
+J2 | 8 | J2 suministra al m&oacute;dulo SID 5V del m&oacute;dulo core y recibe las se&ntilde;ales seriales. Recuerda que para obtener el mejor ratio se&ntilde;al-ruido hay que conectar los pines de &nbsp;Tierra +5V directamente a J2 del m&oacute;dulo core, como se muestra en estos esquemas: <a href="mbhp/mbhp_sid_c64_psu.pdf">mbhp_sid_c64_psu.pdf</a> y <a href="mbhp/mbhp_4xsid_c64_psu_optimized.pdf">mbhp_4xsid_c64_psu_optimized.pdf</a> .
+J3 | 2 | El Audio Out del m&oacute;dulo SID (ver descripci&oacute;n arriba).
+J4 | 2 | El Audio In&nbsp;del m&oacute;dulo SID (ver descripci&oacute;n arriba).
+<!-- /TABLE -->
+</dd>
 </dl>
 
 <dl>
    <dt></dt><h2>  Componentes utilizados </h2>
    <dd>
 <p class="DESC">Aqu&iacute; hay una lista de los componentes utilizados. Puedes encontrar una lista de pedido completa para <a href="https://www.reichelt.de" target="_blank">Reichelt</a> pulsando <a href="mbhp/mbhp_sid_orderlist.txt">aqu&iacute;</a>, lista de partes Mouser para US: ver <a href="http://mbhp.coinoptech.com" target="_blank">Website de SmashTV</a>, si tienes una lista de pedido para un distribuidor de tu pa&iacute;s, si&eacute;ntete libre de publicarlo en esta web!</p>
-  </dd><dd><table class="BOX" border="1" cellpadding="0" cellspacing="5" width="100%">
-    <tbody><tr>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Nombre de Parte</strong></span></td><td class="TABCOLOR1"><span class="fs-small"><strong>Valor</strong></span></td>
-      <td class="TABCOLOR1" nowrap="nowrap"><span class="fs-small"><strong>Descripci&oacute;n</strong></span></td></tr><tr><td class="TABCOLOR2">IC1</td>
-      <td class="TABCOLOR2">6581 o 8580</td>
-      <td class="TABCOLOR2">El
-famoso SID, que ha sido desafortunadamente descontinuado, pero se puede
-sacar de cualquier C64. Si no tienes una computadora personal C64, es
-posible que puedas encontrar alguna en alg&uacute;n mercadillo o en <a href="https://www.ebay.com" target="_blank">EBay</a> &nbsp;por poco dinero&nbsp; :-)<br>Personalmente prefiero el&nbsp;8580 por sus mejores caracter&iacute;sticas de filtro.</td></tr><tr><td class="TABCOLOR2">IC2/IC3</td>
-      <td class="TABCOLOR2">74HC595</td>
-      <td class="TABCOLOR2">Registros de la salida serial para el reset, direcci&oacute;n y entradas de datos del SID</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2">R2</td>
-      <td class="TABCOLOR2">1k</td>
-      <td class="TABCOLOR2">Hace falta esta resistencia de fuente para la salida de "drenaje abierto" (open-drain) del&nbsp;SID.</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2">todas las dem&aacute;s</td>
-      <td class="TABCOLOR2">ver esquema</td>
-      <td class="TABCOLOR2">ver esquema</td></tr><tr><td class="TABCOLOR2">DIL</td>
-      <td class="TABCOLOR2">SOCKETS</td>
-      <td class="TABCOLOR2">No olvides comprar sockets para los registros shift. Hacen falta sockets 1 de 28 DIL y 2 de 16 pines DIL&nbsp;.</td>
-    </tr>
-  </tbody></table></dd>
+  </dd><dd>
+<!-- TABLE pins -->
+! Nombre de Parte | Valor | Descripci&oacute;n
+IC1 | 6581 o 8580 | El famoso SID, que ha sido desafortunadamente descontinuado, pero se puede sacar de cualquier C64. Si no tienes una computadora personal C64, es posible que puedas encontrar alguna en alg&uacute;n mercadillo o en <a href="https://www.ebay.com" target="_blank">EBay</a> &nbsp;por poco dinero&nbsp; :-)<br>Personalmente prefiero el&nbsp;8580 por sus mejores caracter&iacute;sticas de filtro.
+IC2/IC3 | 74HC595 | Registros de la salida serial para el reset, direcci&oacute;n y entradas de datos del SID
+R2 | 1k | Hace falta esta resistencia de fuente para la salida de "drenaje abierto" (open-drain) del&nbsp;SID.
+todas las dem&aacute;s | ver esquema | ver esquema
+DIL | SOCKETS | No olvides comprar sockets para los registros shift. Hacen falta sockets 1 de 28 DIL y 2 de 16 pines DIL&nbsp;.
+<!-- /TABLE -->
+</dd>
 </dl>
 
 <dl>
   <dt></dt><h2>  Gu&iacute;a de soldadura </h2>
   <dd>
-  </dd><dd><table cellpadding="0" cellspacing="0">
-    <tbody><tr>
-      <td><img src="mbhp/mbhp_sid_v3_1.jpg" border="0" height="368" width="280" alt="Empieza soldando los 3 puentes que te evitar&aacute;n tener que hacer una placa de dos capas."></td>
-      <td class="TABCOLOR2">Empieza
-soldando los 3 puentes que te evitar&aacute;n tener que hacer una placa
-de dos capas. Puedes usar patillas cortadas de resistencias y
-capacitadores, antes de tirarlas :-)</td>
-    </tr>
-    <tr>
-      <td><img src="mbhp/mbhp_sid_v3_2.jpg" border="0" height="270" width="280" alt="Monta todas las partes excepto los tres ICs."></td>
-      <td class="TABCOLOR2">Monta
-todas las partes excepto los tres ICs. Dale energ&iacute;a al
-m&oacute;dulo y comprueba el voltaje entre los pines&nbsp;IC1:Vdd(28) y
-IC1:Vss(14) - deben ser 12V en el 6581 SID y 9V en el 8580 SID.</td>
-    </tr>
-    <tr>
-      <td><img src="mbhp/mbhp_sid_v3_3.jpg" border="0" height="313" width="280" alt="Ahora conecta el puerto J2 del m&oacute;dulo SID con el puerto J10 del m&oacute;dulo core, como se describe en..."></td>
-      <td class="TABCOLOR2">Ahora conecta el puerto J2 del m&oacute;dulo SID con el puerto J10 del m&oacute;dulo core, como se describe en <a href="mbhp/mbhp_sid_c64_psu.pdf">mbhp_sid_c64_psu.pdf</a> y <a href="mbhp/mbhp_4xsid_c64_psu_optimized.pdf">mbhp_4xsid_c64_psu_optimized.pdf</a><br>Asegura los siguientes niveles de voltaje:<br>
-IC1:Vcc(25) - IC1:Vss(14) = 5V<br>
-IC2:Vdd(16) - IC2:Vss(8) = 5V<br>
-IC3:Vdd(16) - IC3:Vss(8) = 5V<br>
-<br>Programa <a href="mios.html">MIOS</a> y el <a href="midibox_sid.html">firmware MIDIbox SID</a> en el PIC como se describe <a href="mios_bootstrap.html">aqu&iacute;</a>,
-coloca los 3 ICs, conecta el Audio Out (J3) con tu amplificador o
-mezclador y conecta tu teclado MIDI, tu MIDIbox o tu ordenador con el
-m&oacute;dulo core.<br>Prep&aacute;rate para una laaarga sesi&oacute;n de noche/d&iacute;a/semana/mes con tu nuevo amigo, &iexcl;el SID! :-)</td>
-    </tr>
-  </tbody></table></dd>
+  </dd><dd>
+<!-- TABLE steps bold=0 -->
+<img src="mbhp/mbhp_sid_v3_1.jpg" height="368" width="280" alt="Empieza soldando los 3 puentes que te evitar&aacute;n tener que hacer una placa de dos capas."> | Empieza soldando los 3 puentes que te evitar&aacute;n tener que hacer una placa de dos capas. Puedes usar patillas cortadas de resistencias y capacitadores, antes de tirarlas :-)
+<img src="mbhp/mbhp_sid_v3_2.jpg" height="270" width="280" alt="Monta todas las partes excepto los tres ICs."> | Monta todas las partes excepto los tres ICs. Dale energ&iacute;a al m&oacute;dulo y comprueba el voltaje entre los pines&nbsp;IC1:Vdd(28) y IC1:Vss(14) - deben ser 12V en el 6581 SID y 9V en el 8580 SID.
+<img src="mbhp/mbhp_sid_v3_3.jpg" height="313" width="280" alt="Ahora conecta el puerto J2 del m&oacute;dulo SID con el puerto J10 del m&oacute;dulo core, como se describe en..."> | Ahora conecta el puerto J2 del m&oacute;dulo SID con el puerto J10 del m&oacute;dulo core, como se describe en <a href="mbhp/mbhp_sid_c64_psu.pdf">mbhp_sid_c64_psu.pdf</a> y <a href="mbhp/mbhp_4xsid_c64_psu_optimized.pdf">mbhp_4xsid_c64_psu_optimized.pdf</a><br>Asegura los siguientes niveles de voltaje:<br> IC1:Vcc(25) - IC1:Vss(14) = 5V<br> IC2:Vdd(16) - IC2:Vss(8) = 5V<br> IC3:Vdd(16) - IC3:Vss(8) = 5V<br> <br>Programa <a href="mios.html">MIOS</a> y el <a href="midibox_sid.html">firmware MIDIbox SID</a> en el PIC como se describe <a href="mios_bootstrap.html">aqu&iacute;</a>, coloca los 3 ICs, conecta el Audio Out (J3) con tu amplificador o mezclador y conecta tu teclado MIDI, tu MIDIbox o tu ordenador con el m&oacute;dulo core.<br>Prep&aacute;rate para una laaarga sesi&oacute;n de noche/d&iacute;a/semana/mes con tu nuevo amigo, &iexcl;el SID! :-)
+<!-- /TABLE -->
+</dd>
 </dl>
 
 <dl>

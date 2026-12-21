@@ -4,7 +4,7 @@
 
 # MIDIbox .syx configuration
 
-Some MIDIbox applications like [MIDIbox Plus](midibox_plus.html), [MIDIbox64](midibox64.html), [MIDIbox64E](midibox64e_changelog.html), [MIDIbox MF](midibox_mf_changelog.html) and [MIDIO128](midio128.html) are providing additional configuration possibilities which are part of a "Bank". In difference to the program code, such memory dumps can be uploaded on-the-fly during runtime, and some of the applications also allow to store the dumps in a [BankStick](mbhp_bankstick.html), so that you are able to switch between different setups very quickly.
+Some MIDIbox applications like [MIDIbox Plus](midibox_plus.html), [MIDIbox64](midibox64.html), [MIDIbox64E](midibox64e_changelog.html), [MIDIbox MF](midibox_mf_changelog.html) and [MIDIO128](midio128_v2.html) are providing additional configuration possibilities which are part of a "Bank". In difference to the program code, such memory dumps can be uploaded on-the-fly during runtime, and some of the applications also allow to store the dumps in a [BankStick](mbhp_bankstick.html), so that you are able to switch between different setups very quickly.
 
 There are two ways to edit the bank content. You can either use the [mk_syx](midibox/mk_syx.zip) or mk_midio128_syx script for a text based configuration (the fastest way to customize a large number of settings), or you can use Serge's vmidibox editors which are described [here](howto_tools_syxedit.html) (GUI based configuration).
 <table align="CENTER" cellspacing="20" cellpadding="0">

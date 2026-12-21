@@ -2,7 +2,7 @@
 
 # MIDIbox Hardware Platform, USB GM5 Module
 
-<div><img src="mbhp/mbhp_usb_gm5_v1_1.jpg" width="500" height="380"></div>
+<div><img class="full" src="mbhp/mbhp_usb_gm5_v1_1.jpg" width="500" height="380"></div>
 
 <dl>
    <dt><h2>  Background Infos </h2></dt>
@@ -18,43 +18,21 @@
 <dl>
    <dt><h2>  Download </h2></dt>
    <dd>
-   <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
-    <tr>
-      <td colspan="4" class="TABCOLOR1">PCB data, can be viewed, modified and converted with <a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a>. The .pdf based schematic has been created with <a href="https://opencircuitdesign.com/xcircuit" target="_blank">xcircuit</a>. There are no special eagle schematics available, since components have been netlisted in the .brd file directly!</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Module</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Schematic</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Layout Data</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Quick-view</strong></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><i>MBHP_USB_GM5_V1_1</i></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_usb_gm5.pdf">mbhp_usb_gm5.pdf</a></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_usb_gm5_v1_2.brd">mbhp_usb_gm5_v1_2.brd</a></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_usb_gm5_v1_2.gif">mbhp_usb_gm5_v1_2.gif</a></td>
-    </tr>
-  </table></dd>
-  <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
-    <tr>
-      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">Additional informations</span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>File</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Size</strong></span></td>
-      <td nowrap class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_usb_gm5_orderlist.txt">mbhp_usb_gm5_orderlist.txt</a></td>
-      <td class="TABCOLOR2">1k</td>
-      <td class="TABCOLOR2"><a href="https://www.reichelt.de/" target="_blank">Reichelt</a> orderlist</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_usb_gm5_4io_board.pdf">mbhp_usb_gm5_4io_board.pdf</a></td>
-      <td class="TABCOLOR2">13k</td>
-      <td class="TABCOLOR2">Breakout board for 4 additional MIDI INs and 4 additional MIDI OUTs</td>
-    </tr>
-  </table></dd>
+   <dd><p class="DESC">PCB data, can be viewed, modified and converted with <a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a>. The .pdf based schematic has been created with <a href="https://opencircuitdesign.com/xcircuit" target="_blank">xcircuit</a>. There are no special eagle schematics available, since components have been netlisted in the .brd file directly!</p>
+
+<!-- TABLE files bold=0 -->
+! Module | Schematic | Layout Data | Quick-view
+<i>MBHP_USB_GM5_V1_1</i> | <a href="mbhp/mbhp_usb_gm5.pdf">mbhp_usb_gm5.pdf</a> | <a href="mbhp/mbhp_usb_gm5_v1_2.brd">mbhp_usb_gm5_v1_2.brd</a> | <a href="mbhp/mbhp_usb_gm5_v1_2.gif">mbhp_usb_gm5_v1_2.gif</a>
+<!-- /TABLE -->
+</dd>
+  <dd>
+<!-- TABLE files bold=0 -->
+# Additional informations
+! File | Size | Description
+<a href="mbhp/mbhp_usb_gm5_orderlist.txt">mbhp_usb_gm5_orderlist.txt</a> | 1k | <a href="https://www.reichelt.de/" target="_blank">Reichelt</a> orderlist
+<a href="mbhp/mbhp_usb_gm5_4io_board.pdf">mbhp_usb_gm5_4io_board.pdf</a> | 13k | Breakout board for 4 additional MIDI INs and 4 additional MIDI OUTs
+<!-- /TABLE -->
+</dd>
   </dd>
 </dl>
 
@@ -62,41 +40,16 @@
    <dt><h2>  Available Ports </h2></dt>
    <dd>
 <p class="DESC">Following interfaces are provided by the USB GM5 module:</p>
-  <dd><table class="BOX" width="100%" border="1" cellspacing="5" cellpadding="0">
-    <tr>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Name</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>No. of pins</strong></span></td>
-      <td nowrap class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2">J1, J2, J3</td>
-      <td class="TABCOLOR2">2</td>
-      <td class="TABCOLOR2">Configuration jumpers. See table in schematic</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2">J4</td>
-      <td class="TABCOLOR2">3</td>
-      <td class="TABCOLOR2">MIDI In1 Jack (opto isolated)</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2">J5</td>
-      <td class="TABCOLOR2">3</td>
-      <td class="TABCOLOR2">MIDI Out1 Jack</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2">J6</td>
-      <td class="TABCOLOR2">10</td>
-      <td class="TABCOLOR2">Digital MIDI IO pins. Can be used for direct digital connections to J11 (MIDI Link port) of the <a href="mbhp_core.html">MBHP_CORE</a> module. Connect a J6:Ox pin to J11:MI, and J6.Ix to J11:MO. Up to 5 cores can be bidirectionally linked this way. Ground (J11:Vs, don't forget it!) is available at J7.<br>
-For audio applications like MIDIbox SID, MIDIbox FM or MIDIbox CV it is recommended to use an optocoupler at MIDI In to avoid a ground loop between USB and audio (-> 50 Hz hum!)<br>
-For a full featured 2x5 MIDI Interface, line I2-I5 and O2-O5 can be connected to a breakout board with 4 additional opto isolated MIDI INs and 4 additional MIDI Out Jacks.</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2">J7</td>
-      <td class="TABCOLOR2">2</td>
-      <td class="TABCOLOR2">External power supply port. The "Vs" (GND) pin provides the ground for digital MIDI IO connections to J11 (MIDI Link port) of the <a href="mbhp_core.html">MBHP_CORE</a> module. Cores could be USB powered via J7, but this isn't recommended for audio applications like MIDIbox SID, MIDIbox FM or MIDIbox CV since this will lead to a ground loop between USB and audio (-> 50 Hz hum!). Note also, that a USB host limits the max. current drain to 500 mA.<br>
-This port can also be used to power a breakout board for 4 additional MIDI IOs + optocoupler.</td>
-    </tr>
-  </table></dd>
+  <dd>
+<!-- TABLE pins -->
+! Name | No. of pins | Description
+J1, J2, J3 | 2 | Configuration jumpers. See table in schematic
+J4 | 3 | MIDI In1 Jack (opto isolated)
+J5 | 3 | MIDI Out1 Jack
+J6 | 10 | Digital MIDI IO pins. Can be used for direct digital connections to J11 (MIDI Link port) of the <a href="mbhp_core.html">MBHP_CORE</a> module. Connect a J6:Ox pin to J11:MI, and J6.Ix to J11:MO. Up to 5 cores can be bidirectionally linked this way. Ground (J11:Vs, don't forget it!) is available at J7.<br> For audio applications like MIDIbox SID, MIDIbox FM or MIDIbox CV it is recommended to use an optocoupler at MIDI In to avoid a ground loop between USB and audio (-> 50 Hz hum!)<br> For a full featured 2x5 MIDI Interface, line I2-I5 and O2-O5 can be connected to a breakout board with 4 additional opto isolated MIDI INs and 4 additional MIDI Out Jacks.
+J7 | 2 | External power supply port. The "Vs" (GND) pin provides the ground for digital MIDI IO connections to J11 (MIDI Link port) of the <a href="mbhp_core.html">MBHP_CORE</a> module. Cores could be USB powered via J7, but this isn't recommended for audio applications like MIDIbox SID, MIDIbox FM or MIDIbox CV since this will lead to a ground loop between USB and audio (-> 50 Hz hum!). Note also, that a USB host limits the max. current drain to 500 mA.<br> This port can also be used to power a breakout board for 4 additional MIDI IOs + optocoupler.
+<!-- /TABLE -->
+</dd>
   </dd>
 </dl>
 

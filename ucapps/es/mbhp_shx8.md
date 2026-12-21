@@ -15,80 +15,46 @@ Planeamos dar una opci&oacute;n en el futuro para&nbsp; [MIDIbox CV](midibox_cv.
 <dl>
    <dt></dt><h2>  Descarga </h2>
    <dd>
-   </dd><dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
-    <tbody><tr>
-      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">Los datos PCB se pueden ver, modificar y convertir con <a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>M&oacute;dulo</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Esquema</strong></span></td><td class="TABCOLOR1"><span class="fs-small"><strong>Datos de base</strong></span></td><td class="TABCOLOR1"><span class="fs-small"><strong><span style="font-style: italic;">Vista R&aacute;pida</span></strong></span></td></tr><tr><td class="TABCOLOR2"><i>MBHP_SHX8_V1</i></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_shx8.pdf">mbhp_shx8.pdf</a></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_shx8_v1.brd">mbhp_shx8_v1.brd</a></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_shx8_v1.gif">mbhp_shx8_v1.gif</a></td>
-    </tr>
-  </tbody></table></dd>
-  <dd><table border="0" cellpadding="0" cellspacing="5" width="100%">
-    <tbody><tr>
-      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">Informaci&oacute;n adicional</span></td></tr><tr><td class="TABCOLOR1"><span class="fs-small"><strong>Archivo</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Tama&ntilde;o</strong></span></td>
-      <td class="TABCOLOR1" nowrap="nowrap"><span class="fs-small"><strong>Descripci&oacute;n</strong></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_shx8_orderlist.txt">mbhp_shx8_orderlist.txt</a></td>
-      <td class="TABCOLOR2">1k</td>
-      <td class="TABCOLOR2"><a href="https://www.mouser.com/" target="_blank">Lista de pedido para Mouser</a> </td></tr><tr><td class="TABCOLOR2"><a href="mbhp/mbhp_shx8_interconnections.pdf">mbhp_shx8_interconnections.pdf</a></td>
-      <td class="TABCOLOR2">9k</td>
-      <td class="TABCOLOR2">Diagrama de conexi&oacute;n para el m&oacute;dulo SHX8</td></tr></tbody></table></dd></dl>
+   </dd><dd><p class="DESC"><span class="fs-medium">Los datos PCB se pueden ver, modificar y convertir con <a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a></span></p>
+
+<!-- TABLE files bold=0 -->
+! M&oacute;dulo | Esquema | Datos de base | Vista R&aacute;pida
+<i>MBHP_SHX8_V1</i> | <a href="mbhp/mbhp_shx8.pdf">mbhp_shx8.pdf</a> | <a href="mbhp/mbhp_shx8_v1.brd">mbhp_shx8_v1.brd</a> | <a href="mbhp/mbhp_shx8_v1.gif">mbhp_shx8_v1.gif</a>
+<!-- /TABLE -->
+</dd>
+  <dd>
+<!-- TABLE files bold=0 -->
+# Informaci&oacute;n adicional
+! Archivo | Tama&ntilde;o | Descripci&oacute;n
+<a href="mbhp/mbhp_shx8_orderlist.txt">mbhp_shx8_orderlist.txt</a> | 1k | <a href="https://www.mouser.com/" target="_blank">Lista de pedido para Mouser</a>
+<a href="mbhp/mbhp_shx8_interconnections.pdf">mbhp_shx8_interconnections.pdf</a> | 9k | Diagrama de conexi&oacute;n para el m&oacute;dulo SHX8
+<!-- /TABLE -->
+</dd></dl>
 
 <dl><h2>  Pinning </h2>
    <dd>
    </dd><dd><p class="INFO">Los siguientes proyectos soportan el m&oacute;dulo MBHP_SHX8&nbsp;:<br>
    </p><dl>
-     <dd></dd></dl><table border="0" cellpadding="0" cellspacing="5" width="100%">
-</table><table border="0" cellpadding="0" cellspacing="5" width="100%">
-     <tbody><tr>
-       <td class="TABCOLOR1"><span class="fs-small"><strong>Aplicaci&oacute;n</strong></span></td><td class="TABCOLOR1"><span class="fs-small"><strong>SHX8:J1:SO</strong></span></td>
-       <td class="TABCOLOR1"><span class="fs-small"><strong>SHX8:J1:SC</strong></span></td>
-       <td class="TABCOLOR1"><span class="fs-small"><strong>SHX8:J1:RC</strong></span></td>
-     </tr>
-     <tr>
-       <td class="TABCOLOR2"><a href="midibox64.html">MIDIbox64</a></td>
-       <td class="TABCOLOR2"><span class="fs-small"><strong>CORE:J10:RC (RC4)</strong></span></td>
-       <td class="TABCOLOR2"><span class="fs-small"><strong>CORE:J8:DO (RD0)</strong></span></td>
-       <td class="TABCOLOR2"><span class="fs-small"><strong>CORE:J14 (RD4)</strong></span></td>
-     </tr>
-     <tr>
-       <td class="TABCOLOR2"><a href="midibox16e.html">MIDIbox64E</a></td>
-       <td class="TABCOLOR2" colspan="3"><span class="fs-small">en el futuro</span></td>
-     </tr>
-     <tr>
-       <td class="TABCOLOR2"><a href="midibox_cv.html">MIDIbox CV</a></td>
-       <td class="TABCOLOR2" colspan="3"><span class="fs-small">en el futuro</span></td>
-     </tr>
-     </tbody></table></dd>
+     <dd></dd></dl>
+<!-- TABLE files bold=0 -->
+! Aplicaci&oacute;n | SHX8:J1:SO | SHX8:J1:SC | SHX8:J1:RC
+<a href="midibox64.html">MIDIbox64</a> | <strong>CORE:J10:RC (RC4)</strong> | <strong>CORE:J8:DO (RD0)</strong> | <strong>CORE:J14 (RD4)</strong>
+<a href="midibox16e.html">MIDIbox64E</a> | en el futuro |  | 
+<a href="midibox_cv.html">MIDIbox CV</a> | en el futuro |  | 
+<!-- /TABLE -->
+</dd>
    </dl>
 
 <dl>
   <dt></dt><h2>  Gu&iacute;a de Soldadura </h2>
   <dd>
-  </dd><dd><table cellpadding="0" cellspacing="0">
-    <tbody><tr>
-      <td><img src="mbhp/mbhp_shx8_1.jpg" border="0" height="230" width="280" alt="Empieza soldando los 48 (!) puentes que te evitar&aacute;n el tener que crear una placa de dos capas."></td>
-      <td class="TABCOLOR2">Empieza
-soldando los 48 (!) puentes que te evitar&aacute;n el tener que crear
-una placa de dos capas. Puedes usar las patillas cortadas de
-capacitadores y resistencias, antes de tirarlos! :-)</td>
-    </tr>
-    <tr>
-      <td><img src="mbhp/mbhp_shx8_2.jpg" border="0" height="251" width="280" alt="Monta todas las partes excepto los ICs y revisa los voltajes de la fuente de alimentaci&oacute;n (ver esquema)."></td>
-      <td class="TABCOLOR2">Monta todas las partes excepto los ICs y revisa los voltajes de la fuente de alimentaci&oacute;n (ver <a href="mbhp/mbhp_shx8.pdf">esquema</a>). Despu&eacute;s pon los ICs en los sockets y vuelve a medir los voltajes.</td>
-    </tr>
-    <tr>
-      <td><img src="mbhp/mbhp_shx8_3.jpg" border="0" height="198" width="280" alt="Conecta la PCB al m&oacute;dulo AOUT y a tu MIDIbox- El pinning depende de la aplicaci&oacute;n, ver arriba."></td>
-      <td class="TABCOLOR2">Conecta
-la PCB al m&oacute;dulo AOUT y a tu MIDIbox- El pinning depende de la
-aplicaci&oacute;n, ver arriba. Es buena idea empezar con la
-aplicaci&oacute;n <a href="midibox_cv.html">MIDIbox CV</a> para probar el m&oacute;dulo antes de usar otra aplicaci&oacute;n, ya que su uso es m&aacute;s f&aacute;cil.</td></tr></tbody></table></dd></dl>
+  </dd><dd>
+<!-- TABLE steps bold=0 -->
+<img src="mbhp/mbhp_shx8_1.jpg" height="230" width="280" alt="Empieza soldando los 48 (!) puentes que te evitar&aacute;n el tener que crear una placa de dos capas."> | Empieza soldando los 48 (!) puentes que te evitar&aacute;n el tener que crear una placa de dos capas. Puedes usar las patillas cortadas de capacitadores y resistencias, antes de tirarlos! :-)
+<img src="mbhp/mbhp_shx8_2.jpg" height="251" width="280" alt="Monta todas las partes excepto los ICs y revisa los voltajes de la fuente de alimentaci&oacute;n (ver esquema)."> | Monta todas las partes excepto los ICs y revisa los voltajes de la fuente de alimentaci&oacute;n (ver <a href="mbhp/mbhp_shx8.pdf">esquema</a>). Despu&eacute;s pon los ICs en los sockets y vuelve a medir los voltajes.
+<img src="mbhp/mbhp_shx8_3.jpg" height="198" width="280" alt="Conecta la PCB al m&oacute;dulo AOUT y a tu MIDIbox- El pinning depende de la aplicaci&oacute;n, ver arriba."> | Conecta la PCB al m&oacute;dulo AOUT y a tu MIDIbox- El pinning depende de la aplicaci&oacute;n, ver arriba. Es buena idea empezar con la aplicaci&oacute;n <a href="midibox_cv.html">MIDIbox CV</a> para probar el m&oacute;dulo antes de usar otra aplicaci&oacute;n, ya que su uso es m&aacute;s f&aacute;cil.
+<!-- /TABLE -->
+</dd></dl>
 
 <dl><h2>  Nota </h2>
   <dd>

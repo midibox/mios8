@@ -358,64 +358,23 @@ ignorera de toute fa&ccedil;on l'adresse inf&eacute;rieure.</li>
    <dd>
    </dd>
               <dd>
-                <table border="0" cellpadding="0" cellspacing="5" width="100%">
-    <tbody>
-                    <tr>
-      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">PCB data, can be viewed, modified and converted with <a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Module</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Sch&eacute;ma</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Layout&nbsp;</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Aper&ccedil;u</strong></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><i>MBHP_USB_PIC18F4550_V1</i></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_usb_pic18f4550.pdf">mbhp_usb_pic18f4550.pdf</a></td>
-      <td class="TABCOLOR2">-</td>
-      <td class="TABCOLOR2">-</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><i>MBHP_USB_PIC18F2550_V1</i></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_usb_pic18f2550.pdf">mbhp_usb_pic18f2550.pdf</a></td>
-      <td class="TABCOLOR2">-</td>
-      <td class="TABCOLOR2">-</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><i>MBHP_USB_PIC_WITH_IIC</i></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_usb_pic_with_iic.pdf">mbhp_usb_pic_with_iic.pdf</a></td>
-      <td class="TABCOLOR2">-</td>
-      <td class="TABCOLOR2">-</td>
-    </tr>
-                  </tbody>
-                </table>
+                <p class="DESC"><span class="fs-medium">PCB data, can be viewed, modified and converted with <a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a></span></p>
+
+<!-- TABLE files bold=0 -->
+! Module | Sch&eacute;ma | Layout&nbsp; | Aper&ccedil;u
+<i>MBHP_USB_PIC18F4550_V1</i> | <a href="mbhp/mbhp_usb_pic18f4550.pdf">mbhp_usb_pic18f4550.pdf</a> | - | -
+<i>MBHP_USB_PIC18F2550_V1</i> | <a href="mbhp/mbhp_usb_pic18f2550.pdf">mbhp_usb_pic18f2550.pdf</a> | - | -
+<i>MBHP_USB_PIC_WITH_IIC</i> | <a href="mbhp/mbhp_usb_pic_with_iic.pdf">mbhp_usb_pic_with_iic.pdf</a> | - | -
+<!-- /TABLE -->
               </dd>
   <dd>
-                <table border="0" cellpadding="0" cellspacing="5" width="100%">
-    <tbody>
-                    <tr>
-      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">Firmware et Bootloader</span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Fichier</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Taille</strong></span></td>
-      <td class="TABCOLOR1" nowrap="nowrap"><span class="fs-small"><strong>Description</strong></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_usb_pic_v1_1.zip">mbhp_usb_pic_v1_1.zip</a></td>
-      <td class="TABCOLOR2">42k</td>
-      <td class="TABCOLOR2">firmware MBHP_USB_PIC&nbsp; + code source</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><a href="mbhp/microchip_usb_bootloader.zip">microchip_usb_bootloader.zip</a></td>
-      <td class="TABCOLOR2">988k</td>
-      <td class="TABCOLOR2">Le Bootloader USB que j'ai t&eacute;l&eacute;charg&eacute; sur le site <a href="https://www.microchip.com" target="_blank">Microchip</a>
-en 2005. Je n'ai pu le retrouver sur ce site depuis, mais je suppose
-qu'il y est toujours disponible, quelque part... en tout cas cette
-version fonctionne parfaitement!</td>
-    </tr>
-                  </tbody>
-                </table>
+                
+<!-- TABLE files bold=0 -->
+# Firmware et Bootloader
+! Fichier | Taille | Description
+<a href="mbhp/mbhp_usb_pic_v1_1.zip">mbhp_usb_pic_v1_1.zip</a> | 42k | firmware MBHP_USB_PIC&nbsp; + code source
+<a href="mbhp/microchip_usb_bootloader.zip">microchip_usb_bootloader.zip</a> | 988k | Le Bootloader USB que j'ai t&eacute;l&eacute;charg&eacute; sur le site <a href="https://www.microchip.com" target="_blank">Microchip</a> en 2005. Je n'ai pu le retrouver sur ce site depuis, mais je suppose qu'il y est toujours disponible, quelque part... en tout cas cette version fonctionne parfaitement!
+<!-- /TABLE -->
               </dd>
             </dl>
 

@@ -2,7 +2,7 @@
 
 # Serge's MIDIbox Editors
 
-Some MIDIbox applications like [MIDIbox Plus](midibox_plus.html), [MIDIbox64](midibox64.html), [MIDIbox64E](midibox64e_changelog.html), [MIDIbox MF](midibox_mf_changelog.html) and [MIDIO128](midio128.html) are providing additional configuration possibilities which are part of a "Bank". In difference to the program code, such memory dumps can be uploaded on-the-fly during runtime, and some of the applications also allow to store the dumps in a [BankStick](mbhp_bankstick.html), so that you are able to switch between different setups very quickly.
+Some MIDIbox applications like [MIDIbox Plus](midibox_plus.html), [MIDIbox64](midibox64.html), [MIDIbox64E](midibox64e_changelog.html), [MIDIbox MF](midibox_mf_changelog.html) and [MIDIO128](midio128_v2.html) are providing additional configuration possibilities which are part of a "Bank". In difference to the program code, such memory dumps can be uploaded on-the-fly during runtime, and some of the applications also allow to store the dumps in a [BankStick](mbhp_bankstick.html), so that you are able to switch between different setups very quickly.
 
 There are two ways to edit the bank content. You can either go for the script based configuration which is described [here](howto_tools_mbsyx.html), or you can use Serge's vmidibox editors:
 <div><img src="howto_tools/serge2.gif" alt="Serge's MIDIbox Editor"></div>

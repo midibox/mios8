@@ -28,7 +28,7 @@ The MIDIbox-to-COM interface enables you to connect the MIDIbox to a COM (RS232)
    <dt><h2>  Firmware Requirements </h2></dt>
    <dd>
 <p class="DESC"><b>PIC16F</b>: The RS232 interface is supported by MIDIbox Plus since v1.908, MIDIbox64, MIDIbox16E, MIDIbox64SEQ and MIDIO128.</p>
-<p class="DESC"><b>PIC18F (MIOS)</b>: MIDIbox-to-COM is part of the operating system. See also the functional description of <a href="http://www.ucapps.de/mios_fun.html#MIOS_MIDI_InterfaceSet">MIOS_MIDI_InterfaceSet</a>.</p>
+<p class="DESC"><b>PIC18F (MIOS)</b>: MIDIbox-to-COM is part of the operating system. See also the functional description of <a href="mios8_fun.html#MIOS_MIDI_InterfaceSet">MIOS_MIDI_InterfaceSet</a>.</p>
    </dd>
 </dl>
 

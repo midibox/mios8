@@ -29,6 +29,138 @@ While the [previous version](midio128_v2.html) was based on the [expired PIC bas
 
 <!-- TOC -->
 
+## Application Overview
+
+The following diagram shows MIDIO128 V3 from the user point of view: buttons, keyboards and pots send MIDI events, incoming MIDI events switch LEDs or relays, and MIDI files can be played and recorded.
+
+<div class="arch">
+<svg viewBox="0 0 960 763" width="960" height="763" role="img" aria-labelledby="midio-title midio-desc" xmlns="http://www.w3.org/2000/svg">
+<title id="midio-title">MIDIO128 V3 from the user point of view</title>
+<desc id="midio-desc">Left: what you play (buttons and switches, keyboards via scan matrices, pots and faders, incoming MIDI). Middle: MIDIO128 V3 with the MIDI events of the inputs, the scan matrices, the outputs switched by MIDI events, the MIDI file player and recorder, and MIDI tools such as the MIDI router. Right: what it controls (MIDI ports, LEDs and relays, apps via OSC). Bottom: patches and MIDI files on SD card, and the hardware.</desc>
+<rect x="0" y="0" width="222" height="575" rx="8" class="band"/>
+<rect x="0" y="0" width="6" height="575" rx="3" fill="#1d6f9a"/>
+<text x="20" y="26" class="t">What you play</text>
+<rect x="14" y="44" width="194" height="87" rx="6" class="sub"/>
+<rect x="14" y="44" width="4" height="87" rx="2" fill="#1d6f9a"/>
+<text x="28" y="65" class="b">Buttons and switches</text>
+<text x="28" y="83" class="d">up to 128 inputs at 4 DINX4</text>
+<text x="28" y="101" class="d">modules, e.g. organ stops,</text>
+<text x="28" y="119" class="d">pedals or switches</text>
+<rect x="14" y="141" width="194" height="87" rx="6" class="sub"/>
+<rect x="14" y="141" width="4" height="87" rx="2" fill="#1d6f9a"/>
+<text x="28" y="162" class="b">Keyboards</text>
+<text x="28" y="180" class="d">up to 16 scan matrices</text>
+<text x="28" y="198" class="d">(8x8) for up to 1024 keys,</text>
+<text x="28" y="216" class="d">e.g. organ manuals</text>
+<rect x="14" y="238" width="194" height="105" rx="6" class="sub"/>
+<rect x="14" y="238" width="4" height="105" rx="2" fill="#1d6f9a"/>
+<text x="28" y="259" class="b">Pots and faders</text>
+<text x="28" y="277" class="d">up to 6 at the core module,</text>
+<text x="28" y="295" class="d">up to 128 at two AINSER64</text>
+<text x="28" y="313" class="d">modules, e.g. expression</text>
+<text x="28" y="331" class="d">pedals and drawbars</text>
+<rect x="14" y="353" width="194" height="105" rx="6" class="sub"/>
+<rect x="14" y="353" width="4" height="105" rx="2" fill="#1d6f9a"/>
+<text x="28" y="374" class="b">MIDI from your gear</text>
+<text x="28" y="392" class="d">MIDI IN 1..4, USB, OSC:</text>
+<text x="28" y="410" class="d">events from a DAW, a</text>
+<text x="28" y="428" class="d">sequencer or a MIDI file</text>
+<text x="28" y="446" class="d">switch the outputs</text>
+<rect x="252" y="0" width="456" height="575" rx="8" class="band"/>
+<rect x="252" y="0" width="6" height="575" rx="3" fill="#9bb21e"/>
+<text x="272" y="26" class="t">MIDIO128 V3</text>
+<text x="390" y="26" class="d">all settings are stored in a patch</text>
+<rect x="266" y="44" width="428" height="153" rx="6" class="sub"/>
+<rect x="266" y="44" width="4" height="153" rx="2" fill="#9bb21e"/>
+<text x="280" y="65" class="b">Inputs send MIDI events</text>
+<text x="280" y="83" class="d">each DIN pin has its own On and Off event (e.g. Note,</text>
+<text x="280" y="101" class="d">CC, Program Change) and its own MIDI ports;</text>
+<text x="280" y="119" class="d">pots send their value with a configurable event</text>
+<rect x="280" y="129" width="58" height="24" rx="4" class="chip" stroke="#9bb21e"/>
+<text x="309" y="145" class="c" text-anchor="middle">Normal</text>
+<rect x="344" y="129" width="65" height="24" rx="4" class="chip" stroke="#9bb21e"/>
+<text x="376" y="145" class="c" text-anchor="middle">On only</text>
+<rect x="415" y="129" width="58" height="24" rx="4" class="chip" stroke="#9bb21e"/>
+<text x="444" y="145" class="c" text-anchor="middle">Toggle</text>
+<rect x="479" y="129" width="72" height="24" rx="4" class="chip" stroke="#9bb21e"/>
+<text x="515" y="145" class="c" text-anchor="middle">USB 1..4</text>
+<rect x="557" y="129" width="79" height="24" rx="4" class="chip" stroke="#9bb21e"/>
+<text x="596" y="145" class="c" text-anchor="middle">MIDI 1..4</text>
+<rect x="280" y="159" width="72" height="24" rx="4" class="chip" stroke="#9bb21e"/>
+<text x="316" y="175" class="c" text-anchor="middle">OSC 1..4</text>
+<rect x="266" y="207" width="428" height="69" rx="6" class="sub"/>
+<rect x="266" y="207" width="4" height="69" rx="2" fill="#9bb21e"/>
+<text x="280" y="228" class="b">Scan matrices</text>
+<text x="280" y="246" class="d">Norm: notes on one MIDI channel from a base note;</text>
+<text x="280" y="264" class="d">Map: an individual note and channel for each key</text>
+<rect x="266" y="286" width="428" height="69" rx="6" class="sub"/>
+<rect x="266" y="286" width="4" height="69" rx="2" fill="#9bb21e"/>
+<text x="280" y="307" class="b">MIDI events switch outputs</text>
+<text x="280" y="325" class="d">each DOUT pin listens to an event on selected ports:</text>
+<text x="280" y="343" class="d">values below 0x40 switch it off, from 0x40 on</text>
+<rect x="266" y="365" width="428" height="87" rx="6" class="sub"/>
+<rect x="266" y="365" width="4" height="87" rx="2" fill="#8a5cb8"/>
+<text x="280" y="386" class="b">MIDI file player and recorder</text>
+<text x="280" y="404" class="d">plays the MIDI files of the SD card (all, loop or</text>
+<text x="280" y="422" class="d">single), records what you play into a new file;</text>
+<text x="280" y="440" class="d">MIDI clock: master, slave, auto or locked tempo</text>
+<rect x="266" y="462" width="428" height="99" rx="6" class="sub"/>
+<rect x="266" y="462" width="4" height="99" rx="2" fill="#8a5cb8"/>
+<text x="280" y="483" class="b">MIDI tools</text>
+<rect x="280" y="493" width="174" height="24" rx="4" class="chip" stroke="#8a5cb8"/>
+<text x="367" y="509" class="c" text-anchor="middle">MIDI router (16 nodes)</text>
+<rect x="460" y="493" width="144" height="24" rx="4" class="chip" stroke="#8a5cb8"/>
+<text x="532" y="509" class="c" text-anchor="middle">USB/MIDI interface</text>
+<rect x="280" y="523" width="144" height="24" rx="4" class="chip" stroke="#8a5cb8"/>
+<text x="352" y="539" class="c" text-anchor="middle">OSC/MIDI interface</text>
+<rect x="430" y="523" width="101" height="24" rx="4" class="chip" stroke="#8a5cb8"/>
+<text x="480" y="539" class="c" text-anchor="middle">MIDI monitor</text>
+<rect x="537" y="523" width="108" height="24" rx="4" class="chip" stroke="#8a5cb8"/>
+<text x="591" y="539" class="c" text-anchor="middle">MIOS Terminal</text>
+<rect x="738" y="0" width="222" height="575" rx="8" class="band"/>
+<rect x="738" y="0" width="6" height="575" rx="3" fill="#a5793a"/>
+<text x="758" y="26" class="t">What you control</text>
+<rect x="752" y="44" width="194" height="105" rx="6" class="sub"/>
+<rect x="752" y="44" width="4" height="105" rx="2" fill="#a5793a"/>
+<text x="766" y="65" class="b">MIDI to your gear</text>
+<text x="766" y="83" class="d">MIDI OUT 1..4, USB-MIDI</text>
+<text x="766" y="101" class="d">(4 ports): synths, sound</text>
+<text x="766" y="119" class="d">modules, organ expanders,</text>
+<text x="766" y="137" class="d">your DAW</text>
+<rect x="752" y="159" width="194" height="105" rx="6" class="sub"/>
+<rect x="752" y="159" width="4" height="105" rx="2" fill="#a5793a"/>
+<text x="766" y="180" class="b">LEDs and relays</text>
+<text x="766" y="198" class="d">up to 128 outputs at 4</text>
+<text x="766" y="216" class="d">DOUTX4 modules: LEDs,</text>
+<text x="766" y="234" class="d">lamps, reed relays, e.g.</text>
+<text x="766" y="252" class="d">for organ pipes</text>
+<rect x="752" y="274" width="194" height="87" rx="6" class="sub"/>
+<rect x="752" y="274" width="4" height="87" rx="2" fill="#a5793a"/>
+<text x="766" y="295" class="b">Apps via OSC</text>
+<text x="766" y="313" class="d">Ethernet with DHCP: iPad</text>
+<text x="766" y="331" class="d">and computer apps such as</text>
+<text x="766" y="349" class="d">TouchOSC or Pianist Pro</text>
+<line x1="224" y1="287" x2="242" y2="287" stroke="#1d6f9a" stroke-width="3"/>
+<path d="M240,280 L250,287 L240,294 Z" fill="#1d6f9a"/>
+<line x1="710" y1="287" x2="728" y2="287" stroke="#a5793a" stroke-width="3"/>
+<path d="M726,280 L736,287 L726,294 Z" fill="#a5793a"/>
+<rect x="0" y="589" width="960" height="96" rx="8" class="band"/>
+<rect x="0" y="589" width="6" height="96" rx="3" fill="#13958f"/>
+<text x="20" y="615" class="t">SD card</text>
+<text x="20" y="639" class="d">.MIO patches in CSV format (edit them in a spreadsheet such as Excel or OpenOffice) and .MID files:</text>
+<text x="20" y="657" class="d">accessed with the file browser of MIOS Studio via USB MIDI, or as USB drive with the integrated card reader.</text>
+<rect x="0" y="699" width="960" height="64" rx="8" fill="#5d6b78"/>
+<text x="20" y="725" class="t w">Hardware</text>
+<text x="20" y="746" class="d w">MIOS32 core modules</text>
+<text x="230" y="727" class="c w b">MBHP_CORE_STM32F4</text>
+<text x="230" y="745" class="c w">STM32F407, recommended</text>
+<text x="475" y="727" class="c w b">MBHP_CORE_LPC17</text>
+<text x="475" y="745" class="c w">LPC1769, Ethernet for OSC</text>
+<text x="720" y="727" class="c w b">Control Surface (optional)</text>
+<text x="720" y="745" class="c w">2x20 LCD, 6 buttons, encoder</text>
+</svg>
+</div>
+
 ## Hardware
 
 The MIDIO128 V3 application consists of:
@@ -103,7 +235,7 @@ So far we only noticed a minor issue when an app changes the number of USB MIDI 
 - connect the core module to USB again
 
 Thereafter you should see an interface with the new names and the right number of USB MIDI Ports:
-<a href="mios32/macos_midi_setup.png"><img src="mios32/macos_midi_setup.png" width="550" alt="Thereafter you should see an interface with the new names and the right number of USB MIDI Ports"></a>
+<a href="mios32/macos_midi_setup.png"><img class="full" src="mios32/macos_midi_setup.png" width="1528" height="452" alt="Thereafter you should see an interface with the new names and the right number of USB MIDI Ports"></a>
 
 ## The Control Surface
 

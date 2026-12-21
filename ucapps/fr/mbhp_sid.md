@@ -98,59 +98,23 @@ version du circuit &agrave; monter, une<span style="text-decoration: underline;"
 
 <dl>
   <dd>
-                <table border="0" cellpadding="0" cellspacing="5" width="100%">
-    <tbody>
-                    <tr>
-      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">les mod&egrave;les de PCB peuvent &ecirc;tre ouverts, modifi&eacute;s et convertis avec</span><span class="fs-medium">&nbsp;<a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Module</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Sch&eacute;mas</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Layout</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Aper&ccedil;u</strong></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><i>MBHP_SID_V3</i></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_sid_v3.pdf">mbhp_sid_v3.pdf</a></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_sid_v3.brd">mbhp_sid_v3.brd</a></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_sid_v3.gif">mbhp_sid_v3.gif</a></td>
-    </tr>
-                  </tbody>
-                </table>
+                <p class="DESC"><span class="fs-medium">les mod&egrave;les de PCB peuvent &ecirc;tre ouverts, modifi&eacute;s et convertis avec</span><span class="fs-medium">&nbsp;<a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a></span></p>
+
+<!-- TABLE files bold=0 -->
+! Module | Sch&eacute;mas | Layout | Aper&ccedil;u
+<i>MBHP_SID_V3</i> | <a href="mbhp/mbhp_sid_v3.pdf">mbhp_sid_v3.pdf</a> | <a href="mbhp/mbhp_sid_v3.brd">mbhp_sid_v3.brd</a> | <a href="mbhp/mbhp_sid_v3.gif">mbhp_sid_v3.gif</a>
+<!-- /TABLE -->
               </dd>
   <dd>
-                <table border="0" cellpadding="0" cellspacing="5" width="100%">
-    <tbody>
-                    <tr>
-      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">Informations compl&eacute;mentaires</span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Fichiers</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Taille</strong></span></td>
-      <td class="TABCOLOR1" nowrap="nowrap"><span class="fs-small"><strong>Description</strong></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_sid_orderlist.txt">mbhp_sid_orderlist.txt</a></td>
-      <td class="TABCOLOR2">1k</td>
-      <td class="TABCOLOR2"><a href="https://www.reichelt.de/" target="_blank">liste de commande chez </a><a href="https://www.reichelt.de/" target="_blank">Reichelt</a>&nbsp;</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_sid_c64_psu.pdf">mbhp_sid_c64_psu.pdf</a></td>
-      <td class="TABCOLOR2">5k</td>
-      <td class="TABCOLOR2">Comment connecter l'alimentation du C64 au module CORE et au module SID</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_4xsid_c64_psu_optimized.pdf">mbhp_4xsid_c64_psu_optimized.pdf</a></td>
-      <td class="TABCOLOR2">5k</td>
-      <td class="TABCOLOR2">How to connect the C64 power supply unit to <a href="midibox_sid_csB.html">MIDIbox SID V1 CS Step B</a> (optimized version for best signal/noise ratio)</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_8xsid_c64_psu_optimized.pdf">mbhp_8xsid_c64_psu_optimized.pdf</a></td>
-      <td class="TABCOLOR2">5k</td>
-      <td class="TABCOLOR2">Same for MIDIbox SID V2 (stereo SIDs, optimized version for best signal/noise ratio)</td>
-    </tr>
-                  </tbody>
-                </table>
+                
+<!-- TABLE files bold=0 -->
+# Informations compl&eacute;mentaires
+! Fichiers | Taille | Description
+<a href="mbhp/mbhp_sid_orderlist.txt">mbhp_sid_orderlist.txt</a> | 1k | <a href="https://www.reichelt.de/" target="_blank">liste de commande chez </a><a href="https://www.reichelt.de/" target="_blank">Reichelt</a>&nbsp;
+<a href="mbhp/mbhp_sid_c64_psu.pdf">mbhp_sid_c64_psu.pdf</a> | 5k | Comment connecter l'alimentation du C64 au module CORE et au module SID
+<a href="mbhp/mbhp_4xsid_c64_psu_optimized.pdf">mbhp_4xsid_c64_psu_optimized.pdf</a> | 5k | How to connect the C64 power supply unit to <a href="midibox_sid_csB.html">MIDIbox SID V1 CS Step B</a> (optimized version for best signal/noise ratio)
+<a href="mbhp/mbhp_8xsid_c64_psu_optimized.pdf">mbhp_8xsid_c64_psu_optimized.pdf</a> | 5k | Same for MIDIbox SID V2 (stereo SIDs, optimized version for best signal/noise ratio)
+<!-- /TABLE -->
               </dd>
             </dl>
 
@@ -164,44 +128,14 @@ version du circuit &agrave; monter, une<span style="text-decoration: underline;"
                 <p class="DESC">Les interfaces suivantes sont disponibles sur le module SID:</p>
   </dd>
               <dd>
-                <table class="BOX" border="1" cellpadding="0" cellspacing="5" width="100%">
-    <tbody>
-                    <tr>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Nom</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Nbre de pins</strong></span></td>
-      <td class="TABCOLOR1" nowrap="nowrap"><span class="fs-small"><strong>Description</strong></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2">J1</td>
-      <td class="TABCOLOR2">2</td>
-      <td class="TABCOLOR2">Connection vers l'alimentation. Vous pouvez
-utilisez la sortie 15V d'un transformateur ou d'un adaptateur mural. Il
-est recommand&eacute; d'avoir au moins 100 mA&nbsp;.&nbsp;Vous pouvez choisir aussi bien une
-alimentation DC ou AC, un pont rectifieur derri&egrave;re J1 assurant
-un courant DC de toute fa&ccedil;on. De fait, la polarit&eacute; n'a
-pas d'importance non plus. </td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2">J2</td>
-      <td class="TABCOLOR2">8</td>
-      <td class="TABCOLOR2">Le port J2 alimente le SID en +5V depuis le module CORE et transporte les signaux s&eacute;rie de contr&ocirc;le.
-Notez que pour obtenir un meilleur rapport signal/bruit, il est
-pr&eacute;f&eacute;rable de connecter les pins +5V/Ground directement
-sur J2 du module CORE, comme expliqu&eacute; ici: <a href="mbhp/mbhp_sid_c64_psu.pdf">mbhp_sid_c64_psu.pdf</a> et <a href="mbhp/mbhp_4xsid_c64_psu_optimized.pdf">mbhp_4xsid_c64_psu_optimized.pdf</a>
-. </td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2">J3</td>
-      <td class="TABCOLOR2">2</td>
-      <td class="TABCOLOR2">L' Audio Out du module SID (voir la description plus haut).</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2">J4</td>
-      <td class="TABCOLOR2">2</td>
-      <td class="TABCOLOR2">L' Audio In&nbsp;du module SID (voir la description plus haut).</td>
-    </tr>
-                  </tbody>
-                </table>
+                
+<!-- TABLE pins -->
+! Nom | Nbre de pins | Description
+J1 | 2 | Connection vers l'alimentation. Vous pouvez utilisez la sortie 15V d'un transformateur ou d'un adaptateur mural. Il est recommand&eacute; d'avoir au moins 100 mA&nbsp;.&nbsp;Vous pouvez choisir aussi bien une alimentation DC ou AC, un pont rectifieur derri&egrave;re J1 assurant un courant DC de toute fa&ccedil;on. De fait, la polarit&eacute; n'a pas d'importance non plus.
+J2 | 8 | Le port J2 alimente le SID en +5V depuis le module CORE et transporte les signaux s&eacute;rie de contr&ocirc;le. Notez que pour obtenir un meilleur rapport signal/bruit, il est pr&eacute;f&eacute;rable de connecter les pins +5V/Ground directement sur J2 du module CORE, comme expliqu&eacute; ici: <a href="mbhp/mbhp_sid_c64_psu.pdf">mbhp_sid_c64_psu.pdf</a> et <a href="mbhp/mbhp_4xsid_c64_psu_optimized.pdf">mbhp_4xsid_c64_psu_optimized.pdf</a> .
+J3 | 2 | L' Audio Out du module SID (voir la description plus haut).
+J4 | 2 | L' Audio In&nbsp;du module SID (voir la description plus haut).
+<!-- /TABLE -->
               </dd>
             </dl>
 
@@ -214,46 +148,15 @@ n'h&eacute;sitez pas &agrave; me la faire parvenir, elle sera
 publi&eacute;e ici.</p>
   </dd>
               <dd>
-                <table class="BOX" border="1" cellpadding="0" cellspacing="5" width="100%">
-    <tbody>
-                    <tr>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Nom</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Valeur</strong></span></td>
-      <td class="TABCOLOR1" nowrap="nowrap"><span class="fs-small"><strong>Description</strong></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2">IC1</td>
-      <td class="TABCOLOR2">6581 or 8580</td>
-      <td class="TABCOLOR2">Le fameux SID, dont la production a
-malheureusement &eacute;t&eacute; arr&ecirc;t&eacute;e, mais il peut
-&ecirc;tre "cannibalis&eacute;" sur n'importe quel C64. Si vous ne
-disposez pas d&eacute;j&agrave; d'un ordinateur C64, vous pourrez en
-trouver&nbsp;d'occasion aux puces ou sur <a href="https://www.ebay.com" target="_blank">EBay</a>&nbsp;pour pas grand chose :-)<br>
-Personnelement, je pr&eacute;f&egrave;re le 8580 pour la meilleure qualit&eacute; de son filtre!</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2">IC2/IC3</td>
-      <td class="TABCOLOR2">74HC595</td>
-      <td class="TABCOLOR2">Serial registers pour les entr&eacute;es reset, address et data du SID.</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2">R2</td>
-      <td class="TABCOLOR2">1k</td>
-      <td class="TABCOLOR2">Cette r&eacute;sistance source est requise pour la sortie "open-drain" du SID.</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2">Autres composants</td>
-      <td class="TABCOLOR2">voir sch&eacute;ma</td>
-      <td class="TABCOLOR2">voir sch&eacute;ma</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2">DIL</td>
-      <td class="TABCOLOR2">SOCKETS</td>
-      <td class="TABCOLOR2">N'oubliez pas de vous procurer des supports
-(sockets) pour les shift registers et le SID. 1 support 28 pin DIL (SID) et 2 supports 16 pins DIL (74HC595).</td>
-    </tr>
-                  </tbody>
-                </table>
+                
+<!-- TABLE pins -->
+! Nom | Valeur | Description
+IC1 | 6581 or 8580 | Le fameux SID, dont la production a malheureusement &eacute;t&eacute; arr&ecirc;t&eacute;e, mais il peut &ecirc;tre "cannibalis&eacute;" sur n'importe quel C64. Si vous ne disposez pas d&eacute;j&agrave; d'un ordinateur C64, vous pourrez en trouver&nbsp;d'occasion aux puces ou sur <a href="https://www.ebay.com" target="_blank">EBay</a>&nbsp;pour pas grand chose :-)<br> Personnelement, je pr&eacute;f&egrave;re le 8580 pour la meilleure qualit&eacute; de son filtre!
+IC2/IC3 | 74HC595 | Serial registers pour les entr&eacute;es reset, address et data du SID.
+R2 | 1k | Cette r&eacute;sistance source est requise pour la sortie "open-drain" du SID.
+Autres composants | voir sch&eacute;ma | voir sch&eacute;ma
+DIL | SOCKETS | N'oubliez pas de vous procurer des supports (sockets) pour les shift registers et le SID. 1 support 28 pin DIL (SID) et 2 supports 16 pins DIL (74HC595).
+<!-- /TABLE -->
               </dd>
             </dl>
 
@@ -266,41 +169,12 @@ Personnelement, je pr&eacute;f&egrave;re le 8580 pour la meilleure qualit&eacute
   <dd>
   </dd>
               <dd>
-                <table cellpadding="0" cellspacing="0">
-    <tbody>
-                    <tr>
-      <td><img src="mbhp/mbhp_sid_v3_1.jpg" border="0" height="368" width="280" alt="Commencez par souder les&nbsp;3&nbsp;ponts, ces derniers vous &eacute;vitent d'avoir &agrave; r&eacute;aliser un pcb..."></td>
-      <td class="TABCOLOR2">Commencez par souder les&nbsp;3&nbsp;ponts, ces derniers
-vous &eacute;vitent d'avoir &agrave; r&eacute;aliser un pcb double-face
-(2-layer). Utilisez pour cela le reste des pattes de vos
-r&eacute;sistances et condensateurs que vous avez d&eacute;j&agrave;
-mont&eacute;s, et attendez d'avoir fini tous vos modules avant de les
-jeter! :-)</td>
-    </tr>
-    <tr>
-      <td><img src="mbhp/mbhp_sid_v3_2.jpg" border="0" height="270" width="280" alt="Montez tous les autres composants &agrave; l'exception des trois ICs."></td>
-      <td class="TABCOLOR2">Montez tous les autres composants &agrave;
-l'exception des trois ICs. Alimentez le module et v&eacute;rifiez les
-tensions entre les pins IC1:Vdd(28) et
-IC1:Vss(14) - vous devez avoir 12V pour le SID 6581, 9V pour leSID 8580&nbsp;.</td>
-    </tr>
-    <tr>
-      <td><img src="mbhp/mbhp_sid_v3_3.jpg" border="0" height="313" width="280" alt="Connectez maintenant le port J2 du module SID&nbsp;au port J10 du module CORE comme d&eacute;crit ici..."></td>
-      <td class="TABCOLOR2">Connectez maintenant le port J2 du module SID&nbsp;au port J10 du module CORE comme d&eacute;crit ici:<br>
-&nbsp;<a href="mbhp/mbhp_sid_c64_psu.pdf">mbhp_sid_c64_psu.pdf</a> et <a href="mbhp/mbhp_4xsid_c64_psu_optimized.pdf">mbhp_4xsid_c64_psu_optimized.pdf</a><br>
-Assurez-vous de la valeur des tensions suivantes:<br>
-IC1:Vcc(25) - IC1:Vss(14) = 5V<br>
-IC2:Vdd(16) - IC2:Vss(8) = 5V<br>
-IC3:Vdd(16) - IC3:Vss(8) = 5V<br>
-                      <br>
-Programmez le <a href="mios.html">MIOS</a> et le <a href="midibox_sid.html">firmware MIDIbox SID</a> dans le PIC en suivant les proc&eacute;dures d&eacute;crites <a href="mios_bootstrap.html">ici</a>,&nbsp;installez les trois ICs, connectez l' Audio Out (J3)
-&agrave; votre amplificateur ou &agrave; votre table de mixage et
-connectez votre clavier MIDI, votre MIDIbox ou votre ordinateur au
-module CORE.<br>
-Vous voil&agrave; pr&ecirc;t pour de longues sessions avec votre nouveau compagnon, le SID! :-)</td>
-    </tr>
-                  </tbody>
-                </table>
+                
+<!-- TABLE steps bold=0 -->
+<img src="mbhp/mbhp_sid_v3_1.jpg" height="368" width="280" alt="Commencez par souder les&nbsp;3&nbsp;ponts, ces derniers vous &eacute;vitent d'avoir &agrave; r&eacute;aliser un pcb..."> | Commencez par souder les&nbsp;3&nbsp;ponts, ces derniers vous &eacute;vitent d'avoir &agrave; r&eacute;aliser un pcb double-face (2-layer). Utilisez pour cela le reste des pattes de vos r&eacute;sistances et condensateurs que vous avez d&eacute;j&agrave; mont&eacute;s, et attendez d'avoir fini tous vos modules avant de les jeter! :-)
+<img src="mbhp/mbhp_sid_v3_2.jpg" height="270" width="280" alt="Montez tous les autres composants &agrave; l'exception des trois ICs."> | Montez tous les autres composants &agrave; l'exception des trois ICs. Alimentez le module et v&eacute;rifiez les tensions entre les pins IC1:Vdd(28) et IC1:Vss(14) - vous devez avoir 12V pour le SID 6581, 9V pour leSID 8580&nbsp;.
+<img src="mbhp/mbhp_sid_v3_3.jpg" height="313" width="280" alt="Connectez maintenant le port J2 du module SID&nbsp;au port J10 du module CORE comme d&eacute;crit ici..."> | Connectez maintenant le port J2 du module SID&nbsp;au port J10 du module CORE comme d&eacute;crit ici:<br> &nbsp;<a href="mbhp/mbhp_sid_c64_psu.pdf">mbhp_sid_c64_psu.pdf</a> et <a href="mbhp/mbhp_4xsid_c64_psu_optimized.pdf">mbhp_4xsid_c64_psu_optimized.pdf</a><br> Assurez-vous de la valeur des tensions suivantes:<br> IC1:Vcc(25) - IC1:Vss(14) = 5V<br> IC2:Vdd(16) - IC2:Vss(8) = 5V<br> IC3:Vdd(16) - IC3:Vss(8) = 5V<br> <br> Programmez le <a href="mios.html">MIOS</a> et le <a href="midibox_sid.html">firmware MIDIbox SID</a> dans le PIC en suivant les proc&eacute;dures d&eacute;crites <a href="mios_bootstrap.html">ici</a>,&nbsp;installez les trois ICs, connectez l' Audio Out (J3) &agrave; votre amplificateur ou &agrave; votre table de mixage et connectez votre clavier MIDI, votre MIDIbox ou votre ordinateur au module CORE.<br> Vous voil&agrave; pr&ecirc;t pour de longues sessions avec votre nouveau compagnon, le SID! :-)
+<!-- /TABLE -->
               </dd>
             </dl>
 

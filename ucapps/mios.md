@@ -2,7 +2,7 @@
 
 # The MIDIbox Operating System
 
-<div><img src="mios/mios_intro.jpg" alt="" width="550" height="400"></div>
+<div><img class="full" src="mios/mios_intro.jpg" alt="" width="550" height="400"></div>
 
 The **MI**DIbox **O**perating **S**ystem (**MIOS**) has been developed for the requirements of flexible MIDI applications like MIDI controllers, processors, synthesizers, sequencers. In difference to commercial ready made and closed source solutions, MIOS follows the concept of an open computing system as fundament for idea exchange and personal adaptations.
 
@@ -21,10 +21,10 @@ Since 2013, MIOS32 also supports [STM32F4](mbhp_core_stm32f4.html) microcontroll
 <table width="100%" border="0" cellspacing="5" cellpadding="0">
   <tr>
     <td class="TABCOLOR1" width="20%">&nbsp;</td>
-    <td class="TABCOLOR1" width="40%"><span class="fs-small"><strong>MIOS8</strong></span></td>
-    <td class="TABCOLOR1" width="40%"><span class="fs-small"><strong>MIOS32 STM32F1</strong></span></td>
-    <td class="TABCOLOR1" width="40%"><span class="fs-small"><strong>MIOS32 LPC17F4</strong></span></td>
-    <td class="TABCOLOR1" width="40%"><span class="fs-small"><strong>MIOS32 LPC17</strong></span></td>
+    <td class="TABCOLOR1" width="20%"><span class="fs-small"><strong>MIOS8</strong></span></td>
+    <td class="TABCOLOR1" width="20%"><span class="fs-small"><strong>MIOS32 STM32F1</strong></span></td>
+    <td class="TABCOLOR1" width="20%"><span class="fs-small"><strong>MIOS32 STM32F4</strong></span></td>
+    <td class="TABCOLOR1" width="20%"><span class="fs-small"><strong>MIOS32 LPC17</strong></span></td>
   </tr>
   <tr>
     <td colspan="5" class="TABCOLOR1"><span class="fs-medium"><strong>Hardware</strong></span></td>
@@ -114,7 +114,7 @@ Since 2013, MIOS32 also supports [STM32F4](mbhp_core_stm32f4.html) microcontroll
     <td class="TABCOLOR2" colspan="3"><a href="https://github.com/midibox/mios32" target="_blank">LINK</a></td>
   </tr><tr>
     <td class="TABCOLOR1" width="20%"><b>Documentation:</b></td>
-    <td class="TABCOLOR2"><a href="http://www.ucapps.de/cmios_fun.html">LINK</a> and <a href="http://www.ucapps.de/mios8_c.html">LINK</a></td>
+    <td class="TABCOLOR2"><a href="cmios8_fun.html">LINK</a> and <a href="http://www.ucapps.de/mios8_c.html">LINK</a></td>
     <td class="TABCOLOR2" colspan="3"><a href="https://www.midibox.org/mios32/manual">LINK</a> and <a href="http://www.ucapps.de/mios32_c.html">LINK</a></td>
   </tr>
   <tr>
@@ -345,9 +345,19 @@ Enhanced list for **MIOS32** based designs:
 - handling touch panels and graphical LCDs w/o memory limitations
 - ...add your wishes here...
 
+Some ready-to-use MIOS32 applications can be found at the [MIOS32 Download](mios32_download.html) page. Much more (applications, tutorials, examples and software modules) can be found in the [MIOS32 GitHub repository](https://github.com/midibox/mios32).
+
+## MIOS32 and AI Assistants
+
+Since 2026, more and more users without much programming knowledge started to enhance MIDIbox applications by themselves. AI coding assistants like [GitHub Copilot](https://github.com/features/copilot) or [Claude Code](https://www.anthropic.com/claude-code) gave them "super powers": a missing feature, a different behaviour of a button or support for another synth can now be implemented in a dialog with the assistant, w/o studying the sources for weeks before.
+
+This is highly appreciated, and especially supported for MIOS32 applications! The [MIOS32 GitHub repository](https://github.com/midibox/mios32) contains skills and knowledge files for the assistants, which describe the workflow: how to prepare an application, how to build and test it, how to check the memory consumption, and how to upload the firmware to a MIDIbox. Both tools read the same files. An overview can be found in [README_AI.md](https://github.com/midibox/mios32/blob/master/README_AI.md).
+
+These skills will be continuously enhanced with the knowledge of the authors, which is otherwise hidden in old forum threads, in the sources and in our heads. This way I want to keep the value of the MIDIbox projects, although the hardware is a bit outdated today.
+
 ## Questions & Answers Addendum
 
-This Addendum is now part of the <a href="https://www.midibox.org/dokuwiki/doku.php?id=mios_faq" target="_blank">MIDIbox Wiki</a> (it doesn't consider MIOS32 yet)
+This Addendum is now part of the <a href="https://www.midibox.org/dokuwiki/doku.php?id=mios_faq" target="_blank">MIDIbox Wiki</a>. Note that it has been written for MIOS8 based designs, it doesn't consider MIOS32.
 
 ## Wikipedia Entry
 

@@ -134,7 +134,7 @@ The main intention of MIDIO128 was to midify an very old orchestrion called Frat
       <td class="TABCOLOR2">Firmware for PIC16F877 (expired, don't use it for new MIDIboxes!)</td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="midio128_changelog.html">ChangeLog</a></td>
+      <td class="TABCOLOR2"><a href="midio128_v2_changelog.html">ChangeLog</a></td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">MIDIO128 ChangeLog</td>
     </tr>

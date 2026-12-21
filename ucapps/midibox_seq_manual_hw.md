@@ -14,79 +14,51 @@ We mainly differ between a [MIDIbox SEQ V4](midibox_seq.html) which is based on 
 
 Wilba's frontpanel greatly reduces the complexity of the hardware, and the midiphy frontpanel provides many new buttons. Therefore they are the prefered choice. The traditional variant is still interesting if you want to create a fully customized version of the sequencer, with a different layout and dedicated buttons/LEDs.
 
-Complete kits for the midiphy variant can be purchased from <a href="https://midiphy.com" target="_blank">midiphy.com</a>.\
+Complete kits for the midiphy variant can be purchased from <a href="https://midiphy.com" target="_blank">midiphy.com</a>, see also the [MIDIbox SEQ V4+ by midiphy](#midibox-seq-v4-by-midiphy) chapter below.\
 Nothing more to say here ;-) Please stop reading this page and follow their comprehensive documentation!
 
-Premade PCBs for <a href="https://www.midibox.org/dokuwiki/doku.php?id=wilba_mb_seq" target="_blank">Wilba's frontpanel</a> can be purchased at <a href="https://modularaddict.com/manufacturer/midibox" target="_blank">Modular Addict's MIDIbox Shop</a>. Kits are not available for this frontpanel anymore, the remaining parts have to be sourced from an electronic shop like <a href="https://www.reichelt.de" target="_blank">Reichelt</a> or <a href="https://www.mouser.com" target="_blank">Mouser</a>! Alternative electronic shops can be found in the [Wiki](https://www.midibox.org/dokuwiki/doku.php?id=where_to_order_components)
+Premade PCBs for <a href="https://www.midibox.org/dokuwiki/doku.php?id=wilba_mb_seq" target="_blank">Wilba's frontpanel</a> can be purchased at <a href="https://modularaddict.com//seq-v4-sequencer-control-pcb-midibox" target="_blank">Modular Addict's MIDIbox Shop</a>. Kits are not available for this frontpanel anymore, the remaining parts have to be sourced from an electronic shop like <a href="https://www.reichelt.de" target="_blank">Reichelt</a> or <a href="https://www.mouser.com" target="_blank">Mouser</a>! Alternative electronic shops can be found in the [Wiki](https://www.midibox.org/dokuwiki/doku.php?id=where_to_order_components)
 
 Here a list of components which are required to build a MIDIbox SEQ V4 based on Wilba's frontpanel:
-<table width="575" border="0" cellspacing="5" cellpadding="0">
-  <tr>
-    <td class="TABCOLOR1"><span class="fs-small"><strong>Part</strong></span></td>
-    <td class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
-    <td class="TABCOLOR1"><span class="fs-small"><strong>Price</strong></span></td>
-  </tr>
-  <tr>
-    <td class="TABCOLOR2"><a href="mbhp_core_stm32f4.html">MBHP_CORE_STM32F4</a><br><a href="mbhp_midi_io.html">MBHP_MIDI_IO</a></td>
-    <td class="TABCOLOR2">the brain of MIDIbox SEQ V4 + MIDI IO breakout board.<br>
-Please note that older core modules such as <a href="mbhp_core_stm32.html">MBHP_CORE_STM32</a> and <a href="mbhp_core_lpc17.html">MBHP_CORE_LPC17</a> are supported as well, but the future "MIDIbox SEQ V4 Plus" firmware will require the higher amount of embedded RAM and Flash memory of the MBHP_CORE_STM32F4 module.</td>
-    <td class="TABCOLOR2">PCBs in <a href="https://modularaddict.com/manufacturer/midibox" target="_blank">Modular Addict's MIDIbox Shop</a>: ca. 9 EUR</td>
-  </tr>
-  <tr>
-    <td class="TABCOLOR2"><a href="mbhp_core_stm32f4.html">MBHP_CORE_STM32F4</a> parts</td>
-    <td class="TABCOLOR2">Part list: <a href="mbhp/mbhp_core_stm32f4_orderlist.txt">mbhp_core_stm32f4_orderlist.txt</a><br>
-Since the STM32F4DISCOVERY board and the SD Card adapter are not available at Reichelt, but (for example) at Mouser, it actually make sense to provide an alternative list for Mouser. If somebody created such a list, please let me know and I will add a link here.</td>
-    <td class="TABCOLOR2">ca. 25 EUR</td>
-  </tr>
-  <tr>
-    <td class="TABCOLOR2"><a href="mbhp_midi_io.html">MBHP_MIDI_IO</a> parts</td>
-    <td class="TABCOLOR2">Currently no kit is available for this newer module (but it could become available in future, please check at SmashTV's side).<br>
-Here the part list: <a href="mbhp/mbhp_midi_io_orderlist.txt">mbhp_midi_io_orderlist.txt</a></td>
-    <td class="TABCOLOR2">ca. 6 EUR</td>
-  </tr>
-  <tr>
-    <td class="TABCOLOR2"><a href="mbhp_sdcard.html">SD Card</a></td>
-    <td class="TABCOLOR2">A SD Card (no adapter required since it's part of the MBHP_CORE_STM32F4 module); size should be around 1GB (but 2GB and 4GB cards will work as well).<br>Note that a SD Card is a *must* when you are using Wilba's frontpanel, because the dedicated button/LED assignments will be loaded from a special <a href="https://github.com/midibox/mios32/blob/master/apps/sequencers/midibox_seq_v4/hwcfg/wilba/MBSEQ_HW.V4" target="_blank">MBSEQ_HW.V4</a> file which has to be stored in the root directory of the card. Without this file the frontpanel won't work!</td>
-    <td class="TABCOLOR2">ca. 3 EUR</td>
-  </tr>
-  <tr>
-    <td class="TABCOLOR2"><a href="https://www.midibox.org/dokuwiki/doku.php?id=wilba_mb_seq" target="_blank">Frontpanel PCB</a></td>
-    <td class="TABCOLOR2">PCB only without parts</td>
-    <td class="TABCOLOR2">available in <a href="https://modularaddict.com/manufacturer/midibox" target="_blank">Modular Addict's MIDIbox Shop</a>: ca. 30 EUR</td>
-  </tr>
-  <tr>
-    <td class="TABCOLOR2"><a href="https://www.midibox.org/dokuwiki/doku.php?id=wilba_mb_seq" target="_blank">Frontpanel Parts</a></td>
-    <td class="TABCOLOR2">As listed at <a href="https://www.midibox.org/dokuwiki/doku.php?id=wilba_mb_seq_pcb_bulk_order" target="_blank">this Wiki page</a></td>
-    <td class="TABCOLOR2">ca. 100 EUR</td>
-  </tr>
-  <tr>
-    <td class="TABCOLOR2">Aluminium Panel</td>
-    <td class="TABCOLOR2">Can be ordered from <a href="http://www.schaeffer-apparatebau.de" target="_blank">Schaeffer Apparatebau</a>, the .fpd file is available at <a href="https://www.midibox.org/dokuwiki/doku.php?id=wilba_mb_seq" target="_blank">Wilba's page</a></td>
-    <td class="TABCOLOR2">ca. 120 EUR</td>
-  </tr>
-  <tr>
-    <td class="TABCOLOR2">LCDs</td>
-    <td class="TABCOLOR2">two 2x40 Displaytech "LCD 402A LED"<br><i>Hot tip: such displays are mostly available at <a href="https://www.ebay.com" target="_blank">EBay</a> for less than 10 EUR!</i></td>
-    <td class="TABCOLOR2">ca. 50 EUR</td>
-  </tr>
-  <tr>
-    <td class="TABCOLOR2">Case</td>
-    <td class="TABCOLOR2">currently no standard case - take a wooden box! ;-) Or search/ask in the <a href="https://forum.midibox.org" target="_blank">MIDIbox forum</a> for options.</td>
-    <td class="TABCOLOR2">ca. 10..100 EUR</td>
-  </tr>
-</table>
+<!-- TABLE parts -->
+! Part | Description | Price
+[MBHP_CORE_STM32F4](mbhp_core_stm32f4.html) | the brain of MIDIbox SEQ V4. | PCB available at [Modular Addict](https://modularaddict.com//core-stm32f4-pcb-midibox): ca. 11 EUR
+  > <br><i>Please note that older core modules such as [MBHP_CORE_STM32](mbhp_core_stm32.html) and [MBHP_CORE_LPC17](mbhp_core_lpc17.html) are supported as well, but only the MBHP_CORE_STM32F4 module runs the MIDIbox SEQ V4+ firmware variant, which offers additional functions that require the higher amount of embedded RAM and Flash memory of this module.</i>
+[MBHP_CORE_STM32F4](mbhp_core_stm32f4.html) parts | Part list: [mbhp_core_stm32f4_orderlist.txt](mbhp/mbhp_core_stm32f4_orderlist.txt) | ca. 25 EUR
+  > <br>Since the STM32F4DISCOVERY board and the SD Card adapter are not available at Reichelt, but (for example) at Mouser, it actually make sense to provide an alternative list for Mouser. If somebody created such a list, please let me know and I will add a link here.
+[MBHP_MIDI_IO](mbhp_midi_io.html) parts | Part list: [mbhp_midi_io_orderlist.txt](mbhp/mbhp_midi_io_orderlist.txt) | PCB available at [Modular Addict](https://modularaddict.com//midi-i-o-pcb-midibox)<br>Parts: ca. 6 EUR
+[SD Card](mbhp_sdcard.html) | A SD Card (no adapter required since it's part of the MBHP_CORE_STM32F4 module); size should be around 1GB (but 2GB and 4GB cards will work as well). | ca. 3 EUR
+  > <br>Note that a SD Card is a **must** when you are using Wilba's frontpanel, because the dedicated button/LED assignments will be loaded from a special [MBSEQ_HW.V4](https://github.com/midibox/mios32/blob/master/apps/sequencers/midibox_seq_v4/hwcfg/wilba/MBSEQ_HW.V4) file which has to be stored in the root directory of the card. Without this file the frontpanel won't work!
+[Frontpanel PCB](https://www.midibox.org/dokuwiki/doku.php?id=wilba_mb_seq) | PCB only without parts | PCB available at [Modular Addict](https://modularaddict.com//seq-v4-sequencer-control-pcb-midibox): ca. 30 EUR
+[Frontpanel Parts](https://www.midibox.org/dokuwiki/doku.php?id=wilba_mb_seq) | As listed at [this Wiki page](https://www.midibox.org/dokuwiki/doku.php?id=wilba_mb_seq_pcb_bulk_order) | ca. 100 EUR
+Aluminium Panel | Can be ordered from [Schaeffer Apparatebau](http://www.schaeffer-apparatebau.de), the .fpd file is available at [Wilba's page](https://www.midibox.org/dokuwiki/doku.php?id=wilba_mb_seq) | ca. 120 EUR
+LCDs | two 2x40 Displaytech "LCD 402A LED" | ca. 50 EUR
+  > <br><i>Hot tip: such displays are mostly available at [EBay](https://www.ebay.com) for less than 10 EUR!</i>
+Case | currently no standard case - take a wooden box! ;-) Or search/ask in the [MIDIbox forum](https://forum.midibox.org) for options. | ca. 10..100 EUR
+<!-- /TABLE -->
 
-Here a list of components which are required to build a MIDIbox SEQ V4 based on Antilog's frontpanel:
-<table width="575" border="0" cellspacing="5" cellpadding="0">
-  <tr>
-    <td class="TABCOLOR1"><span class="fs-small"><strong>Part</strong></span></td>
-    <td class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
-    <td class="TABCOLOR1"><span class="fs-small"><strong>Price</strong></span></td>
-  </tr>
-  <tr>
-    <td class="TABCOLOR2" colspan="3"><i>TODO - will be available in Spring 2018</i></td>
-  </tr>
-</table>
+The frontpanel designed by antilog devices is available as MIDIbox SEQ V4+ from midiphy, see the [MIDIbox SEQ V4+ by midiphy](#midibox-seq-v4-by-midiphy) chapter below.
+
+## MIDIbox SEQ V4+ by midiphy
+
+The MIDIbox SEQ V4+ is the newest hardware revision of MIDIbox SEQ V4. It has been designed and refined between 2016 and 2022 by antilog devices, and is available from <a href="https://www.midiphy.com/en/mbseq-v4-/" target="_blank">midiphy</a>. It runs the same MIDIbox SEQ V4 firmware like all other variants, but the hardware adds several advantages:
+
+- dual OLED displays with neutral colors, instant update rates and no LCD ghosting
+- superflux LEDs with a user definable color scheme, e.g. cyan/red or red/green
+- high-quality multicolor LED backlit Matias switches with a great feel and high reliability
+- an additional selection row of buttons, e.g. for direct track access with a single button press. The function of this row is selected with a mode wheel
+- a workflow which I've optimized specifically for this frontpanel
+- 8 MIDI OUTs and 4 MIDI INs, all PCBs are mounted inside the case
+- integrated [line driver](mbhp_line_driver.html) with DB25 connector
+- dual USB (incl. USB OTG), quickly removable SD Card, footswitch support, and a sturdy USB B socket for the power supply
+- compact case by Hallik Engineering which can be used as 19" rack unit or as desktop unit, with left-hand or right-hand orientation
+- expandable with the SEQ V4+ eurorack expansion modules: 8 CV/gate, 8 trigger and 8 clock outputs
+
+midiphy offers Essential Kits in a left-hand (LH) and right-hand (RH) version. PCBs, parts, cases/frontpanels and the eurorack expansion can be found in the <a href="https://www.midiphy.com/en/shop/119/MIDIbox-sequencer-v4+" target="_blank">midiphy shop</a> as well.
+
+For building and getting started, midiphy provides build videos on their <a href="https://www.midiphy.com/en/mbseq-v4-/" target="_blank">product page</a>, a <a href="https://www.midiphy.com/files/b45/seq_v4_beginners_guide.pdf" target="_blank">Beginner's Guide</a> and two cheat sheets by clddstllr: <a href="https://www.midiphy.com/files/b12/SEQV4+%20Cheat%20Sheet%201.pdf" target="_blank">Overview</a> and <a href="https://www.midiphy.com/files/fea/SEQV4+%20Cheat%20Sheet%202.pdf" target="_blank">Function Keys</a>. Questions can be asked in the <a href="https://forum.midiphy.com" target="_blank">midiphy forum</a>.
+
+The firmware is available at the [MIOS32 download page](mios32_download.html). The matching hardware configuration files can be found in the <a href="https://github.com/midibox/mios32/tree/master/apps/sequencers/midibox_seq_v4/hwcfg" target="_blank">hwcfg directory</a> of the GitHub repository (midiphy_lh and midiphy_rh).
 
 ## USB MIDI
 
@@ -433,7 +405,7 @@ Another problem was the limited cable length to the AOUT module! Cables with a l
 Due to these problems, the breakout port has been revised:
 
 **The "new" CV Breakout Port**
-<div><img src="mbhp/mbhp_line_driver_usecase_mbseq.png" width="550" height="590"></div>
+<div><img class="wide" src="mbhp/mbhp_line_driver_usecase_mbseq.png" width="550" height="590"></div>
 
 The revised version provides two SPI connections via bipolar (RS422-like) MC3487/MC3486 based line drivers. This extends the cable length to (at least) 2m!
 - Transmitter Side (inside MBSEQ case): [mbhp_line_driver_transmitter.pdf](mbhp/mbhp_line_driver_transmitter.pdf)
@@ -442,7 +414,7 @@ The revised version provides two SPI connections via bipolar (RS422-like) MC3487
 The line driver can also extends J19 (for AOUT module) + J8/9 (for additional DOUT and DIN modules), so that not only DOUT based gates, drum triggers and clock outputs can be made remotely available, but also for external modules such as the <a href="https://www.midibox.org/dokuwiki/doku.php?id=tpd_pcb" target="_blank">TPD</a>. Two additional pins are reserved for a DIN Sync clock and start/stop input (not implemented yet!).
 
 See the [MBHP_LINE_DRIVER](mbhp_line_driver.html) page for additional information.
-<div><img src="mbhp/mbhp_line_driver_aout_ng.jpg" width="550" height="348"></div>
+<div><img class="full" src="mbhp/mbhp_line_driver_aout_ng.jpg" width="550" height="348"></div>
 
 Here a MBSEQ_HW.V4 configuration example which works with the MBSEQ Frontpanel PCB:
 <div><pre style="margin-left:20px">

@@ -4,7 +4,7 @@
 
 ## NOTE: THIS MODULE HAS BEEN REPLACED BY THE [MBHP_BURNER](mbhp_burner.html)!
 
-<div><img src="mbhp/mbhp_jdm.jpg" width="500" height="620"></div>
+<div><img class="full" src="mbhp/mbhp_jdm.jpg" width="500" height="620"></div>
 
 The JDM programmer is a low-cost solution for getting a program into the internal flash memory of the PIC. Beside of the original plans by Jens Dyekjær Madsen, which can be found on his <a href="http://www.jdm.homepage.dk/newpic.htm" target="_blank">website</a>, there are also a lot of modified schematics available in the web. R1 and the voltage of D5 are additional modifications which are necessary for all newer PICs which come with the low-voltage-programming capability (which is in fact not used by the JDM programmer and has to be disabled by the 10k pulldown resistor at pin RB3) and a slightly increased value for the Z-diode in order to meet the programming specs of PIC16F87x and PIC18F452 (Note: if you cannot find a 8,7V zener, just take the 8,2V, it will work in most cases).
 
@@ -54,38 +54,20 @@ After programming is done, your PIC is able to groove :)
 <dl>
    <dt><h2>  Download </h2></dt>
    <dd>
-   <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
-    <tr>
-      <td colspan="4" class="TABCOLOR1">PCB data, can be viewed, modified and converted with <a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a>. The .pdf based schematic has been created with <a href="https://opencircuitdesign.com/xcircuit" target="_blank">xcircuit</a>. There are no special eagle schematics available, since components have been netlisted in the .brd file directly!</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Module</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Schematic</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Layout Data</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Quick-view</strong></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><i>MBHP_JDM_V2</i></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_jdm_v2_sm.gif">mbhp_jdm_v2_sm.gif</a></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_jdm_v2.brd">mbhp_jdm_v2.brd</a></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_jdm_v2.gif">mbhp_jdm_v2.gif</a></td>
-    </tr>
-  </table></dd>
-  <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
-    <tr>
-      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">Additional informations</span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>File</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Size</strong></span></td>
-      <td nowrap class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_jdm_orderlist.txt">mbhp_jdm_orderlist.txt</a></td>
-      <td class="TABCOLOR2">1k</td>
-      <td class="TABCOLOR2"><a href="https://www.reichelt.de/" target="_blank">Reichelt</a> orderlist</td>
-    </tr>
-  </table></dd>
+   <dd><p class="DESC">PCB data, can be viewed, modified and converted with <a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a>. The .pdf based schematic has been created with <a href="https://opencircuitdesign.com/xcircuit" target="_blank">xcircuit</a>. There are no special eagle schematics available, since components have been netlisted in the .brd file directly!</p>
+
+<!-- TABLE files bold=0 -->
+! Module | Schematic | Layout Data | Quick-view
+<i>MBHP_JDM_V2</i> | <a href="mbhp/mbhp_jdm_v2_sm.gif">mbhp_jdm_v2_sm.gif</a> | <a href="mbhp/mbhp_jdm_v2.brd">mbhp_jdm_v2.brd</a> | <a href="mbhp/mbhp_jdm_v2.gif">mbhp_jdm_v2.gif</a>
+<!-- /TABLE -->
+</dd>
+  <dd>
+<!-- TABLE files bold=0 -->
+# Additional informations
+! File | Size | Description
+<a href="mbhp/mbhp_jdm_orderlist.txt">mbhp_jdm_orderlist.txt</a> | 1k | <a href="https://www.reichelt.de/" target="_blank">Reichelt</a> orderlist
+<!-- /TABLE -->
+</dd>
   </dd>
 </dl>
 
@@ -98,23 +80,13 @@ After programming is done, your PIC is able to groove :)
    <dt><h2>  Available Ports </h2></dt>
    <dd>
 <p class="DESC">Following interfaces are provided by the JDM module:</p>
-  <dd><table class="BOX" width="100%" border="1" cellspacing="5" cellpadding="0">
-    <tr>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Name</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>No. of pins</strong></span></td>
-      <td nowrap class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2">J1</td>
-      <td class="TABCOLOR2">9</td>
-      <td class="TABCOLOR2">This is the interface to the COM-port of your PC. A 9-pole sub-d socket (female) has to be used.</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2">J2</td>
-      <td class="TABCOLOR2">10</td>
-      <td class="TABCOLOR2">This is the in-circuit programming interface to J3 of the MBHP core module.</td>
-    </tr>
-  </table></dd>
+  <dd>
+<!-- TABLE pins -->
+! Name | No. of pins | Description
+J1 | 9 | This is the interface to the COM-port of your PC. A 9-pole sub-d socket (female) has to be used.
+J2 | 10 | This is the in-circuit programming interface to J3 of the MBHP core module.
+<!-- /TABLE -->
+</dd>
   </dd>
 </dl>
 
@@ -128,44 +100,19 @@ After programming is done, your PIC is able to groove :)
 <dl>
   <dt><h2>  Soldering Guide </h2></dt>
   <dd>
-  <dd><table width="100%" cellspacing="0" cellpadding="0">
-    <tr>
-      <td><img src="mbhp/mbhp_jdm_1.jpg" width="280" height="146" border="0" alt="Start with soldering the 2 bridges which save you from creating a 2-layer board."></td>
-      <td class="TABCOLOR2">Start with soldering the 2 bridges which save you from creating a 2-layer board. You can use the cutted legs of caps and resistors, before you throw them away after you finished all the modules! :-)</td>
-    </tr>
-    <tr>
-      <td><img src="mbhp/mbhp_jdm_2.jpg" width="280" height="142" border="0" alt="Stuff the components: IC-socket, Resistors, Caps, Diodes, Transistors, Connectors..."></td>
-      <td class="TABCOLOR2">Stuff the components: IC-socket, Resistors, Caps, Diodes, Transistors, Connectors...</td>
-    </tr>
-    <tr>
-      <td><img src="mbhp/mbhp_jdm_3.jpg" width="280" height="116" border="0" alt="This pictures shows the 2 additional bridges to the in-circuit-programming-connector, realized with isolated cables."></td>
-      <td class="TABCOLOR2">This pictures shows the 2 additional bridges to the in-circuit-programming-connector, realized with isolated cables.</td>
-    </tr>
-    <tr>
-      <td><img src="mbhp/mbhp_jdm_4.jpg" width="280" height="267" border="0" alt="Connect the programmer to your PC and measure the voltages like described above."></td>
-      <td class="TABCOLOR2">Connect the programmer to your PC and measure the voltages like described above.</td>
-    </tr>
-    <tr>
-      <td><img src="mbhp/mbhp_jdm_5.jpg" width="280" height="295" border="0" alt="Thereafter plug the PIC into the socket and try to program the chip."></td>
-      <td class="TABCOLOR2">Thereafter plug the PIC into the socket and try to program the chip.</td>
-    </tr>
-    <tr>
-      <td><img src="mbhp/mbhp_jdm_6.jpg" width="280" height="193" border="0" alt="You can also program the PIC via an In-Circuit-Programming-Adapter."></td>
-      <td class="TABCOLOR2">You can also program the PIC via an In-Circuit-Programming-Adapter.</td>
-    </tr>
-    <tr>
-      <td><img src="mbhp/mbhp_jdm_7.jpg" width="280" height="206" border="0" alt="Thats a selfmade 1:1 2-row PCB connector, like known from PC components."></td>
-      <td class="TABCOLOR2">Thats a selfmade 1:1 2-row PCB connector, like known from PC components.</td>
-    </tr>
-    <tr>
-      <td><img src="mbhp/mbhp_jdm_8.jpg" width="280" height="98" border="0" alt="Another view to the selfmade connector."></td>
-      <td class="TABCOLOR2">Another view to the selfmade connector. See the <a href="mbhp_lcd.html">LCD</a> page, how to make such a connector.</td>
-    </tr>
-    <tr>
-      <td><img src="mbhp/mbhp_jdm_9.jpg" width="280" height="76" border="0" alt="Same circuit on a vectorboard."></td>
-      <td class="TABCOLOR2">Same circuit on a vectorboard.</td>
-    </tr>
-  </table></dd>
+  <dd>
+<!-- TABLE steps bold=0 -->
+<img src="mbhp/mbhp_jdm_1.jpg" width="280" height="146" alt="Start with soldering the 2 bridges which save you from creating a 2-layer board."> | Start with soldering the 2 bridges which save you from creating a 2-layer board. You can use the cutted legs of caps and resistors, before you throw them away after you finished all the modules! :-)
+<img src="mbhp/mbhp_jdm_2.jpg" width="280" height="142" alt="Stuff the components: IC-socket, Resistors, Caps, Diodes, Transistors, Connectors..."> | Stuff the components: IC-socket, Resistors, Caps, Diodes, Transistors, Connectors...
+<img src="mbhp/mbhp_jdm_3.jpg" width="280" height="116" alt="This pictures shows the 2 additional bridges to the in-circuit-programming-connector, realized with isolated cables."> | This pictures shows the 2 additional bridges to the in-circuit-programming-connector, realized with isolated cables.
+<img src="mbhp/mbhp_jdm_4.jpg" width="280" height="267" alt="Connect the programmer to your PC and measure the voltages like described above."> | Connect the programmer to your PC and measure the voltages like described above.
+<img src="mbhp/mbhp_jdm_5.jpg" width="280" height="295" alt="Thereafter plug the PIC into the socket and try to program the chip."> | Thereafter plug the PIC into the socket and try to program the chip.
+<img src="mbhp/mbhp_jdm_6.jpg" width="280" height="193" alt="You can also program the PIC via an In-Circuit-Programming-Adapter."> | You can also program the PIC via an In-Circuit-Programming-Adapter.
+<img src="mbhp/mbhp_jdm_7.jpg" width="280" height="206" alt="Thats a selfmade 1:1 2-row PCB connector, like known from PC components."> | Thats a selfmade 1:1 2-row PCB connector, like known from PC components.
+<img src="mbhp/mbhp_jdm_8.jpg" width="280" height="98" alt="Another view to the selfmade connector."> | Another view to the selfmade connector. See the <a href="mbhp_lcd.html">LCD</a> page, how to make such a connector.
+<img src="mbhp/mbhp_jdm_9.jpg" width="280" height="76" alt="Same circuit on a vectorboard."> | Same circuit on a vectorboard.
+<!-- /TABLE -->
+</dd>
   </dd>
 </dl>
 

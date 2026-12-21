@@ -37,44 +37,20 @@ transmission suivantes:</p>
    <dd>
    </dd>
                   <dd>
-                    <table border="0" cellpadding="0" cellspacing="5" width="100%">
-    <tbody>
-                        <tr>
-      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">Les mod&egrave;les de PCB peuvent &ecirc;tre ouverts, modifi&eacute;s et convertis avec</span><span class="fs-medium">&nbsp;<a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Module</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Sch&eacute;ma</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Layout</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>aper&ccedil;u</strong></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><i>MBHP_IIC_SPEAKJET</i></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_iic_speakjet_prelim.pdf">mbhp_iic_speakjet_prelim.pdf</a></td>
-      <td class="TABCOLOR2">final layout under construction</td>
-      <td class="TABCOLOR2">-</td>
-    </tr>
-                      </tbody>
-                    </table>
+                    <p class="DESC"><span class="fs-medium">Les mod&egrave;les de PCB peuvent &ecirc;tre ouverts, modifi&eacute;s et convertis avec</span><span class="fs-medium">&nbsp;<a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a></span></p>
+
+<!-- TABLE files bold=0 -->
+! Module | Sch&eacute;ma | Layout | aper&ccedil;u
+<i>MBHP_IIC_SPEAKJET</i> | <a href="mbhp/mbhp_iic_speakjet_prelim.pdf">mbhp_iic_speakjet_prelim.pdf</a> | final layout under construction | -
+<!-- /TABLE -->
                   </dd>
   <dd>
-                    <table border="0" cellpadding="0" cellspacing="5" width="100%">
-    <tbody>
-                        <tr>
-      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">Firmware</span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Fichier</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>taille</strong></span></td>
-      <td class="TABCOLOR1" nowrap="nowrap"><span class="fs-small"><strong>Description</strong></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_iic_speakjet_v1_0b.zip">mbhp_iic_speakjet_v1_0b.zip</a></td>
-      <td class="TABCOLOR2">20k</td>
-      <td class="TABCOLOR2">Cette archive contient le firmware pr&eacute;-compil&eacute; et le code-source pour les PIC16F88</td>
-    </tr>
-                      </tbody>
-                    </table>
+                    
+<!-- TABLE files bold=0 -->
+# Firmware
+! Fichier | taille | Description
+<a href="mbhp/mbhp_iic_speakjet_v1_0b.zip">mbhp_iic_speakjet_v1_0b.zip</a> | 20k | Cette archive contient le firmware pr&eacute;-compil&eacute; et le code-source pour les PIC16F88
+<!-- /TABLE -->
                   </dd>
                 </dl>
 </dd></dl>

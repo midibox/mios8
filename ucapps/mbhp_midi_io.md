@@ -2,7 +2,7 @@
 
 # MIDIbox Hardware Platform, MIDI_IO Module
 
-<div><img src="mbhp/mbhp_midi_io.jpg" width="550" height="241"></div>
+<div><img class="full" src="mbhp/mbhp_midi_io.jpg" width="550" height="241"></div>
 
 MBHP_MIDI_IO is a MIDI breakout board for the [MBHP_CORE_STM32F4](mbhp_core_stm32f4.html) module.
 
@@ -16,35 +16,19 @@ Note that the MIDI activity indicators are only an optional feature. The circuit
 <dl>
    <dt><h2>  Download </h2></dt>
    <dd>
-   <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
-    <tr>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Module</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Schematic</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Layout Data</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Quick-view</strong></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><i>MBHP_MIDI_IO_V1</i></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_midi_io.pdf">mbhp_midi_io.pdf</a></td>
-      <td class="TABCOLOR2" colspan="1">to be published</td>
-      <td class="TABCOLOR2" colspan="1"><a href="mbhp/mbhp_midi_io_0.jpg">mbhp_midi_io_0.jpg</a></td>
-    </tr>
-  </table></dd>
-  <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
-    <tr>
-      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">Additional informations</span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>File</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Size</strong></span></td>
-      <td nowrap class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_midi_io_orderlist.txt">mbhp_midi_io_orderlist.txt</a></td>
-      <td class="TABCOLOR2">1k</td>
-      <td class="TABCOLOR2"><a href="https://www.reichelt.de/" target="_blank">Reichelt</a> orderlist</td>
-    </tr>
-  </table></dd>
+   <dd>
+<!-- TABLE files bold=0 -->
+! Module | Schematic | Layout Data | Quick-view
+<i>MBHP_MIDI_IO_V1</i> | <a href="mbhp/mbhp_midi_io.pdf">mbhp_midi_io.pdf</a> | to be published | <a href="mbhp/mbhp_midi_io_0.jpg">mbhp_midi_io_0.jpg</a>
+<!-- /TABLE -->
+</dd>
+  <dd>
+<!-- TABLE files bold=0 -->
+# Additional informations
+! File | Size | Description
+<a href="mbhp/mbhp_midi_io_orderlist.txt">mbhp_midi_io_orderlist.txt</a> | 1k | <a href="https://www.reichelt.de/" target="_blank">Reichelt</a> orderlist
+<!-- /TABLE -->
+</dd>
   </dd>
 </dl>
 
@@ -52,78 +36,28 @@ Note that the MIDI activity indicators are only an optional feature. The circuit
    <dt><h2>  Available Ports </h2></dt>
    <dd>
 <p class="DESC">Following interfaces are provided by the MBHP_MIDI_IO module:
-  <dd></dd></p><table class="BOX" width="100%" border="1" cellspacing="5" cellpadding="0">
-    <tr>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Name</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>No. of pins</strong></span></td>
-      <td nowrap class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2">J1</td>
-      <td class="TABCOLOR2">10</td>
-      <td class="TABCOLOR2">Connection to J11E of the <a href="mbhp_core_stm32f4.html">MBHP_CORE_STM32F4</a> module, resp. to J2 of a second MBHP_MIDI_IO module (to get 4 MIDI IN/OUT ports)</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2">J2</td>
-      <td class="TABCOLOR2">10</td>
-      <td class="TABCOLOR2">Connection to J2 of the first MBHP_MIDI_IO module in the chain to get 4 MIDI IN/OUT ports in total.</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2">J3-J6</td>
-      <td class="TABCOLOR2">2</td>
-      <td class="TABCOLOR2">Optional MIDI Activity LEDs</td>
-    </tr>
-  </table></dd>
+  <dd></dd></p>
+<!-- TABLE pins -->
+! Name | No. of pins | Description
+J1 | 10 | Connection to J11E of the <a href="mbhp_core_stm32f4.html">MBHP_CORE_STM32F4</a> module, resp. to J2 of a second MBHP_MIDI_IO module (to get 4 MIDI IN/OUT ports)
+J2 | 10 | Connection to J2 of the first MBHP_MIDI_IO module in the chain to get 4 MIDI IN/OUT ports in total.
+J3-J6 | 2 | Optional MIDI Activity LEDs
+<!-- /TABLE -->
+</dd>
 </dl>
 
 <dl>
   <dt><h2>  Soldering Guide</h2></dt>
   <dd>
-  <dd><table cellspacing="2" cellpadding="2">
-    <tr>
-      <td><img src="mbhp/mbhp_midi_io_1.jpg" width="280" height="124" border="0" alt="It's always a good idea to start with the smallest components to simplify mounting."></td>
-      <td class="TABCOLOR2">It's always a good idea to start with the smallest components to simplify mounting.<br>
-So, start with the resistors and diodes:
-<ul class="CL">
-<li>R1, R3, R5, R6, R8, R10, R11, R13, R15, R17 = 220 Ohm
-</li><li>R4, R9 = 1k
-</li><li>R2, R7 = 4.7k
-</li><li>R12, R14, R16, R18, R19, R20 = 100k
-</li><li>D1, D2 = 1N4148
-<ul>
-      </ul></li></ul></td>
-    </tr>
-    <tr>
-      <td><img src="mbhp/mbhp_midi_io_2.jpg" width="280" height="124" border="0" alt="Continue with caps and LEDs: C1, C2 = 100 nF C3, C4, C5, C6 = 10 uF (El.Caps - polarity!"></td>
-      <td class="TABCOLOR2">Continue with caps and LEDs:
-<ul class="CL">
-<li>C1, C2 = 100 nF
-</li><li>C3, C4, C5, C6 = 10 uF (El.Caps - polarity! Plus leg show to border)
-</li><li>the 4 LEDs at J3..J6 don't need sockets.<br>
-Take care for the polarity! Anode (the long leg) shows to the right side!
-</li></ul>
-      </td>
-    </tr>
-    <tr>
-      <td><img src="mbhp/mbhp_midi_io_3.jpg" width="280" height="123" border="0" alt="Mount the IC sockets"></td>
-      <td class="TABCOLOR2">Mount the IC sockets
-      </td>
-    </tr>
-    <tr>
-      <td><img src="mbhp/mbhp_midi_io_4.jpg" width="280" height="131" border="0" alt="And then the DIL Headers and MIDI Sockets"></td>
-      <td class="TABCOLOR2">And then the DIL Headers and MIDI Sockets
-      </td>
-    </tr>
-    <tr>
-      <td><img src="mbhp/mbhp_midi_io_5.jpg" width="280" height="132" border="0" alt="And finally put the ICs into the sockets: IC1, IC2 = 6N138 IC3, IC4 = 74HC00"></td>
-      <td class="TABCOLOR2">And finally put the ICs into the sockets:
-<ul class="CL">
-<li>IC1, IC2 = 6N138
-</li><li>IC3, IC4 = 74HC00
-</li></ul>
-      </td>
-    </tr>
-  </table></dd>
+  <dd>
+<!-- TABLE steps bold=0 -->
+<img src="mbhp/mbhp_midi_io_1.jpg" width="280" height="124" alt="It's always a good idea to start with the smallest components to simplify mounting."> | It's always a good idea to start with the smallest components to simplify mounting.<br> So, start with the resistors and diodes: <ul class="CL"> <li>R1, R3, R5, R6, R8, R10, R11, R13, R15, R17 = 220 Ohm </li><li>R4, R9 = 1k </li><li>R2, R7 = 4.7k </li><li>R12, R14, R16, R18, R19, R20 = 100k </li><li>D1, D2 = 1N4148 <ul> </ul></li></ul>
+<img src="mbhp/mbhp_midi_io_2.jpg" width="280" height="124" alt="Continue with caps and LEDs: C1, C2 = 100 nF C3, C4, C5, C6 = 10 uF (El.Caps - polarity!"> | Continue with caps and LEDs: <ul class="CL"> <li>C1, C2 = 100 nF </li><li>C3, C4, C5, C6 = 10 uF (El.Caps - polarity! Plus leg show to border) </li><li>the 4 LEDs at J3..J6 don't need sockets.<br> Take care for the polarity! Anode (the long leg) shows to the right side! </li></ul>
+<img src="mbhp/mbhp_midi_io_3.jpg" width="280" height="123" alt="Mount the IC sockets"> | Mount the IC sockets
+<img src="mbhp/mbhp_midi_io_4.jpg" width="280" height="131" alt="And then the DIL Headers and MIDI Sockets"> | And then the DIL Headers and MIDI Sockets
+<img src="mbhp/mbhp_midi_io_5.jpg" width="280" height="132" alt="And finally put the ICs into the sockets: IC1, IC2 = 6N138 IC3, IC4 = 74HC00"> | And finally put the ICs into the sockets: <ul class="CL"> <li>IC1, IC2 = 6N138 </li><li>IC3, IC4 = 74HC00 </li></ul>
+<!-- /TABLE -->
+</dd>
   </dd>
 </dl>
 
@@ -139,7 +73,7 @@ This measure is not required for microcontrollers which output 5V, or where MIDI
 
 <dl>
   <dt><h2>  Credits </h2></dt>
-  <dd><p class="DESC">Thanks to Tim aka. SmashTV for the great idea to chain two MBHP_MIDI_IO modules by using a special J1/J2 pin encoding. He also created the PCB layout. PCBs are available in <a href="https://modularaddict.com/manufacturer/midibox" target="_blank">Modular Addict's MIDIbox Shop</a>.</p><p>
+  <dd><p class="DESC">Thanks to Tim aka. SmashTV for the great idea to chain two MBHP_MIDI_IO modules by using a special J1/J2 pin encoding. He also created the PCB layout. PCBs are available at <a href="https://modularaddict.com//midi-i-o-pcb-midibox" target="_blank">Modular Addict</a>.</p><p>
   </p></dd>
 </dl>
 

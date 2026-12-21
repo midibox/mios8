@@ -2,7 +2,7 @@
 
 # MIDIbox Hardware Platform, AINSER8 Module
 
-<div><img src="mbhp/mbhp_ainser8.jpg" width="550" height="464"></div>
+<div><img class="full" src="mbhp/mbhp_ainser8.jpg" width="550" height="464"></div>
 
 MBHP_AINSER8 is a reduced version of the [MBHP_AINSER64](mbhp_ainser64.html) module without 1-to-8 multiplexers and on-board VR, and only supported by [MIOS32](mios.html)!
 
@@ -22,43 +22,21 @@ Powering the module via USB (provided at J19 by the core module) is sufficient. 
 <dl>
    <dt><h2>  Download </h2></dt>
    <dd>
-   <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
-    <tr>
-      <td colspan="4" class="TABCOLOR1">PCB data, can be viewed, modified and converted with <a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a>. The .pdf based schematic has been created with <a href="https://opencircuitdesign.com/xcircuit" target="_blank">xcircuit</a>. There are no special eagle schematics available, since components have been netlisted in the .brd file directly!</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Module</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Schematic</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Layout Data</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Quick-view</strong></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><i>MBHP_AINSER8_V1</i></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_ainser8.pdf">mbhp_ainser8.pdf</a></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_ainser8_v1.brd">mbhp_ainser8_v1.brd</a></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_ainser8_v1.png">mbhp_ainser8_v1.png</a></td>
-    </tr>
-  </table></dd>
-  <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
-    <tr>
-      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">Additional informations</span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>File</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Size</strong></span></td>
-      <td nowrap class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_ainser8_orderlist.txt">mbhp_ainser8_orderlist.txt</a></td>
-      <td class="TABCOLOR2">1k</td>
-      <td class="TABCOLOR2"><a href="https://www.reichelt.de/" target="_blank">Reichelt</a> orderlist</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_ainser8_interconnections.pdf">mbhp_ainser8_interconnections.pdf</a></td>
-      <td class="TABCOLOR2">18k</td>
-      <td class="TABCOLOR2">Interconnection diagram between MBHP_CORE_LPC17 and two MBHP_AINSER8 modules</td>
-    </tr>
-  </table></dd>
+   <dd><p class="DESC">PCB data, can be viewed, modified and converted with <a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a>. The .pdf based schematic has been created with <a href="https://opencircuitdesign.com/xcircuit" target="_blank">xcircuit</a>. There are no special eagle schematics available, since components have been netlisted in the .brd file directly!</p>
+
+<!-- TABLE files bold=0 -->
+! Module | Schematic | Layout Data | Quick-view
+<i>MBHP_AINSER8_V1</i> | <a href="mbhp/mbhp_ainser8.pdf">mbhp_ainser8.pdf</a> | <a href="mbhp/mbhp_ainser8_v1.brd">mbhp_ainser8_v1.brd</a> | <a href="mbhp/mbhp_ainser8_v1.png">mbhp_ainser8_v1.png</a>
+<!-- /TABLE -->
+</dd>
+  <dd>
+<!-- TABLE files bold=0 -->
+# Additional informations
+! File | Size | Description
+<a href="mbhp/mbhp_ainser8_orderlist.txt">mbhp_ainser8_orderlist.txt</a> | 1k | <a href="https://www.reichelt.de/" target="_blank">Reichelt</a> orderlist
+<a href="mbhp/mbhp_ainser8_interconnections.pdf">mbhp_ainser8_interconnections.pdf</a> | 18k | Interconnection diagram between MBHP_CORE_LPC17 and two MBHP_AINSER8 modules
+<!-- /TABLE -->
+</dd>
   </dd>
 </dl>
 
@@ -66,66 +44,26 @@ Powering the module via USB (provided at J19 by the core module) is sufficient. 
    <dt><h2>  Available Ports </h2></dt>
    <dd>
 <p class="DESC">Following interfaces are provided by the AINSER64 module:
-  <dd></dd></p><table class="BOX" width="100%" border="1" cellspacing="5" cellpadding="0">
-    <tr>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Name</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>No. of pins</strong></span></td>
-      <td nowrap class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2">J2</td>
-      <td class="TABCOLOR2">10</td>
-      <td class="TABCOLOR2">Serial input which is usually connected to J19 of the MBHP_CORE_LPC17 or MBHP_CORE_STM32F4 module.<br>
-    </td></tr>
-    <tr>
-      <td class="TABCOLOR2">J3</td>
-      <td class="TABCOLOR2">10</td>
-      <td class="TABCOLOR2">Serial output which could be used to chain multiple MBHP_AINSER* modules.<br>
-      <b>Please note: the standard AINSER driver for MIOS32 doesn't support this method!</b> Instead it expects that multiple modules are connected to J19 in parallel, and that they are using dedicated chip select lines (selected via jumper J4)!</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2">J4</td>
-      <td class="TABCOLOR2">3</td>
-      <td class="TABCOLOR2">A jumper has to be connected to this port to select the first or second chip select line of J2 for accessing the ADC.</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2">J6</td>
-      <td class="TABCOLOR2">10</td>
-      <td class="TABCOLOR2">8 analog inputs and 5V (=Vd) / Ground (=Vs) connections.<br>
-      <b>Please note:</b> all unused analog inputs have to be clamped to ground (Vss), otherwise your MIDIbox will send out a lot of random MIDI events!</td>
-    </tr>
-  </table></dd>
+  <dd></dd></p>
+<!-- TABLE pins -->
+! Name | No. of pins | Description
+J2 | 10 | Serial input which is usually connected to J19 of the MBHP_CORE_LPC17 or MBHP_CORE_STM32F4 module.<br>
+J3 | 10 | Serial output which could be used to chain multiple MBHP_AINSER* modules.<br> <b>Please note: the standard AINSER driver for MIOS32 doesn't support this method!</b> Instead it expects that multiple modules are connected to J19 in parallel, and that they are using dedicated chip select lines (selected via jumper J4)!
+J4 | 3 | A jumper has to be connected to this port to select the first or second chip select line of J2 for accessing the ADC.
+J6 | 10 | 8 analog inputs and 5V (=Vd) / Ground (=Vs) connections.<br> <b>Please note:</b> all unused analog inputs have to be clamped to ground (Vss), otherwise your MIDIbox will send out a lot of random MIDI events!
+<!-- /TABLE -->
+</dd>
 </dl>
 
 <dl>
   <dt><h2>  Soldering Guide</h2></dt>
   <dd>
-  <dd><table cellspacing="2" cellpadding="2">
-    <tr>
-      <td><img src="mbhp/mbhp_ainser8.jpg" width="280" height="236" border="0" alt="Solder following components: R1 = 10 Ohm C4, C6 = 100 nF C5 = 10 uF (check the polarity!) Red &quot;Supply&quot; LED..."></td>
-      <td class="TABCOLOR2">
-Solder following components:
-<ul class="CL">
-  <li>R1 = 10 Ohm
-  </li><li>C4, C6 = 100 nF
-  </li><li>C5 = 10 uF (check the polarity!)
-  </li><li>Red "Supply" LED (polarity! Long leg is + (Anode)), it shows to the 470 Ohm resistor
-  </li><li>the 16 pin socket for the MCP3208
-  </li><li>the three 2x5 DIL headers J2, J3 and J6
-  </li><li>the 3-pin SIL header J4 for chip select
-</li></ul>
-Important: the jumper have to be stuffed to get the module working!<br>
-Usually J4 selects Chip Select line 1.<br>
-      </td>
-    </tr>
-    <tr>
-      <td><img src="mbhp/mbhp_ainser8_2.jpg" width="280" height="225" border="0" alt="Finally connect your finished AINSER64 module to J19 of the core module with a ribbon cable."></td>
-      <td class="TABCOLOR2">
-Finally connect your finished AINSER64 module to J19 of the core module with a ribbon cable.<br>
-This can be done during runtime ("hot plug&amp;play"), a reboot isn't required.
-      </td>
-    </tr>
-  </table></dd>
+  <dd>
+<!-- TABLE steps bold=0 -->
+<img src="mbhp/mbhp_ainser8.jpg" width="280" height="236" alt="Solder following components: R1 = 10 Ohm C4, C6 = 100 nF C5 = 10 uF (check the polarity!) Red &quot;Supply&quot; LED..."> | Solder following components: <ul class="CL"> <li>R1 = 10 Ohm </li><li>C4, C6 = 100 nF </li><li>C5 = 10 uF (check the polarity!) </li><li>Red "Supply" LED (polarity! Long leg is + (Anode)), it shows to the 470 Ohm resistor </li><li>the 16 pin socket for the MCP3208 </li><li>the three 2x5 DIL headers J2, J3 and J6 </li><li>the 3-pin SIL header J4 for chip select </li></ul> Important: the jumper have to be stuffed to get the module working!<br> Usually J4 selects Chip Select line 1.<br>
+<img src="mbhp/mbhp_ainser8_2.jpg" width="280" height="225" alt="Finally connect your finished AINSER64 module to J19 of the core module with a ribbon cable."> | Finally connect your finished AINSER64 module to J19 of the core module with a ribbon cable.<br> This can be done during runtime ("hot plug&amp;play"), a reboot isn't required.
+<!-- /TABLE -->
+</dd>
   </dd>
 </dl>
 

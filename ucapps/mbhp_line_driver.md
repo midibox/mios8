@@ -63,44 +63,21 @@ Note that both SPI ports can handle two devices: a separate DIN and DOUT chain c
 <dl>
    <dt><h2>  Download </h2></dt>
    <dd>
-   <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
-    <tr>
-      <td colspan="4" class="TABCOLOR1">PCB data, can be viewed, modified and converted with <a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a>. The .pdf based schematic has been created with <a href="https://opencircuitdesign.com/xcircuit" target="_blank">xcircuit</a>. There are no special eagle schematics available, since components have been netlisted in the .brd file directly!</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Module</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Schematic</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Layout Data</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Quick-view</strong></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><i>Transmitter</i></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_line_driver_transmitter.pdf">mbhp_line_driver_transmitter.pdf</a></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_line_driver_transmitter_v1.brd">...transmitter_v1.brd</a></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_line_driver_transmitter_v1.png">...transmitter_v1.png</a></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><i>Receiver</i></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_line_driver_receiver.pdf">mbhp_line_driver_receiver.pdf</a></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_line_driver_receiver_v1.brd">...receiver_v1.brd</a></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_line_driver_receiver_v1.png">...receiver_v1.png</a></td>
-    </tr>
-  </table></dd>
-  <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
-    <tr>
-      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">Additional informations</span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>File</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Size</strong></span></td>
-      <td nowrap class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_line_driver_orderlist.txt">mbhp_line_driver_orderlist.txt</a></td>
-      <td class="TABCOLOR2">1k</td>
-      <td class="TABCOLOR2"><a href="https://www.reichelt.de/" target="_blank">Reichelt</a> orderlist for both modules</td>
-    </tr>
-  </table></dd>
+   <dd><p class="DESC">PCB data, can be viewed, modified and converted with <a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a>. The .pdf based schematic has been created with <a href="https://opencircuitdesign.com/xcircuit" target="_blank">xcircuit</a>. There are no special eagle schematics available, since components have been netlisted in the .brd file directly!</p>
+
+<!-- TABLE files bold=0 -->
+! Module | Schematic | Layout Data | Quick-view
+<i>Transmitter</i> | <a href="mbhp/mbhp_line_driver_transmitter.pdf">mbhp_line_driver_transmitter.pdf</a> | <a href="mbhp/mbhp_line_driver_transmitter_v1.brd">...transmitter_v1.brd</a> | <a href="mbhp/mbhp_line_driver_transmitter_v1.png">...transmitter_v1.png</a>
+<i>Receiver</i> | <a href="mbhp/mbhp_line_driver_receiver.pdf">mbhp_line_driver_receiver.pdf</a> | <a href="mbhp/mbhp_line_driver_receiver_v1.brd">...receiver_v1.brd</a> | <a href="mbhp/mbhp_line_driver_receiver_v1.png">...receiver_v1.png</a>
+<!-- /TABLE -->
+</dd>
+  <dd>
+<!-- TABLE files bold=0 -->
+# Additional informations
+! File | Size | Description
+<a href="mbhp/mbhp_line_driver_orderlist.txt">mbhp_line_driver_orderlist.txt</a> | 1k | <a href="https://www.reichelt.de/" target="_blank">Reichelt</a> orderlist for both modules
+<!-- /TABLE -->
+</dd>
   </dd>
 </dl>
 
@@ -111,7 +88,8 @@ Note that both SPI ports can handle two devices: a separate DIN and DOUT chain c
 
 <dl>
    <dt><h2>  Premade PCB </h2></dt>
-   <p class="INFO">Premade PCBs are currently not available in SmashTV's shop, but the .brd files could be produced at <a href="https://oshpark.com" target="_blank">OSH Park</a>. Ca. US $24 for 3 PCBs, makes ca. US $50 for 3 transmitter and 3 receiver PCBs. Only 1 transmitter and 1 receiver PCB is required, so that it makes sense to combine orders (come together in the <a href="https://forum.midibox.org" target="_blank">MIDIbox Forum</a>).
+   <p class="INFO">Premade PCBs are available at Modular Addict: <a href="https://modularaddict.com//line-driver-transmitter-pcb-midibox" target="_blank">Line Driver Transmitter PCB</a> and <a href="https://modularaddict.com//line-driver-receiver-pcb-midibox" target="_blank">Line Driver Receiver PCB</a>.</p>
+   <p class="INFO">Alternatively the .brd files could be produced at <a href="https://oshpark.com" target="_blank">OSH Park</a>. Ca. US $24 for 3 PCBs, makes ca. US $50 for 3 transmitter and 3 receiver PCBs. Only 1 transmitter and 1 receiver PCB is required, so that it makes sense to combine orders (come together in the <a href="https://forum.midibox.org" target="_blank">MIDIbox Forum</a>).
 </p></dl>
 
 <!-- FOOTER -->

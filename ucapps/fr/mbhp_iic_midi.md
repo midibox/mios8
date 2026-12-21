@@ -377,138 +377,26 @@ MBHP_IIC_MIDI
 transmets la totalit&eacute; de l'&eacute;v&egrave;nement
 MIDI&nbsp;:<br>
 s
-                </p><table border="0" cellpadding="1" cellspacing="1" width="100%">
-                  <tbody>
-                    <tr>
-                      <td class="TABCOLOR1"><span class="fs-small"><strong>Type</strong></span></td>
-                      <td class="TABCOLOR1"><span class="fs-small"><strong>Taille</strong></span></td>
-                      <td class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
-                    </tr>
-                    <tr>
-                      <td class="TABCOLOR2">0x00</td>
-                      <td class="TABCOLOR2">3</td>
-                      <td class="TABCOLOR2">Pas de paquet
-- tous les bytes &agrave; z&eacute;ro</td>
-                    </tr>
-                    <tr>
-                    </tr>
-                    <tr>
-                      <td class="TABCOLOR2">0x01</td>
-                      <td class="TABCOLOR2">3</td>
-                      <td class="TABCOLOR2">r&eacute;serv&eacute;</td>
-                    </tr>
-                    <tr>
-                    </tr>
-                    <tr>
-                      <td class="TABCOLOR2">0x02</td>
-                      <td class="TABCOLOR2">2</td>
-                      <td class="TABCOLOR2">messages
-syst&egrave;me communs sur&nbsp;deux-bytes tels que MTC, Song
-Select, etc.</td>
-                    </tr>
-                    <tr>
-                    </tr>
-                    <tr>
-                      <td class="TABCOLOR2">0x03</td>
-                      <td class="TABCOLOR2">3</td>
-                      <td class="TABCOLOR2">messages
-syst&egrave;me communs sur&nbsp;trois-bytes comme SPP, etc.</td>
-                    </tr>
-                    <tr>
-                    </tr>
-                    <tr>
-                      <td class="TABCOLOR2">0x04</td>
-                      <td class="TABCOLOR2">3</td>
-                      <td class="TABCOLOR2">"d&eacute;but"
-ou "continu" SysEx&nbsp;</td>
-                    </tr>
-                    <tr>
-                    </tr>
-                    <tr>
-                      <td class="TABCOLOR2">0x05</td>
-                      <td class="TABCOLOR2">1</td>
-                      <td class="TABCOLOR2">message
-syst&egrave;me commun "Single-byte" ou envois sysex suivi d'un
-simple byte</td>
-                    </tr>
-                    <tr>
-                    </tr>
-                    <tr>
-                      <td class="TABCOLOR2">0x06</td>
-                      <td class="TABCOLOR2">2</td>
-                      <td class="TABCOLOR2">envois sysex
-suivi de deux bytes</td>
-                    </tr>
-                    <tr>
-                    </tr>
-                    <tr>
-                      <td class="TABCOLOR2">0x07</td>
-                      <td class="TABCOLOR2">3</td>
-                      <td class="TABCOLOR2">envois sysex
-suivi de trois bytes</td>
-                    </tr>
-                    <tr>
-                    </tr>
-                    <tr>
-                      <td class="TABCOLOR2">0x08</td>
-                      <td class="TABCOLOR2">3</td>
-                      <td class="TABCOLOR2">Note Off</td>
-                    </tr>
-                    <tr>
-                    </tr>
-                    <tr>
-                      <td class="TABCOLOR2">0x09</td>
-                      <td class="TABCOLOR2">3</td>
-                      <td class="TABCOLOR2">Note On</td>
-                    </tr>
-                    <tr>
-                    </tr>
-                    <tr>
-                      <td class="TABCOLOR2">0x0a</td>
-                      <td class="TABCOLOR2">3</td>
-                      <td class="TABCOLOR2">Poly-Key Press</td>
-                    </tr>
-                    <tr>
-                    </tr>
-                    <tr>
-                      <td class="TABCOLOR2">0x0b</td>
-                      <td class="TABCOLOR2">3</td>
-                      <td class="TABCOLOR2">Control Change</td>
-                    </tr>
-                    <tr>
-                    </tr>
-                    <tr>
-                      <td class="TABCOLOR2">0x0c</td>
-                      <td class="TABCOLOR2">2</td>
-                      <td class="TABCOLOR2">Program Change</td>
-                    </tr>
-                    <tr>
-                    </tr>
-                    <tr>
-                      <td class="TABCOLOR2">0x0d</td>
-                      <td class="TABCOLOR2">2</td>
-                      <td class="TABCOLOR2">Channel
-Preassure</td>
-                    </tr>
-                    <tr>
-                    </tr>
-                    <tr>
-                      <td class="TABCOLOR2">0x0e</td>
-                      <td class="TABCOLOR2">3</td>
-                      <td class="TABCOLOR2">Changement de
-PitchBend&nbsp;</td>
-                    </tr>
-                    <tr>
-                    </tr>
-                    <tr>
-                      <td class="TABCOLOR2">0x0f</td>
-                      <td class="TABCOLOR2">1</td>
-                      <td class="TABCOLOR2">Byte simple</td>
-                    </tr>
-                    <tr>
-                    </tr>
-                  </tbody>
-                </table>
+                </p>
+<!-- TABLE files bold=0 -->
+! Type | Taille | Description
+0x00 | 3 | Pas de paquet - tous les bytes &agrave; z&eacute;ro
+0x01 | 3 | r&eacute;serv&eacute;
+0x02 | 2 | messages syst&egrave;me communs sur&nbsp;deux-bytes tels que MTC, Song Select, etc.
+0x03 | 3 | messages syst&egrave;me communs sur&nbsp;trois-bytes comme SPP, etc.
+0x04 | 3 | "d&eacute;but" ou "continu" SysEx&nbsp;
+0x05 | 1 | message syst&egrave;me commun "Single-byte" ou envois sysex suivi d'un simple byte
+0x06 | 2 | envois sysex suivi de deux bytes
+0x07 | 3 | envois sysex suivi de trois bytes
+0x08 | 3 | Note Off
+0x09 | 3 | Note On
+0x0a | 3 | Poly-Key Press
+0x0b | 3 | Control Change
+0x0c | 2 | Program Change
+0x0d | 2 | Channel Preassure
+0x0e | 3 | Changement de PitchBend&nbsp;
+0x0f | 1 | Byte simple
+<!-- /TABLE -->
               </dd>
             </dl>
 
@@ -581,74 +469,29 @@ forwards Control Change (CC) packages:<br>
 Download </h2>
               <dd> </dd>
               <dd>
-                <table border="0" cellpadding="0" cellspacing="5" width="100%">
-                  <tbody>
-                    <tr>
-                      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">les mod&egrave;les de PCB peuvent
-&ecirc;tre ouverts, modifi&eacute;s et convertis avec&nbsp;<a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle
-Light</a></span></td>
-                    </tr>
-                    <tr>
-                      <td class="TABCOLOR1"><span class="fs-small"><strong>Module</strong></span></td>
-                      <td class="TABCOLOR1"><span class="fs-small"><strong>Sch&eacute;mas</strong></span></td>
-                      <td class="TABCOLOR1"><span class="fs-small"><strong>Layout</strong></span></td>
-                      <td class="TABCOLOR1"><span class="fs-small"><strong>Aper&ccedil;u</strong></span></td>
-                    </tr>
-                    <tr>
-                      <td class="TABCOLOR2"><i>MBHP_IIC_MIDI</i></td>
-                      <td class="TABCOLOR2"><a href="mbhp/mbhp_iic_midi.pdf">mbhp_iic_midi.pdf</a></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_iic_midi_v3.brd">mbhp_iic_midi_v3.brd</a></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_iic_midi_v3.gif">mbhp_iic_midi_v3.gif</a></td>
-                    </tr>
-                    <tr>
-                      <td class="TABCOLOR2"><i>MBHP_IIC_MIDI</i></td>
-                      <td class="TABCOLOR2"><a href="mbhp/mbhp_iic_midi_out_only.pdf">mbhp_iic_midi_out_only.pdf</a></td>
-                      <td class="TABCOLOR2">non
-pr&eacute;vu</td>
-                      <td class="TABCOLOR2">-</td>
-                    </tr>
-                  </tbody>
-                </table>
+                <p class="DESC"><span class="fs-medium">les mod&egrave;les de PCB peuvent &ecirc;tre ouverts, modifi&eacute;s et convertis avec&nbsp;<a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a></span></p>
+
+<!-- TABLE files bold=0 -->
+! Module | Sch&eacute;mas | Layout | Aper&ccedil;u
+<i>MBHP_IIC_MIDI</i> | <a href="mbhp/mbhp_iic_midi.pdf">mbhp_iic_midi.pdf</a> | <a href="mbhp/mbhp_iic_midi_v3.brd">mbhp_iic_midi_v3.brd</a> | <a href="mbhp/mbhp_iic_midi_v3.gif">mbhp_iic_midi_v3.gif</a>
+<i>MBHP_IIC_MIDI</i> | <a href="mbhp/mbhp_iic_midi_out_only.pdf">mbhp_iic_midi_out_only.pdf</a> | non pr&eacute;vu | -
+<!-- /TABLE -->
               </dd>
               <dd>
-                <table border="0" cellpadding="0" cellspacing="5" width="100%">
-                  <tbody>
-                    <tr>
-                      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">Firmware</span></td>
-                    </tr>
-                    <tr>
-                      <td class="TABCOLOR1"><span class="fs-small"><strong>Fichier</strong></span></td>
-                      <td class="TABCOLOR1"><span class="fs-small"><strong>Taille</strong></span></td>
-                      <td class="TABCOLOR1" nowrap="nowrap"><span class="fs-small"><strong>Description</strong></span></td>
-                    </tr>
-                    <tr>
-                      <td class="TABCOLOR2"><a href="mbhp/mbhp_iic_midi_v1_0c.zip">mbhp_iic_midi_v1_0c.zip</a></td>
-                      <td class="TABCOLOR2">23k</td>
-                      <td class="TABCOLOR2">cette archive
-contient le firmware pr&eacute;-compil&eacute; et les codes
-source pour le&nbsp; PIC16F88</td>
-                    </tr>
-                  </tbody>
-                </table>
+                
+<!-- TABLE files bold=0 -->
+# Firmware
+! Fichier | Taille | Description
+<a href="mbhp/mbhp_iic_midi_v1_0c.zip">mbhp_iic_midi_v1_0c.zip</a> | 23k | cette archive contient le firmware pr&eacute;-compil&eacute; et les codes source pour le&nbsp; PIC16F88
+<!-- /TABLE -->
               </dd>
               <dd>
-                <table border="0" cellpadding="0" cellspacing="5" width="100%">
-                  <tbody>
-                    <tr>
-                      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">Informations compl&eacute;mentaires</span></td>
-                    </tr>
-                    <tr>
-                      <td class="TABCOLOR1"><span class="fs-small"><strong>Fichier</strong></span></td>
-                      <td class="TABCOLOR1"><span class="fs-small"><strong>Taille</strong></span></td>
-                      <td class="TABCOLOR1" nowrap="nowrap"><span class="fs-small"><strong>Description</strong></span></td>
-                    </tr>
-                    <tr>
-                      <td class="TABCOLOR2"><a href="mbhp/mbhp_iic_midi_orderlist.txt">mbhp_iic_midi_orderlist.txt</a></td>
-                      <td class="TABCOLOR2">1k</td>
-                      <td class="TABCOLOR2">liste de commande chez <a href="https://www.reichelt.de/" target="_blank">Reichelt</a>&nbsp;</td>
-                    </tr>
-                  </tbody>
-                </table>
+                
+<!-- TABLE files bold=0 -->
+# Informations compl&eacute;mentaires
+! Fichier | Taille | Description
+<a href="mbhp/mbhp_iic_midi_orderlist.txt">mbhp_iic_midi_orderlist.txt</a> | 1k | liste de commande chez <a href="https://www.reichelt.de/" target="_blank">Reichelt</a>&nbsp;
+<!-- /TABLE -->
               </dd>
             </dl>
 

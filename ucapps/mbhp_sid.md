@@ -2,7 +2,7 @@
 
 # MIDIbox Hardware Platform, SID Module
 
-<div><img src="mbhp/mbhp_sid_v3.jpg" width="550" height="388"></div>
+<div><img class="full" src="mbhp/mbhp_sid_v3.jpg" width="550" height="388"></div>
 
 More informations regarding the SID module can be read on the [MIDIbox SID](midibox_sid.html) page, here just only the technical informations are listed.
 
@@ -30,58 +30,24 @@ If you are interested: here an <a href="http://interview.sonikmatter.com/data/bo
 <dl>
   <dt><h2>  Download </h2></dt>
   <dd>
-  <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
-    <tr>
-      <td colspan="4" class="TABCOLOR1">PCB data, can be viewed, modified and converted with <a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a>. The .pdf based schematic has been created with <a href="https://opencircuitdesign.com/xcircuit" target="_blank">xcircuit</a>. There are no special eagle schematics available, since components have been netlisted in the .brd file directly!</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Module</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Schematic</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Layout Data</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Quick-view</strong></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><i>MBHP_SID_V3</i></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_sid_v3.pdf">mbhp_sid_v3.pdf</a></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_sid_v3.brd">mbhp_sid_v3.brd</a></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_sid_v3.gif">mbhp_sid_v3.gif</a></td>
-    </tr>
-  </table></dd>
-  <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
-    <tr>
-      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">Additional informations</span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>File</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Size</strong></span></td>
-      <td nowrap class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_sid_orderlist.txt">mbhp_sid_orderlist.txt</a></td>
-      <td class="TABCOLOR2">1k</td>
-      <td class="TABCOLOR2"><a href="https://www.reichelt.de/" target="_blank">Reichelt</a> orderlist</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_sid_c64_psu.pdf">mbhp_sid_c64_psu.pdf</a></td>
-      <td class="TABCOLOR2">5k</td>
-      <td class="TABCOLOR2">How to connect the C64 power supply unit with the core and SID module</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_4xsid_c64_psu_optimized.pdf">mbhp_4xsid_c64_psu_optimized.pdf</a></td>
-      <td class="TABCOLOR2">5k</td>
-      <td class="TABCOLOR2">How to connect the C64 power supply unit to <a href="midibox_sid_csB.html">MIDIbox SID V1 CS Step B</a> (optimized version for best signal/noise ratio)</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_8xsid_c64_psu_optimized.pdf">mbhp_8xsid_c64_psu_optimized.pdf</a></td>
-      <td class="TABCOLOR2">5k</td>
-      <td class="TABCOLOR2">Same for MIDIbox SID V2 (stereo SIDs, optimized version for best signal/noise ratio)</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><a href="https://www.waitingforfriday.com/index.php/Commodore_SID_6581_Datasheet" target="_blank">Commodore_SID_6581_Datasheet</a></td>
-      <td class="TABCOLOR2">LINK</td>
-      <td class="TABCOLOR2">Link to 6581 datasheet. It has been reproduced by Simon Inns based on an original copy and is much better readable than PDF files that you can find in the net.</td>
-    </tr>
-  </table></dd>
+  <dd><p class="DESC">PCB data, can be viewed, modified and converted with <a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a>. The .pdf based schematic has been created with <a href="https://opencircuitdesign.com/xcircuit" target="_blank">xcircuit</a>. There are no special eagle schematics available, since components have been netlisted in the .brd file directly!</p>
+
+<!-- TABLE files bold=0 -->
+! Module | Schematic | Layout Data | Quick-view
+<i>MBHP_SID_V3</i> | <a href="mbhp/mbhp_sid_v3.pdf">mbhp_sid_v3.pdf</a> | <a href="mbhp/mbhp_sid_v3.brd">mbhp_sid_v3.brd</a> | <a href="mbhp/mbhp_sid_v3.gif">mbhp_sid_v3.gif</a>
+<!-- /TABLE -->
+</dd>
+  <dd>
+<!-- TABLE files bold=0 -->
+# Additional informations
+! File | Size | Description
+<a href="mbhp/mbhp_sid_orderlist.txt">mbhp_sid_orderlist.txt</a> | 1k | <a href="https://www.reichelt.de/" target="_blank">Reichelt</a> orderlist
+<a href="mbhp/mbhp_sid_c64_psu.pdf">mbhp_sid_c64_psu.pdf</a> | 5k | How to connect the C64 power supply unit with the core and SID module
+<a href="mbhp/mbhp_4xsid_c64_psu_optimized.pdf">mbhp_4xsid_c64_psu_optimized.pdf</a> | 5k | How to connect the C64 power supply unit to <a href="midibox_sid_csB.html">MIDIbox SID V1 CS Step B</a> (optimized version for best signal/noise ratio)
+<a href="mbhp/mbhp_8xsid_c64_psu_optimized.pdf">mbhp_8xsid_c64_psu_optimized.pdf</a> | 5k | Same for MIDIbox SID V2 (stereo SIDs, optimized version for best signal/noise ratio)
+<a href="https://www.waitingforfriday.com/index.php/Commodore_SID_6581_Datasheet" target="_blank">Commodore_SID_6581_Datasheet</a> | LINK | Link to 6581 datasheet. It has been reproduced by Simon Inns based on an original copy and is much better readable than PDF files that you can find in the net.
+<!-- /TABLE -->
+</dd>
   </dd>
 </dl>
 
@@ -89,34 +55,15 @@ If you are interested: here an <a href="http://interview.sonikmatter.com/data/bo
    <dt><h2>  Available Ports </h2></dt>
    <dd>
 <p class="DESC">Following interfaces are provided by the SID module:</p>
-  <dd><table class="BOX" width="100%" border="1" cellspacing="5" cellpadding="0">
-    <tr>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Name</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>No. of pins</strong></span></td>
-      <td nowrap class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2">J1</td>
-      <td class="TABCOLOR2">2</td>
-      <td class="TABCOLOR2">Connection to the powersupply. Either the output of a 15V transformer, or a wall adapter can be used. 100 mA is recommended. AC or DC doesn't matter, since the rectifier behind J1 converts to DC anyhow. Also the polarity has not to be taken into account. </td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2">J2</td>
-      <td class="TABCOLOR2">8</td>
-      <td class="TABCOLOR2">J2 supplies the SID module with 5V from the core module and receives the serial signals. Please note that for best signal-noise ratio, it makes sense to connect the +5V/Ground pins directly to J2 of the core module like shown in these schematics: <a href="mbhp/mbhp_sid_c64_psu.pdf">mbhp_sid_c64_psu.pdf</a> and <a href="mbhp/mbhp_4xsid_c64_psu_optimized.pdf">mbhp_4xsid_c64_psu_optimized.pdf</a>
-. </td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2">J3</td>
-      <td class="TABCOLOR2">2</td>
-      <td class="TABCOLOR2">The Audio Out of the SID module (see description above).</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2">J4</td>
-      <td class="TABCOLOR2">2</td>
-      <td class="TABCOLOR2">The Audio In of the SID module (see description above).</td>
-    </tr>
-  </table></dd>
+  <dd>
+<!-- TABLE pins -->
+! Name | No. of pins | Description
+J1 | 2 | Connection to the powersupply. Either the output of a 15V transformer, or a wall adapter can be used. 100 mA is recommended. AC or DC doesn't matter, since the rectifier behind J1 converts to DC anyhow. Also the polarity has not to be taken into account.
+J2 | 8 | J2 supplies the SID module with 5V from the core module and receives the serial signals. Please note that for best signal-noise ratio, it makes sense to connect the +5V/Ground pins directly to J2 of the core module like shown in these schematics: <a href="mbhp/mbhp_sid_c64_psu.pdf">mbhp_sid_c64_psu.pdf</a> and <a href="mbhp/mbhp_4xsid_c64_psu_optimized.pdf">mbhp_4xsid_c64_psu_optimized.pdf</a> .
+J3 | 2 | The Audio Out of the SID module (see description above).
+J4 | 2 | The Audio In of the SID module (see description above).
+<!-- /TABLE -->
+</dd>
   </dd>
 </dl>
 
@@ -124,62 +71,29 @@ If you are interested: here an <a href="http://interview.sonikmatter.com/data/bo
    <dt><h2>  Used Components </h2></dt>
    <dd>
 <p class="DESC">Here a list of the used components. A complete orderlist for <a href="https://www.reichelt.de" target="_blank">Reichelt</a> can be found <a href="mbhp/mbhp_sid_orderlist.txt">here</a>, Mouser partlist for the US: see <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV's Website</a>, if you have a orderlist for a distributor on your country, feel free publish it on this page!</p>
-  <dd><table class="BOX" width="100%" border="1" cellspacing="5" cellpadding="0">
-    <tr>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Part Name</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Value</strong></span></td>
-      <td nowrap class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2">IC1</td>
-      <td class="TABCOLOR2">6581 or 8580</td>
-      <td class="TABCOLOR2">The famous SID, which unfortunately has been discontinued, but can be cannibalized from any C64. If you don't already own a C64 homecomputer, you will possibly find one on the fleamarket or at <a href="https://www.ebay.com" target="_blank">EBay</a> for some bucks :-)<br>Personally I prefer the 8580 because of the better filter capabilities!</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2">IC2/IC3</td>
-      <td class="TABCOLOR2">74HC595</td>
-      <td class="TABCOLOR2">Serial output registers for the reset, address and data inputs of the SID.</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2">R2</td>
-      <td class="TABCOLOR2">1k</td>
-      <td class="TABCOLOR2">This source resistor is required for the open-drain output of the SID.</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2">all others</td>
-      <td class="TABCOLOR2">see schematic</td>
-      <td class="TABCOLOR2">see schematic</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2">DIL</td>
-      <td class="TABCOLOR2">SOCKETS</td>
-      <td class="TABCOLOR2">Don't forget to buy sockets for the shift registers. 1*28 DIL and 2 * 16 pin DIL sockets are required.</td>
-    </tr>
-  </table></dd>
+  <dd>
+<!-- TABLE pins -->
+! Part Name | Value | Description
+IC1 | 6581 or 8580 | The famous SID, which unfortunately has been discontinued, but can be cannibalized from any C64. If you don't already own a C64 homecomputer, you will possibly find one on the fleamarket or at <a href="https://www.ebay.com" target="_blank">EBay</a> for some bucks :-)<br>Personally I prefer the 8580 because of the better filter capabilities!
+IC2/IC3 | 74HC595 | Serial output registers for the reset, address and data inputs of the SID.
+R2 | 1k | This source resistor is required for the open-drain output of the SID.
+all others | see schematic | see schematic
+DIL | SOCKETS | Don't forget to buy sockets for the shift registers. 1*28 DIL and 2 * 16 pin DIL sockets are required.
+<!-- /TABLE -->
+</dd>
   </dd>
 </dl>
 
 <dl>
   <dt><h2>  Soldering Guide </h2></dt>
   <dd>
-  <dd><table cellspacing="0" cellpadding="0">
-    <tr>
-      <td><img src="mbhp/mbhp_sid_v3_1.jpg" width="280" height="368" border="0" alt="Start with soldering the 3 bridges which save you from creating a 2-layer board."></td>
-      <td class="TABCOLOR2">Start with soldering the 3 bridges which save you from creating a 2-layer board. You can use the cutted legs of caps and resistors, before you throw them away after you finished all the modules! :-)</td>
-    </tr>
-    <tr>
-      <td><img src="mbhp/mbhp_sid_v3_2.jpg" width="280" height="270" border="0" alt="Mount all the parts with the exception of the three ICs."></td>
-      <td class="TABCOLOR2">Mount all the parts with the exception of the three ICs. Apply power to the module and check the voltage level between pin IC1:Vdd(28) and IC1:Vss(14) - it must be 12V for the 6581 SID, 9V for the 8580 SID.</td>
-    </tr>
-    <tr>
-      <td><img src="mbhp/mbhp_sid_v3_3.jpg" width="280" height="313" border="0" alt="Now connect port J2 of the SID module with port J10 of the core module like described in mbhp_sid_c64_psu.pdf and..."></td>
-      <td class="TABCOLOR2">Now connect port J2 of the SID module with port J10 of the core module like described in <a href="mbhp/mbhp_sid_c64_psu.pdf">mbhp_sid_c64_psu.pdf</a> and <a href="mbhp/mbhp_4xsid_c64_psu_optimized.pdf">mbhp_4xsid_c64_psu_optimized.pdf</a><br>Ensure the following voltage levels:<br>
-IC1:Vcc(25) - IC1:Vss(14) = 5V<br>
-IC2:Vdd(16) - IC2:Vss(8) = 5V<br>
-IC3:Vdd(16) - IC3:Vss(8) = 5V<br>
-<br>Program <a href="mios.html">MIOS</a> and the <a href="midibox_sid.html">MIDIbox SID firmware</a> into the PIC like described <a href="mios_bootstrap.html">here</a>, stuff the 3 ICs, connect the Audio Out (J3) with your amplifier or mixer and connect your MIDI keyboard, MIDIbox or your computer with the core module.<br>Feel prepared for a long-night/day/week/month jam session with your new friend, the SID! :-)</td>
-    </tr>
-  </table></dd>
+  <dd>
+<!-- TABLE steps bold=0 -->
+<img src="mbhp/mbhp_sid_v3_1.jpg" width="280" height="368" alt="Start with soldering the 3 bridges which save you from creating a 2-layer board."> | Start with soldering the 3 bridges which save you from creating a 2-layer board. You can use the cutted legs of caps and resistors, before you throw them away after you finished all the modules! :-)
+<img src="mbhp/mbhp_sid_v3_2.jpg" width="280" height="270" alt="Mount all the parts with the exception of the three ICs."> | Mount all the parts with the exception of the three ICs. Apply power to the module and check the voltage level between pin IC1:Vdd(28) and IC1:Vss(14) - it must be 12V for the 6581 SID, 9V for the 8580 SID.
+<img src="mbhp/mbhp_sid_v3_3.jpg" width="280" height="313" alt="Now connect port J2 of the SID module with port J10 of the core module like described in mbhp_sid_c64_psu.pdf and..."> | Now connect port J2 of the SID module with port J10 of the core module like described in <a href="mbhp/mbhp_sid_c64_psu.pdf">mbhp_sid_c64_psu.pdf</a> and <a href="mbhp/mbhp_4xsid_c64_psu_optimized.pdf">mbhp_4xsid_c64_psu_optimized.pdf</a><br>Ensure the following voltage levels:<br> IC1:Vcc(25) - IC1:Vss(14) = 5V<br> IC2:Vdd(16) - IC2:Vss(8) = 5V<br> IC3:Vdd(16) - IC3:Vss(8) = 5V<br> <br>Program <a href="mios.html">MIOS</a> and the <a href="midibox_sid.html">MIDIbox SID firmware</a> into the PIC like described <a href="mios_bootstrap.html">here</a>, stuff the 3 ICs, connect the Audio Out (J3) with your amplifier or mixer and connect your MIDI keyboard, MIDIbox or your computer with the core module.<br>Feel prepared for a long-night/day/week/month jam session with your new friend, the SID! :-)
+<!-- /TABLE -->
+</dd>
   </dd>
 </dl>
 

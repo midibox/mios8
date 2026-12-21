@@ -59,17 +59,17 @@ The .NGR script can be called with following methods:
 ## Commands
 
 Here a list of available commands:
-<table width="100%" border="0" cellspacing="5" cellpadding="0">
+<table class="ref" width="100%" border cellspacing="0" cellpadding="0">
   <tr>
-    <th width="150">Command
+    <th>Command
     </th><th>Description
   </th></tr>
   <tr>
-    <td class="TABCOLOR2"><i>LCD &lt;string&gt;</i></td>
-    <td class="TABCOLOR2">Prints an immediate message on screen while it's executed.<br>
+    <td><i>LCD &lt;string&gt;</i></td>
+    <td>Prints an immediate message on screen while it's executed.<br>
       All string control formats and directives are supported (see description of <a href="midibox_ng_manual_ngc.html">EVENT_* label parameter)</a>, which especially means that it's possible to clear the screen, and to jump to different cursor positions at different displays. %d etc. will print the current ^value<br>
 Examples:
-<tt><pre style="margin-left:10px; font-size:8pt">
+<tt><pre>
 # clear screen
 LCD "%C"
 <!---->
@@ -85,18 +85,18 @@ LCD "@(2:1:1)Second Display"
     </td>
   </tr>
   <tr>
-    <td class="TABCOLOR2"><i>LOG &lt;string&gt;</i></td>
-    <td class="TABCOLOR2">Sends a message to the MIOS Terminal.<br>
+    <td><i>LOG &lt;string&gt;</i></td>
+    <td>Sends a message to the MIOS Terminal.<br>
                         Currently formatted messages are not supported, only static string (could change in future).
 Example:
-<tt><pre style="margin-left:10px; font-size:8pt">
+<tt><pre>
 LOG "Hello World!"
 </pre></tt>
     </td>
   </tr>
   <tr>
-    <td class="TABCOLOR2"><i>SEND &lt;midi-event&gt;</i></td>
-    <td class="TABCOLOR2">Sends a MIDI event. The event definition typically contains:
+    <td><i>SEND &lt;midi-event&gt;</i></td>
+    <td>Sends a MIDI event. The event definition typically contains:
       <ul class="CL">
         <li>the MIDI event type (NoteOff, NoteOn, PolyPressure, CC, ProgramChange, Aftertouch, Pitchbend, NRPN, SysEx)
         </li><li>the MIDI port (USB1..USB4, OUT1..OUT4, OSC1..OSC4)
@@ -104,7 +104,7 @@ LOG "Hello World!"
         </li><li>one or more values depending on the event type
       </li></ul>
 Examples:
-<tt><pre style="margin-left:10px; font-size:8pt">
+<tt><pre>
 #    type   port chn key  value
 send NoteOn USB1   1  36  ^value
 send NoteOn USB1   1  36  0
@@ -133,8 +133,8 @@ send SysEx USB1 0xf0 0x11 0x22 0x33 0x44 ^value 0xf7
     </td>
   </tr>
   <tr>
-    <td class="TABCOLOR2"><i>SEND_SEQ &lt;delay&gt; &lt;length&gt; &lt;type&gt; &lt;port&gt; &lt;chn&gt; &lt;key|cc&gt; &lt;velocity|value&gt;</i></td>
-    <td class="TABCOLOR2">A very powerful command which allows to sequence MIDI events, e.g. to play tunes or even to create a simple step sequencer!<br>
+    <td><i>SEND_SEQ &lt;delay&gt; &lt;length&gt; &lt;type&gt; &lt;port&gt; &lt;chn&gt; &lt;key|cc&gt; &lt;velocity|value&gt;</i></td>
+    <td>A very powerful command which allows to sequence MIDI events, e.g. to play tunes or even to create a simple step sequencer!<br>
       Please find examples under:
       <ul class="CL">
         <li><a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/seq1.ngr" target="_blank">seq1.ngr</a>/<a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/seq1.ngr" target="_blank">seq1.ngc</a>: a 16 step note sequencer controlled from 16 rotary encoders
@@ -144,11 +144,11 @@ send SysEx USB1 0xf0 0x11 0x22 0x33 0x44 ^value 0xf7
     </td>
   </tr>
   <tr>
-    <td class="TABCOLOR2"><i>EXEC_META &lt;meta-event&gt; [&lt;value&gt;]</i></td>
-    <td class="TABCOLOR2">Executes a meta event with an optional value.<br>
+    <td><i>EXEC_META &lt;meta-event&gt; [&lt;value&gt;]</i></td>
+    <td>Executes a meta event with an optional value.<br>
       A list of available meta events can be found in the <a href="midibox_ng_manual_ngc.html">.NGC chapter</a>.
 Examples:
-<tt><pre style="margin-left:10px; font-size:8pt">
+<tt><pre>
 if ^section == 0
   # wait until all values have been scanned (consider 2 seconds startup delay + a little bit margin)
   delay_ms 2500
@@ -161,7 +161,7 @@ if ^section == 0
 endif
 </pre></tt>
 or
-<tt><pre style="margin-left:10px; font-size:8pt">
+<tt><pre>
 if ^section == 1
   exec_meta SetSnapshot 1
   exec_meta DumpSnapshot
@@ -170,10 +170,10 @@ endif
     </td>
   </tr>
   <tr>
-    <td class="TABCOLOR2"><i>TRIGGER &lt;id&gt;</i></td>
-    <td class="TABCOLOR2">Triggers a control element with the given <i>&lt;id&gt;</i>, so that it sends out it's MIDI event and prints it's label on LCD.<br>
+    <td><i>TRIGGER &lt;id&gt;</i></td>
+    <td>Triggers a control element with the given <i>&lt;id&gt;</i>, so that it sends out it's MIDI event and prints it's label on LCD.<br>
 Example:
-<tt><pre style="margin-left:10px; font-size:8pt">
+<tt><pre>
 # send the MIDI event of the first three pots connected to the AINSER module
 trigger AINSER:1
 trigger AINSER:2
@@ -182,11 +182,11 @@ trigger AINSER:3
     </td>
   </tr>
   <tr>
-    <td class="TABCOLOR2"><i>SET &lt;id&gt; &lt;value&gt;</i><br>
+    <td><i>SET &lt;id&gt; &lt;value&gt;</i><br>
                                   <i>SET ^&lt;variable&gt; &lt;value&gt;</i></td>
-    <td class="TABCOLOR2">Similar to TRIGGER, but it also changes the value of the control element.<br>
+    <td>Similar to TRIGGER, but it also changes the value of the control element.<br>
 Example:
-<tt><pre style="margin-left:10px; font-size:8pt">
+<tt><pre>
 # turn on the first 3 LEDs connected to the DOUT module:
 set LED:1 127
 set LED:2 127
@@ -194,7 +194,7 @@ set LED:3 127
 </pre></tt>
     The <i>SET</i> command also allows to change the variables: ^section, ^value, ^bank (will change the EVENT banks). And it allows to change the global variables ^dev, ^pat, ^bnk, ^ins, ^chn.<br>
     Examples:
-<tt><pre style="margin-left:10px; font-size:8pt">
+<tt><pre>
 # turn on the first 3 LEDs connected to the DOUT module:
 set ^section 1
 set ^value 2
@@ -204,19 +204,19 @@ set ^pat ENC:1
     </td>
   </tr>
   <tr>
-    <td class="TABCOLOR2"><i>CHANGE &lt;id&gt; &lt;1|0&gt;</i></td>
-    <td class="TABCOLOR2">Similar to <i>SET</i>, but won't trigger a MIDI event.<br>
+    <td><i>CHANGE &lt;id&gt; &lt;1|0&gt;</i></td>
+    <td>Similar to <i>SET</i>, but won't trigger a MIDI event.<br>
 Example:
-<tt><pre style="margin-left:10px; font-size:8pt">
+<tt><pre>
 change BUTTON:1 42
 </pre></tt>
 will change the button value to 42, but the MIDI event which has been specified for this button won't be generated.
   </td></tr>
   <tr>
-    <td class="TABCOLOR2"><i>SET_RGB &lt;id&gt; &lt;red&gt;:&lt;green&gt;&lt;blue&gt;</i></td>
-    <td class="TABCOLOR2">Similar to the <i>rgb</i> parameter in the .NGC file, this command allows to change the brightness levels for the three LED layers of a LED matrix. All three values range from 0..15.<br>
+    <td><i>SET_RGB &lt;id&gt; &lt;red&gt;:&lt;green&gt;&lt;blue&gt;</i></td>
+    <td>Similar to the <i>rgb</i> parameter in the .NGC file, this command allows to change the brightness levels for the three LED layers of a LED matrix. All three values range from 0..15.<br>
 Example:
-<tt><pre style="margin-left:10px; font-size:8pt">
+<tt><pre>
 # it's assumed, that a DOUT_MATRIX is configured for all three layers,
 # and that led_emu_id_offset is set to 1001, so that the LEDs are
 # individually accessible via LED:1001, LED:1002, ...
@@ -260,10 +260,10 @@ set LED:1008 127
     </td>
   </tr>
   <tr>
-    <td class="TABCOLOR2"><i>SET_HSV &lt;id&gt; &lt;h&gt;:&lt;s&gt;&lt;v&gt;</i></td>
-    <td class="TABCOLOR2">Sets the hue/saturation/value colour code of a WS2812 based RGBLED. H ranges from 0..359 (grad); saturation and value (brightness) range from 0..100 (percentage)<br>
+    <td><i>SET_HSV &lt;id&gt; &lt;h&gt;:&lt;s&gt;&lt;v&gt;</i></td>
+    <td>Sets the hue/saturation/value colour code of a WS2812 based RGBLED. H ranges from 0..359 (grad); saturation and value (brightness) range from 0..100 (percentage)<br>
 Example:
-<tt><pre style="margin-left:10px; font-size:8pt">
+<tt><pre>
 # red
 set_hsv RGBLED:1 0:100:25
 <!---->
@@ -276,23 +276,23 @@ set_hsv RGBLED:3 240:100:25
     </td>
   </tr>
   <tr>
-    <td class="TABCOLOR2"><i>SET_LOCK &lt;id&gt; &lt;1|0&gt;</i></td>
-    <td class="TABCOLOR2">Allows to lock/unlock the MIDI receiver of an EVENT.<br>
+    <td><i>SET_LOCK &lt;id&gt; &lt;1|0&gt;</i></td>
+    <td>Allows to lock/unlock the MIDI receiver of an EVENT.<br>
     Examples: with
-<tt><pre style="margin-left:10px; font-size:8pt">
+<tt><pre>
       set_lock ENC:1 1
 </pre></tt>
     the encoder with hw_id=1 won't change its value on incoming MIDI events anymore (it still can be changed manually when it's moved).<br>
     With:
-<tt><pre style="margin-left:10px; font-size:8pt">
+<tt><pre>
       set_lock ENC:1 0
 </pre></tt>
     the encoder will be unlocked, so that it will change the value on a matching incoming MIDI event again (default).
     </td>
   </tr>
   <tr>
-    <td class="TABCOLOR2"><i>SET_ACTIVE &lt;id&gt; &lt;1|0&gt;</i></td>
-    <td class="TABCOLOR2">Can be alternatively used instead of the bank mechanism to activate/deactivate events, e.g. if the same events should be activated in multiple banks under certain conditions. A usage example can be found under:
+    <td><i>SET_ACTIVE &lt;id&gt; &lt;1|0&gt;</i></td>
+    <td>Can be alternatively used instead of the bank mechanism to activate/deactivate events, e.g. if the same events should be activated in multiple banks under certain conditions. A usage example can be found under:
      <ul class="CL">
        <li><a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/multibnk.ngc" target="_blank">multibnk.ngc</a>
        </li><li><a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/multibnk.ngr" target="_blank">multibnk.ngr</a>
@@ -300,15 +300,15 @@ set_hsv RGBLED:3 240:100:25
     </td>
   </tr>
   <tr>
-    <td class="TABCOLOR2"><i>SET_NO_DUMP &lt;id&gt; &lt;1|0&gt;</i></td>
-    <td class="TABCOLOR2">Allows to change the "no_dump" flag which specifies if an EVENT_xxx should be sent during a DumpSnapshot.
+    <td><i>SET_NO_DUMP &lt;id&gt; &lt;1|0&gt;</i></td>
+    <td>Allows to change the "no_dump" flag which specifies if an EVENT_xxx should be sent during a DumpSnapshot.
      This feature can be used to handle different snapshot setups.</td>
   </tr>
   <tr>
-    <td class="TABCOLOR2"><i>SET_MIN &lt;id&gt; &lt;1|0&gt;</i><br><i>SET_MAX &lt;id&gt; &lt;1|0&gt;</i></td>
-    <td class="TABCOLOR2">Sets the minimal/maximal value of an event (in the .NGR file specified with range=&lt;min&gt;:&lt;max&gt;.<br>
+    <td><i>SET_MIN &lt;id&gt; &lt;1|0&gt;</i><br><i>SET_MAX &lt;id&gt; &lt;1|0&gt;</i></td>
+    <td>Sets the minimal/maximal value of an event (in the .NGR file specified with range=&lt;min&gt;:&lt;max&gt;.<br>
        Example:
-<tt><pre style="margin-left:10px; font-size:8pt">
+<tt><pre>
 # let the button toggle between 63 and 65
 set_min BUTTON:1 63
 set_max BUTTON:1 65
@@ -316,10 +316,10 @@ set_max BUTTON:1 65
     </td>
   </tr>
   <tr>
-    <td class="TABCOLOR2"><i>DELAY_MS &lt;ms&gt;</i></td>
-    <td class="TABCOLOR2">Delays the execution of the script for the given number of milliseconds.<br>
+    <td><i>DELAY_MS &lt;ms&gt;</i></td>
+    <td>Delays the execution of the script for the given number of milliseconds.<br>
 Example:
-<tt><pre style="margin-left:10px; font-size:8pt">
+<tt><pre>
 set LED:1 127
 delay_ms 100
 set LED:1 0
@@ -335,37 +335,37 @@ set LED:3 0
     </td>
   </tr>
   <tr>
-    <td class="TABCOLOR2"><i>SET_KB_TRANSPOSE &lt;KB:1|2&gt; &lt;transpose-value&gt;</i></td>
-    <td class="TABCOLOR2">Sets the keyboard transpose value.
+    <td><i>SET_KB_TRANSPOSE &lt;KB:1|2&gt; &lt;transpose-value&gt;</i></td>
+    <td>Sets the keyboard transpose value.
 Example:
-<tt><pre style="margin-left:10px; font-size:8pt">
+<tt><pre>
 set_kb_transpose KB:1 ^value
 </pre></tt>
 will change the transpose according to a given ^value, e.g. from an rotary encoder. See also <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/kb_6.ngr" target="_blank">kb_6.ngr</a>/<a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/kb_6.ngr" target="_blank">kb_6.ngc</a>
   </td></tr>
   <tr>
-    <td class="TABCOLOR2"><i>SET_KB_VELOCITY_MAP &lt;KB:1|2&gt; &lt;velocity-map&gt;</i></td>
-    <td class="TABCOLOR2">Sets the keyboard transpose value.
+    <td><i>SET_KB_VELOCITY_MAP &lt;KB:1|2&gt; &lt;velocity-map&gt;</i></td>
+    <td>Sets the keyboard transpose value.
 Example:
-<tt><pre style="margin-left:10px; font-size:8pt">
+<tt><pre>
 set_kb_velocity_map KB:1 3
 </pre></tt>
 will change the velocity map according to a given value (here: 3), e.g. triggered by a button. See also <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/kb_6.ngr" target="_blank">kb_6.ngr</a>/<a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/kb_6.ngr" target="_blank">kb_6.ngc</a>
   </td></tr>
   <tr>
-    <td class="TABCOLOR2"><i>LOAD &lt;setup&gt;</i></td>
-    <td class="TABCOLOR2">Switch to another setup (.NGC, .NGS, .NGR, ... files)
+    <td><i>LOAD &lt;setup&gt;</i></td>
+    <td>Switch to another setup (.NGC, .NGS, .NGR, ... files)
     </td>
   </tr>
   <tr>
-    <td class="TABCOLOR2"><i>IF</i><br><i>ELSIF</i><br><i>ELSE</i><br><i>ENDIF</i></td>
-    <td class="TABCOLOR2">See special flow control chapter below.
+    <td><i>IF</i><br><i>ELSIF</i><br><i>ELSE</i><br><i>ENDIF</i></td>
+    <td>See special flow control chapter below.
     </td>
   </tr><tr>
-    <td class="TABCOLOR2"><i>EXIT</i></td>
-    <td class="TABCOLOR2">Stops the execution of the .NGR script.
+    <td><i>EXIT</i></td>
+    <td>Stops the execution of the .NGR script.
 Example:
-<tt><pre style="margin-left:10px; font-size:8pt">
+<tt><pre>
 # don't do anything during startup
 if ^section == 0
   exit

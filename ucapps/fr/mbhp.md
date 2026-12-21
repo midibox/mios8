@@ -82,7 +82,7 @@ boutons</td>
 MIDIbox64E avec 64 encoders rotatifs et 64 "LED rings"</td>
                     </tr>
                     <tr>
-                      <td class="TABCOLOR2"><a href="midio128.html">MIDIO128</a></td>
+                      <td class="TABCOLOR2"><a href="midio128_v2.html">MIDIO128</a></td>
                       <td class="TABCOLOR2"><a href="mbhp/mbhp_midio128.gif">mbhp_midio128.gif</a></td>
                       <td class="TABCOLOR2">Une console MIDI avec 128
 boutons et 128 LEDs</td>

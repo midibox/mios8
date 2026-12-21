@@ -2,7 +2,7 @@
 
 # MIDIbox Hardware Platform, IIC MIDI Module
 
-<div><img src="mbhp/mbhp_iic_midi_sideview.jpg" width="550" height="464"></div>
+<div><img class="full" src="mbhp/mbhp_iic_midi_sideview.jpg" width="550" height="464"></div>
 
 The IIC MIDI module provides a bridge between IIC and MIDI, and mainly consists of a PIC16F88 microcontroller from <a href="https://www.microchip.com" target="_blank">Microchip</a>, which runs with a special firmware (not MIOS!).
 
@@ -85,93 +85,26 @@ A Restart condition (start without Stop condition) is not allowed due to a silic
     <p class="DESC">If the package type is not zero, the master has to read up to three additional bytes:<br>
 </p><div><img src="mbhp/mbhp_iic_midi_rx_type_ne_0.gif" width="550" height="101"></div>
     <p class="DESC">The coding of a "package" is inspired from the <a href="https://www.usb.org/documents" target="_blank">USB MIDI</a> specification. Using this format has the advantage, that a MIDI-&gt;IIC-&gt;USB router just only needs to forward the package to the IN pipe of the USB host (the package type is the CIN, and the cable number can be ORed to the high-nibble). It also simplifies the implementation of a MIDI merger, because for all packages beside of SysEx, the forwarding streams don't need to be locked - MBHP_IIC_MIDI transmits the complete MIDI event:<br>
-</p><table width="100%" border="0" cellspacing="1" cellpadding="1">
-  <tr>
-    <td class="TABCOLOR1"><span class="fs-small"><strong>Type</strong></span></td>
-    <td class="TABCOLOR1"><span class="fs-small"><strong>Size</strong></span></td>
-    <td class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
-  </tr>
-  <tr>
-    <td class="TABCOLOR2">0x00</td>
-    <td class="TABCOLOR2">3</td>
-    <td class="TABCOLOR2">No package - all bytes are zero</td>
-  </tr><tr>
-  </tr><tr>
-    <td class="TABCOLOR2">0x01</td>
-    <td class="TABCOLOR2">3</td>
-    <td class="TABCOLOR2">reserved</td>
-  </tr><tr>
-  </tr><tr>
-    <td class="TABCOLOR2">0x02</td>
-    <td class="TABCOLOR2">2</td>
-    <td class="TABCOLOR2">two-byte system common messages like MTC, Song Select, etc.</td>
-  </tr><tr>
-  </tr><tr>
-    <td class="TABCOLOR2">0x03</td>
-    <td class="TABCOLOR2">3</td>
-    <td class="TABCOLOR2">three-byte system common messages like SPP, etc.</td>
-  </tr><tr>
-  </tr><tr>
-    <td class="TABCOLOR2">0x04</td>
-    <td class="TABCOLOR2">3</td>
-    <td class="TABCOLOR2">SysEx starts or continues</td>
-  </tr><tr>
-  </tr><tr>
-    <td class="TABCOLOR2">0x05</td>
-s    <td class="TABCOLOR2">1</td>
-    <td class="TABCOLOR2">Single-byte system common message or sysex sends with following single byte</td>
-  </tr><tr>
-  </tr><tr>
-    <td class="TABCOLOR2">0x06</td>
-    <td class="TABCOLOR2">2</td>
-    <td class="TABCOLOR2">SysEx sends with following two bytes</td>
-  </tr><tr>
-  </tr><tr>
-    <td class="TABCOLOR2">0x07</td>
-    <td class="TABCOLOR2">3</td>
-    <td class="TABCOLOR2">SysEx sends with following three bytes</td>
-  </tr><tr>
-  </tr><tr>
-    <td class="TABCOLOR2">0x08</td>
-    <td class="TABCOLOR2">3</td>
-    <td class="TABCOLOR2">Note Off</td>
-  </tr><tr>
-  </tr><tr>
-    <td class="TABCOLOR2">0x09</td>
-    <td class="TABCOLOR2">3</td>
-    <td class="TABCOLOR2">Note On</td>
-  </tr><tr>
-  </tr><tr>
-    <td class="TABCOLOR2">0x0a</td>
-    <td class="TABCOLOR2">3</td>
-    <td class="TABCOLOR2">Poly-Key Press</td>
-  </tr><tr>
-  </tr><tr>
-    <td class="TABCOLOR2">0x0b</td>
-    <td class="TABCOLOR2">3</td>
-    <td class="TABCOLOR2">Control Change</td>
-  </tr><tr>
-  </tr><tr>
-    <td class="TABCOLOR2">0x0c</td>
-    <td class="TABCOLOR2">2</td>
-    <td class="TABCOLOR2">Program Change</td>
-  </tr><tr>
-  </tr><tr>
-    <td class="TABCOLOR2">0x0d</td>
-    <td class="TABCOLOR2">2</td>
-    <td class="TABCOLOR2">Channel Preassure</td>
-  </tr><tr>
-  </tr><tr>
-    <td class="TABCOLOR2">0x0e</td>
-    <td class="TABCOLOR2">3</td>
-    <td class="TABCOLOR2">PitchBend Change</td>
-  </tr><tr>
-  </tr><tr>
-    <td class="TABCOLOR2">0x0f</td>
-    <td class="TABCOLOR2">1</td>
-    <td class="TABCOLOR2">Single Byte</td>
-  </tr><tr>
-</tr></table>
+</p>
+<!-- TABLE files bold=0 -->
+! Type | Size | Description
+0x00 | 3 | No package - all bytes are zero
+0x01 | 3 | reserved
+0x02 | 2 | two-byte system common messages like MTC, Song Select, etc.
+0x03 | 3 | three-byte system common messages like SPP, etc.
+0x04 | 3 | SysEx starts or continues
+0x05 | 1 | Single-byte system common message or sysex sends with following single byte
+0x06 | 2 | SysEx sends with following two bytes
+0x07 | 3 | SysEx sends with following three bytes
+0x08 | 3 | Note Off
+0x09 | 3 | Note On
+0x0a | 3 | Poly-Key Press
+0x0b | 3 | Control Change
+0x0c | 2 | Program Change
+0x0d | 2 | Channel Preassure
+0x0e | 3 | PitchBend Change
+0x0f | 1 | Single Byte
+<!-- /TABLE -->
   </dd>
 </dl>
 
@@ -341,59 +274,28 @@ void Tick(void) __wparam
 <dl>
    <dt><h2>  Download </h2></dt>
    <dd>
-   <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
-    <tr>
-      <td colspan="4" class="TABCOLOR1">PCB data, can be viewed, modified and converted with <a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a>. The .pdf based schematic has been created with <a href="https://opencircuitdesign.com/xcircuit" target="_blank">xcircuit</a>. There are no special eagle schematics available, since components have been netlisted in the .brd file directly!</td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Module</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Schematic</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Layout Data</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Quick-view</strong></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><i>MBHP_IIC_MIDI</i></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_iic_midi.pdf">mbhp_iic_midi.pdf</a></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_iic_midi_v3.brd">mbhp_iic_midi_v3.brd</a></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_iic_midi_v3.gif">mbhp_iic_midi_v3.gif</a></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><i>MBHP_IIC_MIDI</i></td>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_iic_midi_out_only.pdf">mbhp_iic_midi_out_only.pdf</a></td>
-      <td class="TABCOLOR2">not planned</td>
-      <td class="TABCOLOR2">-</td>
-    </tr>
-  </table></dd>
-  <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
-    <tr>
-      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">Firmware</span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>File</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Size</strong></span></td>
-      <td nowrap class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_iic_midi_v1_0c.zip">mbhp_iic_midi_v1_0c.zip</a></td>
-      <td class="TABCOLOR2">23k</td>
-      <td class="TABCOLOR2">This package contains the precompiled firmware and the source code for PIC16F88</td>
-    </tr>
-  </table></dd>
-  <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
-    <tr>
-      <td colspan="4" class="TABCOLOR1"><span class="fs-medium">Additional informations</span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>File</strong></span></td>
-      <td class="TABCOLOR1"><span class="fs-small"><strong>Size</strong></span></td>
-      <td nowrap class="TABCOLOR1"><span class="fs-small"><strong>Description</strong></span></td>
-    </tr>
-    <tr>
-      <td class="TABCOLOR2"><a href="mbhp/mbhp_iic_midi_orderlist.txt">mbhp_iic_midi_orderlist.txt</a></td>
-      <td class="TABCOLOR2">1k</td>
-      <td class="TABCOLOR2"><a href="https://www.reichelt.de/" target="_blank">Reichelt</a> orderlist</td>
-    </tr>
-  </table></dd>
+   <dd><p class="DESC">PCB data, can be viewed, modified and converted with <a href="https://www.cadsoft.de/download.htm" target="_blank">Eagle Light</a>. The .pdf based schematic has been created with <a href="https://opencircuitdesign.com/xcircuit" target="_blank">xcircuit</a>. There are no special eagle schematics available, since components have been netlisted in the .brd file directly!</p>
+
+<!-- TABLE files bold=0 -->
+! Module | Schematic | Layout Data | Quick-view
+<i>MBHP_IIC_MIDI</i> | <a href="mbhp/mbhp_iic_midi.pdf">mbhp_iic_midi.pdf</a> | <a href="mbhp/mbhp_iic_midi_v3.brd">mbhp_iic_midi_v3.brd</a> | <a href="mbhp/mbhp_iic_midi_v3.gif">mbhp_iic_midi_v3.gif</a>
+<i>MBHP_IIC_MIDI</i> | <a href="mbhp/mbhp_iic_midi_out_only.pdf">mbhp_iic_midi_out_only.pdf</a> | not planned | -
+<!-- /TABLE -->
+</dd>
+  <dd>
+<!-- TABLE files bold=0 -->
+# Firmware
+! File | Size | Description
+<a href="mbhp/mbhp_iic_midi_v1_0c.zip">mbhp_iic_midi_v1_0c.zip</a> | 23k | This package contains the precompiled firmware and the source code for PIC16F88
+<!-- /TABLE -->
+</dd>
+  <dd>
+<!-- TABLE files bold=0 -->
+# Additional informations
+! File | Size | Description
+<a href="mbhp/mbhp_iic_midi_orderlist.txt">mbhp_iic_midi_orderlist.txt</a> | 1k | <a href="https://www.reichelt.de/" target="_blank">Reichelt</a> orderlist
+<!-- /TABLE -->
+</dd>
   </dd>
 </dl>
 
