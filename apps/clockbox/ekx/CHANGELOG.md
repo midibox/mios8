@@ -1,9 +1,8 @@
-$Id$
+# Clockbox EKX Change Log
 
 v1.5a (Bugfix release)
 Fixed: Display-problems in save- and load-mode when running
 Fixed: Save and load config to/from bankstick and formatting bankstick (Menu: BST)
-
 
 v1.5
 Changed: Migrated to SDCC v2.7.0
@@ -25,9 +24,5 @@ Added:  Configure-option if an slave-out uses stop/start or stop/continue (Menu:
 Added: Configure-option if start/stop toggles on next bar or beat (Menu: BBC)
 Added: Configure-option if SONG-POSITION is sent to slave-outs on activation of this out (Menu: SPC)
 Changed: Shuffle and divisor-settings get active on next beat to prevent asyncronicity; direct, when not running
-Added: Save and load settings to/from eeprom. (4 patches each with 64 bytes (not fully used yet)) (Menu: SAV / LOA)  
+Added: Save and load settings to/from eeprom. (4 patches each with 64 bytes (not fully used yet)) (Menu: SAV / LOA)
 Added: Save and load config to/from bankstick and formatting bankstick (not tested yet)
-
-
-
-
