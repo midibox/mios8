@@ -168,13 +168,13 @@
   - Les Banques peuvent &ecirc;tre nomm&eacute;es
   - Le time code MIDI (MTC) est affich&eacute; sur la Page #5
   - Diverses corrections de bugs mineurs et quelques am&eacute;liorations
-  - Nouveau script [mk_syx.zip](midibox/mk_syx.zip) et&nbsp; <a href="http://serge.ucapps.de" target="_blank">MIDIbox64 Editor</a>
+  - Nouveau script [mk_syx.zip](midibox/mk_syx.zip) et&nbsp; <a href="https://serge.midibox.org" target="_blank">MIDIbox64 Editor</a>
 - *V0.034*
   - La fonction Transpose du
     s&eacute;quenceur r&eacute;agit d&eacute;sormais comme sur un
     synth&eacute;tiseur monophonique (en d'autres mots: comme sur la
     MIDIbox SID en mode mono ;-)
-  - Nouvelle commande SysEx "Switch Bank" :elle permet de changer de Banque via MIDI (voir aussi [midibox64_sysex_implementation.txt](midibox/midibox64_sysex_implementation.txt)). Elle sera utilis&eacute;e dans la prochaine version de <a href="http://serge.ucapps.de" target="_blank">l'&eacute;diteur de Serge</a>
+  - Nouvelle commande SysEx "Switch Bank" :elle permet de changer de Banque via MIDI (voir aussi [midibox64_sysex_implementation.txt](midibox/midibox64_sysex_implementation.txt)). Elle sera utilis&eacute;e dans la prochaine version de <a href="https://serge.midibox.org" target="_blank">l'&eacute;diteur de Serge</a>
     pour acc&eacute;der &agrave; toutes les Banques &agrave; distance.
     Cette option peut aussi &ecirc;tre utilis&eacute;e en conjonction avec
     un s&eacute;quenceur logiciel commme Logic Audio pour basculer sur une
@@ -237,7 +237,7 @@
   - Un
     bug a &eacute;t&eacute; corrig&eacute; dans la routine de
     r&eacute;ception SysEx, il emp&eacute;chait de faire des
-    uploads corrects depuis <a href="http://serge.uCApps.de" target="_blank">l'Editeur et Download Manager</a><a href="http://serge.ucapps.de/" target="_blank"> de Serge'</a>. D&eacute;sormais les taux de download possibles sont de: 150 bytes/s (Banque interne), 200 bytes/s (BankStick)
+    uploads corrects depuis <a href="https://serge.midibox.org" target="_blank">l'Editeur et Download Manager</a><a href="https://serge.midibox.org" target="_blank"> de Serge'</a>. D&eacute;sormais les taux de download possibles sont de: 150 bytes/s (Banque interne), 200 bytes/s (BankStick)
   - Diverses corrections de bugs mineurs et quelques am&eacute;liorations
 - *V0.031*
   <ul> <i>Note: la plupart des nouvelles fonctions requi&egrave;rent une mise &agrave; jour du script <a href="midibox/mk_syx.zip">mk_syx</a>&nbsp;</i>

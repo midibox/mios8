@@ -177,7 +177,7 @@ caja extravagante!</td>
       <td class="TABCOLOR2">El tutorial MIDIbox64 </td></tr><tr><td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Misc.</strong></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://forum.ucapps.de">Foro MIDIbox&nbsp;</a></td>
+      <td class="TABCOLOR2"><a href="https://forum.midibox.org">Foro MIDIbox&nbsp;</a></td>
       <td class="TABCOLOR2">enlace</td>
       <td class="TABCOLOR2">Busca soporte en el Foro MIDIbox </td></tr><tr><td class="TABCOLOR2"><a href="https://wiki.midibox.org" target="_blank">Wiki MIDIbox </a></td><td class="TABCOLOR2">enlace</td>
       <td class="TABCOLOR2">Un mont&oacute;n de informaci&oacute;n adicional sobre MIDIbox y MIOS</td>
@@ -193,7 +193,7 @@ caja extravagante!</td>
       <td class="TABCOLOR2">Configuraci&oacute;n para Control Remoto Cubase para MIDIbox64 por <a href="mailto:torarne@utepils.com">Tor Arne</a></td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://www.avishowtech.com/midibox/wiki/index.php/Cubase" target="_blank">MIDIbox Cubase Setup</a></td>
+      <td class="TABCOLOR2"><a href="https://www.midibox.org/dokuwiki/cubase" target="_blank">MIDIbox Cubase Setup</a></td>
       <td class="TABCOLOR2">enlace</td>
       <td class="TABCOLOR2">Algunas descripciones de la configuraci&oacute;n Cubase por <a href="mailto:d_devil_e@hotmail.com">Dimitris</a></td>
     </tr>

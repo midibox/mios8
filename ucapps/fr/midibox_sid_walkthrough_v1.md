@@ -423,7 +423,7 @@ modulation normale dans un menu sp&eacute;cial.</li>
 
 <dl>
   <dt></dt><h2>  Plus de Conseils... </h2>
-  <dd><p class="DESC">...sont disponibles dans la <a href="https://www.midibox.org/dokuwiki/midibox_sid_faq" target="_blank">FAQ </a><a href="https://www.midibox.org/dokuwiki/midibox_sid_faq" target="_blank">MIDIbox SID</a> et sur le <a href="https://www.midibox.org/forum/index.php?board=26.0" target="_blank">Forum</a> (utilisez la fonction "search"!)</p>
+  <dd><p class="DESC">...sont disponibles dans la <a href="https://www.midibox.org/dokuwiki/midibox_sid_faq" target="_blank">FAQ </a><a href="https://www.midibox.org/dokuwiki/midibox_sid_faq" target="_blank">MIDIbox SID</a> et sur le <a href="https://forum.midibox.org/c/midibox-sid/29" target="_blank">Forum</a> (utilisez la fonction "search"!)</p>
   </dd>
 </dl>
 

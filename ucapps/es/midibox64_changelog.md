@@ -142,13 +142,13 @@
   - Se pueden&nbsp;nombrar los bancos
   - se muestra el MIDI time code (MTC) en la P&aacute;gina #5
   - muchos arreglos menores y mejoras varias
-  - Nuevo script [mk_syx.zip](midibox/mk_syx.zip) y <a href="http://serge.ucapps.de" target="_blank">Editor MIDIbox64</a>
+  - Nuevo script [mk_syx.zip](midibox/mk_syx.zip) y <a href="https://serge.midibox.org" target="_blank">Editor MIDIbox64</a>
 - *V0.034*
   - la funci&oacute;n de transporte del
     handler de Teclado funciona ahora de la misma forma que en los
     sintetizadores monof&oacute;nicos (o en otras palabras: como el
     m&oacute;dulo SID MIDIbox SID en modo mono ;-)
-  - Nuevo comando SysEx&nbsp; "Switch Bank" que permite cambiar un banco v&iacute;a MIDI (ver tambi&eacute;n [implementaci&oacute;n sysex midibox64.txt](midibox/midibox64_sysex_implementation.txt)). Se usar&aacute; en una de las pr&oacute;ximas versiones del editor de <a href="http://serge.ucapps.de" target="_blank">Serge</a>
+  - Nuevo comando SysEx&nbsp; "Switch Bank" que permite cambiar un banco v&iacute;a MIDI (ver tambi&eacute;n [implementaci&oacute;n sysex midibox64.txt](midibox/midibox64_sysex_implementation.txt)). Se usar&aacute; en una de las pr&oacute;ximas versiones del editor de <a href="https://serge.midibox.org" target="_blank">Serge</a>
     para acceder a los bancos de manera remota. La caracter&iacute;stica
     tambi&eacute;n puede ser &uacute;til en conjunto con software de
     secuenciado como Logic Audio para cambiar a un banco dependiendo de la
@@ -202,7 +202,7 @@
     respuesta m&aacute;s r&aacute;pida.
   - Se ha corregido un
     error en la rutina de recepci&oacute;n SysEx que imped&iacute;a una
-    descarga r&aacute;pida y segura desde el&nbsp; <a href="http://serge.uCApps.de" target="_blank">Editor de Serge y el Gestor de Descargas</a>. Ahora las tasas de descarga posibles son: 150 bytes/s (banco interno), 200 bytes/s (BankStick)
+    descarga r&aacute;pida y segura desde el&nbsp; <a href="https://serge.midibox.org" target="_blank">Editor de Serge y el Gestor de Descargas</a>. Ahora las tasas de descarga posibles son: 150 bytes/s (banco interno), 200 bytes/s (BankStick)
   - Muchas otras correcciones menores y mejoras
 - *V0.031*
   <ul> <i>Nota: la mayor&iacute;a de las funciones nuevas requieren la actualizaci&oacute;n del script <a href="midibox/mk_syx.zip">mk_syx</a></i>

@@ -75,15 +75,15 @@
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mios/magic_midi_delay_v1c.zip">magic_midi_delay_v1c.zip</a></td>
-      <td class="TABCOLOR2">see <a href="https://www.midibox.org/forum/index.php?topic=587.0">this forum article</a></td>
+      <td class="TABCOLOR2">see <a href="https://forum.midibox.org/t/magic-midi-delay/631">this forum article</a></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mios/midibox_tc_v1c.zip">midibox_tc_v1c.zip</a></td>
-      <td class="TABCOLOR2">see <a href="https://www.midibox.org/forum/index.php?topic=611.0">this forum article</a></td>
+      <td class="TABCOLOR2">see <a href="https://forum.midibox.org/t/midibox-tc/654">this forum article</a></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mios/mbhp_tv_v1c.zip">mbhp_tv_v1c.zip</a></td>
-      <td class="TABCOLOR2">see <a href="https://www.midibox.org/forum/index.php?topic=1533.0">this forum article</a></td>
+      <td class="TABCOLOR2">see <a href="https://forum.midibox.org/t/mbhp-tv-preview/1571">this forum article</a></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mios/midibox_sid_v1_7303e.zip">midibox_sid_v1_7303e.zip</a></td>
@@ -177,7 +177,7 @@
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mios/sid_random_v1c.zip">sid_random_v1c.zip</a></td>
-      <td class="TABCOLOR2">A random patch generator for MIDIbox SID - see also <a href="https://www.midibox.org/forum/index.php?topic=5864.0" target="_blank">this forum article</a></td>
+      <td class="TABCOLOR2">A random patch generator for MIDIbox SID - see also <a href="https://forum.midibox.org/t/sid-random-v1-0/5505" target="_blank">this forum article</a></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mios/midi_router_v1_1c.zip">midi_router_v1_1c.zip</a></td>

@@ -30,7 +30,7 @@ Here an oversight about the advantages/disadvantages in conjunction with code up
   - \+ FT2232 based USB JTAG wiggler is expensive, but works fast & flawless under Windows/Linux/MacOS
   - \+ allows to debug application during runtime (e.g. display and modify memory locations, halt the CPU, setting breakpoints)
   - \- MIDIbox case has to be opened to connect the JTAG wiggler
-  - \+ LPC17 only: the LPCXPRESSO board includes a LPC-Link, which is a proprotary JTAG interface which runs with a <a href="http://ics.nxp.com/lpcxpresso" target="_blank">commercial software</a>. A demo version allows to debug applications of up to 128k for free. But the best: it allows to program the MIOS32 BSL! :-)
+  - \+ LPC17 only: the LPCXPRESSO board includes a LPC-Link, which is a proprotary JTAG interface which runs with a <a href="https://www.nxp.com/products/processors-and-microcontrollers/arm-microcontrollers/general-purpose-mcus/lpc54000-arm-cortex-m4-/lpcxpresso-ide-v8-2-2:LPCXPRESSO" target="_blank">commercial software</a>. A demo version allows to debug applications of up to 128k for free. But the best: it allows to program the MIOS32 BSL! :-)
 - **UART BSL**
   - \+ requires COM port (USB based COM adapters will work as well) + a RS232 level shifter like available on the [MBHP_LTC module](mbhp_ltc.html)
   - \+ code upload slower than JTAG, but acceptible for less frequent updates
@@ -46,7 +46,7 @@ Here an oversight about the advantages/disadvantages in conjunction with code up
     <tr>
       <td><img src="mbhp/mbhp_core_lpc17_program6.jpg" width="280" border="0" alt="The original LPCXpresso board consists of a debug interface (left side) and the so called target (right side), which we will..."></td>
       <td class="TABCOLOR2">The original LPCXpresso board consists of a debug interface (left side) and the so called target (right side), which we will attach on the MBHP_CORE_LPC17 module later.<br>
-      Before a MIOS32 application can be uploaded via USB-MIDI, it's required to install the MIOS32 Bootloader. This can be done with the freely available LPCXpresso IDE which can be downloaded from the <a href="http://lpcxpresso.code-red-tech.com" target="_blank">Code Red Technologies</a> webpage.
+      Before a MIOS32 application can be uploaded via USB-MIDI, it's required to install the MIOS32 Bootloader. This can be done with the freely available LPCXpresso IDE which can be downloaded from the <a href="https://www.nxp.com/products/processors-and-microcontrollers/arm-microcontrollers/general-purpose-mcus/lpc54000-arm-cortex-m4-/lpcxpresso-ide-v8-2-2:LPCXPRESSO" target="_blank">Code Red Technologies</a> webpage.
       </td>
     </tr>
     <tr>

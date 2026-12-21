@@ -61,6 +61,6 @@ a menudo. Me limito precisar &nbsp;un poco su contenido:
   cargar en el PIC. Recuerda que debes cargar MIOS antes de poder cargar
   una aplicaci&oacute;n.
 
-&nbsp;No dudes en plantear tus dudas en el&nbsp;[Foro MIDIbox](https://www.midibox.org/forum/index.php) .
+&nbsp;No dudes en plantear tus dudas en el&nbsp;[Foro MIDIbox](https://forum.midibox.org) .
 
 <!-- FOOTER -->

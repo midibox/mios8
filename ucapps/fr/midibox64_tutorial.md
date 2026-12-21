@@ -426,7 +426,7 @@ progressivement .</p></td>
 </tr><tr>
 <td><p><img src="midibox64_tutor/cs08.gif" alt="PotMode" height="38" width="194"></p><p class="INFO">Comportement des potentiom&egrave;tres</p></td>
 <td>
-<p class="INFO">(L'id&eacute;e d'impl&eacute;menter ces diff&eacute;rents modes vient de <a href="mailto:frankgl@cyberway.com.sg">Frank</a> et <a href="mailto:klive@smug.adelaide.edu.au">Kieran</a>. Les descriptions sont en partie extraites du manuel du Synth&eacute;tiseur&nbsp; Access Virus&nbsp;. Copyright 2001 by <a href="http://www.access-music.de" target="_blank">Access Music GmbH</a>. Voir sur le <a href="http://forum.ucapps.de/">Forum </a><a href="http://forum.ucapps.de">MIDIbox</a> pour plus de d&eacute;tails)</p>
+<p class="INFO">(L'id&eacute;e d'impl&eacute;menter ces diff&eacute;rents modes vient de <a href="mailto:frankgl@cyberway.com.sg">Frank</a> et <a href="mailto:klive@smug.adelaide.edu.au">Kieran</a>. Les descriptions sont en partie extraites du manuel du Synth&eacute;tiseur&nbsp; Access Virus&nbsp;. Copyright 2001 by <a href="http://www.access-music.de" target="_blank">Access Music GmbH</a>. Voir sur le <a href="https://forum.midibox.org">Forum </a><a href="https://forum.midibox.org">MIDIbox</a> pour plus de d&eacute;tails)</p>
 <table align="center" cellpadding="3" cellspacing="2">
 <tbody><tr> <td><img src="midibox64_tutor/cs46.gif" alt="PotMode 0" height="38" width="194"></td>
 <td><p class="DESC"><b>Mode </b><b>Normal:</b>
@@ -622,7 +622,7 @@ int&eacute;gr&eacute; de la MIDIbox&nbsp;pour &eacute;viter de cr&eacute;er une 
 
 ## FAQ, Tips & Tricks
 
-Vous trouverez r&eacute;unies sur le [MIDIbox Wiki](https://wiki.midibox.org) et le [Forum](http://forum.ucapps.de/) [MIDIbox](http://forum.ucapps.de)
+Vous trouverez r&eacute;unies sur le [MIDIbox Wiki](https://wiki.midibox.org) et le [Forum](https://forum.midibox.org) [MIDIbox](https://forum.midibox.org)
 toutes les informations et exp&eacute;riences accumul&eacute;es par les
 utilisateurs des MIDIbox, et n'oubliez pas de jeter un oeil sur le
 superbe <a href="http://midibox64.mystifistisk.net/" target="_blank">Pas-&agrave;-pas</a> de Tor Arne&nbsp;

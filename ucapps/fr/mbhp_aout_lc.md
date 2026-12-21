@@ -94,7 +94,7 @@ pas totalement d&eacute;courag&eacute;, voici deux exemples audio
 repr&eacute;sentatifs des r&eacute;sultats que l'on peut esp&eacute;rer
 obtenir avec un module AOUT_LC connect&eacute; entre une MIDIbox SID et
 un filtre
-CEM3378: <a href="https://www.midibox.org/forum/index.php?topic=5538.0" target="_blank">Forum Posting #1</a>, <a href="https://www.midibox.org/forum/index.php?topic=5633.0" target="_blank">Forum Posting #2</a>.
+CEM3378: <a href="https://forum.midibox.org/t/cem3378-filter-first-impressions/5204" target="_blank">Forum Posting #1</a>, <a href="https://forum.midibox.org/t/cem3378-schematic/8890" target="_blank">Forum Posting #2</a>.
 <dl>
    <dt></dt>
               <h2>  T&eacute;l&eacute;chargements </h2>

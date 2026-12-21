@@ -40,7 +40,7 @@ Operation Succeeded
 
 ## You don't want to buy a PIC programmer to save money?
 
-You could buy preprogrammed PICs from <a href="http://mbhp.avishowtech.com/buy.html" target="_blank">SmashTV</a> or <a href="http://www.mikes-elektronikseite.com" target="_blank">Mike</a>, or you can ask a friend or a member of the <a href="https://forum.midibox.org" target="_blank">MIDIbox Forum</a> who already owns a PIC programmer for burning the bootstrap loader into the chip
+You could buy preprogrammed PICs from <a href="http://mbhp.avishowtech.com/buy.html" target="_blank">SmashTV</a> or <s>Mike</s>, or you can ask a friend or a member of the <a href="https://forum.midibox.org" target="_blank">MIDIbox Forum</a> who already owns a PIC programmer for burning the bootstrap loader into the chip
 
 ## MIOS and Application Upload via MIDI
 

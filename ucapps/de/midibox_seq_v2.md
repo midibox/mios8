@@ -291,7 +291,7 @@
       <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Verschiedenes</strong></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://forum.ucapps.de">MIDIbox Forum</a></td>
+      <td class="TABCOLOR2"><a href="https://forum.midibox.org">MIDIbox Forum</a></td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">Support im MIDIbox Forum</td>
     </tr>

@@ -23,12 +23,12 @@
 
 <div><img src="https://www.midibox.org/midibox_gallery/axel_lc24_11.jpg" width="575" height="431" style="display:block;width:100%;height:auto"></div>
 
-<span class="MEDIUM"><b>MIDIbox of the Year 2003</b> three MIDIbox LC made by Axel - see the <a href="midibox_gallery.html">MIDIbox Gallery</a> for more pictures, see <a href="https://www.midibox.org/forum/index.php?topic=2516.0" target="_blank">this forum article</a> for more details.</span>
+<span class="MEDIUM"><b>MIDIbox of the Year 2003</b> three MIDIbox LC made by Axel - see the <a href="midibox_gallery.html">MIDIbox Gallery</a> for more pictures, see <a href="https://forum.midibox.org/t/redesigned-midibox-of-the-year-3xmidibox-lc-of-axel/2545" target="_blank">this forum article</a> for more details.</span>
 <div><img src="https://www.midibox.org/midibox_gallery/doc08.jpg" width="575" height="431" style="display:block;width:100%;height:auto"></div>
 
-<span class="MEDIUM"><b>Aspirant for the MIDIbox of the Year 2004?</b> two MIDIbox LC made by Doc - see the <a href="midibox_gallery.html">MIDIbox Gallery</a> for more pictures, see <a href="https://www.midibox.org/forum/index.php?topic=2699.0" target="_blank">this forum article</a> for more details.</span>
+<span class="MEDIUM"><b>Aspirant for the MIDIbox of the Year 2004?</b> two MIDIbox LC made by Doc - see the <a href="midibox_gallery.html">MIDIbox Gallery</a> for more pictures, see <a href="https://forum.midibox.org/t/midibox-of-the-week-midibox-lc-of-doc/2726" target="_blank">this forum article</a> for more details.</span>
 <div><img src="https://www.midibox.org/midibox_gallery/dan_lc1.jpg" width="575" height="431" style="display:block;width:100%;height:auto"></div>
 
-<span class="MEDIUM"><b>Another aspirant for the MIDIbox of the Year 2004?</b> two MIDIbox LC made by D2k - see the <a href="midibox_gallery.html">MIDIbox Gallery</a> for more pictures, see <a href="https://www.midibox.org/forum/index.php?topic=2734.0" target="_blank">this forum article</a> for more details.</span>
+<span class="MEDIUM"><b>Another aspirant for the MIDIbox of the Year 2004?</b> two MIDIbox LC made by D2k - see the <a href="midibox_gallery.html">MIDIbox Gallery</a> for more pictures, see <a href="https://forum.midibox.org/t/midibox-of-the-week-2xmidibox-lc-of-d2k/2761" target="_blank">this forum article</a> for more details.</span>
 
 <!-- FOOTER -->

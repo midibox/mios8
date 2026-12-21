@@ -157,7 +157,7 @@
     la vol&eacute;e" sans changer de banque. Vous trouverez plus de
     d&eacute;tails dans le [tutoriel MIDIbox16E](midibox64e_tutorial.html).
 - *V1.02*
-  - Une nouvelle commande SysEx "Switch Bank" permet de changer de banque via MIDI (voir aussi [midibox16e_sysex_implementation.txt](midibox16e/midibox16e_sysex_implementation.txt)). Elle sera utilis&eacute;e dans une prochaine version du <a href="http://serge.ucapps.de" target="_blank">Serge's editor</a>
+  - Une nouvelle commande SysEx "Switch Bank" permet de changer de banque via MIDI (voir aussi [midibox16e_sysex_implementation.txt](midibox16e/midibox16e_sysex_implementation.txt)). Elle sera utilis&eacute;e dans une prochaine version du <a href="https://serge.midibox.org" target="_blank">Serge's editor</a>
     pour acc&eacute;der &agrave; n'importe quelle banque "&agrave;
     distance". Cette fonctionnalit&eacute; peut aussi &ecirc;tre
     utilis&eacute;e en conjonction avec les s&eacute;quenceurs software
@@ -168,7 +168,7 @@
   - Une nouvelle commande SysEx "Partial Write" permet
     d'&eacute;crire rapidement dans un emplacement m&eacute;moire
     particulier (voir aussi [midibox16e_sysex_implementation.txt](midibox16e/midibox16e_sysex_implementation.txt)). Cette fonctionnalit&eacute; est destin&eacute;s aux &eacute;diteurs comme celui de Serge.
-  - Note: un fichier Setup complet pour le <a href="http://serge.ucapps.de/" target="_blank">Serge's Editor</a> est maintenant disponible [ici](midibox/vmb16Epresets.ini).
+  - Note: un fichier Setup complet pour le <a href="https://serge.midibox.org" target="_blank">Serge's Editor</a> est maintenant disponible [ici](midibox/vmb16Epresets.ini).
 - *V1.01*
   - L'assignement des pins du Port C
     (entr&eacute;es Encodeurs, sorties LED-rings) ont &eacute;t&eacute;

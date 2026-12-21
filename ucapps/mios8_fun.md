@@ -4554,7 +4554,7 @@
         call        MIOS_IIC_Stop                ; stop IIC
 <!---->
   For more details about the IIC protocol (officially called I2C), see
-     http://www.semiconductors.philips.com/buses/i2c/
+     https://www.nxp.com/docs/en/user-guide/UM10204.pdf
 </pre></td>
   </tr>
   <tr>
@@ -4602,7 +4602,7 @@
         call        MIOS_IIC_Stop                ; stop IIC
 <!---->
   For more details about the IIC protocol (officially called I2C), see
-     http://www.semiconductors.philips.com/buses/i2c/
+     https://www.nxp.com/docs/en/user-guide/UM10204.pdf
 <!---->
   An enhanced example with retry can be
   found at the MBHP_IIC_MIDI page
@@ -4652,7 +4652,7 @@
   </tr>
   <tr>
     <td class="TABCOLOR2" width="150"><b>DESCRIPTION</b></td>
-    <td class="TABCOLOR2">enables the "clock stretching" like specified in   the IIC specification http://www.semiconductors.philips.com/buses/i2c/   which is required for some IIC slaves which cannot service the bus   immediately on a request.</td>
+    <td class="TABCOLOR2">enables the "clock stretching" like specified in   the IIC specification https://www.nxp.com/docs/en/user-guide/UM10204.pdf   which is required for some IIC slaves which cannot service the bus   immediately on a request.</td>
   </tr>
   <tr>
     <td class="TABCOLOR2" width="150"><b>IN</b></td>

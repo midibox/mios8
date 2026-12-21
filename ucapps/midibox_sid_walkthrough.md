@@ -142,7 +142,7 @@ This is a quite new microcontroller, which is unfortunately hard to find in comm
 
 <dl>
   <dt><h2>  Additional Hints... </h2></dt>
-  <dd><p class="DESC">...can be found in the <a href="midibox_sid_manual.html">User Manual</a>, <a href="https://www.midibox.org/dokuwiki/midibox_sid_faq" target="_blank">MIDIbox SID FAQ</a> (note: some infos have been written for MBSID V1, and they are obsolete for MBSID V2 - this FAQ definitely needs improvements) and in the <a href="https://www.midibox.org/forum/index.php?board=26.0" target="_blank">Forum</a> (use the search function!)</p>
+  <dd><p class="DESC">...can be found in the <a href="midibox_sid_manual.html">User Manual</a>, <a href="https://www.midibox.org/dokuwiki/midibox_sid_faq" target="_blank">MIDIbox SID FAQ</a> (note: some infos have been written for MBSID V1, and they are obsolete for MBSID V2 - this FAQ definitely needs improvements) and in the <a href="https://forum.midibox.org/c/midibox-sid/29" target="_blank">Forum</a> (use the search function!)</p>
   </dd>
 </dl>
 

@@ -104,7 +104,7 @@ L'archive contient &eacute;galement quelques exemples de configuration!</td>
       <td class="TABCOLOR2">4x20 LED matrix extension for RGB LEDs by Ralf Suckow</td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://forum.ucapps.de">MIDIbox Forum</a></td>
+      <td class="TABCOLOR2"><a href="https://forum.midibox.org">MIDIbox Forum</a></td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">Le support du Forum MIDIbox&nbsp;</td>
     </tr>

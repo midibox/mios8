@@ -182,7 +182,7 @@ zu finden.
       <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Editor &amp; Download Manager</strong></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://serge.uCApps.de" target="_blank">serge.uCApps.de</a></td>
+      <td class="TABCOLOR2"><a href="https://serge.midibox.org" target="_blank">serge.midibox.org</a></td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">MIDIbox Editor and Download Manager by <a href="mailto:serge@programmeert.com">Serge</a></td>
     </tr>
@@ -195,7 +195,7 @@ zu finden.
       <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Misc.</strong></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://forum.ucapps.de">MIDIbox Forum</a></td>
+      <td class="TABCOLOR2"><a href="https://forum.midibox.org">MIDIbox Forum</a></td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">Support at the MIDIbox Forum (English)</td>
     </tr>
