@@ -3,7 +3,7 @@
 ## MBHP_MF_NG V1.005
 
 - added calibration tables
-  See tools/README.txt
+  See tools/README.md
 
 ## MBHP_MF_NG V1.004
 

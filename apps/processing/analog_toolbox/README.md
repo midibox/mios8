@@ -230,4 +230,4 @@ void MAP_MIDIClock(void)
 
 (5) modules/aout
 
-- see modules/aout/README.txt
+- see modules/aout/README.md

@@ -1,7 +1,7 @@
 /*
  * This application demonstrates, how to realize buttons with velocity
  *
- * See the README.txt for additional informations
+ * See the README.md for additional informations
  *
  * ==========================================================================
  *

@@ -116,7 +116,7 @@ a 8x8 matrix:
 
 - main.c: the main program with all MIOS hooks
 
-- $MIOS_PATH/modules/blm/README.txt: details about BLM driver
+- $MIOS_PATH/modules/blm/README.md: details about BLM driver
 
 There are additional .h files for all .c files which contain
 general definitions and the declaration of global functions/variables

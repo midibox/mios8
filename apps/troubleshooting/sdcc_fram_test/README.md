@@ -69,7 +69,7 @@ FRAM_DEFINES += -DFRAM_IIC_SLOWDOWN=1
 ```
 
 For further information about the pin assignments, default values and defines,
-refer the README.txt of the FRAM-module.
+refer the README.md of the FRAM-module.
 
 ## Test phases
 

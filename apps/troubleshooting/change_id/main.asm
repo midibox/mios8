@@ -1,7 +1,7 @@
 ; $Id$
 ;
 ;  Change ID Application
-;  Details are described in README.txt
+;  Details are described in README.md
 ;
 ; ==========================================================================
 ;

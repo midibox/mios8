@@ -16,7 +16,7 @@ BankSticks and hardware at the bottom.
 
 1. Check the facts: the "Features" chapter of `ucapps/midibox_sid.md`, the
    `ucapps/midibox_sid_manual*.md` pages (control surface, engines, CV, hardware),
-   `README.txt` (precompiled setups), `presets/README.txt` (sound banks) and
+   `README.md` (precompiled setups), `presets/README.md` (sound banks) and
    `src/mbnet.inc` (core link via CAN).
 2. Change the data in `sid_overview.pl` (cards, engine grid, chip list, hardware).
    Layout rules:

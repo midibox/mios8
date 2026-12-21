@@ -2,7 +2,7 @@
 /*
  * Display DIN SR
  *
- * See also the README.txt for additional informations
+ * See also the README.md for additional informations
  *
  * ==========================================================================
  *

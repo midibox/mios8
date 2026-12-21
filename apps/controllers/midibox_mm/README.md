@@ -7,7 +7,7 @@ in the "Motormix Developers Guide V1.2" from CM Labs
 http://www.cmlabs.net/MotorMix%20V%201.2%20Developer%20pkg3.pdf
 ```
 
-Please read also CHANGELOG.txt for the details
+Please read also CHANGELOG.md for the details
 
 A precompiled binary is already part of this package:
 

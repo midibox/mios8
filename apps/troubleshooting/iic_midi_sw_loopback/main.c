@@ -2,7 +2,7 @@
 /*
  * IIC MIDI Software Loopback Test
  *
- * See the README.txt for details
+ * See the README.md for details
  *
  * ==========================================================================
  *

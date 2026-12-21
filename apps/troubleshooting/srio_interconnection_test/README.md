@@ -42,4 +42,4 @@ Each digital input of the DINX4 module has to trigger a single MIDI event
 
 For historical reasons the pins can also be controlled with a Modulation Wheel,
 and they are displayed on a LCD. This option hasn't been removed for those people
-who follow instructions from expired tutorials without reading this README.txt file.
+who follow instructions from expired tutorials without reading this README.md file.

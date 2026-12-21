@@ -2,7 +2,7 @@
 /*
  * This is a random patch generator for the MIDIbox SID
  * 
- * See also the README.txt for additional informations
+ * See also the README.md for additional informations
  *
  * ==========================================================================
  *

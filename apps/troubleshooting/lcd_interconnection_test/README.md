@@ -38,4 +38,4 @@ http://www.ucapps.de/mbhp/mbhp_core_v3.pdf
 For historical reasons the pins can also be controlled with a Modulation Wheel,
 and they are displayed on a LCD (if connected and if it works). This option
 hasn't been removed for those people who follow instructions from expired tutorials
-without reading this README.txt file.
+without reading this README.md file.
