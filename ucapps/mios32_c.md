@@ -215,6 +215,47 @@ Informations about the precompiled gcc toolchain and installation instructions c
 - <a href="https://www.midibox.org/dokuwiki/doku.php?id=macos_mios32_toolchain_core" target="_blank">MacOS</a>
 - <a href="https://www.midibox.org/dokuwiki/doku.php?id=linux_mios32_toolchain_core" target="_blank">Linux</a>
 
+<a id="repository"></a>
+
+## The MIOS32 Repository
+
+All sources are located in the <a href="https://github.com/midibox/mios32" target="_blank">mios32 repository</a> on GitHub: MIOS32 itself, FreeRTOS, the drivers and modules, the applications and the tools. Clone it to a folder of your choice:
+
+```
+git clone https://github.com/midibox/mios32.git
+```
+
+The most important folders:
+- `mios32/`: the MIOS32 core (MIDI, SRIO, LCD, USB, ...) for all supported processors
+- `modules/`: optional drivers and libraries, e.g. for AINSER, AOUT, BLM, LCDs, file system (FatFs), MIDI files, sequencer
+- `programming_models/`: the startup and task structure of an application, usually `traditional`
+- `apps/`: the applications, sorted into templates, tutorials, examples, controllers, sequencers, synthesizers, processing, troubleshooting, ...
+- `include/makefile/`: the common Makefile rules which every application includes
+- `bin/`, `tools/`: helper scripts and tools for the build, e.g. MIOS Studio
+
+Before an application can be built, a `source_me_<board>` file has to be sourced in the terminal. It sets the environment variables for the core module you are using:
+
+<!-- TABLE pins bold=0 -->
+! File | Core module | Processor
+source_me_MBHP_CORE_STM32F4 | <a href="mbhp_core_stm32f4.html">MBHP_CORE_STM32F4</a> | STM32F407VG
+source_me_MBHP_CORE_LPC17 | <a href="mbhp_core_lpc17.html">MBHP_CORE_LPC17</a> | LPC1769
+source_me_MBHP_CORE_STM32 | <a href="mbhp_core_stm32.html">MBHP_CORE_STM32</a> | STM32F103RE
+source_me_BLUE_PILL | Blue Pill board | STM32F103CB
+<!-- /TABLE -->
+
+Example:
+
+```
+cd mios32
+source source_me_MBHP_CORE_STM32F4
+cd apps/templates/app_skeleton
+make
+```
+
+The file has to be sourced (with `source` or `.`), not executed: only then the variables stay set in your terminal. To set them automatically in every new terminal, add the `source` command (with the full path of the file) to your shell profile, e.g. `~/.bashrc` or `~/.zshrc`.
+
+An important variable is **MIOS32_PATH**: it's like an anchor which points to the location of your clone in the file system. All Makefiles take the MIOS32 sources relative to it, e.g. `$(MIOS32_PATH)/include/makefile/common.mk`, so an application can be built in any folder, even outside of the repository. The other variables select the target: `MIOS32_FAMILY`, `MIOS32_PROCESSOR`, `MIOS32_BOARD`, `MIOS32_LCD` (the LCD driver, usually `universal`), `MIOS32_GCC_PREFIX` (the gcc toolchain, `arm-none-eabi`) and `MIOS32_BIN_PATH` (the helper scripts in `bin/`).
+
 ## Tutorials
 
 <ul class="CL">
