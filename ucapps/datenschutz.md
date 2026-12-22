@@ -37,7 +37,7 @@ Diese Website setzt keine Cookies und verwendet keine Analyse- oder Tracking-Die
 
 ## 4. Eingebettete Videos (YouTube, Vimeo)
 
-Einige Seiten enthalten Videos von YouTube oder Vimeo. Diese werden zunächst nur als Platzhalter angezeigt; es werden dabei keine Daten an YouTube oder Vimeo übertragen. Erst wenn Sie auf "Play video" klicken, wird der Player des jeweiligen Anbieters geladen. Dabei werden insbesondere Ihre IP-Adresse und Informationen über die aufgerufene Seite an den Anbieter übertragen; der Anbieter kann außerdem Cookies oder ähnliche Technologien einsetzen.
+Einige Seiten enthalten Videos von YouTube oder Vimeo. Diese werden zunächst nur als Vorschaubild mit dem Titel des Videos angezeigt; Bild und Titel sind auf diesem Server gespeichert, es werden dabei keine Daten an YouTube oder Vimeo übertragen. Erst wenn Sie auf "Play video" klicken, wird der Player des jeweiligen Anbieters geladen. Dabei werden insbesondere Ihre IP-Adresse und Informationen über die aufgerufene Seite an den Anbieter übertragen; der Anbieter kann außerdem Cookies oder ähnliche Technologien einsetzen.
 
 - **YouTube**: Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland. Die Videos werden im "erweiterten Datenschutzmodus" (youtube-nocookie.com) eingebunden. Datenschutzerklärung: <https://policies.google.com/privacy>
 - **Vimeo**: Vimeo.com, Inc., 330 West 34th Street, New York, NY 10001, USA. Der Player wird mit dem Parameter "Do Not Track" geladen. Datenschutzerklärung: <https://vimeo.com/privacy>
