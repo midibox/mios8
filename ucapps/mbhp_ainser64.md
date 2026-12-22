@@ -100,4 +100,11 @@ Most important terminal commands:
   </li></ul></dd>
 </dl>
 
+<dl>
+   <dt><h2>  Premade PCB </h2></dt>
+   <dd>
+   <p class="INFO">Thanks to Tim aka. SmashTV for creating the PCB layout. Premade MBHP_AINSER64 PCBs are available at <a href="https://modularaddict.com/ainser64-pcb-midibox" target="_blank">Modular Addict's MIDIbox Shop</a>.
+  </p></dd>
+</dl>
+
 <!-- FOOTER -->

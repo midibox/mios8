@@ -88,7 +88,7 @@ Note that both SPI ports can handle two devices: a separate DIN and DOUT chain c
 
 <dl>
    <dt><h2>  Premade PCB </h2></dt>
-   <p class="INFO">Premade PCBs are available at Modular Addict: <a href="https://modularaddict.com//line-driver-transmitter-pcb-midibox" target="_blank">Line Driver Transmitter PCB</a> and <a href="https://modularaddict.com//line-driver-receiver-pcb-midibox" target="_blank">Line Driver Receiver PCB</a>.</p>
+   <p class="INFO">Premade PCBs are available at Modular Addict: <a href="https://modularaddict.com/line-driver-transmitter-pcb-midibox" target="_blank">Line Driver Transmitter PCB</a> and <a href="https://modularaddict.com/line-driver-receiver-pcb-midibox" target="_blank">Line Driver Receiver PCB</a>.</p>
    <p class="INFO">Alternatively the .brd files could be produced at <a href="https://oshpark.com" target="_blank">OSH Park</a>. Ca. US $24 for 3 PCBs, makes ca. US $50 for 3 transmitter and 3 receiver PCBs. Only 1 transmitter and 1 receiver PCB is required, so that it makes sense to combine orders (come together in the <a href="https://forum.midibox.org" target="_blank">MIDIbox Forum</a>).
 </p></dl>
 

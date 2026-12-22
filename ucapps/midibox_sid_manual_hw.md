@@ -181,7 +181,7 @@ Costs: most expensive parts are the rotary encoders (ca. 15 EUR) and especially 
 
 The modular approach used in [MBHP](mbhp.html) has the high advantage of improved exchangeability and testability. On the other hand, MIDIbox SID V2 has reached a level, where up to 20 modules are involved, which doesn't make it easy to bring everything into a case. Not for forget, that a single PCB saves costs and makes the hardware more robust.
 
-Wilba has created a customized PCB for his MB-6582, that he has introduced in the <a href="https://www.midibox.org/dokuwiki/doku.php?id=wilba_mb_6582" target="_blank">Wiki</a>. Batch orders are not handled by Wilba anymore, but for those people who are interested in an all-in-one solution, the PCBs are available at Modular Addict: <a href="https://modularaddict.com//mb6582-sid-synth-main-pcb-midibox" target="_blank">MB-6582 Main PCB</a> and <a href="https://modularaddict.com//mb6582-sid-synth-control-pcb-midibox" target="_blank">MB-6582 Control PCB</a>.
+Wilba has created a customized PCB for his MB-6582, that he has introduced in the <a href="https://www.midibox.org/dokuwiki/doku.php?id=wilba_mb_6582" target="_blank">Wiki</a>. Batch orders are not handled by Wilba anymore, but for those people who are interested in an all-in-one solution, the PCBs are available at Modular Addict: <a href="https://modularaddict.com/mb6582-sid-synth-main-pcb-midibox" target="_blank">MB-6582 Main PCB</a> and <a href="https://modularaddict.com/mb6582-sid-synth-control-pcb-midibox" target="_blank">MB-6582 Control PCB</a>.
 
 **Note:** Wilba has also created another project called "sammichSID", details in the <a href="https://www.midibox.org/dokuwiki/sammichsid" target="_blank">Wiki</a>. The sammichSID PCBs can't be ordered anymore.
 

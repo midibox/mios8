@@ -498,7 +498,7 @@ d'offrir plus de robustesse, pour un co&ucirc;t moins
 &eacute;lev&eacute;.
 
 Wilba a cr&eacute;&eacute; un PCB sp&eacute;cial pour sa MB-6582, qu'il pr&eacute;sente sur <a href="https://www.midibox.org/dokuwiki/doku.php?id=wilba_mb_6582" target="_blank">cette page du Wiki</a>.
-Les commandes group&eacute;es ne sont plus organis&eacute;es par Wilba, mais pour ceux qui sont int&eacute;ress&eacute;s par cette solution "tout-en-un", les PCBs sont disponibles chez Modular Addict: <a href="https://modularaddict.com//mb6582-sid-synth-main-pcb-midibox" target="_blank">MB-6582 Main PCB</a> et <a href="https://modularaddict.com//mb6582-sid-synth-control-pcb-midibox" target="_blank">MB-6582 Control PCB</a>.
+Les commandes group&eacute;es ne sont plus organis&eacute;es par Wilba, mais pour ceux qui sont int&eacute;ress&eacute;s par cette solution "tout-en-un", les PCBs sont disponibles chez Modular Addict: <a href="https://modularaddict.com/mb6582-sid-synth-main-pcb-midibox" target="_blank">MB-6582 Main PCB</a> et <a href="https://modularaddict.com/mb6582-sid-synth-control-pcb-midibox" target="_blank">MB-6582 Control PCB</a>.
 
 ## Ressources
 

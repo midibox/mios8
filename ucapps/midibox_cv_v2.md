@@ -17,7 +17,7 @@ Below you will find some preliminary informations:
 
 <h3 class="left"> * Key features</h3>
 
-- Running on a [MBHP_CORE_LPC17](mbhp_core_lpc17.html) (legacy) or [MBHP_CORE_STM32F4](mbhp_core_stm32f4.html) module (recommended, PCBs are available at <a href="https://modularaddict.com//core-stm32f4-pcb-midibox" target="_blank">Modular Addict</a>)
+- Running on a [MBHP_CORE_LPC17](mbhp_core_lpc17.html) (legacy) or [MBHP_CORE_STM32F4](mbhp_core_stm32f4.html) module (recommended, PCBs are available at <a href="https://modularaddict.com/core-stm32f4-pcb-midibox" target="_blank">Modular Addict</a>)
 - MIDI messages received and sent over multiple (traditional) MIDI IN/OUT ports, USB-MIDI and [OSC (Ethernet)](midibox_osc.html)
 - limited to 8 CV output channels maximum
 - Up to 64 gate outputs, which can also be used as drum triggers (with configurable pulse width).
@@ -81,7 +81,7 @@ Below you will find some preliminary informations:
 
 The brain of MIDIbox CV V2 is one of following core modules:
 - [MBHP_CORE_LPC17](mbhp_core_lpc17.html): supported due to legacy reasons
-- [MBHP_CORE_STM32F4](mbhp_core_stm32f4.html): recommended, PCBs are available at <a href="https://modularaddict.com//core-stm32f4-pcb-midibox" target="_blank">Modular Addict</a>. Less expensive, and runs ca. 25% faster than LPC17
+- [MBHP_CORE_STM32F4](mbhp_core_stm32f4.html): recommended, PCBs are available at <a href="https://modularaddict.com/core-stm32f4-pcb-midibox" target="_blank">Modular Addict</a>. Less expensive, and runs ca. 25% faster than LPC17
 
 <h3 class="left"> * SD Card</h3>
 

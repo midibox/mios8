@@ -150,4 +150,11 @@ MIDI | SOCKETS | 2 MIDI sockets are required for MIDI In/Out.
   </dd>
 </dl>
 
+<dl>
+   <dt><h2>  Premade PCB </h2></dt>
+   <dd>
+   <p class="INFO">Thanks to Tim aka. SmashTV for creating the PCB layout. Premade MBHP_CORE_V3 PCBs are available at <a href="https://modularaddict.com/core8-pcb-midibox" target="_blank">Modular Addict's MIDIbox Shop</a>.
+  </p></dd>
+</dl>
+
 <!-- FOOTER -->
