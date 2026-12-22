@@ -192,4 +192,11 @@ Ces trois programmes sont t&eacute;l&eacute;chargeables sur la page <a href="mio
   </dd>
             </dl>
 
+<dl>
+   <dt><h2>  PCB pr&ecirc;ts &agrave; l&#39;emploi </h2></dt>
+   <dd>
+   <p class="INFO">Merci &agrave; Tim alias SmashTV pour la cr&eacute;ation du layout du PCB. Des PCB MBHP_SID pr&ecirc;ts &agrave; l&#39;emploi sont disponibles dans le <a href="https://modularaddict.com/sid-module-pcb-midibox" target="_blank">MIDIbox Shop de Modular Addict</a>.
+  </p></dd>
+</dl>
+
 <!-- FOOTER -->

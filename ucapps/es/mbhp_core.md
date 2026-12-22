@@ -166,4 +166,11 @@ sobre soldaduras de cables (por petici&oacute;n popular)</h2>
 <!-- /TABLE -->
 </dd> </dl>
 
+<dl>
+   <dt><h2>  PCB prefabricados </h2></dt>
+   <dd>
+   <p class="INFO">Gracias a Tim alias SmashTV por crear el dise&ntilde;o del PCB. Los PCB MBHP_CORE_V3 prefabricados se pueden comprar en la <a href="https://modularaddict.com/core8-pcb-midibox" target="_blank">MIDIbox Shop de Modular Addict</a>.
+  </p></dd>
+</dl>
+
 <!-- FOOTER -->

@@ -73,7 +73,7 @@ This measure is not required for microcontrollers which output 5V, or where MIDI
 
 <dl>
   <dt><h2>  Credits </h2></dt>
-  <dd><p class="DESC">Thanks to Tim aka. SmashTV for the great idea to chain two MBHP_MIDI_IO modules by using a special J1/J2 pin encoding. He also created the PCB layout. PCBs are available at <a href="https://modularaddict.com//midi-i-o-pcb-midibox" target="_blank">Modular Addict</a>.</p><p>
+  <dd><p class="DESC">Thanks to Tim aka. SmashTV for the great idea to chain two MBHP_MIDI_IO modules by using a special J1/J2 pin encoding. He also created the PCB layout. PCBs are available at <a href="https://modularaddict.com/midi-i-o-pcb-midibox" target="_blank">Modular Addict</a>.</p><p>
   </p></dd>
 </dl>
 

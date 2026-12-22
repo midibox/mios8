@@ -92,4 +92,11 @@ DIL | SOCKETS | Don't forget to buy sockets for the shift registers. 8 * 5 pin D
   </dd>
 </dl>
 
+<dl>
+   <dt><h2>  Premade PCB </h2></dt>
+   <dd>
+   <p class="INFO">Thanks to Tim aka. SmashTV for creating the revised R5 PCB layout. Premade MBHP_DINX4 PCBs are available at <a href="https://modularaddict.com/digital-in-din-r5-pcb-midibox" target="_blank">Modular Addict's MIDIbox Shop</a>.
+  </p></dd>
+</dl>
+
 <!-- FOOTER -->

@@ -152,4 +152,11 @@ correctamente.<br>Puedes descargar estos tres programas de la p&aacute;gina de <
   </dd>
 </dl>
 
+<dl>
+   <dt><h2>  PCB prefabricados </h2></dt>
+   <dd>
+   <p class="INFO">Gracias a Tim alias SmashTV por crear el dise&ntilde;o del PCB. Los PCB MBHP_SID prefabricados se pueden comprar en la <a href="https://modularaddict.com/sid-module-pcb-midibox" target="_blank">MIDIbox Shop de Modular Addict</a>.
+  </p></dd>
+</dl>
+
 <!-- FOOTER -->

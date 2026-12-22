@@ -57,7 +57,7 @@ More informations (e.g. recommended motor voltages and fader comparison) will fo
 <a href="https://forum.midibox.org/t/upcoming-mbhp-mf-ng-module/14832" target="_blank">Link to Forum Thread</a>
 <dl>
   <dt><h2>  Credits </h2></dt>
-  <dd><p class="DESC">Thank-you goes to SmashTV who created the PCB layout. PCBs are available in <a href="https://modularaddict.com//mf-motorfader-ng-pcb-midibox" target="_blank">Modular Addict's MIDIbox Shop</a>.
+  <dd><p class="DESC">Thank-you goes to SmashTV who created the PCB layout. PCBs are available in <a href="https://modularaddict.com/mf-motorfader-ng-pcb-midibox" target="_blank">Modular Addict's MIDIbox Shop</a>.
   </p></dd>
 </dl>
 

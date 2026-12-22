@@ -148,7 +148,7 @@ Following picture illustrates the orientation of the IDC connectors:
 
 <dl>
   <dt><h2>  Credits </h2></dt>
-  <dd><p class="DESC">Thanks to Tim aka. SmashTV for creating the PCB layout. PCBs are available at <a href="https://modularaddict.com//core-stm32f4-pcb-midibox" target="_blank">Modular Addict</a>.</p><p>
+  <dd><p class="DESC">Thanks to Tim aka. SmashTV for creating the PCB layout. PCBs are available at <a href="https://modularaddict.com/core-stm32f4-pcb-midibox" target="_blank">Modular Addict</a>.</p><p>
   </p></dd>
 </dl>
 

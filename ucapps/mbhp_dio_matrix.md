@@ -81,7 +81,7 @@ J6 | 3 | A jumper has to be connected to this port to select pull-up or pull-dow
 <dl>
    <dt><h2>  Premade PCB </h2></dt>
    <dd>
-   <p class="INFO">Premade MBHP_DIO_MATRIX PCBs can be purchased in <a href="https://modularaddict.com/shop-by-brand/midibox-ucapps-de" target="_blank">Modular Addict's MIDIbox Shop</a> for only US $7! :-)
+   <p class="INFO">Thanks to Tim aka. SmashTV for creating the PCB layout. Premade MBHP_DIO_MATRIX PCBs are available at <a href="https://modularaddict.com/dio-matrix-pcb-midibox" target="_blank">Modular Addict's MIDIbox Shop</a>.
   </p></dd>
 </dl>
 

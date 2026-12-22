@@ -11,8 +11,8 @@ This chapter lists the requirements for a hardware upgrade from MIDIbox SEQ V3 t
 ## Partlist for a complete MIDIbox SEQ V3 upgrade
 
 Assumed, that you already own a MIDIbox SEQ V2 or V3, following parts are required for the upgrade:
-- a MBHP_CORE_STM32F4 module (PCB available at <a href="https://modularaddict.com//core-stm32f4-pcb-midibox" target="_blank">Modular Addict</a>, parts have to be ordered separately, see the [part list](mbhp/mbhp_core_stm32f4_orderlist.txt))
-- one or two MBHP_MIDI_IO modules (PCBs available at <a href="https://modularaddict.com//midi-i-o-pcb-midibox" target="_blank">Modular Addict</a>, parts have to be ordered separately, see the [part list](mbhp/mbhp_midi_io_orderlist.txt))
+- a MBHP_CORE_STM32F4 module (PCB available at <a href="https://modularaddict.com/core-stm32f4-pcb-midibox" target="_blank">Modular Addict</a>, parts have to be ordered separately, see the [part list](mbhp/mbhp_core_stm32f4_orderlist.txt))
+- one or two MBHP_MIDI_IO modules (PCBs available at <a href="https://modularaddict.com/midi-i-o-pcb-midibox" target="_blank">Modular Addict</a>, parts have to be ordered separately, see the [part list](mbhp/mbhp_midi_io_orderlist.txt))
 - new ribbon cables for the LCDs + two new 16 pin Female IDC Connectors
 - new ribbon cable for the DIN/DOUT modules + 10 pin Female IDC Connectors
 - ribbon cable for the DIN/DOUT modules + 10 pin Female IDC Connectors

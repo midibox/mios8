@@ -94,4 +94,11 @@ DIL | SOCKETS | Don't forget to buy sockets for the shift registers. 4 * 16 pin 
   </dd>
 </dl>
 
+<dl>
+   <dt><h2>  Premade PCB </h2></dt>
+   <dd>
+   <p class="INFO">Thanks to Tim aka. SmashTV for creating the revised R5 PCB layout. Premade MBHP_DOUTX4 PCBs are available at <a href="https://modularaddict.com/digital-out-dout-pcb-midibox" target="_blank">Modular Addict's MIDIbox Shop</a>.
+  </p></dd>
+</dl>
+
 <!-- FOOTER -->
