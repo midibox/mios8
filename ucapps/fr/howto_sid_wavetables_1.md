@@ -56,7 +56,7 @@ Mais ceci va nous aider: il est aujourd'hui possible de jouer des titres SID sur
 est un des plus ancien de ces simulateurs, mais &agrave; la
 diff&eacute;rence de sidplay2, il permet de muter les voix du SID
 (View-&gt;Mixer). La voix mise en solo peut aussi bien &ecirc;tre
-jou&eacute;e avec l'&eacute;mulateur qu'avec la&nbsp;<a href="https://www.midibox.org/forum/index.php?topic=2038.0" target="_blank">MIDIbox</a>.
+jou&eacute;e avec l'&eacute;mulateur qu'avec la&nbsp;<a href="https://forum.midibox.org/t/sidplayer-asid-application-for-os-x/13334" target="_blank">MIDIbox</a>.
 Mais la m&eacute;thode la plus simple consiste &agrave; enregistrer la
 sortie du SID dans un fichier ("File-&gt;Save as", s&eacute;lectionnez
 filetype ".wav")
@@ -310,7 +310,7 @@ doit &ecirc;tre mis en place pour une song, de fait, j'ai
 impl&eacute;ment&eacute; un firmware alternatif optimis&eacute; pour
 les Drums: MIDIbox SID-D.
 
-Des informations suppl&eacute;mentaires sur la MIDIbox SID-D sont disponibles uniquement dans cet&nbsp;<a href="https://www.midibox.org/forum/index.php?topic=5703.0" target="_blank">article du </a><a href="https://www.midibox.org/forum/index.php?topic=5703.0" target="_blank">forum</a>. Je r&eacute;aliserais une page sp&eacute;ciale s&eacute;par&eacute;e une fois que le firmware serat finalis&eacute;.
+Des informations suppl&eacute;mentaires sur la MIDIbox SID-D sont disponibles uniquement dans cet&nbsp;<a href="https://forum.midibox.org/t/midibox-sid-v2-wishlist/6159" target="_blank">article du </a><a href="https://forum.midibox.org/t/midibox-sid-v2-wishlist/6159" target="_blank">forum</a>. Je r&eacute;aliserais une page sp&eacute;ciale s&eacute;par&eacute;e une fois que le firmware serat finalis&eacute;.
 
 Dans la d&eacute;mo suivante, j'ai
 utilis&eacute; le son de drum extrait du titre de Rob Hubbard's "Auf

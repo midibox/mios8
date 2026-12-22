@@ -9,7 +9,7 @@ Las diferencias principales&nbsp;:
 - Se ha quitado del circuito el oscilador de 1
   MHz. Si el reloj del SID funciona de forma as&iacute;ncrona en
   relaci&oacute;n al PIC, puede que se active la puerta de un DCO no
-  intencionadamente. Se describen los detalles en <a href="https://www.midibox.org/forum/index.php?topic=5748.0" target="_blank">este art&iacute;culo del foro</a>
+  intencionadamente. Se describen los detalles en <a href="https://forum.midibox.org/t/harrgggg-how-do-i-convert-the-mios-hex-to-mios-syx-without-perls-script/7306" target="_blank">este art&iacute;culo del foro</a>
 - Ahora est&aacute; muy recomendado registrar el m&oacute;dulo SID desde el Core ::J7:SO/PIC Pin #17&nbsp;
 - Se ha replanteado el cableado de J2, de manera que la conexi&oacute;n&nbsp;1:1 al J10 del [m&oacute;dulo Core](mbhp_core.html) es de nuevo posible
 - R1 (una pull-up de 10k&nbsp;) se ha eliminado, era solo un artefacto de mis primeros experimentos y no era realmente necesario.

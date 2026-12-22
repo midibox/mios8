@@ -4,7 +4,7 @@
 
 The MIOS Bootstrap Loader is a special firmware for the PIC18F which allows you to upload [MIOS](mios.html) (the operating system) and a MIOS application (the program) into the PIC flash memory via the MIDI interface.
 
-The big advantage of the bootstrap method is, that you don't need a [PIC programmer](mios_bootstrap_experts.html) to install the software on your MIDIbox, instead you can buy preprogrammed PICs from <a href="http://mbhp.avishowtech.com/buy.html" target="_blank">SmashTV</a> or <s>Mike</s>, or you can ask a friend or a member of the <a href="https://forum.midibox.org" target="_blank">MIDIbox Forum</a> who already owns a PIC programmer for burning the [bootstrap loader](mios_bootstrap_experts.html) into the chip.
+The big advantage of the bootstrap method is, that you don't need a [PIC programmer](mios_bootstrap_experts.html) to install the software on your MIDIbox, instead you can buy preprogrammed PICs from <a href="https://modularaddict.com/shop-by-brand/midibox-ucapps-de" target="_blank">SmashTV</a> or <s>Mike</s>, or you can ask a friend or a member of the <a href="https://forum.midibox.org" target="_blank">MIDIbox Forum</a> who already owns a PIC programmer for burning the [bootstrap loader](mios_bootstrap_experts.html) into the chip.
 
 Even for people who own a programmer, the bootstrap loader brings benefit, because the usage is much more comfortable; it's possible to upload new code on-the-fly without unplugging the PIC from the [MBHP_CORE](mbhp_core.html) module within a few number of seconds!
 

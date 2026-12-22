@@ -37,7 +37,7 @@ A single power supply can be used for all modules, although the power input of t
 
 The best solution is the use of the original C64 power supply unit since it delivers 5V DC for the core and additional 9V for the SID module - a schematic can be found [here](mbhp/mbhp_4xsid_c64_psu_optimized.pdf).
 
-Of course, it's also possible to create a single PCB for the whole circuit. See also the questions from Nebula in [this forum article](https://www.midibox.org/forum/index.php?topic=994.15).
+Of course, it's also possible to create a single PCB for the whole circuit. See also the questions from Nebula in [this forum article](https://forum.midibox.org/t/midibox-sid-control-surface-step-b/1032/30).
 
 The audio outputs of all SIDs can either be cascaded (Audio Out SID1->Audio In SID2->Audio Out SID2->...) or [connected in parallel](midibox_sid_cs/mbhp_sid_joined_audio.gif) via 10k resistors in order to get a 2-channel signal from 4 SID channels. Note that both methods are lossy. An active mixer, realized with operating amplifiers (OPs) would be better, but requires a biased voltage (+/- 9V or more). The best and most flexible solution is the use 4 separate channel strips on a mixer or soundcard for every SID, because this allows you to change the position of the sound source across the stereo panarama and to lead every signal to a dedicated Fx unit.
 

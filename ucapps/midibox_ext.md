@@ -35,8 +35,8 @@ and may be improved in the future (I hope!). if you have any question or suggest
 please write to [matteo@alchemystudio.it](mailto:matteo@alchemystudio.it)
 
 I would like to thank very much Ian Fritz ([ijfritz@earthlink.net](mailto:ijfritz@earthlink.net)),
-designer of the "<a href="http://home.earthlink.net/~ijfritz/" target="_blank">Stealth
-Wind Controller</a>", who helped me in choosing the sensor and in electronic
+designer of the "<a href="https://web.archive.org/web/20070202121318/http://home.earthlink.net/~ijfritz/" target="_blank">Stealth
+Wind Controller (old copy from archive.org)</a>", who helped me in choosing the sensor and in electronic
 design. I would also like to thank Thorsten Klose (you should know where to
 find him!) , MIDIBOX creator, for his wonderful MIDI projects and all the help
 he gave to me.
@@ -163,7 +163,7 @@ A word to Example #6: it demonstrates that this extension can be used as a nice 
    <dt> <img src="images/bullet.gif" alt=""> <span class="fs-smaller">Using three LFOs:</span> <a href="http://www.ucapps.de/mp3/midibox_ext/lfo/lfodemo2.mp3">2</a> <span class="fs-smaller"> <i>(485 k)</i> </span> <a href="http://www.ucapps.de/mp3/midibox_ext/lfo/lfodemo3.mp3">3</a> <span class="fs-smaller"> <i>(113 k)</i> </span> <a href="http://www.ucapps.de/mp3/midibox_ext/lfo/lfodemo4.mp3">4</a> <span class="fs-smaller"> <i>(98 k)</i> </span> <a href="http://www.ucapps.de/mp3/midibox_ext/lfo/lfodemo5.mp3">5</a> <span class="fs-smaller"> <i>(102 k)</i> </span> <a href="http://www.ucapps.de/mp3/midibox_ext/lfo/lfodemo6.mp3">6</a> <span class="fs-smaller"> <i>(1065 k)</i></span></dt>
    <dt> <img src="images/bullet.gif" alt=""> <a href="midibox_ext/lfo/breadboard.jpg">breadboard.jpg</a> <span class="fs-smaller"> <i>(31 k)</i> The circuit on a breadboard</span></dt>
    <dt> <img src="images/bullet.gif" alt=""> <a href="https://www.intersil.com/design/parametric/productinfo.asp?pn=ICL8038CCPD" target="_blank">ICL8038</a> <span class="fs-smaller"> Datasheet </span></dt>
-   <dt> <img src="images/bullet.gif" alt=""> <a href="http://www.national.com/pf/LM/LM324.html" target="_blank">LM324</a> <span class="fs-smaller"> Datasheet </span></dt>
+   <dt> <img src="images/bullet.gif" alt=""> <a href="https://www.ti.com/product/LM324" target="_blank">LM324</a> <span class="fs-smaller"> Datasheet </span></dt>
 </dl>
 
 <!-- FOOTER -->

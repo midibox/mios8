@@ -128,7 +128,7 @@ Vous trouverez le sch&eacute;ma [ici](mbhp/mbhp_4xsid_c64_psu_optimized.pdf).
 
 Vous pouvez &eacute;galement r&eacute;aliser un PCB
 unique pour tout le circuit. R&eacute;f&eacute;rez-vous aux questions
-de&nbsp; Nebula dans [cet article du forum](https://www.midibox.org/forum/index.php?topic=994.15).
+de&nbsp; Nebula dans [cet article du forum](https://forum.midibox.org/t/midibox-sid-control-surface-step-b/1032/30).
 
 Les sorties audio des SIDs peuvent au choix &ecirc;tre
 cascad&eacute;es (Audio Out SID1-&gt;Audio In SID2-&gt;Audio Out

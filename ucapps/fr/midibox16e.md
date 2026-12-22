@@ -191,7 +191,7 @@ LEDs, le "mod&egrave;le" pour la correspondance des valeurs peut
 le script "mk_syx.pl". J'utilise pour ma part 11 LEDs par LEDring,
 elles sont connect&eacute;es sur un module DOUT comme dans <a href="mbhp/mbhp_doutx4_ledrings.pdf">ce diagramme</a>.
 Vous pouvez &eacute;galement n'installer qu'un seul LEDring qui
-affichera la valeur du dernier encodeur &eacute;dit&eacute;, voir <a href="https://www.midibox.org/forum/index.php?topic=4464.0">cet article du Forum MIDIbox</a>.</p>
+affichera la valeur du dernier encodeur &eacute;dit&eacute;, voir <s>cet article du Forum MIDIbox</s>.</p>
    <p class="DESC">Des
 LEDs assign&eacute;es aux boutons s'av&eacute;reront tr&eacute;s
 pratiques, mais vous n'&eacute;tes pas oblig&eacute;s d'en installer.

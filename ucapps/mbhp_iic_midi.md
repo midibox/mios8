@@ -59,14 +59,14 @@ MBHP_CORE_V3 users will notice, that both pull-up resistors are already availabl
 <p class="DESC">For 40 pin programmers an adapter to 18 pin is required, the schematic is located <a href="mbhp/mbhp_burner_16f88_adapter.pdf">here</a>.
 </p><p class="DESC">Pictures of the programming adapter:<br>
 </p><div><img src="mbhp/mbhp_burner_16f88_adapter.jpg" width="345" height="200"></div>
-<p class="DESC">The programming voltage is 13.1V (PIC16F device!), the programming software <a href="https://www.sprut.de/electronic/soft/pbrenner.htm" target="_blank">PBrenner</a> has to be used.</p>
+<p class="DESC">The programming voltage is 13.1V (PIC16F device!), the programming software <a href="https://web.archive.org/web/20181217004940/https://www.sprut.de/electronic/soft/pbrenner.htm" target="_blank">PBrenner (old copy from archive.org)</a> has to be used.</p>
   </dd>
 </dl>
 
 <dl>
   <dt><h2>  MBHP_IIC_MIDI transfer protocol </h2></dt>
   <dd>
-    <p class="DESC">Details about the I2C protocol are described in the <a href="https://www.nxp.com/docs/en/user-guide/UM10204.pdf">I2C bus specification</a> of <a href="http://www.philips-semiconductors.com" target="_blank">Philips</a>. So long you are using <a href="cmios_fun.html#MIOS_IIC_AckSend">MIOS functions</a> to access the module, you don't need to take care about these bitstreams - just continue at the next chapter which describes the access algorithms.</p>
+    <p class="DESC">Details about the I2C protocol are described in the <a href="https://www.nxp.com/docs/en/user-guide/UM10204.pdf">I2C bus specification</a> of <a href="https://www.nxp.com" target="_blank">Philips</a>. So long you are using <a href="cmios_fun.html#MIOS_IIC_AckSend">MIOS functions</a> to access the module, you don't need to take care about these bitstreams - just continue at the next chapter which describes the access algorithms.</p>
     <p class="DESC"><b>Slave address:</b> the address could be confusing, therefore it will be mentioned first, that the MBHP_IIC_MIDI address is the IIC slave address leftshifted one (multiplied by two). Example: IIC address 0x08 is MBHP_IIC_MIDI address 0x10. This is to simplify the programming when appending the R/W# bit to the address. Thats also the reason, why MBHP_IIC_MIDI addresses are always even numbers.</p>
     <p class="DESC">If 0x10 is sent after a Start condition, we are starting a write operation on the first MBHP_IIC_MIDI module, when 0x11 is sent, we are starting a read operation.</p>
     <p class="DESC"><b>Transfers to MIDI OUT:</b> Transfers to the OUT port are "Master Write" operations. After the master has sent the Start condition and the address, it continues with the data bytes, which are directly forwarded to the MIDI Tx buffer of the MBHP_IIC_MIDI module. After the last byte a Stop condition has to be sent in order to release the bus:<br>

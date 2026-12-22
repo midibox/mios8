@@ -306,7 +306,7 @@ trouverez ci-dessous une liste des co&ucirc;ts de la "MIDIbox FM" -
 vous pouvez aussi tenter d'&eacute;conomiser un peu en choisisant des
 boutons moins chers, en r&eacute;alisant vous m&ecirc;me le boitier ou
 la fa&ccedil;ade ou en organisant des achats group&eacute;s sur le&nbsp;<a href="https://forum.midibox.org/" target="_blank">Forum</a><a href="https://forum.midibox.org" target="_blank"> MIDIbox</a>!</p>
-                <p class="INFO">Vous pouvez commander des PCBs pr&ecirc;t &agrave; l'emploi sur les sites <a href="https://www.mikes-elektronikseite.de/midiseite.htm" target="_blank">www.mikes-elektronikseite.de</a> ou <a href="http://mbhp.coinoptech.com/" target="_blank">http://mbhp.coinoptech.com</a>. SmashTV propose &eacute;galement des kits complets pour les modules CORE, DINX4 et DOUTX4 !!!</p>
+                <p class="INFO">Vous pouvez commander des PCBs pr&ecirc;t &agrave; l'emploi sur les sites <a href="https://www.mikes-elektronikseite.de/midiseite.htm" target="_blank">www.mikes-elektronikseite.de</a> ou <a href="https://modularaddict.com/shop-by-brand/midibox-ucapps-de" target="_blank">https://modularaddict.com/shop-by-brand/midibox-ucapps-de</a>. SmashTV propose &eacute;galement des kits complets pour les modules CORE, DINX4 et DOUTX4 !!!</p>
                 <p class="INFO">Les prix et les num&eacute;ros de commandes sont pour <a href="https://www.reichelt.de" target="_blank">Reichelt</a>
 sauf sp&eacute;cification contraire. Vous trouverez une liste de sites
 de ventes de composants en dehors de l'allemagne sur la page <a href="https://www.midibox.org/dokuwiki/where_to_order_components">WhereToOrder</a>.</p>
@@ -403,7 +403,7 @@ parall&egrave;le (voir aussi la page <a href="mbhp_bankstick.html">BankStick</a>
     </tr>
     <tr>
       <td class="TABCOLOR2">5 encodeurs</td>
-      <td class="TABCOLOR2">ex. :  M-SW-ROT de <a href="https://www.voti.nl/winkel/producten.html#M-SW-ROT" target="_blank">Voti</a> ou les encodeurs Bourns de <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV's Shop</a> </td>
+      <td class="TABCOLOR2">ex. :  M-SW-ROT de <a href="https://www.voti.nl/winkel/producten.html#M-SW-ROT" target="_blank">Voti</a> ou les encodeurs Bourns de <a href="https://modularaddict.com/shop-by-brand/midibox-ucapps-de" target="_blank">SmashTV's Shop</a> </td>
       <td class="TABCOLOR2">env.&nbsp;6 EUR</td>
     </tr>
     <tr>

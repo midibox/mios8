@@ -8,7 +8,7 @@
 
 This chapter lists the requirements for a hardware upgrade from MIDIbox SID V1 to the new MIDIbox SID V2 firmware.
 - PIC18F452 needs to be replaced by a PIC18F4685. This is a quite new microcontroller, which is unfortunately hard to find in common webshops yet.\
-  <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV</a> did a batch order and provides the PIC with preburned Bootloader and MIOS for an extremely fair price to the community (**$10.95 !!!** Compare it with stock listings under [findchips.com](https://www.findchips.com) and you won't find cheaper offerings for single parts!)\
+  <a href="https://modularaddict.com/shop-by-brand/midibox-ucapps-de" target="_blank">SmashTV</a> did a batch order and provides the PIC with preburned Bootloader and MIOS for an extremely fair price to the community (**$10.95 !!!** Compare it with stock listings under [findchips.com](https://www.findchips.com) and you won't find cheaper offerings for single parts!)\
   Doc is doing the distribution for Europe for those guys who want to save shipping costs - just contact him in the <a href="https://forum.midibox.org" target="_blank">MIDIbox Forum</a>
 - If your core module is based on MBHP_CORE_V2, please add R12 (the additional 1k pull-up resistor for IIC modules) like shown in the [MBHP_CORE_V3](mbhp_core.html) schematic.
 - If your SID module is based on MBHP_SID_V2, please follow [these instructions](mbhp_sid_old.html).\

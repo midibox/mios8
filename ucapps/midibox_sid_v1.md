@@ -13,10 +13,10 @@ Are you tired of virtual synthesizers, samplers and wavetable machines? Are you 
 MIDIbox SID allows you to control the SID sound chip over MIDI. This isn't a revolutionary idea, some people realized something similar some years before:
 - <a href="https://web.archive.org/web/20070309055445/http://stud1.tuwien.ac.at/~e9426444/index.html" target="_blank">SID Homepage</a> by Andreas Varga with some interesting technical background informations
 - <a href="https://hct.ece.ubc.ca/research/sidgroove/indexold.html" target="_blank">SIDgroove</a> a DIY SID synthesizer, Master/Slave design, well documented
-- <a href="http://www.buchi.de/" target="_blank">Parallel SID</a> - another DIY SID synthesizer - thanks to Buchi for the warning regarding the Audio Out of the SID!
-- <a href="https://catchpole.net/sidrack.html" target="_blank">SIDrack</a> by Christian Catchpole
+- <a href="https://web.archive.org/web/20230129022929/http://www.buchi.de/" target="_blank">Parallel SID (old copy from archive.org)</a> - another DIY SID synthesizer - thanks to Buchi for the warning regarding the Audio Out of the SID!
+- <a href="https://web.archive.org/web/20090206141936/https://catchpole.net/sidrack.html" target="_blank">SIDrack (old copy from archive.org)</a> by Christian Catchpole
 - <a href="https://www.funet.fi/pub/cbm/schematics/computers/c64/" target="_blank">C64 schematics</a> gives usefull informations for the filter caps and the output amplifier
-- <a href="http://www.sidstation.com" target="_blank">SidStation</a> - a commercial product with SID inside
+- <a href="https://web.archive.org/web/20081220141012/https://sidstation.com/" target="_blank">SidStation (old copy from archive.org)</a> - a commercial product with SID inside
 - <a href="http://www.hardsid.com/" target="_blank">HardSID</a> - another commercial product with SID inside
 
 MIDIbox SID is a non-commercial & "DIY-only" project. Beside of the common SID functions (three oscillators, triangle/saw/pulse/noise and mixed waveforms, independent envelope generators for the amplitudes, sync & ringmodulation, 12db multistate low/band/highpass/notch filter) it features:
@@ -50,7 +50,7 @@ MIDIbox SID is a non-commercial & "DIY-only" project. Beside of the common SID f
 Following features are planned:
 - see the plans for [MIDIbox SID V2](midibox_sid_v2_wishlist.html)
 
-*Addendum: Due to never-ending questions regarding the advantages of this microcontroller based project, I'm forced to write more explicitely:* The MIDIbox SID has been designed to get sounds out of the SID which cannot be achieved with other solutions. In difference to programs that are running on the C64 like the <a href="http://www.df.lth.se/~triad/triad/ftp/MIDI/" target="_blank">Triad MIDIslave</a>, <a href="http://gallium.prg.dtu.dk/anyware/" target="_blank">AnyWare M64</a> or the <a href="http://www.prophet64.com/" target="_blank">Prophet64</a>, MIDIbox SID features more software implemented high-resolution modulation sources (LFOs, EGs), independent sound engines for all 3 voices and a low-latency MIDI interface (no note drops...) - these capabilities can only be realized with a CPU that runs much faster than the 6502. In difference to the PC based <a href="http://www.hardsid.com" target="_blank">HardSID</a>, MIDIbox SID features a higher refresh rate (from the HardSID functional description: "up to 500Hz refresh rate - very low latency. No other SID synth can compare to the HardSID Synth" they oversaw that the non-PC solution MIDIbox SID has an update rate of 1220 Hz! ;-). In addition, MIDIbox SID provides real live playing feeling and unique add-ons like the modulation matrix, complex, chord based arpeggiator textures, CV outputs for analog extensions and the subtle control surface of course.
+*Addendum: Due to never-ending questions regarding the advantages of this microcontroller based project, I'm forced to write more explicitely:* The MIDIbox SID has been designed to get sounds out of the SID which cannot be achieved with other solutions. In difference to programs that are running on the C64 like the <a href="https://web.archive.org/web/20110714140409/http://www.df.lth.se/~triad/triad/ftp/MIDI/" target="_blank">Triad MIDIslave (old copy from archive.org)</a>, <a href="https://web.archive.org/web/20120606191050/http://gallium.prg.dtu.dk/anyware/" target="_blank">AnyWare M64 (old copy from archive.org)</a> or the <a href="http://www.prophet64.com/" target="_blank">Prophet64</a>, MIDIbox SID features more software implemented high-resolution modulation sources (LFOs, EGs), independent sound engines for all 3 voices and a low-latency MIDI interface (no note drops...) - these capabilities can only be realized with a CPU that runs much faster than the 6502. In difference to the PC based <a href="http://www.hardsid.com" target="_blank">HardSID</a>, MIDIbox SID features a higher refresh rate (from the HardSID functional description: "up to 500Hz refresh rate - very low latency. No other SID synth can compare to the HardSID Synth" they oversaw that the non-PC solution MIDIbox SID has an update rate of 1220 Hz! ;-). In addition, MIDIbox SID provides real live playing feeling and unique add-ons like the modulation matrix, complex, chord based arpeggiator textures, CV outputs for analog extensions and the subtle control surface of course.
 <div><img src="midibox_sid/midibox_sid.jpg" width="575" height="347"></div>
 
 The picture above shows the minimum hardware requirements to get the SID synthesizer running. In this low-cost configuration, the parameters are only accessible via MIDI - a list of available CC's can be found [here](midibox_sid/sid_cc_implementation_chart.txt). How to manage so much settings??? Although it would be possible to change them all with a common MIDI controller, this solution isn't be very usefull (ca. 90 pots and 130 buttons are required - most commercial controllers don't support LCD messages or only provide a LED digit display which makes the controlling even more difficult). So, a MIDI controller is only usefull to change the most important parameters of the oscillators, the filters, the envelopes and the LFOs, other CCs cannot be handled ergonomically.\
@@ -75,7 +75,7 @@ However - nothing is better than a physical interface. These additional info pag
   </td></tr>                                                             
   <tr><td colspan="2">
     **MP3**"http://www.ucapps.de/mp3/midibox_sid/mbsid_moog_demo.mp3"#dddddd**<br>
-    <span class="NORM">This is the "Delta Theme" from Rob Hubbard played with an external Moog filter, which is controlled by the AOUT module. See also <a href="https://www.midibox.org/forum/index.php?topic=2821.0" target="_blank">this forum article</a> for more informations and samples. </span>
+    <span class="NORM">This is the "Delta Theme" from Rob Hubbard played with an external Moog filter, which is controlled by the AOUT module. See also <a href="https://forum.midibox.org/t/sid-aout-moog-filter-sid-meets-moog/2952" target="_blank">this forum article</a> for more informations and samples. </span>
   </td></tr>                                                             
   <tr><td colspan="2">
     **MP3**"http://www.ucapps.de/mp3/midibox_sid/mbsid_demo2.mp3"#dddddd**<br>
@@ -121,7 +121,7 @@ I was asked how many voices have been overlapped for this sample - well, only <b
     </td>
   </tr>                                                             
   <tr>
-    <td> <a href="https://mp3.de/frequencies" target="_blank">LINK</a></td>
+    <td> <s>LINK</s></td>
     <td> <span class="NORM">Find the Song 'Lovesong for my SIDs' at this page :-)</span>
     </td>
   </tr>                                                             
@@ -160,12 +160,12 @@ I was asked how many voices have been overlapped for this sample - well, only <b
       Costs:
       <ul class="CL">
          <li>all parts for the core and SID module (without the SID itself): ca. 25 EUR + shipping</li>
-         <li>one vectorboard: ca. 3 EUR, or premade PCBs (available at <a href="https://www.mikes-elektronikseite.de" target="_blank">www.mikes-elektronikseite.de</a> and <a href="http://mbhp.coinoptech.com/" target="_blank">http://mbhp.coinoptech.com</a>): 12 EUR/US $14 + shipping</li>
+         <li>one vectorboard: ca. 3 EUR, or premade PCBs (available at <a href="https://www.mikes-elektronikseite.de" target="_blank">www.mikes-elektronikseite.de</a> and <a href="https://modularaddict.com/shop-by-brand/midibox-ucapps-de" target="_blank">https://modularaddict.com/shop-by-brand/midibox-ucapps-de</a>): 12 EUR/US $14 + shipping</li>
          <li>a power supply unit (of C64 PSU not re-used): ca. 6 EUR</li>
       </ul>
       Optional ("nice-to-have") extensions:
       <ul class="CL">
-        <li>a <a href="mbhp_burner.html">MBHP_BURNER</a> module which allows you to burn the PIC by yourself (note: the PIC18F452 has only to be burned once with the <a href="mios_bootstrap.html">Bootstraploader</a>, thereafter firmware updates are possible via MIDI - SmashTV offers a burning service at <a href="http://mbhp.coinoptech.com/" target="_blank">his site</a>)</li>
+        <li>a <a href="mbhp_burner.html">MBHP_BURNER</a> module which allows you to burn the PIC by yourself (note: the PIC18F452 has only to be burned once with the <a href="mios_bootstrap.html">Bootstraploader</a>, thereafter firmware updates are possible via MIDI - SmashTV offers a burning service at <a href="https://modularaddict.com/shop-by-brand/midibox-ucapps-de" target="_blank">his site</a>)</li>
         <li>one or more <a href="mbhp_bankstick.html">BankSticks</a> to store the sound patches.</li>
         <li>a <a href="mbhp_ltc.html">MBHP_LTC</a> module which provides MIDI In/Out LEDs and a RS232 interface.</li>
         <li>a <a href="mbhp_usb.html">MBHP_USB</a> module which provides a connection to the USB (only recommended for soldering experts!)</li>
@@ -240,7 +240,7 @@ I was asked how many voices have been overlapped for this sample - well, only <b
         <li>an improved PSU (ca. 1A) - the C64 PSU should be preferred due to the separate +5V output for the core module(s)
         </li><li>3 <a href="mbhp_din.html">DINX4</a> modules</li>
         <li>2 <a href="mbhp_dout.html">DOUTX4</a> modules</li>
-        <li>14 additional rotary encoders (in difference to the datawheel, non-detented encoders are recommended here, but detented will also work fine, for example M-SW-ROT from <a href="https://www.voti.nl/winkel/producten.html#M-SW-ROT" target="_blank">Voti</a> or the Bourns encoders from <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV's Shop</a>)</li>
+        <li>14 additional rotary encoders (in difference to the datawheel, non-detented encoders are recommended here, but detented will also work fine, for example M-SW-ROT from <a href="https://www.voti.nl/winkel/producten.html#M-SW-ROT" target="_blank">Voti</a> or the Bourns encoders from <a href="https://modularaddict.com/shop-by-brand/midibox-ucapps-de" target="_blank">SmashTV's Shop</a>)</li>
         <li>32 additional buttons</li>
         <li>99 LEDs</li>
         <li>a nice frontpanel</li>
@@ -348,12 +348,12 @@ I was asked how many voices have been overlapped for this sample - well, only <b
       <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Blogs (a lot of pictures of the creation process!)</strong></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="https://www.midibox.org/forum/index.php?topic=5277.0" target="_blank">Forum Article</a></td>
+      <td class="TABCOLOR2"><a href="https://forum.midibox.org/t/a-fully-diy-mbsid/5679" target="_blank">Forum Article</a></td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">Blog by Wisefire</td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="https://www.midibox.org/forum/index.php?topic=5950.0" target="_blank">Forum Article</a></td>
+      <td class="TABCOLOR2"><s>Forum Article</s></td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">German Blog by Dimi</td>
     </tr>

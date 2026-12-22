@@ -11,6 +11,6 @@
   - LED functions have been added, see the updated [Wiring diagram](mbhp/mbhp_doutx4_mb64seq.pdf)
   - The note edit view shows now 4 notes instead of bars
 - *V1.00*
-  - Initial version. See this <a href="http://ucapps.digitaljunk.org/cgi-bin/yabb/YaBB.cgi?board=news;action=display;num=1051052087" target="_blank">Forum thread</a>.
+  - Initial version. See this <s>Forum thread</s>.
 
 <!-- FOOTER -->

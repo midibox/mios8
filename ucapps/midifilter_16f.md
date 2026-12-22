@@ -47,7 +47,7 @@ In fact, this project is a MIDI processing environment. The MIDI handler which a
     <li> After that, a new main.hex file has been created </li>
     <li> Burn the new code into the PIC (see the <a href="howtoprog.html">HowToProg</a> page) </li>
     <li> Test the program with <a href="https://www.midiox.com" target="_blank">MIDI-OX</a> or your MIDI gear </li>
-    <li> See the <a href="http://www.piclist.com" target="_blank">PIClist</a> for some further coding examples </li>
+    <li> See the <a href="https://web.archive.org/web/20080906101435/http://www.piclist.com" target="_blank">PIClist (old copy from archive.org)</a> for some further coding examples </li>
   </ul>
 </dl>
 

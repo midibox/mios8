@@ -625,6 +625,6 @@ Hay que conectar MIDI In/Out a MIDI Out/In de tu ordenador. Ahora tienes dos pos
 
 ## FAQ, Pistas & Trucos
 
-Puedes encontrar los conocimientos compilados en la [Wiki MIDIbox&nbsp;](https://wiki.midibox.org/) y el&nbsp; <a href="https://forum.midibox.org/" target="_blank">Foro MIDIbox</a><span style="text-decoration: underline;">.</span><a href="http://midibox64.mystifistisk.net/" target="_blank"></a>
+Puedes encontrar los conocimientos compilados en la [Wiki MIDIbox&nbsp;](https://wiki.midibox.org/) y el&nbsp; <a href="https://forum.midibox.org/" target="_blank">Foro MIDIbox</a><span style="text-decoration: underline;">.</span><a href="https://web.archive.org/web/20250419165024/http://midibox64.mystifistisk.net/" target="_blank"> (copia antigua en archive.org)</a>
 
 <!-- FOOTER -->

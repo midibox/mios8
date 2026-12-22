@@ -6,7 +6,7 @@
 
 <div><img class="full" src="mbhp/mbhp_jdm.jpg" width="500" height="620"></div>
 
-The JDM programmer is a low-cost solution for getting a program into the internal flash memory of the PIC. Beside of the original plans by Jens Dyekjær Madsen, which can be found on his <a href="http://www.jdm.homepage.dk/newpic.htm" target="_blank">website</a>, there are also a lot of modified schematics available in the web. R1 and the voltage of D5 are additional modifications which are necessary for all newer PICs which come with the low-voltage-programming capability (which is in fact not used by the JDM programmer and has to be disabled by the 10k pulldown resistor at pin RB3) and a slightly increased value for the Z-diode in order to meet the programming specs of PIC16F87x and PIC18F452 (Note: if you cannot find a 8,7V zener, just take the 8,2V, it will work in most cases).
+The JDM programmer is a low-cost solution for getting a program into the internal flash memory of the PIC. Beside of the original plans by Jens Dyekjær Madsen, which can be found on his <a href="https://web.archive.org/web/20141023232906/http://www.jdm.homepage.dk/newpic.htm" target="_blank">website (old copy from archive.org)</a>, there are also a lot of modified schematics available in the web. R1 and the voltage of D5 are additional modifications which are necessary for all newer PICs which come with the low-voltage-programming capability (which is in fact not used by the JDM programmer and has to be disabled by the 10k pulldown resistor at pin RB3) and a slightly increased value for the Z-diode in order to meet the programming specs of PIC16F87x and PIC18F452 (Note: if you cannot find a 8,7V zener, just take the 8,2V, it will work in most cases).
 
 IC-Prog by [Bonny Gijzen](mailto:bgijzen@ic-prog.com) seems to be the most flexible burning software, because it supports not only the JDM, but also a lot of other programmers. It can be downloaded here: <a href="https://www.ic-prog.com" target="_blank">https://www.ic-prog.com</a>. Configure IC-Prog like descriped in the help file and load the .hex file of the MIDIbox. This file includes the memory dump of the firmware and all necessary settings:
 <div><a href="howtoprog/icprog_conf2.gif"><img src="howtoprog/icprog_conf2.gif" width="575" alt="This file includes the memory dump of the firmware and all necessary settings"></a></div>
@@ -73,7 +73,7 @@ After programming is done, your PIC is able to groove :)
 
 <dl>
    <dt><h2>  Compatibility </h2></dt>
-   <dd><p class="DESC">See the <a href="http://www.jdm.homepage.dk/newpic.htm" target="_blank">original page</a> of Jens Dyekjær Madsen</p></dd>
+   <dd><p class="DESC">See the <a href="https://web.archive.org/web/20141023232906/http://www.jdm.homepage.dk/newpic.htm" target="_blank">original page (old copy from archive.org)</a> of Jens Dyekjær Madsen</p></dd>
 </dl>
 
 <dl>
@@ -93,7 +93,7 @@ J2 | 10 | This is the in-circuit programming interface to J3 of the MBHP core mo
 <dl>
    <dt><h2>  Used Components </h2></dt>
    <dd>
-<p class="DESC"><a href="mbhp/mbhp_jdm_orderlist.txt">Here</a> a list of the used components. A complete orderlist for <a href="https://www.reichelt.de" target="_blank">Reichelt</a> and <a href="https://www.mouser.com" target="_blank">Mouser</a> can be found <a href="mbhp/mbhp_jdm_orderlist.txt">here</a>, Mouser partlist for the US: see <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV's Website</a>, if you have a orderlist for a distributor on your country, feel free publish it on this page!</p>
+<p class="DESC"><a href="mbhp/mbhp_jdm_orderlist.txt">Here</a> a list of the used components. A complete orderlist for <a href="https://www.reichelt.de" target="_blank">Reichelt</a> and <a href="https://www.mouser.com" target="_blank">Mouser</a> can be found <a href="mbhp/mbhp_jdm_orderlist.txt">here</a>, Mouser partlist for the US: see <a href="https://modularaddict.com/shop-by-brand/midibox-ucapps-de" target="_blank">SmashTV's Website</a>, if you have a orderlist for a distributor on your country, feel free publish it on this page!</p>
   </dd>
 </dl>
 
@@ -134,7 +134,7 @@ J2 | 10 | This is the in-circuit programming interface to J3 of the MBHP core mo
 </li>
     <li>If the MCLR# voltage isn't high enough (problem has been observed on laptops, but also on newer PCs with a weak COM port), you can supply this voltage from external like shown in the schematic below. Use either two 9V batteries or a PSU which delivers at least 15V. A regulator isn't required, the zener diodes limit the voltage. Don't forget the 220 Ohm resistor - it limits the current and protects the JDM circuit.<br><img src="mbhp/mbhp_jdm_vpp_fix.gif" alt="alternative external power supply for JDM" < img></li>
       <li>Plug the PIC directly into the JDM module socket when you burn it the first time, because an erased PIC requires the pull-down resistor at pin RB3 (PIC18F452: at pin RB5!) which disables the low-voltage programming mode:<br><img src="mbhp/mbhp_jdm_lvp_fix.gif" alt="disable the LVP mode" < img></li>
-      <li><a href="http://perso.wanadoo.es/siscobf/descargas/WinPic800.zip" target="_blank">WinPic800</a> is an alternative programming software - it's worth a try if IC-Prog fails. It also supports newer PICs like the PIC18F4620.<br>MTE put some informations into the <a href="https://www.midibox.org/dokuwiki/doku.php?id=jdm_with_winpic800">Wiki</a>.</li>
+      <li><a href="https://web.archive.org/web/20060718014003/http://perso.wanadoo.es/siscobf/descargas/WinPic800.zip" target="_blank">WinPic800 (old copy from archive.org)</a> is an alternative programming software - it's worth a try if IC-Prog fails. It also supports newer PICs like the PIC18F4620.<br>MTE put some informations into the <a href="https://www.midibox.org/dokuwiki/doku.php?id=jdm_with_winpic800">Wiki</a>.</li>
     </ul>
   </dd>
 </dl>

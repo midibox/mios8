@@ -50,7 +50,7 @@ suma de audio.
 Pero hay ayuda: hoy en d&iacute;a se pueden reproducir canciones SID con emuladores en el PC. <a href="http://www.geocities.com/SiliconValley/Lakes/5147/sidplay/download.html" target="_blank">SIDPLAY</a>
 es uno viejo, pero a diferencia del sidplay2, permite enmudecer canales
 de voces del SID (View-&gt;Mixer). El canal aislado se puede reproducir
-tanto con un SID emulado como con <a href="https://www.midibox.org/forum/index.php?topic=2038.0" target="_blank">la MIDIbox</a>.
+tanto con un SID emulado como con <a href="https://forum.midibox.org/t/sidplayer-asid-application-for-os-x/13334" target="_blank">la MIDIbox</a>.
 Pero el m&eacute;todo m&aacute;s sencillo es escribir la salida del SID
 emulado en un archivo .wav ("File-&gt;Save as", seleccionar tipo de
 archivo ".wav")
@@ -291,7 +291,7 @@ limitaci&oacute;n es poco &oacute;ptima si se debe sintonizar un set
 completo de tambores para la canci&oacute;n, por ello he implementado
 un firmware alternativo optimizado para percusi&oacute;n: MIDIbox SID-D.
 
-Puedes encontrar m&aacute;s informaci&oacute;n sobre&nbsp;MIDIbox SID-D solo&nbsp;en <a href="https://www.midibox.org/forum/index.php?topic=5703.0" target="_blank">este art&iacute;culo del foro</a>. Crear&eacute; una p&aacute;gina web individual una vez que el firmware est&eacute; terminado.
+Puedes encontrar m&aacute;s informaci&oacute;n sobre&nbsp;MIDIbox SID-D solo&nbsp;en <a href="https://forum.midibox.org/t/midibox-sid-v2-wishlist/6159" target="_blank">este art&iacute;culo del foro</a>. Crear&eacute; una p&aacute;gina web individual una vez que el firmware est&eacute; terminado.
 
 En esta demo de sonido he usado los sonidos de tambor
 copiados del tema de Rob Hubbard's "Auf Wiedersehen Monty". Los parches

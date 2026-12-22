@@ -108,7 +108,7 @@ necesarios </h2> <dd>
 <p class="DESC">Aqu&iacute; hay una lista de los
 componentes utilizados. Podeis encontrar <a href="mbhp/mbhp_core_orderlist.txt">aqu&iacute;</a>
 una lista completa de pedido para&nbsp;<a href="https://www.reichelt.de/" target="_blank">Reichelt</a>,
-lista de partes Mouser para US: ver <a href="http://mbhp.coinoptech.com/" target="_blank">p&aacute;gina
+lista de partes Mouser para US: ver <a href="https://modularaddict.com/shop-by-brand/midibox-ucapps-de" target="_blank">p&aacute;gina
 web de SmashTV</a>,
 si tienes una lista de pedido para un distribuidor de tu
 pa&iacute;s,

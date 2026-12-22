@@ -9,7 +9,7 @@
 El programador JDM es una soluci&oacute;n de bajo coste
 para la introducci&oacute;n de un programa en la memoria flash interna
 del PIC. Adem&aacute;s de los planes originales de Jens Dyekj&aelig;r
-Madsen, que puedes encontrar en esta <a href="http://www.jdm.homepage.dk/newpic.htm" target="_blank">web</a>,
+Madsen, que puedes encontrar en esta <a href="https://web.archive.org/web/20141023232906/http://www.jdm.homepage.dk/newpic.htm" target="_blank">web (copia antigua en archive.org)</a>,
 tambi&eacute;n hay muchos esquemas modificados en la web. R1 y el
 voltaje de&nbsp;D5 son modificaciones adicionales que son necesarias
 para todos los PICs recientes que vienen con una capacidad de
@@ -135,7 +135,7 @@ Despu&eacute;s de que la programaci&oacute;n est&eacute; hecha, tu PIC estar&aac
 
 <dl>
    <dt></dt><h2>  Compatibilidad </h2>
-   <dd><p class="DESC">Ver la <a href="http://www.jdm.homepage.dk/newpic.htm" target="_blank">p&aacute;gina original</a> de Jens Dyekj&aelig;r Madsen</p></dd>
+   <dd><p class="DESC">Ver la <a href="https://web.archive.org/web/20141023232906/http://www.jdm.homepage.dk/newpic.htm" target="_blank">p&aacute;gina original (copia antigua en archive.org)</a> de Jens Dyekj&aelig;r Madsen</p></dd>
 </dl>
 
 <dl>
@@ -154,7 +154,7 @@ J2 | 10 | Esto es la interfaz de programaci&oacute;n en-circuito para&nbsp;J3 de
 <dl>
    <dt></dt><h2>  Componentes Utilizados </h2>
    <dd>
-<p class="DESC"><a href="mbhp/mbhp_jdm_orderlist.txt">Aqu&iacute;</a> hay una lista de los componentes utilizados. Puedes encontrar una lista de pedido completa para <a href="https://www.reichelt.de" target="_blank">Reichelt</a> y <a href="https://www.mouser.com" target="_blank">Mouser</a> en <a href="mbhp/mbhp_jdm_orderlist.txt">este sitio</a>, la lista de partes Mouser para US: ver <a href="http://mbhp.coinoptech.com" target="_blank">Web de SmashTV</a>,
+<p class="DESC"><a href="mbhp/mbhp_jdm_orderlist.txt">Aqu&iacute;</a> hay una lista de los componentes utilizados. Puedes encontrar una lista de pedido completa para <a href="https://www.reichelt.de" target="_blank">Reichelt</a> y <a href="https://www.mouser.com" target="_blank">Mouser</a> en <a href="mbhp/mbhp_jdm_orderlist.txt">este sitio</a>, la lista de partes Mouser para US: ver <a href="https://modularaddict.com/shop-by-brand/midibox-ucapps-de" target="_blank">Web de SmashTV</a>,
 si tienes una lista de pedido para un distribuidor de tu pa&iacute;s,
 si&eacute;ntete libre de publicarlo en esta p&aacute;gina!</p>
   </dd>
@@ -215,7 +215,7 @@ el PIC directamente al socket del m&oacute;dulo JDM cuando lo quemes
 por primera vez, porque un PIC borrado necesita una resistencia
 pull-down en el pin RB3 (PIC18F452: en pin RB5!) que deshabilita el
 modo de programaci&oacute;n de bajo voltaje:<br><img src="mbhp/mbhp_jdm_lvp_fix.gif" alt="disable the LVP mode"></li>
-      <li><a href="http://perso.wanadoo.es/siscobf/descargas/WinPic800.zip" target="_blank">WinPic800</a>
+      <li><a href="https://web.archive.org/web/20060718014003/http://perso.wanadoo.es/siscobf/descargas/WinPic800.zip" target="_blank">WinPic800 (copia antigua en archive.org)</a>
 es un software de programaci&oacute;n alternativo -merece la pena
 probarlo si falla IC-Prog. Tambi&eacute;n soporta PICs m&aacute;s
 nuevos como el PIC18F4620.<br>MTE ha escrito alguna informaci&oacute;n en el <a href="https://www.midibox.org/dokuwiki/doku.php?id=jdm_with_winpic800">Wiki</a>.</li>

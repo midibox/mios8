@@ -160,7 +160,7 @@ J9 | 4 | Lien direct vers le port #2 @ J11&nbsp;du module CORE
 
 <dl>
 <dd>
-<p class="DESC">Voici la liste des composants utilis&eacute;s. Une liste de commande compl&egrave;te chez&nbsp;<a href="https://www.reichelt.de" target="_blank">Reichelt</a>&nbsp;est disponible&nbsp;<a href="mbhp/mbhp_usb_orderlist.txt">ici</a>,&nbsp;pour les U.S.A. une liste de commande chez MOUSER est disponible sur le site de <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV's</a>,&nbsp;et si vous avez fait une liste pour un fournisseur dans votre pays,
+<p class="DESC">Voici la liste des composants utilis&eacute;s. Une liste de commande compl&egrave;te chez&nbsp;<a href="https://www.reichelt.de" target="_blank">Reichelt</a>&nbsp;est disponible&nbsp;<a href="mbhp/mbhp_usb_orderlist.txt">ici</a>,&nbsp;pour les U.S.A. une liste de commande chez MOUSER est disponible sur le site de <a href="https://modularaddict.com/shop-by-brand/midibox-ucapps-de" target="_blank">SmashTV's</a>,&nbsp;et si vous avez fait une liste pour un fournisseur dans votre pays,
 n'h&eacute;sitez pas &agrave; me la faire parvenir, elle sera
 publi&eacute;e ici.</p>
 </dd>
@@ -210,7 +210,7 @@ syst&egrave;mes d'exploitation</p>
 <dl>
 <dt></dt><h2>  Performance </h2>
 <dd>
-<p class="DESC">Aucun probl&egrave;me de ce c&ocirc;t&eacute; ;-) Voir aussi <a href="https://www.midibox.org/forum/index.php?topic=2342.0">the Benchmark Results</a></p>
+<p class="DESC">Aucun probl&egrave;me de ce c&ocirc;t&eacute; ;-) Voir aussi <a href="https://forum.midibox.org/t/gm5-least-cost-usb-midi-interface-chip-for-4-50-eur/10653">the Benchmark Results</a></p>
 </dd>
 </dl>
 

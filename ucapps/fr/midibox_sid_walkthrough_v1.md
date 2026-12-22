@@ -42,7 +42,7 @@ recense les diff&eacute;rentes options mat&eacute;rielles. Vous y
 trouverez &eacute;galement des liens vers les layouts des PCBs et les
 listes de composants, ainsi qu'une estimation des co&ucirc;ts. Le plus
 simple reste de commander les PCBs et les composants sous forme de
-"kits" sur les sites <a href="http://mbhp.coinoptech.com/" target="_blank">http://mbhp.coinoptech.com</a> ou <a href="https://www.mikes-elektronikseite.de/midiseite.htm" target="_blank">www.mikes-elektronikseite.de</a></li>
+"kits" sur les sites <a href="https://modularaddict.com/shop-by-brand/midibox-ucapps-de" target="_blank">https://modularaddict.com/shop-by-brand/midibox-ucapps-de</a> ou <a href="https://www.mikes-elektronikseite.de/midiseite.htm" target="_blank">www.mikes-elektronikseite.de</a></li>
       <li>Si vous pr&eacute;voyez de commander s&eacute;par&eacute;ment les pi&egrave;ces, consultez la page <a href="https://www.midibox.org/dokuwiki/where_to_order_components" target="_blank">WhereToOrder</a>&nbsp;, vous y trouverez des liens vers des fournisseurs permettant des commandes en ligne.</li>
       <li>Il
 est parfois int&eacute;ressant sur le long terme de commander les
@@ -234,7 +234,7 @@ affect&eacute;s par ce probl&egrave;me.</li>
 qu'un son ait &eacute;t&eacute; jou&eacute;, vous l'entendrez parfois
 continuer &agrave; jouer en fond: c'est &eacute;galement un
 d&eacute;faut propre au VCA du chip SID.</li>
-          <li>La r&eacute;sonnance du filtre n'a presque pas d'effet: c'est propre au SID, consultez <a href="http://interview.sonikmatter.com/data/bob_yannes.php" target="_blank">l'Interview with Bob Yannes</a></li>
+          <li>La r&eacute;sonnance du filtre n'a presque pas d'effet: c'est propre au SID, consultez <a href="https://web.archive.org/web/20100407043035/http://interview.sonikmatter.com/data/bob_yannes.php" target="_blank">l'Interview with Bob Yannes (ancienne copie sur archive.org)</a></li>
           <li>Les
 patches preset qui utilise le filtre sonne de mani&egrave;re bizarre:
 les caract&eacute;ristiques du filtre des 6581 sont diff&eacute;rentes
@@ -302,7 +302,7 @@ fichier <a href="midibox_sid/sid_cc_implementation_chart.txt">sid_cc_implementat
           <li>Il
 existe aussi un VSTi qui vous permet d'&eacute;diter la plupart (mais
 pas tous) des param&egrave;tres CC depuis un s&eacute;quenceur
-h&ocirc;te: <a href="http://www.saschazone.de/ger/vst/index.htm" target="_blank">www.saschazone.de</a></li>
+h&ocirc;te: <s>www.saschazone.de</s></li>
           <li>L'&eacute;diteur bas&eacute; sur <a href="jsynthlib.html">JSynthLib</a>, qui vous donne acc&eacute;s &agrave; tous les param&egrave;tres, et qui vous permet de sauvegarder vos Patches.</li>
           <li>Ou simplement d'utiliser la Surface de contr&ocirc;le Step A/B/C</li>
         </ul>
@@ -347,7 +347,7 @@ vous n'aurez pas besoin de "scroller", mais sur la page principale
 (o&ugrave; le patch est affich&eacute;) seule la partie gauche est
 utilis&eacute;e, mais ce n'est pas inesth&eacute;tique.&nbsp;</li>
         </ul></li>
-      <li>Wisefire a lanc&eacute; un bon <a href="https://www.midibox.org/forum/index.php?topic=5277.0" target="_blank">Blog</a> sur le sujet. J'ajouterais des commentaires sur cette partie si n&eacute;cessaire.</li>
+      <li>Wisefire a lanc&eacute; un bon <a href="https://forum.midibox.org/t/a-fully-diy-mbsid/5679" target="_blank">Blog</a> sur le sujet. J'ajouterais des commentaires sur cette partie si n&eacute;cessaire.</li>
     </ul>
   </dd>
 </dl>

@@ -98,7 +98,7 @@
       <td class="TABCOLOR2">4x20 LED matrix extension for RGB LEDs by Ralf Suckow</td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://forum.ucapps.de">MIDIbox Forum</a></td>
+      <td class="TABCOLOR2"><a href="https://web.archive.org/web/20260206081045/http://forum.ucapps.de">MIDIbox Forum (old copy from archive.org)</a></td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">Support at the MIDIbox Forum</td>
     </tr>

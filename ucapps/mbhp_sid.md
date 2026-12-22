@@ -10,7 +10,7 @@ Unlike the common SID synthesizer implementations I decided to connect the SID w
 
 The module requires a second power supply which delivers clean and stable 12V for the audio section of the 6581 chip. The current drain is below 100 mA, so the smaller "lite"-version of the 7812, the 78L12 can be optionally used as voltage regulator. If you plan to utilise a 8580 instead of the 6581, 9V are required instead - so replace the 78L12 by a 78L09 (or 7809...) in that case. Note that the original C=64 power supply unit can be used for the SID module, although it only delivers 9V AC - the 5V DC which is are also delivered this PSU shifts the voltage to 14V (see schematics below). If you don't want to use the C64 PSU, you can power both modules with the same transformer or wallwart for both modules. 14-15V AC (!!!before!!! the regulation unit) are required for a good and noiseless sound.
 
-The SID has to be clocked at 1 MHz. As clock source **the PWM output of the PIC has to be used (Core::J7:SO/PIC Pin #17)**. The usage of the oscillator found in older pictures is not recommended anymore, since it can lead to problems (details are described in <a href="https://www.midibox.org/forum/index.php?topic=5748.0" target="_blank">this forum article</a>).\
+The SID has to be clocked at 1 MHz. As clock source **the PWM output of the PIC has to be used (Core::J7:SO/PIC Pin #17)**. The usage of the oscillator found in older pictures is not recommended anymore, since it can lead to problems (details are described in <a href="https://forum.midibox.org/t/harrgggg-how-do-i-convert-the-mios-hex-to-mios-syx-without-perls-script/7306" target="_blank">this forum article</a>).\
 Note that only the redesigned layout of the MBHP_SID module provides a terminal for this connection. If you've built a module based on the \_v2 layout, you need to solder an additional cable between the CLK input of the SID and Core::J7:SO/PIC Pin #17.
 
 An Audio Out and In can be found on the module. The function of the small transistor behind the SID Output isn't to amplify the signal, but to save the SID chip from any damage - so, never bypass this protection! If you are not able to find a BC547, just take any other "general purpose NPN" transistor - take care for the pinning! The SID also provides an Audio IN which allows external audio signals to be mixed with the SID output and to be processed through the 12db multimode filter.
@@ -19,7 +19,7 @@ The two caps between Pin 1/2 and 3/4 of the SID are required for the filter. The
 
 The printed circuit board has been designed in a way which allows to stack CORE and SID module, so that both boards don't require much more place than a cigarette packet (just for the case that you plan to use multiple modules for a stereo or quattro SID system :)
 
-If you are interested: here an <a href="http://interview.sonikmatter.com/data/bob_yannes.php" target="_blank">Interview with Bob Yannes</a> who created the SID chip 20 years ago and later co-founded the synthesizer company Ensoniq can be found.
+If you are interested: here an <a href="https://web.archive.org/web/20100407043035/http://interview.sonikmatter.com/data/bob_yannes.php" target="_blank">Interview with Bob Yannes (old copy from archive.org)</a> who created the SID chip 20 years ago and later co-founded the synthesizer company Ensoniq can be found.
 <dl>
    <dt><h2>  MBHP_SID_V2 </h2></dt>
    <dd>
@@ -70,7 +70,7 @@ J4 | 2 | The Audio In of the SID module (see description above).
 <dl>
    <dt><h2>  Used Components </h2></dt>
    <dd>
-<p class="DESC">Here a list of the used components. A complete orderlist for <a href="https://www.reichelt.de" target="_blank">Reichelt</a> can be found <a href="mbhp/mbhp_sid_orderlist.txt">here</a>, Mouser partlist for the US: see <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV's Website</a>, if you have a orderlist for a distributor on your country, feel free publish it on this page!</p>
+<p class="DESC">Here a list of the used components. A complete orderlist for <a href="https://www.reichelt.de" target="_blank">Reichelt</a> can be found <a href="mbhp/mbhp_sid_orderlist.txt">here</a>, Mouser partlist for the US: see <a href="https://modularaddict.com/shop-by-brand/midibox-ucapps-de" target="_blank">SmashTV's Website</a>, if you have a orderlist for a distributor on your country, feel free publish it on this page!</p>
   <dd>
 <!-- TABLE pins -->
 ! Part Name | Value | Description

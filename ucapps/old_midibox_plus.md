@@ -643,7 +643,7 @@ cascade the box to get 16, 24, 32 or more pots.
    <dt><h2>  Demo-Song </h2></dt>
    <dd>
 <p class="DESC">Demo Songs I made with MIDIbox, AWE64 and SBLive Value can be downloaded at
-<a href="https://www.mp3.de/home/frequencies" target="_blank">https://www.mp3.de/home/frequencies</a>
+<s>https://www.mp3.de/home/frequencies</s>
    </p></dd>
 </dl>
 

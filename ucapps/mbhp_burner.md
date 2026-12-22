@@ -15,7 +15,7 @@
 <dl>
    <dt><h2>  Overview</h2></dt>
    <dd>
-<p class="INFO">MBHP_BURNER is compatible to <a href="https://www.sprut.de/electronic/pic/projekte/brenner5/index.htm" target="_blank">Brenner5</a> from <a href="https://www.sprut.de" target="_blank">sprut.de</a> and can be used to program all PICs of the MBHP, especially for the PIC16F87x and PIC16F88(A) (-> <a href="https://www.sprut.de/electronic/soft/pbrenner.htm" target="_blank">PBrenner</a>) and the PIC18F452, PIC18F4550, PIC18F4620 and PIC18F4685 (-> <a href="https://www.sprut.de/electronic/soft/p18/p18.htm" target="_blank">P18</a>) - thanks to sprut.de for this nice piece of software!</p>
+<p class="INFO">MBHP_BURNER is compatible to <a href="https://web.archive.org/web/20120121011229/https://www.sprut.de/electronic/pic/projekte/brenner5/index.htm" target="_blank">Brenner5 (old copy from archive.org)</a> from <a href="https://www.sprut.de" target="_blank">sprut.de</a> and can be used to program all PICs of the MBHP, especially for the PIC16F87x and PIC16F88(A) (-> <a href="https://web.archive.org/web/20181217004940/https://www.sprut.de/electronic/soft/pbrenner.htm" target="_blank">PBrenner (old copy from archive.org)</a>) and the PIC18F452, PIC18F4550, PIC18F4620 and PIC18F4685 (-> <a href="https://web.archive.org/web/20181214155335/https://www.sprut.de/electronic/soft/p18/p18.htm" target="_blank">P18 (old copy from archive.org)</a>) - thanks to sprut.de for this nice piece of software!</p>
 <p class="INFO">In difference to "Brenner5", MBHP_BURNER uses a LM317 for an adjustable programming voltage. Pulldown resistors have been added to pin RB5 (for PIC18F) and RB3 (for PIC16F) to ensure that the LVP mode is disabled. The LPT outputs are buffered via Schmitt Triggers, which are especially required for a glitchless clock signal.</p>
   </dd>
 </dl>
@@ -73,7 +73,7 @@
            </ul>
         </li>
         <li>Connect MBHP_BURNER to the parallel port</li>
-        <li>Start the <a href="https://www.sprut.de/electronic/soft/p18/p18.htm" target="_blank">P18</a> programming software</li>
+        <li>Start the <a href="https://web.archive.org/web/20181214155335/https://www.sprut.de/electronic/soft/p18/p18.htm" target="_blank">P18 (old copy from archive.org)</a> programming software</li>
         <li><div><img src="howtoprog/p18_2.gif" width="631" height="396"></div>If the "programmer detected" message doesn't appear, you can check the parallel port with a simple test adapter which is described in the help file of P18</li>
         <li><div><img src="howtoprog/p18_1.gif" width="631" height="396"></div>Change to the Options->Hardware menu, select the "Tait classic, Brenner5, Brenner3" mode</li>
         <li>switch on Vpp - the red LED should go on. Measure the voltage at the MCLR# pin, it should be the same like adjusted before</li>
@@ -125,7 +125,7 @@ delay=0
 <dl>
    <dt><h2>  Credits </h2></dt>
    <dd>
-     <p class="INFO">Most parts of the circuit are inspired from <a href="https://www.sprut.de/electronic/pic/projekte/brenner5/index.htm" target="_blank">Brenner5</a> from sprut.de, and <a href="http://www.rotgradpsi.de/mc/picprog/picproge.html" target="_blank">PICProg</a> from Martin Clausen. Thanks also to Michael Klein, who created the PCB layout.</p>
+     <p class="INFO">Most parts of the circuit are inspired from <a href="https://web.archive.org/web/20120121011229/https://www.sprut.de/electronic/pic/projekte/brenner5/index.htm" target="_blank">Brenner5 (old copy from archive.org)</a> from sprut.de, and <a href="https://web.archive.org/web/20181030193746/http://www.rotgradpsi.de/mc/picprog/picproge.html" target="_blank">PICProg (old copy from archive.org)</a> from Martin Clausen. Thanks also to Michael Klein, who created the PCB layout.</p>
   </dd>
 </dl>
 

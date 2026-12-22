@@ -88,7 +88,7 @@ Due to a lot of request, I recently created a new single-layer PCB with Eagle-Li
 only a handicap when making music. Now I create my own sounds and don't
 have to steal it from soundfont archives. Yeah, its really cool. :)
 </p><p class="DESC">Demo-Songs, that were made with AWE64, SBLive Value, Yamaha AN1x and the MIDIbox can be found at
-<a href="https://www.mp3.de/home/frequencies" target="_blank">https://www.mp3.de/home/frequencies</a>.
+<s>https://www.mp3.de/home/frequencies</s>.
    </p></dd>
 </dl>
 
@@ -154,7 +154,7 @@ have to steal it from soundfont archives. Yeah, its really cool. :)
     <tr>
       <td class="TABCOLOR2"><a href="midibox/mplus_pcb_v1.brd">mplus_pcb_v1.brd</a></td>
       <td class="TABCOLOR2">51k</td>
-      <td class="TABCOLOR2">This is the new, redesigned board which is consistent with the final schematic. The PCB can be viewed, modified and converted with <a href="https://www.cadsoft.de/cgi-bin/download.pl?page=/home/cadsoft/html_public/download.htm.de&dir=pub/program/4.0" target="_blank">Eagle Light</a></td>
+      <td class="TABCOLOR2">This is the new, redesigned board which is consistent with the final schematic. The PCB can be viewed, modified and converted with <a href="https://www.autodesk.com/de/compare/eagle-vs-eagle-premium" target="_blank">Eagle Light</a></td>
     </tr>
     <tr>
       <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Firmwares</strong></span></td>
@@ -186,7 +186,7 @@ have to steal it from soundfont archives. Yeah, its really cool. :)
       <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Editor &amp; Download Manager</strong></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://serge.uCApps.de" target="_blank">serge.uCApps.de</a></td>
+      <td class="TABCOLOR2"><a href="https://web.archive.org/web/20260211220754/http://serge.uCApps.de" target="_blank">serge.uCApps.de (old copy from archive.org)</a></td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">MIDIbox Editor and Download Manager by <a href="mailto:serge@programmeert.com">Serge</a></td>
     </tr>
@@ -199,7 +199,7 @@ have to steal it from soundfont archives. Yeah, its really cool. :)
       <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Misc.</strong></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://forum.ucapps.de">MIDIbox Forum</a></td>
+      <td class="TABCOLOR2"><a href="https://web.archive.org/web/20260206081045/http://forum.ucapps.de">MIDIbox Forum (old copy from archive.org)</a></td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">Support at the MIDIbox Forum</td>
     </tr>

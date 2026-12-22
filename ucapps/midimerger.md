@@ -30,7 +30,7 @@
   <p class="DESC"><b>PIC18F452 based:</b> this is another variant for people who own a spare PIC18F452. There are two different .hex files: one which can be burned directly into the PIC, and another which can be downloaded via <a href="mios_bootstrap.html">MIOS Bootstrap Loader</a> the same way like you would do with MIOS (download has to be started within 2 seconds after power-on.</p>
   <p class="DESC"><b>PIC16F88 based:</b> this is the latest variant, which runs on a smaller PIC. An external crystal is not required, so that this solution is not only cheaper, but also easier to build.</p>
 <div style="height:5px"></div>
-  <p class="DSC">The PIC18F452 based solution allows to upload the firmware via MIDI, which is nice if you don't own a PIC programmer and purchased a preburned chip from <a href="https://www.mikes-elektronikseite.de" target="_blank">Mike</a> or <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV</a>.</p>
+  <p class="DSC">The PIC18F452 based solution allows to upload the firmware via MIDI, which is nice if you don't own a PIC programmer and purchased a preburned chip from <a href="https://www.mikes-elektronikseite.de" target="_blank">Mike</a> or <a href="https://modularaddict.com/shop-by-brand/midibox-ucapps-de" target="_blank">SmashTV</a>.</p>
   <p class="DESC">For all other variants you either need a PIC programmer like <a href="mbhp_burner.html">MBHP_BURNER</a>, or you can search in the <a href="https://forum.midibox.org" target="_blank">MIDIbox Forum</a> for somebody close to your location, who could burn the PIC for you.</p>
   </dd>
 </dl>

@@ -234,7 +234,7 @@ pins vers 18 pins:<br>
                 <p></p>
                 <p class="DESC">La tension de
 programmation est de 13.1V (puce PIC16F!), vous devez utiliser le
-programme <a href="https://www.sprut.de/electronic/soft/pbrenner.htm" target="_blank">PBrenner</a>&nbsp;.</p>
+programme <a href="https://web.archive.org/web/20181217004940/https://www.sprut.de/electronic/soft/pbrenner.htm" target="_blank">PBrenner (ancienne copie sur archive.org)</a>&nbsp;.</p>
               </dd>
             </dl>
 
@@ -245,7 +245,7 @@ Protocole de transfert MBHP_IIC_MIDI&nbsp; </h2>
               <dd>
                 <p class="DESC">Vous trouverez des
 d&eacute;tails sur le protocole I2C sur la page <a href="https://www.nxp.com/docs/en/user-guide/UM10204.pdf">I2C
-bus specification</a> de <a href="http://www.philips-semiconductors.com" target="_blank">Philips</a>.
+bus specification</a> de <a href="https://www.nxp.com" target="_blank">Philips</a>.
 Tant que vous utilisez les <a href="cmios_fun.html#MIOS_IIC_AckSend">fonctions
 MIOS</a> pour acc&eacute;der au module, vous n'avez pas
 besoin de vous soucier de ces

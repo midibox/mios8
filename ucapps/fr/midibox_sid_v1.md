@@ -32,14 +32,14 @@ vu le jour ces derni&egrave;res ann&eacute;es:
 - <a href="https://hct.ece.ubc.ca/research/sidgroove/indexold.html" target="_blank">SIDgroove</a> un
   synth&eacute;tiseur SID "DIY", con&ccedil;u autour de deux PICs
   Master/Slave, tr&eacute;s bien document&eacute;
-- <a href="http://www.buchi.de/" target="_blank">Parallel SID</a> -&nbsp;un autre
+- <a href="https://web.archive.org/web/20230129022929/http://www.buchi.de/" target="_blank">Parallel SID (ancienne copie sur archive.org)</a> -&nbsp;un autre
   synth&eacute;tiseur SID "DIY" - merci Buchi pour ces conseils
   concernant les sorties audio du SID!
-- <a href="https://catchpole.net/sidrack.html" target="_blank">SIDrack</a> par Christian Catchpole
+- <a href="https://web.archive.org/web/20090206141936/https://catchpole.net/sidrack.html" target="_blank">SIDrack (ancienne copie sur archive.org)</a> par Christian Catchpole
 - <a href="https://www.funet.fi/pub/cbm/schematics/computers/c64/" target="_blank">C64 schematics</a> des informations
   tr&eacute;s utiles pour le choix des condensateurs de filtrage et
   l'amplification de la sortie
-- <a href="http://www.sidstation.com" target="_blank">SidStation</a> - un produit commercial
+- <a href="https://web.archive.org/web/20081220141012/https://sidstation.com/" target="_blank">SidStation (ancienne copie sur archive.org)</a> - un produit commercial
   embarquant un chip SID&nbsp;
 - <a href="http://www.hardsid.com/" target="_blank">HardSID</a> -&nbsp;un autre
   produit commercial embarquant un chip SID
@@ -124,8 +124,8 @@ explicite:* la MIDIbox SID a &eacute;t&eacute;
 con&ccedil;ue pour
 tirer du SID des sons qu'il n'est pas possible d'obtenir autrement. A
 la diff&eacute;rence des programmes tournant sur les&nbsp; C64
-comme](midibox_sid_v2_wishlist.html) <a href="http://www.df.lth.se/%7Etriad/triad/ftp/MIDI/" target="_blank">Triad MIDIslave</a>, <a href="http://gallium.prg.dtu.dk/anyware/" target="_blank">AnyWare
-M64</a> ou <a href="http://www.prophet64.com/" target="_blank">Prophet64</a>,
+comme](midibox_sid_v2_wishlist.html) <a href="https://web.archive.org/web/20110714140409/http://www.df.lth.se/%7Etriad/triad/ftp/MIDI/" target="_blank">Triad MIDIslave (ancienne copie sur archive.org)</a>, <a href="https://web.archive.org/web/20120606191050/http://gallium.prg.dtu.dk/anyware/" target="_blank">AnyWare
+M64 (ancienne copie sur archive.org)</a> ou <a href="http://www.prophet64.com/" target="_blank">Prophet64</a>,
 la MIDIbox SID dispose de plus de source de modulation de haute
 r&eacute;solution impl&eacute;ment&eacute;e dans la partie
 software
@@ -265,7 +265,7 @@ le "Delta Theme" de Rob Hubbard,
 pass&eacute; dans un filtre "Moog" externe, ce filtre est
 contr&ocirc;l&eacute; via les soties CV du module
 AOUT&nbsp;. Voir
-aussi&nbsp; <a href="https://www.midibox.org/forum/index.php?topic=2821.0" target="_blank">cet article du forum</a> pour plus
+aussi&nbsp; <a href="https://forum.midibox.org/t/sid-aout-moog-filter-sid-meets-moog/2952" target="_blank">cet article du forum</a> pour plus
 d'informations et de samples.
                       </span></td>
                     </tr>
@@ -378,7 +378,7 @@ for MIDIbox SID in 303 (Bassline) mode</a> </td>
                     </tr>
                     <tr>
                       <td> <span class="NORM">Vous
-trouverez le titre 'Lovesong for my SIDs' sur <a href="https://mp3.de/frequencies">cette page</a> :-)</span>
+trouverez le titre 'Lovesong for my SIDs' sur <s>cette page</s> :-)</span>
                       </td>
                     </tr>
                     <tr>
@@ -445,7 +445,7 @@ les frais d'envoi.</li>
 environ 3 EUR, ou vous pouvez
 commander des PCBs pr&ecirc;ts &agrave; l'emploi (disponibles
 sur les
-sites <a href="https://www.mikes-elektronikseite.de/midiseite.htm" target="_blank">www.mikes-elektronikseite.de</a> et <a href="http://mbhp.coinoptech.com/" target="_blank">http://mbhp.coinoptech.com</a>):
+sites <a href="https://www.mikes-elektronikseite.de/midiseite.htm" target="_blank">www.mikes-elektronikseite.de</a> et <a href="https://modularaddict.com/shop-by-brand/midibox-ucapps-de" target="_blank">https://modularaddict.com/shop-by-brand/midibox-ucapps-de</a>):
 12 EUR/US $14 + frais d'envoi.</li>
                         <li>Une alimentation (une alimentation de
 C64): environ 6 EUR</li>
@@ -460,7 +460,7 @@ la mise &agrave; jour des firmwares peut ensuite se faire via MIDI
 -
 SmashTV propose des PICs avec le bootstrap loader charg&eacute;,
 sans
-co&ucirc;t suppl&eacute;mentaire, sur <a href="http://mbhp.coinoptech.com/" target="_blank">son
+co&ucirc;t suppl&eacute;mentaire, sur <a href="https://modularaddict.com/shop-by-brand/midibox-ucapps-de" target="_blank">son
 site</a>)</li>
                         <li>Un ou plusieurs <a href="mbhp_bankstick.html">BankSticks</a> pour
 sauvegarder vos Patchs.</li>
@@ -578,7 +578,7 @@ de
 choisir ici des encodeurs "sans d&eacute;tente"
 (non-detented), mais des encodeurs avec d&eacute;tente
 fonctionneront
-aussi tr&eacute;s bien, par exemple les M-SW-ROT de <a href="https://www.voti.nl/winkel/producten.html#M-SW-ROT" target="_blank">Voti</a> ou les encodeurs Bourns de <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV's
+aussi tr&eacute;s bien, par exemple les M-SW-ROT de <a href="https://www.voti.nl/winkel/producten.html#M-SW-ROT" target="_blank">Voti</a> ou les encodeurs Bourns de <a href="https://modularaddict.com/shop-by-brand/midibox-ucapps-de" target="_blank">SmashTV's
 Shop</a>)</li>
                         <li>32 boutons suppl&eacute;mentaires</li>
                         <li>99 LEDs</li>

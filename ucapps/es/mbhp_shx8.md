@@ -73,7 +73,7 @@ las siguientes opciones:</p><p>
 <dl>
   <dt></dt><h2>  &Uacute;ltimas noticias </h2>
   <dd>
-     <p class="INFO">Actualmente, SmashTV (<a href="http://mbhp.coinoptech.com" target="_blank">http://mbhp.coinoptech.com</a>) crea una base alternativa con muchos menos puentes (o puede que ninguno) !</p>
+     <p class="INFO">Actualmente, SmashTV (<a href="https://modularaddict.com/shop-by-brand/midibox-ucapps-de" target="_blank">https://modularaddict.com/shop-by-brand/midibox-ucapps-de</a>) crea una base alternativa con muchos menos puentes (o puede que ninguno) !</p>
   </dd>
 </dl>
 

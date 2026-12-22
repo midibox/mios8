@@ -256,7 +256,7 @@ Sounds and Tunes | **MP3**"http://www.ucapps.de/mp3/midibox_fm/mbfm_demo4.mp3"#d
 Drum Groove | **MP3**"http://www.ucapps.de/mp3/midibox_fm/mbfm_demo5.mp3"#dddddd**<br>A FM drum groove with an external echo effect. Sound parameters are tweaked during the drums are playing to demonstrate some possible variations
 Drumsets | **MP3**"http://www.ucapps.de/mp3/midibox_fm/mbfm_drumsets.mp3"#dddddd**<br>The 16 MIDIbox FM drumset presets
 Random Patches | **MP3**"http://www.ucapps.de/mp3/midibox_fm/mbfm_demo_random_patches.mp3"#dddddd**<br>Some random patches which have been created with the mk_fm_random.pl script - they demonstrate the possibilities of the mighty MIDIbox FM sound engine. The stereo effects are realized by playing the same patch with four instruments. If the wavetable sequencer or the LFOs are in freerunning mode, the output of each instrument sounds (very) different. The outputs are routed to separate audio channels, which are placed at different panorama positions in the stereo sum. An external delay effect has also been added to improve the results.
-Moog Filter | **MP3**"http://www.ucapps.de/mp3/midibox_fm/mbfm_demo6.mp3"#dddddd**<br>This demo demonstrates the possibilities of the AOUT module - an external Moog filter ([Schematic from Rick Jansen](http://dropmix.xs4all.nl/rick/Emusic/Moog/)) has been added and is controlled from one of the eight CV outputs. Since I only own one filter, the different sounds have been recorded one after another via overdub. The song stops at 1:29 (no download error)<br>Are you able to realize the same sounds with a common FM synth? ;-)
+Moog Filter | **MP3**"http://www.ucapps.de/mp3/midibox_fm/mbfm_demo6.mp3"#dddddd**<br>This demo demonstrates the possibilities of the AOUT module - an external Moog filter ([Schematic from Rick Jansen (old copy from archive.org)](https://web.archive.org/web/20090502183039/http://dropmix.xs4all.nl/rick/Emusic/Moog/)) has been added and is controlled from one of the eight CV outputs. Since I only own one filter, the different sounds have been recorded one after another via overdub. The song stops at 1:29 (no download error)<br>Are you able to realize the same sounds with a common FM synth? ;-)
 CEM3378 Filters | **MP3**"http://www.ucapps.de/mp3/midibox_fm/PimpMyBehringer.mp3"#dddddd**<br>A demo which uses MIDIbox FM + 4 MBHP_AOUT_LC modules + 4 CEM3378 filters - my current setup. See also [this forum article](https://www.midibox.org/forum/index.php?topic=6542.0).
 OPL3 Tunes | Burypio created some tunes with OPL3 typical sounds, see [this forum article](https://www.midibox.org/forum/index.php?topic=9094).
 <!-- /TABLE -->
@@ -264,12 +264,12 @@ OPL3 Tunes | Burypio created some tunes with OPL3 typical sounds, see [this foru
 <dl>
    <dt><h2>  SysEx Editor </h2></dt>
    <dd>
-<p class="INFO">A <a href="http://www.ctrlr.org" target="_blank">Ctrlr based</a> SysEx Editor has been created which gives you access over all engines remotely from your computer.</p>
+<p class="INFO">A <a href="https://github.com/RomanKubiak/ctrlr" target="_blank">Ctrlr based</a> SysEx Editor has been created which gives you access over all engines remotely from your computer.</p>
 <p class="INFO">Here some teasing snapshots:</p>
 <p></p><div><img src="midibox_fm/mbfm_ctrlr_panel_proto2.png" width="575"></div>
 <p></p><div><img src="midibox_fm/mbfm_ctrlr_panel_proto3.png" width="575"></div>
 <p class="INFO">Ctrlr works standalone, but also as AU and VST plug-in under MacOS, Windows and Linux!</p>
-<p class="INFO">The panel is part of the the <a href="http://www.ctrlr.org/page.php?p=ddb" target="_blank">Device Data Base</a>, so that it can be downloaded directly from Ctrlr (or from this webpage)</p>
+<p class="INFO">The Ctrlr Device Data Base, where the panel was published, doesn't exist anymore. The latest panel can be found in the <a href="https://github.com/midibox/mios8/tree/master/apps/synthesizers/midibox_fm_v1/ctrlr" target="_blank">MIOS8 repository</a>.</p>
 <p class="INFO">Please follow <a href="https://forum.midibox.org/t/ctrlr-based-editor-for-mbfm/16376" target="_blank">this forum article</a> for the latest informations.</p>
    </dd>
 </dl>
@@ -288,7 +288,7 @@ Please read also the [MIDIbox FM Manual](midibox_fm_manual.html) which discusses
 
 Below a list of the complete "MIDIbox FM" - costs can be reduced by choosing cheaper buttons, a cheaper case/panel and by organizing collective orders in the <a href="https://forum.midibox.org" target="_blank">MIDIbox Forum</a>!
 
-Note that premade PCBs can be purchased at <a href="https://www.mikes-elektronikseite.de" target="_blank">www.mikes-elektronikseite.de</a> or <a href="http://mbhp.coinoptech.com/" target="_blank">http://mbhp.coinoptech.com</a>. SmashTV also purchases complete kits of the CORE/DINX4 and DOUTX4 modules!!!
+Note that premade PCBs can be purchased at <a href="https://www.mikes-elektronikseite.de" target="_blank">www.mikes-elektronikseite.de</a> or <a href="https://modularaddict.com/shop-by-brand/midibox-ucapps-de" target="_blank">https://modularaddict.com/shop-by-brand/midibox-ucapps-de</a>. SmashTV also purchases complete kits of the CORE/DINX4 and DOUTX4 modules!!!
 
 Prices and ordering numbers are from <a href="https://www.reichelt.de" target="_blank">Reichelt</a> if not specified. A list of alternative electronic shops outside germany can be found at the <a href="https://www.midibox.org/dokuwiki/where_to_order_components">WhereToOrder</a> page.
 
@@ -308,7 +308,7 @@ LCD | one 2x40 Displaytech "LCD 402A LED" | ca. 25 EUR
 24 buttons | for example 14 x "DT 6 <i>colour</i>" (<i>colour</i> = BL, GN, GR, RT, SW) (big buttons) and 10 x "TASTER 3301D" | ca. 11 EUR
 4 diodes | for the button matrix, you can take 4*1N4148 | ca. 0.10 EUR
 34 LEDs | for example "LED 3mm St <i>colour</i>" | ca. 2 EUR
-5 encoders | for example M-SW-ROT from [Voti](https://www.voti.nl/winkel/producten.html#M-SW-ROT) or the Bourns encoders from [SmashTV's Shop](http://mbhp.coinoptech.com) | ca. 6 EUR
+5 encoders | for example M-SW-ROT from [Voti](https://www.voti.nl/winkel/producten.html#M-SW-ROT) or the Bourns encoders from [SmashTV's Shop](https://modularaddict.com/shop-by-brand/midibox-ucapps-de) | ca. 6 EUR
 5 Knobs | 5 x "DK13-164 black-soft" from [Albs](https://www.albs.de) | ca. 5 EUR
 2 vectorboards | for mounting the Buttons/Encoders/LEDs: "H25PR200" | ca. 4 EUR
 Case | 19" 2U rack #460 018 from [Pollin](https://www.pollin.de) | ca. 30 EUR
@@ -338,7 +338,7 @@ Panel | [mbfm_front_v1.fpd](midibox_fm/mbfm_front_v1.fpd) from [Schaeffer Appara
 [midibox_fm_sysex_implementation.txt](midibox_fm/midibox_fm_sysex_implementation.txt) | the SysEx format | 5k
 # Preset Patches
 <a href="http://www.ucapps.de/midibox_fm/preset_patches_20050212.zip">preset_patches_20050212.zip</a> | 128 Preset Patches for MIDIbox FM + 4096 Random Patches + Random Generator. Please read the README.txt for further informations | 775k
-<a href="http://www.ctrlr.org">Ctrlr</a> | The Device Database of Ctrlr contains a SysEx editor for MIDIbox FM | LINK
+<a href="https://github.com/RomanKubiak/ctrlr">Ctrlr</a> | The Device Database of Ctrlr contains a SysEx editor for MIDIbox FM | LINK
 [www.automatic-brain.de/midibox](https://www.automatic-brain.de/midibox/) | TL's MIDIbox FM Patch Manager for Windows | LINK
 # Misc.
 [MIDIbox Wiki](https://wiki.midibox.org) | A lot of additional informations on MIDIbox, MIOS and MIDIbox FM | LINK

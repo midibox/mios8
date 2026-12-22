@@ -219,7 +219,7 @@ The menu handling is quite simple. The menu page is selected by the Menu-Left/Ri
 </tr><tr>
   <td><p><img src="midibox64_tutor/cs08.gif" width="194" height="38" alt="PotMode"></p><p class="INFO">Pot Behaviour</p></td>
   <td>
-    <p class="INFO">(Ideas to this modes were originated by <a href="mailto:frankgl@cyberway.com.sg">Frank</a> and <a href="mailto:klive@smug.adelaide.edu.au">Kieran</a>. The Descriptions are partly quoted from the Access Virus Synthesizer Manual. Copyright 2001 by <a href="http://www.access-music.de" target="_blank">Access Music GmbH</a>. See the <a href="http://forum.ucapps.de">MIDIbox Forum</a> for further details)</p>
+    <p class="INFO">(Ideas to this modes were originated by <a href="mailto:frankgl@cyberway.com.sg">Frank</a> and <a href="mailto:klive@smug.adelaide.edu.au">Kieran</a>. The Descriptions are partly quoted from the Access Virus Synthesizer Manual. Copyright 2001 by <a href="http://www.access-music.de" target="_blank">Access Music GmbH</a>. See the <a href="https://web.archive.org/web/20260206081045/http://forum.ucapps.de">MIDIbox Forum (old copy from archive.org)</a> for further details)</p>
   <table align="CENTER" cellspacing="2" cellpadding="3">
   <tr>   
      <td><img src="midibox64_tutor/cs46.gif" width="194" height="38" alt="PotMode 0"></td>
@@ -332,6 +332,6 @@ Find some examples below. MIDI In of a MIDIbox has only be connected if you woul
 
 ## FAQ, Tips & Tricks
 
-Please find the collected knowledge in the [MIDIbox Wiki](https://wiki.midibox.org) and at the <a href="https://forum.midibox.org" target="_blank">MIDIbox Forum</a>, and don't forget to take a look into Tor Arne's great <a href="http://midibox64.mystifistisk.net/" target="_blank">Walkthrough</a>
+Please find the collected knowledge in the [MIDIbox Wiki](https://wiki.midibox.org) and at the <a href="https://forum.midibox.org" target="_blank">MIDIbox Forum</a>, and don't forget to take a look into Tor Arne's great <a href="https://web.archive.org/web/20250419165024/http://midibox64.mystifistisk.net/" target="_blank">Walkthrough (old copy from archive.org)</a>
 
 <!-- FOOTER -->

@@ -4,7 +4,7 @@
 
 This page contains some old docs which are only required if you are going to populate the an old version of the SID module. The most current version is documented [here](mbhp_sid.html).\
 The main differences:
-- the 1 MHz oscillator has been removed from the circuit. If the SID clock runs asynchronous to the PIC, it can happen that the gate of an DCO will be triggered unintentionally. The details are described in <a href="https://www.midibox.org/forum/index.php?topic=5748.0" target="_blank">this forum article</a>\
+- the 1 MHz oscillator has been removed from the circuit. If the SID clock runs asynchronous to the PIC, it can happen that the gate of an DCO will be triggered unintentionally. The details are described in <a href="https://forum.midibox.org/t/harrgggg-how-do-i-convert-the-mios-hex-to-mios-syx-without-perls-script/7306" target="_blank">this forum article</a>\
   Now it's strongly recommended to clock the SID module from Core::J7:SO/PIC Pin #17 instead
 - The wiring to J2 has been rearranged, so that a 1:1 connection to J10 of the [Core module](mbhp_core.html) is possible again
 - R1 (a 10k pull-up) has been removed, because it was only an artefact from my first experiments and not really required

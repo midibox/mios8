@@ -125,13 +125,13 @@ PIC16F88 por tus propios medios, usando un programador PIC como <a href="mbhp_bu
 <p class="DESC">Para programadores de 40 pines ser&aacute; necesario un adaptador a 18 pines. El esquema est&aacute; <a href="mbhp/mbhp_burner_16f88_adapter.pdf">aqu&iacute;</a>.
 </p><p class="DESC">Fotos del adaptador de programaci&oacute;n:<br>
 </p><div><img src="mbhp/mbhp_burner_16f88_adapter.jpg" height="200" width="345"></div><p></p>
-<p class="DESC">El voltaje de programaci&oacute;n es de 13.1V ( &iexcl;dispositivo PIC16F!), Hay que usar el software de programaci&oacute;n <a href="https://www.sprut.de/electronic/soft/pbrenner.htm" target="_blank">PBrenner</a>.</p>
+<p class="DESC">El voltaje de programaci&oacute;n es de 13.1V ( &iexcl;dispositivo PIC16F!), Hay que usar el software de programaci&oacute;n <a href="https://web.archive.org/web/20181217004940/https://www.sprut.de/electronic/soft/pbrenner.htm" target="_blank">PBrenner (copia antigua en archive.org)</a>.</p>
   </dd>
 </dl>
 
 <dl>
   <dt></dt><h2>  Protocolo de transferencia MBHP_IIC_MIDI&nbsp; </h2>
-  <dd> <p class="DESC">Se describen los detalles del protocolo I2C en <a href="https://www.nxp.com/docs/en/user-guide/UM10204.pdf">especificaciones de bus I2C</a> de <a href="http://www.philips-semiconductors.com" target="_blank">Philips</a>. Mientras est&eacute;s usando las <a href="cmios_fun.html#MIOS_IIC_AckSend">funciones MIOS</a>
+  <dd> <p class="DESC">Se describen los detalles del protocolo I2C en <a href="https://www.nxp.com/docs/en/user-guide/UM10204.pdf">especificaciones de bus I2C</a> de <a href="https://www.nxp.com" target="_blank">Philips</a>. Mientras est&eacute;s usando las <a href="cmios_fun.html#MIOS_IIC_AckSend">funciones MIOS</a>
 para acceder al m&oacute;dulo, no necesitas ocuparte de estas
 corrientes de bits - solo contin&uacute;a hasta el siguiente
 cap&iacute;tulo en el que se describen los algoritmos de acceso.</p>

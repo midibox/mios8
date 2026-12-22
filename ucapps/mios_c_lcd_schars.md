@@ -28,7 +28,7 @@ typedef union {
 app_flags_t app_flags;
 </pre></tt></div>
 
-Now the table which contains the layout of the special characters. A nice web based editor has been created by Captain Haskings and can be loaded from <a href="http://lcd5x8char.midibox.org" target="_blank">this location</a>.
+Now the table which contains the layout of the special characters. A nice web based editor has been created by Captain Haskings and can be loaded from <a href="https://web.archive.org/web/20260720033642/http://lcd5x8char.midibox.org" target="_blank">this location (old copy from archive.org)</a>.
 <div><tt><pre>
 // special character set
 // can be edited with http://lcd5x8char.midibox.org/

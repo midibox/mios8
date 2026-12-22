@@ -146,7 +146,7 @@ can extend the source code by your needs.
 much effort, if you know the right end of the soldering iron. To put
 the software into the PIC, you need the PICplus programmer kit or one
 of the minimal programmer, which are available in the internet. I would
-comment the <a href="http://www.rotgradpsi.de/mc/" target="_blank">minimal programmer</a>
+comment the <a href="https://web.archive.org/web/20161115060703/http://www.rotgradpsi.de/mc/" target="_blank">minimal programmer (old copy from archive.org)</a>
 by Martin Clausen which is easy to build and can also burn the
 16F87x for MIDIbox Plus!<br>
 Anyway, if you see no chance to program the PIC, I can do it for you. You only

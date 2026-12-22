@@ -9,7 +9,7 @@
 ## Initial Installation of the Master Core
 
 - **1)** Burn the [MIOS Bootloader](mios_bootstrap.html) into the microcontroller with a PIC burner like [MBHP_BURNER](mbhp_burner.html). The .hex file can be found in the pic18f4685/burner directory of the [MIOS update package](mios_download.html).\
-  If you purchased the PIC from <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV</a> or <a href="https://forum.midibox.org" target="_blank">Doc</a>, the PIC is already "pre-burned", so that the remaining code can be uploaded via MIDI (no PIC burner required)
+  If you purchased the PIC from <a href="https://modularaddict.com/shop-by-brand/midibox-ucapps-de" target="_blank">SmashTV</a> or <a href="https://forum.midibox.org" target="_blank">Doc</a>, the PIC is already "pre-burned", so that the remaining code can be uploaded via MIDI (no PIC burner required)
 - **2)** Install the latest [MIOS](mios.html) version with [MIOS Studio](mios_studio.html). The .hex file can be found in the [MIOS update package](mios_download.html) as well (pic18f4685/midi directory)
 - **3)** Install the latest [midibox_sid_v2](mios_download.html) version with [MIOS Studio](mios_studio.html).
 - **4)** Assumed that "blank" [BankSticks](mbhp_bankstick.html) are connected to the master core, the firmware will automatically start to format them. This will take some seconds. After formatting, you can upload the preset bank with your favourite SysEx tool (e.g. MIDI-Ox), which is located in the presets/ directory of the midibox_sid_v2 package.

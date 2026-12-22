@@ -172,7 +172,7 @@ Voici quelques explications &agrave; propos des diff&eacute;rentes options mat&e
    </dt>
    <dd>
    <p class="INFO">Voici une liste pour le setup classique de la  "MIDIbox SEQ V3"  - vous pouvez  r&eacute;duire le co&ucirc;t de revient en choisissant des  boutons plus  &eacute;conomiques, un boitier et un panneau moins cher ou en  organisant des achats collectifs sur le <a href="https://forum.midibox.org" target="_blank">MIDIbox Forum</a>!</p>
-   <p class="INFO">Notez que des PCBs  pr&ecirc;ts &agrave; l'emploi peuvent &ecirc;tre  command&eacute;s sur le site <a href="https://www.mikes-elektronikseite.de/midiseite.htm" target="_blank">www.mikes-elektronikseite.de</a> ou <a href="http://mbhp.coinoptech.com/" target="_blank">http://mbhp.coinoptech.com</a>. Ils propose &eacute;galement des kits complets pour les modules et d'autres composants (comme les encodeurs rotatifs).</p>
+   <p class="INFO">Notez que des PCBs  pr&ecirc;ts &agrave; l'emploi peuvent &ecirc;tre  command&eacute;s sur le site <a href="https://www.mikes-elektronikseite.de/midiseite.htm" target="_blank">www.mikes-elektronikseite.de</a> ou <a href="https://modularaddict.com/shop-by-brand/midibox-ucapps-de" target="_blank">https://modularaddict.com/shop-by-brand/midibox-ucapps-de</a>. Ils propose &eacute;galement des kits complets pour les modules et d'autres composants (comme les encodeurs rotatifs).</p>
    <p class="INFO">Les prix et num&eacute;raux de commandes sont pour  <a href="https://www.reichelt.de" target="_blank">Reichelt</a> si rien n'est sp&eacute;cifi&eacute;. Une liste des magasins d'&eacute;lectronique en dehors de l'Allemagne est disponible sur le <a href="https://www.midibox.org/dokuwiki/doku.php?id=where_to_order_components">Wiki</a></p>
    <dd><table width="550" border="0" cellspacing="5" cellpadding="0">
     <tr>
@@ -230,7 +230,7 @@ Voici quelques explications &agrave; propos des diff&eacute;rentes options mat&e
     </tr>
     <tr>
       <td class="TABCOLOR2">17 encoders</td>
-      <td class="TABCOLOR2">Par exemple  M-SW-ROT chez <a href="https://www.voti.nl/winkel/producten.html#M-SW-ROT" target="_blank">Voti</a> ou les encodeurs Bourns chez <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV's Shop</a> </td>
+      <td class="TABCOLOR2">Par exemple  M-SW-ROT chez <a href="https://www.voti.nl/winkel/producten.html#M-SW-ROT" target="_blank">Voti</a> ou les encodeurs Bourns chez <a href="https://modularaddict.com/shop-by-brand/midibox-ucapps-de" target="_blank">SmashTV's Shop</a> </td>
       <td class="TABCOLOR2">ca. 20 EUR</td>
     </tr>
     <tr>

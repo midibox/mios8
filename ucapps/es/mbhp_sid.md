@@ -32,7 +32,7 @@ AC (!!!antes!!! de la unidad de regulaci&oacute;n)&nbsp;.
 
 Hay que registrar el SID a 1 MHz. Hay que usar la **salida PWM del PIC como fuente de reloj (Core::J7:SO/PIC Pin #17)**.
 El uso del oscilador que se muestra en fotos antiguas ya no se
-recomienda porque puede dar problemas (se describen los detalles en <a href="https://www.midibox.org/forum/index.php?topic=5748.0" target="_blank">este art&iacute;culo del foro</a>).\
+recomienda porque puede dar problemas (se describen los detalles en <a href="https://forum.midibox.org/t/harrgggg-how-do-i-convert-the-mios-hex-to-mios-syx-without-perls-script/7306" target="_blank">este art&iacute;culo del foro</a>).\
 Recuerda que s&oacute;lo la base redise&ntilde;ada del m&oacute;dulo
 MBHP_SID tiene una terminal para esta conexi&oacute;n. Si has
 constru&iacute;do el m&oacute;dulo basado en la base&nbsp; \_v2, tienes
@@ -64,7 +64,7 @@ placas no ocupen m&aacute;s que un paquete de cigarrillos (por si
 planeas usar m&uacute;ltiples m&oacute;dulos para un sistema SID
 est&eacute;reo o quattro :))
 
-Por si est&aacute;s interesado, aqu&iacute; hay una <a href="http://interview.sonikmatter.com/data/bob_yannes.php" target="_blank">Entrevista con Bob Yannes</a>,
+Por si est&aacute;s interesado, aqu&iacute; hay una <a href="https://web.archive.org/web/20100407043035/http://interview.sonikmatter.com/data/bob_yannes.php" target="_blank">Entrevista con Bob Yannes (copia antigua en archive.org)</a>,
 que cre&oacute; el chip SID hace 20 a&ntilde;os y posteriormente
 co-fund&oacute; la compa&ntilde;&iacute;a de sintetizadores
 Ensoniq.&nbsp;
@@ -114,7 +114,7 @@ J4 | 2 | El Audio In&nbsp;del m&oacute;dulo SID (ver descripci&oacute;n arriba).
 <dl>
    <dt></dt><h2>  Componentes utilizados </h2>
    <dd>
-<p class="DESC">Aqu&iacute; hay una lista de los componentes utilizados. Puedes encontrar una lista de pedido completa para <a href="https://www.reichelt.de" target="_blank">Reichelt</a> pulsando <a href="mbhp/mbhp_sid_orderlist.txt">aqu&iacute;</a>, lista de partes Mouser para US: ver <a href="http://mbhp.coinoptech.com" target="_blank">Website de SmashTV</a>, si tienes una lista de pedido para un distribuidor de tu pa&iacute;s, si&eacute;ntete libre de publicarlo en esta web!</p>
+<p class="DESC">Aqu&iacute; hay una lista de los componentes utilizados. Puedes encontrar una lista de pedido completa para <a href="https://www.reichelt.de" target="_blank">Reichelt</a> pulsando <a href="mbhp/mbhp_sid_orderlist.txt">aqu&iacute;</a>, lista de partes Mouser para US: ver <a href="https://modularaddict.com/shop-by-brand/midibox-ucapps-de" target="_blank">Website de SmashTV</a>, si tienes una lista de pedido para un distribuidor de tu pa&iacute;s, si&eacute;ntete libre de publicarlo en esta web!</p>
   </dd><dd>
 <!-- TABLE pins -->
 ! Nombre de Parte | Valor | Descripci&oacute;n

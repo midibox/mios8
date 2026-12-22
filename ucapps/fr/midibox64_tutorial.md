@@ -625,6 +625,6 @@ int&eacute;gr&eacute; de la MIDIbox&nbsp;pour &eacute;viter de cr&eacute;er une 
 Vous trouverez r&eacute;unies sur le [MIDIbox Wiki](https://wiki.midibox.org) et le [Forum](https://forum.midibox.org) [MIDIbox](https://forum.midibox.org)
 toutes les informations et exp&eacute;riences accumul&eacute;es par les
 utilisateurs des MIDIbox, et n'oubliez pas de jeter un oeil sur le
-superbe <a href="http://midibox64.mystifistisk.net/" target="_blank">Pas-&agrave;-pas</a> de Tor Arne&nbsp;
+superbe <a href="https://web.archive.org/web/20250419165024/http://midibox64.mystifistisk.net/" target="_blank">Pas-&agrave;-pas (ancienne copie sur archive.org)</a> de Tor Arne&nbsp;
 
 <!-- FOOTER -->

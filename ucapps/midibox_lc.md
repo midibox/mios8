@@ -19,7 +19,7 @@
 - **More Photos**: <a href="https://www.midibox.org/midibox_lc_photos/" target="_blank">midibox_lc_photos/</a>
 - **Panel template**: [midibox_lc_panel.fpd](midibox_lc/midibox_lc_panel.fpd) - can be edited with Frontpanel Designer, available at <a href="http://www.schaeffer-apparatebau.de" target="_blank">Schaeffer Apparatebau</a>
 - **MIDIbox LC FAQ**: [MBLC FAQ](https://www.midibox.org/dokuwiki/midibox_lc) (currently only in german)
-- **MIDIbox LC Tutorial**: [Link to MIDIbox Forum](https://www.midibox.org/forum/index.php?topic=1504.0)
+- **MIDIbox LC Tutorial**: <s>Link to MIDIbox Forum</s>
 
 <div><img src="https://www.midibox.org/midibox_gallery/axel_lc24_11.jpg" width="575" height="431" style="display:block;width:100%;height:auto"></div>
 

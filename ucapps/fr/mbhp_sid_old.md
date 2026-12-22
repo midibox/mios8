@@ -12,7 +12,7 @@ Les diff&eacute;rences principales:
 - le quartz 1 MHz a &eacute;t&eacute; retir&eacute; du circuit.
   Si l'horloge du SID n'est pas synchronis&eacute;e au PIC, il peut
   arriver que le gate d'un DCO soit d&eacute;clench&eacute;
-  involontairement. Vous trouverez plus de d&eacute;tails dans <a href="https://www.midibox.org/forum/index.php?topic=5748.0" target="_blank">cet article du forum</a>\
+  involontairement. Vous trouverez plus de d&eacute;tails dans <a href="https://forum.midibox.org/t/harrgggg-how-do-i-convert-the-mios-hex-to-mios-syx-without-perls-script/7306" target="_blank">cet article du forum</a>\
   Il est maintenant fortement recommand&eacute; de synchronis&eacute; le module SID depuis le module CORE ::J7:SO/PIC Pin #17
 - La connectique sur J2 a &eacute;t&eacute; r&eacute;arrang&eacute;e, afin qu'une connection 1:1 vers J10 du [module](mbhp_core.html) [Core](mbhp_core.html) soit de nouveau possible
 - R1 (une r&eacute;sistance 10k "pull-up") a &eacute;t&eacute;

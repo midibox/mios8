@@ -85,9 +85,9 @@ MIDIbox SID V2 provides 8 analog inputs (5 currently used, 3 reserved for future
 
 The SID chip provides an audio input, which can be used to route external signals through the filter. So long no external source drives the audio input (J4 of the SID module), use a jumper to connect it to ground instead, otherwise you will notice some additional background noise!
 
-An inventive guy called AlphA found out, that by forwarding the Audio Out to the Audio In through a resistor the sonic characteristics of the SID can be dramatically changed (<a href="https://www.bigmech.com/misc/c64mods/feedbackloop.html" target="_blank">Link to the website</a>.
+An inventive guy called AlphA found out, that by forwarding the Audio Out to the Audio In through a resistor the sonic characteristics of the SID can be dramatically changed (<a href="https://web.archive.org/web/20220918220115/https://www.bigmech.com/misc/c64mods/feedbackloop.html" target="_blank">Link to the website (old copy from archive.org)</a>.
 
-See also <a href="https://www.midibox.org/forum/index.php?topic=7662.msg64774#msg64774" target="_blank">this forum article</a> for additional infos.
+See also <a href="https://forum.midibox.org/t/r1-10k-resistor-required-or-not/5366" target="_blank">this forum article</a> for additional infos.
 
 ## Control Surface
 
@@ -98,7 +98,7 @@ See also <a href="https://www.midibox.org/forum/index.php?topic=7662.msg64774#ms
 
 It is recommended, to use a detented rotary encoder as menu controller (datawheel), and non-detented encoders for remaining parameters if a complete control surface is build.
 
-The detented encoder allows more exact control, whereas non-detented encoders are better for fast parameter sweeps. Note that the detents can be easily removed (see also <a href="https://www.midibox.org/dokuwiki/doku.php?id=encoder_specifications" target="_blank">this Wiki page</a> and [this forum posting](https://www.midibox.org/forum/index.php?topic=3140.0)).
+The detented encoder allows more exact control, whereas non-detented encoders are better for fast parameter sweeps. Note that the detents can be easily removed (see also <a href="https://www.midibox.org/dokuwiki/doku.php?id=encoder_specifications" target="_blank">this Wiki page</a> and [this forum posting](https://forum.midibox.org/t/non-detented-encoders-question-regarding-mb-6582/19934)).
 
 ## Modulation Matrix with transistor drivers
 
@@ -118,12 +118,12 @@ Note that your MIDIbox SID will also work without BankSticks, but in this case o
 
 ## Hardware costs
 
-Premade PCBs can be purchased at <a href="https://www.mikes-elektronikseite.de/midiseite.htm" target="_blank">www.mikes-elektronikseite.de</a> or <a href="http://mbhp.coinoptech.com/" target="_blank">http://mbhp.coinoptech.com</a>. They also purchase complete kits for the modules and some of the other parts (like rotary encoders).
+Premade PCBs can be purchased at <a href="https://www.mikes-elektronikseite.de/midiseite.htm" target="_blank">www.mikes-elektronikseite.de</a> or <a href="https://modularaddict.com/shop-by-brand/midibox-ucapps-de" target="_blank">https://modularaddict.com/shop-by-brand/midibox-ucapps-de</a>. They also purchase complete kits for the modules and some of the other parts (like rotary encoders).
 
 Prices and ordering numbers are from <a href="https://www.reichelt.de" target="_blank">Reichelt</a> if not specified. A list of alternative electronic shops outside germany can be found in the [Wiki](https://www.midibox.org/dokuwiki/doku.php?id=where_to_order_components)
 
 **Note:** The PIC18F4685 is a quite new microcontroller, which is unfortunately hard to find in common webshops yet.\
-<a href="http://mbhp.coinoptech.com" target="_blank">SmashTV</a> did a batch order and provides the PIC with preburned Bootloader and MIOS for an extremely fair price to the community (**$9.95 !!!** Compare it with stock listings under [findchips.com](https://www.findchips.com) and you won't find cheaper offerings for single parts!)\
+<a href="https://modularaddict.com/shop-by-brand/midibox-ucapps-de" target="_blank">SmashTV</a> did a batch order and provides the PIC with preburned Bootloader and MIOS for an extremely fair price to the community (**$9.95 !!!** Compare it with stock listings under [findchips.com](https://www.findchips.com) and you won't find cheaper offerings for single parts!)\
 Doc is doing the distribution for Europe for those guys who want to save shipping costs - just contact him in the <a href="https://forum.midibox.org" target="_blank">MIDIbox Forum</a>
 
 <!-- TABLE parts -->
@@ -132,7 +132,7 @@ Doc is doing the distribution for Europe for those guys who want to save shippin
 [1 MBHP_CORE](mbhp_core.html) module | the brain of MIDIbox SID<br>**It must be stuffed with a PIC18F4685 !!!** | [Parts: ca. 20 EUR](mbhp/mbhp_core_orderlist.txt)<br>PCB: ca. 6 EUR
 [1 MBHP_SID](mbhp_sid.html) module | Module which is stuffed with the SID and includes an audio amplifier and the serial bus interface to the core. | [Parts: ca. 5 EUR](mbhp/mbhp_sid_orderlist.txt)<br>PCB: ca. 5 EUR
 SID chip | Canibalized from an old C64 (e.g. purchased on EBay), or ordered from hardware resellers (keyword: Hong Kong) | 0..20 EUR
-[BankStick](mbhp_bankstick.html) | at least 1 x 24LC512-I/P, Part #4915665 from [Farnell](https://www.farnell.com), Part #579-24LC512-I/P from [Mouser](https://www.mouser.com), Part #24LC512 from [SmashTV](http://mbhp.coinoptech.com). | ca. 3 EUR
+[BankStick](mbhp_bankstick.html) | at least 1 x 24LC512-I/P, Part #4915665 from [Farnell](https://www.farnell.com), Part #579-24LC512-I/P from [Mouser](https://www.mouser.com), Part #24LC512 from [SmashTV](https://modularaddict.com/shop-by-brand/midibox-ucapps-de). | ca. 3 EUR
 1k resistor | one 1k resistor is required for the CAN receive input (J15:D3 of the core module), even when no slaves are connected to the core! | 0.10 EUR
 PSU | A power supply unit - either AC or DC, ca. 12V for the CORE/SID module with 8580 or 15V for CORE/SID module with 6581, ca. 500 mA. Although normaly 6-9V are recommended for the core module, it can be supplied from the same source like the SID due to the low power consumption (the 7805 doesn't get too hot). See also the [MBHP_SID](mbhp_sid.html) page how to re-use the original C64 PSU. | ca. 0..6 EUR
 # Stereo SID
@@ -141,7 +141,7 @@ PSU | A power supply unit - either AC or DC, ca. 12V for the CORE/SID module wit
 # Minimal Control Unit
 [2x20 LCD](mbhp_lcd.html) | e.g. Part #LCD 202A LED from [Reichelt](https://www.reichelt.de) | ca. 10..15 EUR
 [DINX2](mbhp_din.html) module | premade PCBs are not available for this small circuit, so you have to build it on a vectorboard. Alternatively you could use a DINX4 module | [Parts: ca. 5 EUR](mbhp/mbhp_dinx4_orderlist.txt)<br>PCB: ca. 5 EUR
-1 encoder | A detented encoder is recommended for precise data entry, for example M-SW-ROT from [Voti](https://www.voti.nl/winkel/producten.html#M-SW-ROT) or the Bourns encoders from [SmashTV's Shop](http://mbhp.coinoptech.com) | ca. 1..2 EUR
+1 encoder | A detented encoder is recommended for precise data entry, for example M-SW-ROT from [Voti](https://www.voti.nl/winkel/producten.html#M-SW-ROT) or the Bourns encoders from [SmashTV's Shop](https://modularaddict.com/shop-by-brand/midibox-ucapps-de) | ca. 1..2 EUR
 9 buttons | for example "TASTER 3301D" | 1.17 EUR
 Veroboard | buttons/encoders/LCD can be simply stuffed on a verboard, e.g. H25PR200 from [Reichelt](https://www.reichelt.de) | 2.25 EUR
 <!-- /TABLE -->
@@ -169,7 +169,7 @@ Additional parts and modules:
 - an improved PSU (ca. 1A) - the C64 PSU should be preferred due to the separate +5V output for the core module(s)
 - 3 [DINX4](mbhp_din.html) modules
 - 2 [DOUTX4](mbhp_dout.html) modules
-- 14 additional rotary encoders (in difference to the datawheel, non-detented encoders are recommended here, but detented will also work fine, for example M-SW-ROT from <a href="https://www.voti.nl/winkel/producten.html#M-SW-ROT" target="_blank">Voti</a> or the Bourns encoders from <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV's Shop</a>)
+- 14 additional rotary encoders (in difference to the datawheel, non-detented encoders are recommended here, but detented will also work fine, for example M-SW-ROT from <a href="https://www.voti.nl/winkel/producten.html#M-SW-ROT" target="_blank">Voti</a> or the Bourns encoders from <a href="https://modularaddict.com/shop-by-brand/midibox-ucapps-de" target="_blank">SmashTV's Shop</a>)
 - 32 additional buttons
 - 99 LEDs
 - ca. 2-3 veroboards for mounting the buttons/encoders/LEDs
@@ -187,7 +187,6 @@ Wilba has created a customized PCB for his MB-6582, that he has introduced in th
 
 ## Resources
 
-- **Firmware**: see <a href="https://www.midibox.org/forum/index.php?topic=9457.0" target="_blank">this forum article</a>
 - **Connection diagram for buttons & encoders**: [mbsid_v2_din_default.pdf](midibox_sid_cs/mbsid_v2_din_default.pdf)
 - **Connection diagram for LEDs**: [mbsid_v2_dout_default.pdf](midibox_sid_cs/mbsid_v2_dout_default.pdf)
 - **Connection diagram for the power wiring**: [mbhp_8xsid_c64_psu_optimized.pdf](mbhp/mbhp_8xsid_c64_psu_optimized.pdf)

@@ -425,7 +425,7 @@
       <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Walkthroughs &amp; Tutorials</strong></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://monopole.ph.qmw.ac.uk/~thomas/synthdiy/TBbox1.htm" target="_blank">Report</a></td>
+      <td class="TABCOLOR2"><a href="https://web.archive.org/web/20070708111034/http://monopole.ph.qmw.ac.uk/~thomas/synthdiy/TBbox1.htm" target="_blank">Report (old copy from archive.org)</a></td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2"><a href="mailto:s.thomas@qmul.ac.uk">Steven Thomas</a> wrote a report about his TB3030+MIDIbox64 Sequencer Project. Check this site if you are searching for an extravagand enclosure!</td>
     </tr>
@@ -438,7 +438,7 @@
       <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Misc.</strong></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://forum.ucapps.de">MIDIbox Forum</a></td>
+      <td class="TABCOLOR2"><a href="https://web.archive.org/web/20260206081045/http://forum.ucapps.de">MIDIbox Forum (old copy from archive.org)</a></td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">Support at the MIDIbox Forum</td>
     </tr>
@@ -497,7 +497,7 @@ At the beginning, the gate time of pot #1 is gained, thereafter the gate time of
     <i>(Seq Mode Arpeggiator, Loop Mode ----, Play Mode ----, Loop Length 4)</i></span></td>
   </tr>                                                             
   <tr>
-    <td> <a href="https://mp3.de/frequencies" target="_blank">LINK</a></td>
+    <td> <s>LINK</s></td>
     <td> <span class="NORM">Find the Songs 'Floating Sequences' and 'Get Sequenced' at this page. It especially demonstrates the different play modes of the sequencer.</span>
     </td>
   </tr>                                                             

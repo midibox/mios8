@@ -164,7 +164,7 @@ un secuenciador de 16 pistas de estilo anal&oacute;gico :-) </p></dd></dl>
       <td class="TABCOLOR2"><a href="mailto:torarne@utepils.com">Tor Arne Vestb&oslash;</a> escribi&oacute; una estupenda revisi&oacute;n de la MIDIbox64. &iexcl;Debes leerlo! :-)</td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://monopole.ph.qmw.ac.uk/%7Ethomas/synthdiy/TBbox1.htm" target="_blank">Report</a></td>
+      <td class="TABCOLOR2"><a href="https://web.archive.org/web/20070708111034/http://monopole.ph.qmw.ac.uk/%7Ethomas/synthdiy/TBbox1.htm" target="_blank">Report (copia antigua en archive.org)</a></td>
       <td class="TABCOLOR2">enlace</td>
       <td class="TABCOLOR2"><a href="mailto:s.thomas@qmul.ac.uk">Steven Thomas</a>
 escribi&oacute; un reportaje sobre su proyecto de secuenciador
