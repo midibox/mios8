@@ -9,7 +9,7 @@
 The MIDIO128 interface enables you to drive up to 128 digital
 output pins and to react on up to 128 digital input pins via MIDI.
 
-The main intention of MIDIO128 was to midify an very old orchestrion called Frati. Find a brief description from the owner <a href="https://mmd.foxtail.com/Archives/Digests/199910/1999.10.24.02.html" target="_blank">here</a> and especially <a href="https://mmd.foxtail.com/Tech/mvdReijden.html" target="_blank">here</a>. Someday Willy asked me for assistance because he wanted to build an interface between the orchestrion and his PC in order to record and replay the playrolls via MIDI. It wasn't much effort for me to modify my existing MIDIbox64 design for this purpose, so I just did it. :) Maybe other people are also interested in controlling instruments or electronical devices like lights, motors or just a coffee machine, so I suppose it is a good idea to publish the design.
+The main intention of MIDIO128 was to midify an very old orchestrion called Frati. Find a brief description from the owner <a href="https://mmd.foxtail.com/Archives/Digests/199910/1999.10.24.02.html" target="_blank">here</a> and especially <a href="https://web.archive.org/web/20130525085808/https://mmd.foxtail.com/Tech/mvdReijden.html" target="_blank">here (old copy from archive.org)</a>. Someday Willy asked me for assistance because he wanted to build an interface between the orchestrion and his PC in order to record and replay the playrolls via MIDI. It wasn't much effort for me to modify my existing MIDIbox64 design for this purpose, so I just did it. :) Maybe other people are also interested in controlling instruments or electronical devices like lights, motors or just a coffee machine, so I suppose it is a good idea to publish the design.
 <dl>
    <dt><h2>  The Hardware </h2></dt>
    <dd>
@@ -163,7 +163,7 @@ The main intention of MIDIO128 was to midify an very old orchestrion called Frat
       <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Misc.</strong></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://forum.ucapps.de">MIDIbox Forum</a></td>
+      <td class="TABCOLOR2"><a href="https://web.archive.org/web/20260206081045/http://forum.ucapps.de">MIDIbox Forum (old copy from archive.org)</a></td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">Support at the MIDIbox Forum</td>
     </tr>
@@ -198,7 +198,7 @@ The main intention of MIDIO128 was to midify an very old orchestrion called Frat
       <td class="TABCOLOR2">A picture of the Frati MIDI Interface</td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="https://mmd.foxtail.com/Tech/mvdReijden.html">mvdReijden.html</a></td>
+      <td class="TABCOLOR2"><a href="https://web.archive.org/web/20130525085808/https://mmd.foxtail.com/Tech/mvdReijden.html">mvdReijden.html (old copy from archive.org)</a></td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">An article about the MIDIO128 project by Willy van Reijden</td>
     </tr>

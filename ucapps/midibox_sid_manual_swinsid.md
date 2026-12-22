@@ -6,7 +6,7 @@
 
 # User Manual --- SwinSID Review
 
-<a href="http://www.swinkels.tvtom.pl/swinsid/" target="_blank">SwinSID</a> is an Atmel AVR based SID emulation created by Swinkels. Initially it was intended as replacement module for the original SID chip housed in a C64, but it works fine with [MIDIbox SID](midibox_sid.html) as well.
+<a href="https://web.archive.org/web/20220512175031/http://www.swinkels.tvtom.pl/swinsid/" target="_blank">SwinSID (old copy from archive.org)</a> is an Atmel AVR based SID emulation created by Swinkels. Initially it was intended as replacement module for the original SID chip housed in a C64, but it works fine with [MIDIbox SID](midibox_sid.html) as well.
 
 Meanwhile Swinkels has enhanced the firmware dramatically, so that it can be used as inexpensive Stereo-SID option for MIDIbox SID. Even though a 1:1 emulation cannot be expected from a microcontroller without DSP capabilities (however, PC/Mac based solutions are not capable of emulating the SID accurately as well), it is still an attractive project for people who are not able to find enough SIDs for a fully stuffed MIDIbox SID, for people who are searching for alternative/additional sounds, and/or for people who cannot resist to build every SynthDIY project available on the web. :)
 

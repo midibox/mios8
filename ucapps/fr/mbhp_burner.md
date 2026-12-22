@@ -11,11 +11,11 @@ MBHP_JDM
 sur le port parall&egrave;le d'un PC et requiert une alimentation
 externe.
 
-Le MBHP_BURNER est compatible avec le <a href="https://www.sprut.de/electronic/pic/projekte/brenner5/index.htm" target="_blank">Brenner5</a> de <a href="https://www.sprut.de/" target="_blank">sprut.de</a>
+Le MBHP_BURNER est compatible avec le <a href="https://web.archive.org/web/20120121011229/https://www.sprut.de/electronic/pic/projekte/brenner5/index.htm" target="_blank">Brenner5 (ancienne copie sur archive.org)</a> de <a href="https://www.sprut.de/" target="_blank">sprut.de</a>
 et peut &ecirc;tre utilis&eacute; pour programmer tous les PICs
 des projets MBHP, plus particuli&egrave;rement les PIC16F87x/PIC16F88(A)
-(-&gt; <a href="https://www.sprut.de/electronic/soft/pbrenner.htm" target="_blank">PBrenner</a>) et les PIC18F452 et
-PIC18F4550 (-&gt; <a href="https://www.sprut.de/electronic/soft/p18/p18.htm" target="_blank">P18</a>) - Remerciements &agrave;
+(-&gt; <a href="https://web.archive.org/web/20181217004940/https://www.sprut.de/electronic/soft/pbrenner.htm" target="_blank">PBrenner (ancienne copie sur archive.org)</a>) et les PIC18F452 et
+PIC18F4550 (-&gt; <a href="https://web.archive.org/web/20181214155335/https://www.sprut.de/electronic/soft/p18/p18.htm" target="_blank">P18 (ancienne copie sur archive.org)</a>) - Remerciements &agrave;
 sprut.de pour leurs logiciels!
 
 A la
@@ -25,7 +25,7 @@ r&eacute;sistances Pulldown ont &eacute;t&eacute;
 ajout&eacute; au pin RB5 (pour les PIC18F) et RB3 (pour les PIC16F)
 pour assurer la d&eacute;sactivation du mode LVP&nbsp;. Les
 sorties LPT sont buff&eacute;ris&eacute;e via des "[Triggers
-Schmitt](http://etronics.free.fr/dossiers/num/num06/triggers.htm)", n&eacute;cessaires notament pour garantir un
+Schmitt (ancienne copie sur archive.org)](https://web.archive.org/web/20191124225803/http://etronics.free.fr/dossiers/num/num06/triggers.htm)", n&eacute;cessaires notament pour garantir un
 signal d'horloge "propre"&nbsp;.
 <dl>
  <dt></dt>
@@ -37,7 +37,7 @@ r&eacute;aliser qu'un ou peu de projets MIOS, &agrave; base de
 PIC18F452, il est fortement recommand&eacute; de se contenter
 d'acheter le ou les PIC18F452(s) pr&eacute;programm&eacute;s
 sur les shops en ligne de <a href="https://www.mikes-elektronikseite.de/" target="_blank">Mike</a>
-ou de <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV</a>.
+ou de <a href="https://modularaddict.com/shop-by-brand/midibox-ucapps-de" target="_blank">SmashTV</a>.
 Le <a href="mios_bootstrap.html">MIOS Bootstrap Loader</a>
 ne doit &ecirc;tre programm&eacute; qu'une seule et unique fois
 dans le PIC,&nbsp; <a href="mios.html">le
@@ -118,7 +118,7 @@ avec le potentiom&egrave;tre P1 en prenant la mesure sur J2:
  <li>Connectez
 le MBHP_BURNER au port parall&egrave;le</li>
  <li>Lancez
-le logiciel de programmation&nbsp;<a href="https://www.sprut.de/electronic/soft/p18/p18.htm" target="_blank">P18</a></li>
+le logiciel de programmation&nbsp;<a href="https://web.archive.org/web/20181214155335/https://www.sprut.de/electronic/soft/p18/p18.htm" target="_blank">P18 (ancienne copie sur archive.org)</a></li>
                   <li>
                     <div><img src="howtoprog/p18_2.gif" height="396" width="631"></div>
 Si
@@ -210,7 +210,7 @@ requise - voici mon fichier .pkprc file, juste pour information:</p>
               <h2>
                Cr&eacute;dits </h2>
               <dd>
-                <p class="INFO">La majeure partie du circuit est inspir&eacute;e du&nbsp;<a href="https://www.sprut.de/electronic/pic/projekte/brenner5/index.htm" target="_blank">Brenner5</a>&nbsp;de sprut.de, et du <a href="http://www.rotgradpsi.de/mc/picprog/picproge.html" target="_blank">PICProg</a> de Martin Clausen. Remerciements &eacute;galement &agrave; Michael Klein, qui a cr&eacute;&eacute; le Layout du PCB.</p>
+                <p class="INFO">La majeure partie du circuit est inspir&eacute;e du&nbsp;<a href="https://web.archive.org/web/20120121011229/https://www.sprut.de/electronic/pic/projekte/brenner5/index.htm" target="_blank">Brenner5 (ancienne copie sur archive.org)</a>&nbsp;de sprut.de, et du <a href="https://web.archive.org/web/20181030193746/http://www.rotgradpsi.de/mc/picprog/picproge.html" target="_blank">PICProg (ancienne copie sur archive.org)</a> de Martin Clausen. Remerciements &eacute;galement &agrave; Michael Klein, qui a cr&eacute;&eacute; le Layout du PCB.</p>
  </dd>
             </dl>
 

@@ -12,7 +12,7 @@
 
 ## Character LCDs (CLCDs)
 
-Character LCDs are available for few money in many different variants, most of them comply to the HD44780 industrial standard from <a href="http://semiconductor.hitachi.com" target="_blank">Hitachi</a>. Regardless of the number of provided characters (2x16, 2x20, 4x16, 4x20, 2x40), they are communicating over the same bus interface with the core.
+Character LCDs are available for few money in many different variants, most of them comply to the HD44780 industrial standard from <a href="https://www.renesas.com" target="_blank">Hitachi</a>. Regardless of the number of provided characters (2x16, 2x20, 4x16, 4x20, 2x40), they are communicating over the same bus interface with the core.
 
 The best choice for MIDIbox NG are 2x20 or 2x40 LCDs, because they typically provide a 1:1 matching pinning with the LCD connectors on the [MBHP_CORE_LPC17](mbhp_core_lpc17.html) module, so that they can be directly connected with a [flat 16pin ribbon cable + IDC connectors](mbhp/mbhp_core_lpc17_lcd2.jpg) to J15A:
 
@@ -204,7 +204,7 @@ With the "normal font" (6x8) up to 42x8 characters can be print, fonts can be se
 ## SED1520 based GLCDs
 
 GLCDs which are SED1520 compatible are an inexpensive alternative solution for KS0108 based displays.\
-E.g. the "Wintek WD-G1203T" with 122x32 pixel resolution available at <a href="https://www.pollin.de/shop/dt/MzM0OTc4OTk-/Bauelemente_Bauteile/Aktive_Bauelemente/Displays/LCD_Modul_WINTEK_WD_G1203T.html" target="_blank">Pollin</a> is sold for only 2 EUR!\
+E.g. the "Wintek WD-G1203T" with 122x32 pixel resolution available at <s>Pollin</s> is sold for only 2 EUR!\
 Please note that not every SED1520 based GLCD at Pollin is recommendable. E.g. the "LCD Datavision DG-12232" didn't work at my side. It would also need a negative display voltage and 50V AC (!) to supply the EL backlight - forget this display! ;-)
 
 The bus interface is similar to a character based LCD, but every 61x32 segment needs a CS (chip select) line which is available at J28\

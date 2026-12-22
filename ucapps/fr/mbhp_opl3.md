@@ -37,12 +37,12 @@ chips FM car ils &eacute;taient
 &eacute;conomiques et couvraient une large gamme d'instruments.
 
 Vous trouverez des informations plus approfondies sur la synth&egrave;se FM et l'OPL3 sur ces pages:
-- <a href="http://www.angelfire.com/music/creon/bgfm.htm" target="_blank">Guide d'initiation &agrave; la synth&egrave;se FM (en anglais)&nbsp;</a>
+- <a href="https://web.archive.org/web/20251008003943/http://www.angelfire.com/music/creon/bgfm.htm" target="_blank">Guide d'initiation &agrave; la synth&egrave;se FM (en anglais)&nbsp; (ancienne copie sur archive.org)</a>
 - <a href="https://www.soundonsound.com/sos/may00/articles/synth.htm" target="_blank">Article sur la synth&egrave;se FM sur Sound-On-Sound</a>
-- <a href="http://news.harmony-central.com/Newp/1998/PLG100DX.html" target="_blank">Article sur l'historique de la synth&egrave;se FM chez Yamaha</a>
+- <a href="https://web.archive.org/web/20081023082817/http://news.harmony-central.com/Newp/1998/PLG100DX.html" target="_blank">Article sur l'historique de la synth&egrave;se FM chez Yamaha (ancienne copie sur archive.org)</a>
 - <a href="http://www.vorc.org/text/column/hally/ymxxxx.html" target="_blank">Vortexions page on sound chips</a>
-- <a href="https://www.fit.vutbr.cz/%7Earnost/opl/opl3.html" target="_blank">Guide de programation des chips de synth&eacute;se Yamaha YMF 262/OPL3 FM</a>
-- <a href="https://www.fit.vutbr.cz/%7Earnost/opl/lost+found/ymf262.pdf" target="_blank">Datasheet du YMF262</a>
+- <a href="https://web.archive.org/web/20240520073008/https://www.fit.vutbr.cz/%7Earnost/opl/opl3.html" target="_blank">Guide de programation des chips de synth&eacute;se Yamaha YMF 262/OPL3 FM (ancienne copie sur archive.org)</a>
+- <a href="https://web.archive.org/web/20030520163334/https://www.fit.vutbr.cz/%7Earnost/opl/lost+found/ymf262.pdf" target="_blank">Datasheet du YMF262 (ancienne copie sur archive.org)</a>
 - <a href="http://www.jaero.sk/elektro/yac512-m.pdf" target="_blank">Datasheet du YAC512</a>
 
 <dl>
@@ -82,7 +82,7 @@ utiliser la m&ecirc;me alimentation que celle requise pour le module <a href="mb
 <p class="DESC">Il n'est plus tr&eacute;s courant&nbsp;de trouver des
 distributeurs qui proposent encore des YMF262/YAC512 et qui acceptent
 de les vendre en
-petites quantit&eacute;s (-&gt; essayez <a href="http://www.ic-distributors.com/HTML_ICD_Y.shtml" target="_blank">ce site</a>). Cependant, la communaut&eacute; MIDIbox a d&eacute;j&agrave; organis&eacute; un achat group&eacute; (<a href="https://www.midibox.org/forum/index.php?topic=3696.0">voir ce post sur le Forum</a>), et de futures commandes sont toujours possibles si suffisament de MIDIboxers sont int&eacute;ress&eacute;s.</p>
+petites quantit&eacute;s (-&gt; essayez <s>ce site</s>). Cependant, la communaut&eacute; MIDIbox a d&eacute;j&agrave; organis&eacute; un achat group&eacute; (<s>voir ce post sur le Forum</s>), et de futures commandes sont toujours possibles si suffisament de MIDIboxers sont int&eacute;ress&eacute;s.</p>
 <p class="DESC">L'autre
 moyen d'obtenir ces chipsets, c'est de les "cannibaliser" sur des
 vieilles cartes son. C'est comme &ccedil;a que je me suis

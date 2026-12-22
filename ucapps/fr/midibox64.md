@@ -187,7 +187,7 @@ aux boutons en plus des &eacute;v&egrave;nement MIDI et Meta&nbsp;</td>
       <td class="TABCOLOR2"><a href="mailto:torarne@utepils.com">Tor Arne Vestb&oslash;</a> a &eacute;crit ce superbe pas &agrave; pas pour la MIDIbox64. Consultez-le! :-)</td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://monopole.ph.qmw.ac.uk/%7Ethomas/synthdiy/TBbox1.htm" target="_blank">Report</a></td>
+      <td class="TABCOLOR2"><a href="https://web.archive.org/web/20070708111034/http://monopole.ph.qmw.ac.uk/%7Ethomas/synthdiy/TBbox1.htm" target="_blank">Report (ancienne copie sur archive.org)</a></td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2"><a href="mailto:s.thomas@qmul.ac.uk">Steven Thomas</a>
 a &eacute;crit cet article sur son projet TB3030+MIDIbox64

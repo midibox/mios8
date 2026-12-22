@@ -22,7 +22,7 @@ Accuracy: if directly powered from the [MBHP_CORE_LPC17](mbhp_core_lpc17.html) m
 
 The jitter is around +/- 1 LSB if the module is externally powered via J1, on the other hand this option is only interesting for applications where a slightly higher resolution does really matter, or if multiple MBHP_AINSER64 modules are used with low resistance pots (1k) so that the power can't be supplied by an USB (hub) anymore.
 
-Usually powering the module via USB (provided at J19 by the core module) is sufficient. It's recommended to use a "selfpowered" USB Hub like <a href="https://www.reichelt.de/USB-Hubs/MAXXTRO-MX-UAP/index.html?;ACTION=3;LA=444;GROUP=EU3;GROUPID=4831;ARTICLE=99781;START=0;SORT=artnr;OFFSET=16;SID=11TVLbZ38AAAIAAG9MIgIec1e46ae3eb4fc2fe4e011f269170227" target="_blank">this one from Reichelt</a>. It also decouples the power from the (noisy) PC supply, and allows to run the MIDIbox without a PC connection.
+Usually powering the module via USB (provided at J19 by the core module) is sufficient. It's recommended to use a "selfpowered" USB Hub like <a href="https://www.reichelt.de/de/de/shop/produkt/digitus_usb_2_0_4-port_schwarz_alu_inkl_nt-118151" target="_blank">this one from Reichelt</a>. It also decouples the power from the (noisy) PC supply, and allows to run the MIDIbox without a PC connection.
 <dl>
    <dt><h2>  Download </h2></dt>
    <dd>

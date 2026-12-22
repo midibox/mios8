@@ -8,7 +8,7 @@
 
 In diesem Kapitel sind die Anforderungen f&uuml;r einen Hardware-Upgrade von MIDIbox SID V1 zur neuen MIDIbox SID V2 Firmware aufgelistet.
 - Der PIC18F452 wird durch einen PIC18F4685 ausgetauscht. Dies ist ein ziemlich neuer Mikrocontroller, der leider noch nicht bei Reichelt verf&uuml;gbar ist.\
-  <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV</a> k&uuml;mmert sich um Sammelbestellungen, und bietet den PIC mit vorprogrammierten Bootloader und MIOS zu einem ziemlich fairen Preis an (**$9.95 !!!** Vergleiche mit handels&uuml;blichen Preisen unter [findchips.com](https://www.findchips.com) und Du wirst keine g&uuml;nstigeren Angebote f&uuml;r einzelne Chips finden!)\
+  <a href="https://modularaddict.com/shop-by-brand/midibox-ucapps-de" target="_blank">SmashTV</a> k&uuml;mmert sich um Sammelbestellungen, und bietet den PIC mit vorprogrammierten Bootloader und MIOS zu einem ziemlich fairen Preis an (**$9.95 !!!** Vergleiche mit handels&uuml;blichen Preisen unter [findchips.com](https://www.findchips.com) und Du wirst keine g&uuml;nstigeren Angebote f&uuml;r einzelne Chips finden!)\
   Doc k&uuml;mmert sich um die Distribution in Europa f&uuml;r Leute, die Versandkosten sparen wollen. Er ist via PM im <a href="https://forum.midibox.org" target="_blank">MIDIbox Forum</a> zu erreichen.
 - Falls Dein Core Modul auf MBHP_CORE_V2 basiert, sollte R12 (der zus&auml;tzliche 1k Pull-Up Widerstand f&uuml;r IIC Module) hinzugef&uuml;gt werden wie im [MBHP_CORE_V3](mbhp_core.html) Schaltplan zu ersehen ist.
 - Falls Dein SID Modul auf MBHP_SID_V2 basiert, befolge bitte [diese Anweisungen](mbhp_sid_old.html).\

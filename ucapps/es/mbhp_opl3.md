@@ -29,12 +29,12 @@ vendedores de ordenador prefirieron estos chips FM porque eran baratos
 y cubr&iacute;an un amplio rango de instrumentos .
 
 Puedes encontrar informaci&oacute;n m&aacute;s exhaustiva sobre FM y el OPL3 aqu&iacute;:
-- <a href="http://www.angelfire.com/music/creon/bgfm.htm" target="_blank">Gu&iacute;a para principiantes de s&iacute;ntesis FM&nbsp;</a>
+- <a href="https://web.archive.org/web/20251008003943/http://www.angelfire.com/music/creon/bgfm.htm" target="_blank">Gu&iacute;a para principiantes de s&iacute;ntesis FM&nbsp; (copia antigua en archive.org)</a>
 - <a href="https://www.soundonsound.com/sos/may00/articles/synth.htm" target="_blank">Art&iacute;culo de Sonido-Sobre-Sonido sobre s&iacute;ntesis FM&nbsp;</a>
-- <a href="http://news.harmony-central.com/Newp/1998/PLG100DX.html" target="_blank">Un bonito abstracto sobre la historia de la s&iacute;ntesis FM de Yamaha</a>
+- <a href="https://web.archive.org/web/20081023082817/http://news.harmony-central.com/Newp/1998/PLG100DX.html" target="_blank">Un bonito abstracto sobre la historia de la s&iacute;ntesis FM de Yamaha (copia antigua en archive.org)</a>
 - <a href="http://www.vorc.org/text/column/hally/ymxxxx.html" target="_blank">Vortexiones en chips de sonido</a>
-- <a href="https://www.fit.vutbr.cz/%7Earnost/opl/opl3.html" target="_blank">Gu&iacute;a de programaci&oacute;n para Yamaha YMF 262/OPL3 sintetizador Musical FM</a>
-- <a href="https://www.fit.vutbr.cz/%7Earnost/opl/lost+found/ymf262.pdf" target="_blank">YMF262 datasheet</a>
+- <a href="https://web.archive.org/web/20240520073008/https://www.fit.vutbr.cz/%7Earnost/opl/opl3.html" target="_blank">Gu&iacute;a de programaci&oacute;n para Yamaha YMF 262/OPL3 sintetizador Musical FM (copia antigua en archive.org)</a>
+- <a href="https://web.archive.org/web/20030520163334/https://www.fit.vutbr.cz/%7Earnost/opl/lost+found/ymf262.pdf" target="_blank">YMF262 datasheet (copia antigua en archive.org)</a>
 - <a href="http://www.jaero.sk/elektro/yac512-m.pdf" target="_blank">YAC512 datasheet</a>
 
 <dl>
@@ -71,7 +71,7 @@ permite coger el mismo PSU que el m&oacute;dulo <a href="mbhp_aout.html">MBHP_AO
     <p class="DESC">No
 es tan f&aacute;cil encontrar un distribuidor que a&uacute;n tenga los
 YMF262/YAC512 en stock y los venda en peque&ntilde;as
-cantidades(-&gt;prueba en <a href="http://www.ic-distributors.com/HTML_ICD_Y.shtml" target="_blank">este sitio</a>). En cualquier caso, la comunidad&nbsp;MIDIbox ya ha organizado un pedido al mayor (<a href="https://www.midibox.org/forum/index.php?topic=3696.0">ver este post del Foro</a>), y son factibles futuros pedidos si hay suficiente gente interesada.</p></dd><dd>
+cantidades(-&gt;prueba en <s>este sitio</s>). En cualquier caso, la comunidad&nbsp;MIDIbox ya ha organizado un pedido al mayor (<s>ver este post del Foro</s>), y son factibles futuros pedidos si hay suficiente gente interesada.</p></dd><dd>
     <p class="DESC">Otra
 manera de conseguir los valiosos chips es sacarlos de viejas tarjetas
 de sonido. As&iacute; es como consegu&iacute; los chips del prototipo-

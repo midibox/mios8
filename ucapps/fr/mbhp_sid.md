@@ -42,7 +42,7 @@ fonctionne &agrave; une fr&eacute;quence de 1 MHz. Vous devez utiliser comme sou
 L'utilisation d'un quartz telle que d&eacute;crite dans les anciens
 sch&eacute;ma est maintenant d&eacute;conseill&eacute;e, car cette
 configuration peut poser probl&egrave;me (vous trouverez plus de
-d&eacute;tails dans <a href="https://www.midibox.org/forum/index.php?topic=5748.0" target="_blank">cet article du forum</a>).\
+d&eacute;tails dans <a href="https://forum.midibox.org/t/harrgggg-how-do-i-convert-the-mios-hex-to-mios-syx-without-perls-script/7306" target="_blank">cet article du forum</a>).\
 Notez que seul le nouveau layout du module MBHP_SID dispose de pads
 pour cette connection. si vous avez assembl&eacute; un module
 bas&eacute; sur la version&nbsp; \_v2 du layout,&nbsp;vous devez souder
@@ -77,7 +77,7 @@ ne prendront pas plus de place qu'un paquet de cigarrettes (cela
 s'av&eacute;rera utile si vous d&eacute;cidez de vous lancer
 dans une configuration SID st&eacute;reo ou quattro&nbsp; :)
 
-Si cela vous int&eacute;resse, voici une&nbsp;<a href="http://interview.sonikmatter.com/data/bob_yannes.php" target="_blank">Interview with Bob Yannes</a>&nbsp;qui a cr&eacute;e le chip SID voil&agrave; 20 ans et fonda un peu plus tard la marque de synth&eacute; Ensoniq.
+Si cela vous int&eacute;resse, voici une&nbsp;<a href="https://web.archive.org/web/20100407043035/http://interview.sonikmatter.com/data/bob_yannes.php" target="_blank">Interview with Bob Yannes (ancienne copie sur archive.org)</a>&nbsp;qui a cr&eacute;e le chip SID voil&agrave; 20 ans et fonda un peu plus tard la marque de synth&eacute; Ensoniq.
 <dl>
    <dt></dt>
               <h2>  MBHP_SID_V2 </h2>
@@ -143,7 +143,7 @@ J4 | 2 | L' Audio In&nbsp;du module SID (voir la description plus haut).
    <dt></dt>
               <h2>  Composants Utilis&eacute;s </h2>
    <dd>
-                <p class="DESC">Voici la liste des composants utilis&eacute;s. Une liste de commande compl&egrave;te chez&nbsp;<a href="https://www.reichelt.de/" target="_blank">Reichelt</a>&nbsp;est disponible <a href="mbhp/mbhp_sid_orderlist.txt">ici</a>,&nbsp;pour les U.S.A. une liste de commande chez MOUSER est disponible sur le site de <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV</a>,&nbsp;et si vous avez fait une liste pour un fournisseur dans votre pays,
+                <p class="DESC">Voici la liste des composants utilis&eacute;s. Une liste de commande compl&egrave;te chez&nbsp;<a href="https://www.reichelt.de/" target="_blank">Reichelt</a>&nbsp;est disponible <a href="mbhp/mbhp_sid_orderlist.txt">ici</a>,&nbsp;pour les U.S.A. une liste de commande chez MOUSER est disponible sur le site de <a href="https://modularaddict.com/shop-by-brand/midibox-ucapps-de" target="_blank">SmashTV</a>,&nbsp;et si vous avez fait une liste pour un fournisseur dans votre pays,
 n'h&eacute;sitez pas &agrave; me la faire parvenir, elle sera
 publi&eacute;e ici.</p>
   </dd>

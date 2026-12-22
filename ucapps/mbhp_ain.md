@@ -48,7 +48,7 @@ J7 | 2 | Power supply pins for the pots/faders.
 <dl>
    <dt><h2>  Used Components </h2></dt>
    <dd>
-<p class="DESC">Here a list of the used components. A complete orderlist for <a href="https://www.reichelt.de" target="_blank">Reichelt</a> can be found <a href="mbhp/mbhp_ainx4_orderlist.txt">here</a>, Mouser partlist for the US: see <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV's Website</a>, if you have a orderlist for a distributor on your country, feel free publish it on this page!</p>
+<p class="DESC">Here a list of the used components. A complete orderlist for <a href="https://www.reichelt.de" target="_blank">Reichelt</a> can be found <a href="mbhp/mbhp_ainx4_orderlist.txt">here</a>, Mouser partlist for the US: see <a href="https://modularaddict.com/shop-by-brand/midibox-ucapps-de" target="_blank">SmashTV's Website</a>, if you have a orderlist for a distributor on your country, feel free publish it on this page!</p>
   <dd>
 <!-- TABLE pins -->
 ! Part Name | Value | Description

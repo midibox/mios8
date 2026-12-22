@@ -160,7 +160,7 @@ This page discusses various hardware options which are provided by [MIDIbox SEQ 
    <dt><h2>  Hardware costs </h2></dt>
    <dd>
    <p class="INFO">Here a list of a common "MIDIbox SEQ V3" setup - you can reduce the costs by choosing cheaper buttons, a cheaper case/panel and by organizing collective orders in the <a href="https://forum.midibox.org" target="_blank">MIDIbox Forum</a>!</p>
-   <p class="INFO">Note that premade PCBs can be purchased at <a href="https://www.mikes-elektronikseite.de" target="_blank">www.mikes-elektronikseite.de</a> or <a href="http://mbhp.avishowtech.com" target="_blank">http://mbhp.avishowtech.com (SmashTV)</a>. They also purchase complete kits for the modules and some of the other parts (like rotary encoders).</p>
+   <p class="INFO">Note that premade PCBs can be purchased at <a href="https://www.mikes-elektronikseite.de" target="_blank">www.mikes-elektronikseite.de</a> or <a href="https://modularaddict.com/shop-by-brand/midibox-ucapps-de" target="_blank">https://modularaddict.com/shop-by-brand/midibox-ucapps-de (SmashTV)</a>. They also purchase complete kits for the modules and some of the other parts (like rotary encoders).</p>
    <p class="INFO">Prices and ordering numbers are from <a href="https://www.reichelt.de" target="_blank">Reichelt</a> if not specified. A list of alternative electronic shops outside germany can be found in the <a href="https://www.midibox.org/dokuwiki/doku.php?id=where_to_order_components">Wiki</a></p>
    <dd><table width="550" border="0" cellspacing="5" cellpadding="0">
     <tr>
@@ -214,7 +214,7 @@ This page discusses various hardware options which are provided by [MIDIbox SEQ 
     </tr>
     <tr>
       <td class="TABCOLOR2">17 encoders</td>
-      <td class="TABCOLOR2">for example M-SW-ROT from <a href="https://www.voti.nl/winkel/producten.html#M-SW-ROT" target="_blank">Voti</a> or the Bourns encoders from <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV's Shop</a> </td>
+      <td class="TABCOLOR2">for example M-SW-ROT from <a href="https://www.voti.nl/winkel/producten.html#M-SW-ROT" target="_blank">Voti</a> or the Bourns encoders from <a href="https://modularaddict.com/shop-by-brand/midibox-ucapps-de" target="_blank">SmashTV's Shop</a> </td>
       <td class="TABCOLOR2">ca. 20 EUR</td>
     </tr>
     <tr>

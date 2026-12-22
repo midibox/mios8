@@ -70,7 +70,7 @@ les options suivantes:</p><p>
 <dl>
 <dt></dt><h2>  Derni&egrave;res News </h2>
 <dd>
-<p class="INFO">Actuellement SmashTV (<a href="http://mbhp.coinoptech.com" target="_blank">http://mbhp.coinoptech.com</a>) travaille sur un nouveau layout avec moins de ponts (ou peut &ecirc;tre aucun)!</p>
+<p class="INFO">Actuellement SmashTV (<a href="https://modularaddict.com/shop-by-brand/midibox-ucapps-de" target="_blank">https://modularaddict.com/shop-by-brand/midibox-ucapps-de</a>) travaille sur un nouveau layout avec moins de ponts (ou peut &ecirc;tre aucun)!</p>
 </dd>
 </dl>
 

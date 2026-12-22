@@ -80,9 +80,9 @@ Since 2013, MIOS32 also supports [STM32F4](mbhp_core_stm32f4.html) microcontroll
   </tr>
   <tr>
     <td class="TABCOLOR1" width="20%"><b>Core module kit with all parts:</b></td>
-    <td class="TABCOLOR2">US $27 (Double Sided PCB, <a href="http://mbhp.avishowtech.com" target="_blank">SmashTV</a>)<br>
+    <td class="TABCOLOR2">US $27 (Double Sided PCB, <a href="https://modularaddict.com/shop-by-brand/midibox-ucapps-de" target="_blank">SmashTV</a>)<br>
                         EUR 23 (Single Sided PCB, <a href="https://www.mikes-elektronikseite.de">Mike</a>)</td>
-    <td class="TABCOLOR2">US $57 (<a href="http://mbhp.avishowtech.com" target="_blank">SmashTV</a>)<br>STM32 chip already soldered on PCB</td>
+    <td class="TABCOLOR2">US $57 (<a href="https://modularaddict.com/shop-by-brand/midibox-ucapps-de" target="_blank">SmashTV</a>)<br>STM32 chip already soldered on PCB</td>
     <td class="TABCOLOR2">ca. 20..30 EUR with all components (TODO: check once final PCB is available)</td>
     <td class="TABCOLOR2">ca. 50 EUR with all components, but low-cost solutions will be available as well (more DIY friendly)</td>
   </tr>

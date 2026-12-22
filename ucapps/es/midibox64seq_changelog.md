@@ -11,6 +11,6 @@
   - AGregadas funciones de LED, mira el [diagrama de cableado actualizado](mbhp/mbhp_doutx4_mb64seq.pdf)
   - La vista de edici&oacute;n de nota ahora muestra 4 notas en vez de barras
 - *V1.00*
-  - Versi&oacute;n inicial. Mira esta <a href="http://ucapps.digitaljunk.org/cgi-bin/yabb/YaBB.cgi?board=news;action=display;num=1051052087" target="_blank">discusi&oacute;n del Foro</a>.
+  - Versi&oacute;n inicial. Mira esta <s>discusi&oacute;n del Foro</s>.
 
 <!-- FOOTER -->

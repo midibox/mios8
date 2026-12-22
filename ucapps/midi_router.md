@@ -32,7 +32,7 @@ Before using this project, you can test your [MBHP_IIC_MIDI modules](mbhp_iic_mi
 
 <div><img src="midi_router/midi_router4.jpg" width="550" height="233"></div>
 
-This 19"/1HE case is available at <a href="http://www.robeshop.de/5008109850137e32b/index.php" target="_blank">Robeshop.de</a>. I like it! It's very stable, but unfortunately the backpanel cannot be removed, and the holes requires a "strong" drill. It took me one day to get a small slot free for the 8 MIDI sockets. For the 2 additional MIDI sockets to the core I lost the motivation and just drilled two 8mm holes for putting through the MIDI cables.\
+This 19"/1HE case is available at <s>Robeshop.de</s>. I like it! It's very stable, but unfortunately the backpanel cannot be removed, and the holes requires a "strong" drill. It took me one day to get a small slot free for the 8 MIDI sockets. For the 2 additional MIDI sockets to the core I lost the motivation and just drilled two 8mm holes for putting through the MIDI cables.\
 The frontpanel is from <a href="http://www.schaeffer-apparatebau.de" target="_blank">Schaeffer Apparatebau</a>. As it has two design imperfections (LCD a little bit too high so that case cannot be completely closed; missing screw holes for the buttons) I don't provide a link to the .fpd file here, since people tend to download and order such a panel "blind" w/o reading the comments.
 
 <!-- FOOTER -->

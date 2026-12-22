@@ -229,9 +229,9 @@ Frontpanel Components |  | ca. 13 EUR
   3 | 2x5 DIL Headers | [Reichelt: WSL 10G](https://www.reichelt.de/Pfosten-Wannenstecker/WSL-10G/index.html?ACTION=3&GROUPID=3231&ARTICLE=22816&SHOW=1&START=0&OFFSET=16&;PROVID=2402)
   6 | 2x5 DIL Sockets | [Reichelt: PFL 10](https://www.reichelt.de/Pfosten-Wannenstecker/PFL-10/index.html?ACTION=3&GROUPID=3231&ARTICLE=14571&SHOW=1&START=0&OFFSET=16&;PROVID=2402)
   14 | 18mm bolt spacers | [Reichelt: DA 18MM](https://www.reichelt.de/Distanzhuelsen-etc-/DA-18MM/index.html?ACTION=3&GROUPID=3365&ARTICLE=44789&SHOW=1&START=0&OFFSET=16&;PROVID=2402)
-  7 | 5mm bolt spacers | [Reichelt: DA 5MM](https://www.reichelt.de/Distanzhuelsen-etc-/DA-5MM/index.html?;ACTION=3;LA=444;GROUP=C77;GROUPID=3365;ARTICLE=7021;START=0;SORT=artnr;OFFSET=16;SID=11TVLbZ38AAAIAAG9MIgIec1e46ae3eb4fc2fe4e011f269170227)
-  some | 10mm M3 Screws | [Reichelt: SZK M3X10-200](https://www.reichelt.de/Zylinderkopf-Schlitz-DIN84-/SZK-M3X10-200/index.html?ACTION=3&GROUPID=2753&ARTICLE=65694&SHOW=1&START=0&OFFSET=16&;PROVID=2402)
-  some | M3 hexagon nuts | [Reichelt: SK M3](https://www.reichelt.de/6-kant-Muttern/SK-M3/index.html?ACTION=3&GROUPID=2761&ARTICLE=18083&SHOW=1&START=0&OFFSET=16&;PROVID=2402)
+  7 | 5mm bolt spacers | [Reichelt: DA 5MM](https://www.reichelt.de/de/de/shop/produkt/distanzhuelsen_kunststoff_5mm-7150)
+  some | 10mm M3 Screws | [Reichelt: SZK M3X10-200](https://www.reichelt.de/de/de/shop/produkt/zylinderschraube_mit_schlitz_m3x10_100er_pack-433618)
+  some | M3 hexagon nuts | [Reichelt: SK M3](https://www.reichelt.de/de/de/shop/produkt/sechskantmuttern_edelstahl_a2_m3_100_stueck-72592)
 Case | More informations to the case below | ca. 16 EUR
 <!-- /TABLE -->
 

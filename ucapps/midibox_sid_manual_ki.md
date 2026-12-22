@@ -53,8 +53,8 @@ This is a "living document", which will be extended from time to time whenever a
   Due to the cloning mechanism, which transfers the firmware of the master to the slaves, this requirement has to be considered for all core modules!\
   Clamping unused J5 inputs to ground is not required if DEFAULT_J5_FUNCTION is set to 0 (J5 disabled --- default!) or 2 (J5 used as digital output)
 - *\[16\]* **I haven't found a way to play a 8xSID MBSID V2 as a single polyphonic synth**\
-  A special "Super-Poly" mode is planned for a post v2.0 release - see also <a href="https://www.midibox.org/forum/index.php?topic=9457.msg68404#msg68404" target="_blank">this article</a>.\
-  Update: <a href="https://www.midibox.org/forum/index.php?topic=9947.0" target="_blank">here</a>.\
+  A special "Super-Poly" mode is planned for a post v2.0 release - see also <a href="https://forum.midibox.org/t/mbsid-v2-superpoly-teaser/9290" target="_blank">this article</a>.\
+  Update: <a href="https://forum.midibox.org/t/midibox-sid-v2-release-feedback/8835" target="_blank">here</a>.\
   Update (2007-09-30): An experimental solution for 4 stereo lead voices has been implemented, see [Ensemble Page](midibox_sid_manual_e.html).
 - *\[17\]* **I haven't found a way to synchronize the internal clock of all 4 cores**\
   This is related to \[16\], a possibility will be provided later after some evaluations. Currently wavetable and bassline/drum sequencers can only be synched with an external MIDI clock - this works quite well, and is the preferred solution anyhow if you are planning to sync MIDIbox SID with an external sequencer.

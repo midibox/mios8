@@ -652,7 +652,7 @@ die im Superlayer 9 und 10 anzuw&auml;hlen sind:</p>
    <dt><h2>  Demo-Song </h2></dt>
    <dd>
 <p class="DESC">Demo-Songs, die ich mit einer AWE64, SBLive Value und nat&uuml;rlich der MIDIbox erstellt habe, sind unter
-<a href="https://www.mp3.de/home/frequencies" target="_blank">https://www.mp3.de/home/frequencies</a>
+<s>https://www.mp3.de/home/frequencies</s>
 zu finden.
    </p></dd>
 </dl>

@@ -78,7 +78,7 @@ J6 | 9 | Esta es la interfaz para el puerto COM de tu PC. hay que usar un socket
 <dl>
    <dt></dt><h2>  Componentes Utilizados </h2>
    <dd>
-<p class="DESC">Aqu&iacute; hay una lista de los componentes utilizados. Puedes encontrar la lista de pedido completa para <a href="https://www.reichelt.de" target="_blank">Reichelt</a> siguiendo <a href="mbhp/mbhp_ltc_orderlist.txt">este enlace</a>, Lista de partes Mouser para US: ver la&nbsp; <a href="http://mbhp.coinoptech.com" target="_blank">Web de SmashTV</a>,
+<p class="DESC">Aqu&iacute; hay una lista de los componentes utilizados. Puedes encontrar la lista de pedido completa para <a href="https://www.reichelt.de" target="_blank">Reichelt</a> siguiendo <a href="mbhp/mbhp_ltc_orderlist.txt">este enlace</a>, Lista de partes Mouser para US: ver la&nbsp; <a href="https://modularaddict.com/shop-by-brand/midibox-ucapps-de" target="_blank">Web de SmashTV</a>,
 si tienes una lista de pedido para un distribuidor de tu pa&iacute;s,
 si&eacute;ntete libre de publicarla en esta p&aacute;gina!</p>
   </dd><dd>

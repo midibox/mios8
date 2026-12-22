@@ -19,7 +19,7 @@ The MIDIbox-to-COM interface enables you to connect the MIDIbox to a COM (RS232)
 <dl>
    <dt><h2>  Driver Requirements </h2></dt>
    <dd>
-<p class="DESC">I tested the RS232 interface with the <a href="http://www.yamaha.co.uk/xg/html/software/s_serial.htm" target="_blank">CBX serial port driver</a> by Yamaha and noticed no problems. :)<br>The <a href="http://www.edirol.com/index.php?option=com_content&task=view&id=67&Itemid=394" target="_blank">Roland Driver</a> works also fine (search for serial MIDI driver)!<br>And here a third driver, provided by <a href="https://www.kawaius.com/archive/download_archive.html">Kawai for the K5000 workstation</a>. Nenad reported that the two driver above failed on his computer, but the (much simpler) Kawai driver works.</p>
+<p class="DESC">I tested the RS232 interface with the <a href="https://web.archive.org/web/20060926121145/http://www.yamaha.co.uk/xg/html/software/s_serial.htm" target="_blank">CBX serial port driver (old copy from archive.org)</a> by Yamaha and noticed no problems. :)<br>The <a href="https://web.archive.org/web/20090228050809/http://www.edirol.com/index.php?option=com_content&task=view&id=67&Itemid=394" target="_blank">Roland Driver (old copy from archive.org)</a> works also fine (search for serial MIDI driver)!<br>And here a third driver, provided by <a href="https://web.archive.org/web/20090123043534/https://www.kawaius.com/archive/download_archive.html">Kawai for the K5000 workstation (old copy from archive.org)</a>. Nenad reported that the two driver above failed on his computer, but the (much simpler) Kawai driver works.</p>
    </dd>
 </dl>
 

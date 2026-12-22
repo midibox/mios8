@@ -9,7 +9,7 @@ sustituto, m&aacute;s fiable, para el descontinuado m&oacute;dulo
 MBHP_JDM. Tiene que ser conectado al puerto paralelo de un PC y
 requiere fuente de alimentaci&oacute;n externa.
 
-MBHP_BURNER es compatible con <a href="https://www.sprut.de/electronic/pic/projekte/brenner5/index.htm" target="_blank">Brenner5</a> de <a href="https://www.sprut.de" target="_blank">sprut.de</a> y se puede usar para programar todos los&nbsp; PICs de la MBHP, especialmente para PIC16F87x y PIC16F88(A) (-&gt; <a href="https://www.sprut.de/electronic/soft/pbrenner.htm" target="_blank">PBrenner</a>) y el PIC18F452, PIC18F4550 y PIC18F4620 (-&gt; <a href="https://www.sprut.de/electronic/soft/p18/p18.htm" target="_blank">P18</a>) - gracias a&nbsp;sprut.de por esta bonita pieza de software!
+MBHP_BURNER es compatible con <a href="https://web.archive.org/web/20120121011229/https://www.sprut.de/electronic/pic/projekte/brenner5/index.htm" target="_blank">Brenner5 (copia antigua en archive.org)</a> de <a href="https://www.sprut.de" target="_blank">sprut.de</a> y se puede usar para programar todos los&nbsp; PICs de la MBHP, especialmente para PIC16F87x y PIC16F88(A) (-&gt; <a href="https://web.archive.org/web/20181217004940/https://www.sprut.de/electronic/soft/pbrenner.htm" target="_blank">PBrenner (copia antigua en archive.org)</a>) y el PIC18F452, PIC18F4550 y PIC18F4620 (-&gt; <a href="https://web.archive.org/web/20181214155335/https://www.sprut.de/electronic/soft/p18/p18.htm" target="_blank">P18 (copia antigua en archive.org)</a>) - gracias a&nbsp;sprut.de por esta bonita pieza de software!
 
 A diferencia del "Brenner5", MBHP_BURNER usa un LM317
 para una programaci&oacute;n ajustable del voltaje. Las resistencias
@@ -22,7 +22,7 @@ Las salidas LPT se precargan&nbsp;via Disparadores de Schmitt, que se necesitan 
 <p class="DESC">Si planeais construir solo un peque&ntilde;o
 n&uacute;mero de proyectos MIOS, que est&eacute;n basados en el
 PIC18F452 o el PIC18F4620, es muy recomendable que compreis
-&nbsp;PIC(s) preprogramadas de <a href="https://www.mikes-elektronikseite.de/" target="_blank">Mike</a> o <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV</a>. Solo hay que programar el <a href="mios_bootstrap.html">Cargador MIOS Bootstrap</a> una vez en el PIC, ser&aacute;s capaz de subir el <a href="mios.html">sistema operativo MIOS</a>, y las <a href="mios_download.html">aplicaciones</a> via MIDI.</p>
+&nbsp;PIC(s) preprogramadas de <a href="https://www.mikes-elektronikseite.de/" target="_blank">Mike</a> o <a href="https://modularaddict.com/shop-by-brand/midibox-ucapps-de" target="_blank">SmashTV</a>. Solo hay que programar el <a href="mios_bootstrap.html">Cargador MIOS Bootstrap</a> una vez en el PIC, ser&aacute;s capaz de subir el <a href="mios.html">sistema operativo MIOS</a>, y las <a href="mios_download.html">aplicaciones</a> via MIDI.</p>
   </dd>
 </dl>
 
@@ -82,7 +82,7 @@ de haber conectado a tierra los pines Vss&nbsp;!</b></li>
            </ul>
         </li>
         <li>Conecta el MBHP_BURNER al puerto paralelo</li>
-        <li>Inicia el software de programaci&oacute;n <a href="https://www.sprut.de/electronic/soft/p18/p18.htm" target="_blank">P18</a>&nbsp;</li>
+        <li>Inicia el software de programaci&oacute;n <a href="https://web.archive.org/web/20181214155335/https://www.sprut.de/electronic/soft/p18/p18.htm" target="_blank">P18 (copia antigua en archive.org)</a>&nbsp;</li>
         <li><div><img src="howtoprog/p18_2.gif" height="396" width="631"></div>Si
 no aparece el mensaje&nbsp;"programmer detected", puedes comprobar el
 puerto paralelo con un simple adaptador de pruebas que se describe en
@@ -145,7 +145,7 @@ archivo .pkprc para m&aacute;s documentaci&oacute;n:</p>
 <dl>
    <dt></dt><h2>  Cr&eacute;ditos </h2>
    <dd>
-     <p class="INFO">La mayor&iacute;a de las partes del circuito est&aacute;n inspiradas en <a href="https://www.sprut.de/electronic/pic/projekte/brenner5/index.htm" target="_blank">Brenner5</a> de sprut.de, y <a href="http://www.rotgradpsi.de/mc/picprog/picproge.html" target="_blank">PICProg</a> de Martin Clausen. Gracias tambi&eacute;n a Michael Klein, que cre&oacute; la base PCB.</p>
+     <p class="INFO">La mayor&iacute;a de las partes del circuito est&aacute;n inspiradas en <a href="https://web.archive.org/web/20120121011229/https://www.sprut.de/electronic/pic/projekte/brenner5/index.htm" target="_blank">Brenner5 (copia antigua en archive.org)</a> de sprut.de, y <a href="https://web.archive.org/web/20181030193746/http://www.rotgradpsi.de/mc/picprog/picproge.html" target="_blank">PICProg (copia antigua en archive.org)</a> de Martin Clausen. Gracias tambi&eacute;n a Michael Klein, que cre&oacute; la base PCB.</p>
   </dd>
 </dl>
 

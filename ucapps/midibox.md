@@ -7,7 +7,7 @@ MIDIbox is a MIDI controller with Pots and Buttons. It offers the possibility to
 Like all of my projects, MIDIbox is a DIY project. All schematics and firmwares are free available. The hardware is kept simple, so that not only experienced people are able to solder the electronic stuff. However, you should know the right end of the soldering iron. ;-)
 
 I created the first version of MIDIbox in June 1998. It was the time, MIDI controller were hard to find and very expensive. The box offered 8 pots and 8 buttons only, but controlling software synthesizers like <a href="https://www.propellerheads.se" target="_blank">Rebirth</a> by Propellerhead or <a href="https://www.native-instruments.de/" target="_blank">Generator</a> by Native Instruments wasn't a problem. Soundcards like AWE and XG were also supported.\
-The <a href="http://www.elektor-electronics.co.uk" target="_blank">Elektor Magazine</a> published this version in February 2000.
+The <a href="https://www.elektor.com" target="_blank">Elektor Magazine</a> published this version in February 2000.
 
 The response from the internet community was great, but unfortunately some hardware parts were hard to find, and so I decided to create a redesign: MIDIbox Plus. This version offered a LC display, up to 96 banks and it was extentable to 16 pots.
 

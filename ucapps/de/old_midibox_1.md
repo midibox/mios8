@@ -159,7 +159,7 @@ zu bekommen ist leider ein Programmer-Kit notwendig. Ich verf&uuml;ge gl&uuml;ck
 &uuml;ber ein Picstart Plus-Kit (bei Elektor gewonnen :), das jedoch nicht
 gerade billig ist. Meines Wissens existieren aber auch Minimal-Kits im Internet,
 die sich &uuml;ber die Parallele Schnittstelle eines PCs ansteuern lassen.
-Besonders empfehlenswert halte ich den <a href="http://www.rotgradpsi.de/mc/" target="_blank">Minimal-Programmer</a> 
+Besonders empfehlenswert halte ich den <a href="https://web.archive.org/web/20161115060703/http://www.rotgradpsi.de/mc/" target="_blank">Minimal-Programmer (alte Kopie auf archive.org)</a> 
 von Martin Clausen, der mit wenig Aufwand nachzubauen ist und sogar 16F87x-PICs
 f&uuml;r die MIDIbox Plus brennen kann.<br>
 Wenn Dir der Aufwand zum Bau eines Programmers zu gross ist, bin ich auch bereit, 

@@ -98,7 +98,7 @@
    <p class="INFO">Der MIDIbox SEQ kann schrittweise von der Minimalkonfiguration bis zur kompletten Kontrolloberfläche ausgebaut werden.<br>
    Bitte beachtet auch die <a href="midibox_seq_v3_options.html">Diskussion bezüglich der unterschiedlichen Hardware-Optionen</a> bevor ihr die Bauteile aussucht!</p>
    <p class="INFO">Hier eine Liste für die komplette "MIDIbox SEQ V2"-Option - durch die Auswahl billigerer Knöpfe, eines billigeren Gehäuses/Bedienpanels oder über organisierte Sammelbestellungen im <a href="https://forum.midibox.org" target="_blank">MIDIbox Forum</a> kann man hier Kosten einsparen!</p>
-   <p class="INFO">Vorgefertigte Platinen könnt ihr bei <a href="https://www.mikes-elektronikseite.de/midiseite.htm" target="_blank">www.mikes-elektronikseite.de</a> oder <a href="http://mbhp.coinoptech.com/" target="_blank">http://mbhp.coinoptech.com</a> bekommen. SmashTV verkauft ausserdem komplette Bausätze der CORE/DINX4- und DOUTX4-Module!!!</p>
+   <p class="INFO">Vorgefertigte Platinen könnt ihr bei <a href="https://www.mikes-elektronikseite.de/midiseite.htm" target="_blank">www.mikes-elektronikseite.de</a> oder <a href="https://modularaddict.com/shop-by-brand/midibox-ucapps-de" target="_blank">https://modularaddict.com/shop-by-brand/midibox-ucapps-de</a> bekommen. SmashTV verkauft ausserdem komplette Bausätze der CORE/DINX4- und DOUTX4-Module!!!</p>
    <p class="INFO">Preise und Bestellnummern beziehen sich auf <a href="https://www.reichelt.de" target="_blank">Reichelt</a>, wenn nicht anders angegeben. Eine Liste alternativer Elektronikshops findet ihr auf der Bezugsquellen-Seite.</p>
    <dd><table width="100%" border="0" cellspacing="5" cellpadding="0">
     <tr>
@@ -148,7 +148,7 @@
     </tr>
     <tr>
       <td class="TABCOLOR2">17 Encoder (Drehgeber)</td>
-      <td class="TABCOLOR2">z.B. M-SW-ROT von <a href="https://www.voti.nl/winkel/producten.html#M-SW-ROT" target="_blank">Voti</a> oder der Bourns-Encoder von <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV's Shop</a> </td>
+      <td class="TABCOLOR2">z.B. M-SW-ROT von <a href="https://www.voti.nl/winkel/producten.html#M-SW-ROT" target="_blank">Voti</a> oder der Bourns-Encoder von <a href="https://modularaddict.com/shop-by-brand/midibox-ucapps-de" target="_blank">SmashTV's Shop</a> </td>
       <td class="TABCOLOR2">ca. 20 EUR</td>
     </tr>
     <tr>

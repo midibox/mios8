@@ -67,7 +67,7 @@ J7 | 2 | Pins pour l'alimentation des pots/faders.
               <dt></dt>
               <h2>  Composants Utilis&eacute;s </h2>
               <dd>
-                <p class="DESC">Voici la liste des composants utilis&eacute;s. Une liste de commande compl&egrave;te chez <a href="https://www.reichelt.de/" target="_blank">Reichelt</a> est disponible <a href="mbhp/mbhp_ainx4_orderlist.txt">ici</a>, pour les U.S.A. une liste de commande chez MOUSER est disponible sur le site de <a href="http://mbhp.coinoptech.com/" target="_blank">SmashTV's</a>, et si vous avez fait une liste pour un fournisseur dans votre pays,
+                <p class="DESC">Voici la liste des composants utilis&eacute;s. Une liste de commande compl&egrave;te chez <a href="https://www.reichelt.de/" target="_blank">Reichelt</a> est disponible <a href="mbhp/mbhp_ainx4_orderlist.txt">ici</a>, pour les U.S.A. une liste de commande chez MOUSER est disponible sur le site de <a href="https://modularaddict.com/shop-by-brand/midibox-ucapps-de" target="_blank">SmashTV's</a>, et si vous avez fait une liste pour un fournisseur dans votre pays,
 n'h&eacute;sitez pas &agrave; me la faire parvenir, elle sera
 publi&eacute;e ici.</p>
               </dd>

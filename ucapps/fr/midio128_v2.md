@@ -14,7 +14,7 @@ digitales.
 La MIDIO128 a &eacute;t&eacute;
 con&ccedil;ue &agrave; l'origine pour "midifier" un tr&eacute;s vieil
 "orchestrion" (piano m&eacute;canique) appell&eacute; Frati. Son
-propri&eacute;taire, Willy, en donne une description <a href="https://mmd.foxtail.com/Archives/Digests/199910/1999.10.24.02.html" target="_blank">ici</a> et plus en d&eacute;tails&nbsp;<a href="https://mmd.foxtail.com/Tech/mvdReijden.html" target="_blank">ici</a>. Un jour Willy me demanda de l'aide pour r&eacute;aliser une interface entre son orchestrion et son
+propri&eacute;taire, Willy, en donne une description <a href="https://mmd.foxtail.com/Archives/Digests/199910/1999.10.24.02.html" target="_blank">ici</a> et plus en d&eacute;tails&nbsp;<a href="https://web.archive.org/web/20130525085808/https://mmd.foxtail.com/Tech/mvdReijden.html" target="_blank">ici (ancienne copie sur archive.org)</a>. Un jour Willy me demanda de l'aide pour r&eacute;aliser une interface entre son orchestrion et son
 PC, afin de pouvoir enregistrer et rejouer les airs du cylindre via
 MIDI. Il n'&eacute;tait pas tr&eacute;s compliqu&eacute; pour moi, en
 partant du design de la MIDIbox64, de cr&eacute;er une application qui
@@ -364,7 +364,7 @@ aident &agrave; isoler la MIDIO128 d'autres mat&eacute;riels critiques.</p>
       <td class="TABCOLOR2">Une photo de l'interface MIDI pour le Frati&nbsp;</td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="https://mmd.foxtail.com/Tech/mvdReijden.html">mvdReijden.html</a></td>
+      <td class="TABCOLOR2"><a href="https://web.archive.org/web/20130525085808/https://mmd.foxtail.com/Tech/mvdReijden.html">mvdReijden.html (ancienne copie sur archive.org)</a></td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">Une article sur le projet MIDIO128 par Willy van Reijden</td>
     </tr>

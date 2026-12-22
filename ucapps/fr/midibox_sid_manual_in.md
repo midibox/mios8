@@ -9,7 +9,7 @@
 ## Initial Installation of the Master Core
 
 - **1)** Chargez le [bootloader MIOS](mios_bootstrap.html) dans le microcontr&ocirc;leur avec votre programmateur de PIC (par exemple le [MBHP_BURNER](mbhp_burner.html)). Le fichier .hex est disponible dans le r&eacute;pertoire pic18f4685/burner de [l'archive MIOS update](mios_download.html).\
-  Si vous avez achet&eacute; votre PIC chez <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV</a> ou chez <a href="https://forum.midibox.org" target="_blank">Doc</a>,
+  Si vous avez achet&eacute; votre PIC chez <a href="https://modularaddict.com/shop-by-brand/midibox-ucapps-de" target="_blank">SmashTV</a> ou chez <a href="https://forum.midibox.org" target="_blank">Doc</a>,
   le PIC est d&eacute;j&agrave; "pr&eacute;-programm&eacute;", dans ce
   cas, vous n'avez plus qu'&agrave; uploader le code restant via MIDI
   (pas de programmateur de PIC requis)

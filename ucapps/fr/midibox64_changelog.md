@@ -144,7 +144,7 @@
   - La partie S&eacute;quenceur a
     &eacute;t&eacute; retir&eacute;e. Elle est maintenant disponible
     s&eacute;par&eacute;ment, en tant qu'application d&eacute;di&eacute;e
-    et am&eacute;lior&eacute;e&nbsp; (voir [cet article](http://forum.ucapps.de/cgi-bin/yabb/YaBB.cgi?board=news;action=display;num=1035749682))
+    et am&eacute;lior&eacute;e&nbsp; (voir [cet article (ancienne copie sur archive.org)](https://web.archive.org/web/20260206081112/http://forum.ucapps.de/cgi-bin/yabb/YaBB.cgi?board=news;action=display;num=1035749682))
   - La partie Motorfader a aussi &eacute;t&eacute; d&eacute;solidaris&eacute;e, voir <a href="mbhp_mf.html" target="_blank">la description du module MF</a>
   - La MIDIbox64 g&egrave;re d&eacute;sormais 64 potars, 64 boutons, 64 LEDs
   - Une

@@ -116,7 +116,7 @@ How does MIDI Learn work: plug a MIDI cable from the MIDI IN port of the MIDIbox
 
 ## Snapper and Relative Mode
 
-(Ideas to this modes were originated by [Frank](mailto:frankgl@cyberway.com.sg) and [Kieran](mailto:klive@smug.adelaide.edu.au). The Descriptions are partly quoted from the Access Virus Synthesizer Manual. Copyright 2001 by <a href="http://www.access-music.de" target="_blank">Access Music GmbH</a>. See the [MIDIbox Forum](http://forum.ucapps.de) for further details)
+(Ideas to this modes were originated by [Frank](mailto:frankgl@cyberway.com.sg) and [Kieran](mailto:klive@smug.adelaide.edu.au). The Descriptions are partly quoted from the Access Virus Synthesizer Manual. Copyright 2001 by <a href="http://www.access-music.de" target="_blank">Access Music GmbH</a>. See the [MIDIbox Forum (old copy from archive.org)](https://web.archive.org/web/20260206081045/http://forum.ucapps.de) for further details)
 
 Snapper Mode: When you adjust a knob in Snapper Mode, the original setting determines the value until the point where the movement of the knob passes beyond this position. In other words, the parameter does not jump to the value as in Normal Mode. However, keep in mind that your adjustments have no effect on the parameter until the knob "snaps" on at the position equivalent to the original parameter. In SNAPPER mode, an > symbol appears instead of the parameter bar. It indicates in which direction the knob must be turned to exceed the current parameter value. &lt; implies the value is lower. The parameter bar appears when the value is "snapped".
 
@@ -210,7 +210,7 @@ information with one mouse click.  So it can be done!</p>
    </dd>
    <dt> <p class="INFO"><img src="images/bullet.gif"> <b>"Keyboards" Soundforum Synthesizer mit der MIDIbox/Plus/16Pot ansteuern</b></p></dt>
    <dd>
-<p class="DESC">The german music magazine <a href="http://www.keyboards.de" target="_blank">Keyboards</a> introduced a free <a href="http://www.keyboards.de/soundforum.htm" target="_blank">virtual synthesizer</a> in their 12-2000 release, which is very nice for building sounds, at least because of the integrated oscilloscope. The sound can be controlled via MIDI, the adaption to MIDIbox is very simple because of a MIDI learn function: select a "General Purpose Layer" on MIDIbox (1, Plus, 16Pot). On the virtual synthesizer, right-click the desired knob and choose "MIDI-Learn". Now turn one of the 8 (or 16) Pots of your MIDIbox and viola - the synth has learned a new assignment :-)</p>
+<p class="DESC">The german music magazine <a href="http://www.keyboards.de" target="_blank">Keyboards</a> introduced a free <a href="https://web.archive.org/web/20130729023438/http://www.keyboards.de/soundforum.htm" target="_blank">virtual synthesizer (old copy from archive.org)</a> in their 12-2000 release, which is very nice for building sounds, at least because of the integrated oscilloscope. The sound can be controlled via MIDI, the adaption to MIDIbox is very simple because of a MIDI learn function: select a "General Purpose Layer" on MIDIbox (1, Plus, 16Pot). On the virtual synthesizer, right-click the desired knob and choose "MIDI-Learn". Now turn one of the 8 (or 16) Pots of your MIDIbox and viola - the synth has learned a new assignment :-)</p>
    </dd>
 </dt></dl>
 

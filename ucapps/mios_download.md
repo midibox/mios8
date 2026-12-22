@@ -115,7 +115,7 @@
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mios/midi_benchmark_v1c.zip">midi_benchmark_v1c.zip</a></td>
-      <td class="TABCOLOR2">a benchmark which allows you to measure the performance of your MIDI connection - see also <a href="https://www.midibox.org/forum/index.php?topic=2342.0">this forum article</a></td>
+      <td class="TABCOLOR2">a benchmark which allows you to measure the performance of your MIDI connection - see also <a href="https://forum.midibox.org/t/gm5-least-cost-usb-midi-interface-chip-for-4-50-eur/10653">this forum article</a></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mios/midibox_cv_v1_3.zip">midibox_cv_v1_3.zip</a></td>
@@ -142,15 +142,15 @@
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mios/midibox_mm_v2_0e.zip">midibox_mm_v2_0e.zip</a></td>
-      <td class="TABCOLOR2">Emulation of CM Motormix (see also <a href="https://www.midibox.org/forum/index.php?topic=4839.0" target="_blank">this forum article</a>)</td>
+      <td class="TABCOLOR2">Emulation of CM Motormix (see also <a href="https://forum.midibox.org/t/cm-labs-motormix-emulation-for-midibox-lc/2877" target="_blank">this forum article</a>)</td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mios/analog_toolbox_v1_1e.zip">analog_toolbox_v1_1e.zip</a></td>
-      <td class="TABCOLOR2">Allows digital processing of analog signals (see also <a href="https://www.midibox.org/forum/index.php?topic=5080.0" target="_blank">this forum article</a>)</td>
+      <td class="TABCOLOR2">Allows digital processing of analog signals (see also <a href="https://forum.midibox.org/t/mbcv-analog-toolbox/15578" target="_blank">this forum article</a>)</td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mios/clockbox_enhanced_v1c.zip">clockbox_enhanced_v1c.zip</a></td>
-      <td class="TABCOLOR2">Outputs up to 9 MIDI clocks and 24ppqn signal (see also <a href="https://www.midibox.org/forum/index.php?topic=5691.0" target="_blank">this forum article</a>)</td>
+      <td class="TABCOLOR2">Outputs up to 9 MIDI clocks and 24ppqn signal (see also <a href="https://forum.midibox.org/t/mios8-clockbox-tap-button/20216" target="_blank">this forum article</a>)</td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mios/clockbox_simple_v1c.zip">clockbox_simple_v1c.zip</a></td>
@@ -162,7 +162,7 @@
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mios/din_velocity_unmuxed_v1c.zip">din_velocity_unmuxed_v1c.zip</a></td>
-      <td class="TABCOLOR2">Simple program to realize velocity buttons (e.g. for drumpads) - see also <a href="https://www.midibox.org/forum/index.php?topic=5835.0" target="_blank">this forum article</a></td>
+      <td class="TABCOLOR2">Simple program to realize velocity buttons (e.g. for drumpads) - see also <a href="https://forum.midibox.org/t/din-velocity-unmuxed/5479" target="_blank">this forum article</a></td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mios/sm_c_example1_v1c.zip">sm_c_example1_v1c.zip</a></td>
@@ -341,7 +341,7 @@
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mios/lcd_benchmark_v1c.zip">lcd_benchmark_v1c.zip</a></td>
-      <td class="TABCOLOR2">a benchmark which allows you to measure the performance of a display - see also <a href="https://www.midibox.org/forum/index.php?topic=2169.0">this forum article</a></td>
+      <td class="TABCOLOR2">a benchmark which allows you to measure the performance of a display - see also <a href="https://forum.midibox.org/t/lcd-benchmark/2202">this forum article</a></td>
     </tr>
     <tr>
       <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>MIOS Base Package and Skeletons</strong></span></td>

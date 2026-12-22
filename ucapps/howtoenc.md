@@ -128,7 +128,7 @@ I've just completed testing a relatively simple hardware extention to use rotary
 
 Cubensis
 
-PS.: All info and circuit schematics were taken from this site [http://www.interq.or.jp/japan/se-inoue/e_ckt10.htm](http://www.interq.or.jp/japan/se-inoue/e_ckt10.htm) so a big thanks to [Seiichi Inoue](mailto:hobby_elec@yahoo.com).\
+PS.: All info and circuit schematics were taken from this site <s>http://www.interq.or.jp/japan/se-inoue/e_ckt10.htm</s> so a big thanks to [Seiichi Inoue](mailto:hobby_elec@yahoo.com).\
 PPS.: For the purpose of the midibox, only the chatter prevention and up/down detection circuits are needed ;)
 
 ---

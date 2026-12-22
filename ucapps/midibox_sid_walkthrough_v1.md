@@ -15,7 +15,7 @@ If a certain hint is missing, then please let me know. I will try to collect all
       <li>You should also consider to purchase a 2x20 LCD, it's very helpful for debugging</li>
       <li>Even a MIDIbox SID can run without a <a href="mbhp_bankstick.html">BankStick</a>, you should consider to buy at least one, otherwise you are not able to store more than one sound patch.</li>
       <li>The <a href="midibox_sid_cs.html">Step A control surface</a> isn't that expensive, it requires only one 74HC165, 8*10k resistors, 6 buttons and a rotary encoder. It allows you to edit all SID parameters without a computer.</li>
-      <li>The <a href="midibox_sid_v1.html">MIDIbox SID V1</a> page lists some hardware options. This list also contains references to PCB layouts and part lists, plus a rough estimation of the costs. The simplest solution is just to order the PCBs and the parts in form of "kits" at <a href="http://mbhp.coinoptech.com/" target="_blank">http://mbhp.coinoptech.com</a> or <a href="https://www.mikes-elektronikseite.de" target="_blank">www.mikes-elektronikseite.de</a></li>
+      <li>The <a href="midibox_sid_v1.html">MIDIbox SID V1</a> page lists some hardware options. This list also contains references to PCB layouts and part lists, plus a rough estimation of the costs. The simplest solution is just to order the PCBs and the parts in form of "kits" at <a href="https://modularaddict.com/shop-by-brand/midibox-ucapps-de" target="_blank">https://modularaddict.com/shop-by-brand/midibox-ucapps-de</a> or <a href="https://www.mikes-elektronikseite.de" target="_blank">www.mikes-elektronikseite.de</a></li>
       <li>If you are planning to hunt for the parts by yourself, check the <a href="https://www.midibox.org/dokuwiki/where_to_order_components" target="_blank">WhereToOrder</a> page, which contains links to some advisable mailorder companies.</li>
       <li>sometimes it's cheaper in longterm to order more pieces of electronic components than listed in the order lists. For example, ordering 20 * 10k resistors two times can cost much more than just ordering a 100 pieces pack one time.</li>
       <li>Parts which are frequently used in the <a href="mbhp.html">MIDIbox Hardware Platform</a>: 
@@ -79,7 +79,7 @@ If a certain hint is missing, then please let me know. I will try to collect all
           <li>You hear a (silent or loud) 50Hz or 60Hz buzz in the background: thats either a wiring (ground loop) or PSU problem. The <a href="mbhp/mbhp_4xsid_c64_psu_optimized.pdf">mbhp_4xsid_c64_psu_optimized.pdf</a> diagram includes some tips how to eliminate the buzz sound (consider the use of a C64 PSU, use shielded audio cables!)</li>
           <li>You hear high-frequency noise in the background: thats a known issue with the SID chip. Especially the 6581 is affected by this problem.</li>
           <li>After a sound has been played, you can sometimes still hear it in the background: thats also an known issue with the VCA of the SID chip.</li>
-          <li>The filter resonance has nearly no effect: known SID issue, see also the <a href="http://interview.sonikmatter.com/data/bob_yannes.php" target="_blank">Interview with Bob Yannes</a></li>
+          <li>The filter resonance has nearly no effect: known SID issue, see also the <a href="https://web.archive.org/web/20100407043035/http://interview.sonikmatter.com/data/bob_yannes.php" target="_blank">Interview with Bob Yannes (old copy from archive.org)</a></li>
           <li>The preset patches which get use of the filter are sounding strange: the filter characteristic of the 6581 and 8580 are different, therefore you will find two different preset libraries in the preset package. It's also <b>very</b> important that your core is running with the right filter settings - there are different preassembled .hex/.syx files 6581 and 8580, the default filter setting in main.hex is for the 8580 filter.</li>
         </ul>
       </li><li>Customizing the application: this can be done by editing the settings in main.asm (or in a selected setup_*.asm file which already fits your needs). After a change, you have to rebuild the application like described <a href="howto_tools_gpasm.html">here</a>.
@@ -101,7 +101,7 @@ If a certain hint is missing, then please let me know. I will try to collect all
       </li><li>Editing sound patches: there are several possibilities
         <ul class="CL">
           <li>Using a MIDI Controller or the capabilities of your host sequencer - CC numbers are listed in <a href="midibox_sid/sid_cc_implementation_chart.txt">sid_cc_implementation_chart.txt</a></li>
-          <li>There is also a VSTi available which allows you to control a subset of the CC parameters (not all of them!) from a host sequencer: <a href="http://www.saschazone.de/ger/vst/index.htm" target="_blank">www.saschazone.de</a></li>
+          <li>There is also a VSTi available which allows you to control a subset of the CC parameters (not all of them!) from a host sequencer: <s>www.saschazone.de</s></li>
           <li>Use the <a href="jsynthlib.html">JSynthLib</a> based editor, which gives you access to all parameters, and which allows you to store the patches.</li>
           <li>Or just edit the sounds directly on the Control Surface Step A/B/C</li>
         </ul>
@@ -120,7 +120,7 @@ If a certain hint is missing, then please let me know. I will try to collect all
           <li>2x16 LCD: only 4 menu items are displayed, but sometimes 5 are desired, e.g. for the ENV section. This means, that you need to scroll the menu to the right in order to see the 5th parameter, which normaly belongs to the same parameter set.</li><li>
           </li><li>2x40 LCD: better overview, in most menu pages you don't need to scroll anymore, but in the mainpage (where the patch is displayed) only the left half is used, which doesn't look very aesthetical</li>
         </ul></li>
-      <li>Wisefire has started a great <a href="https://www.midibox.org/forum/index.php?topic=5277.0" target="_blank">Blog</a>. I will add some more infos on this topic if required.</li>
+      <li>Wisefire has started a great <a href="https://forum.midibox.org/t/a-fully-diy-mbsid/5679" target="_blank">Blog</a>. I will add some more infos on this topic if required.</li>
     </ul>
   </dd>
 </dl>

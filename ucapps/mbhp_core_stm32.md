@@ -8,7 +8,7 @@ After 10 years of using the [PIC](mbhp_core.html) as microcontroller for the MID
 
 **This module is [expired](mbhp_expired.html), as the successor [MBHP_CORE_LPC17](mbhp_core_lpc17.html) doesn't require SMD soldering and therefore is more DIY friendly!**
 
-At 2008 while I evaluated different microcontrollers, it turned out, that <a href="http://www.st.com/stm32" target="_blank">STM32 by ST Microelectronics</a> was the ideal candidate for the MBHP due to following reasons:
+At 2008 while I evaluated different microcontrollers, it turned out, that <a href="https://www.st.com/en/microcontrollers-microprocessors/stm32-32-bit-arm-cortex-mcus.html" target="_blank">STM32 by ST Microelectronics</a> was the ideal candidate for the MBHP due to following reasons:
 - 512k Flash and 64k RAM gives enough freedom for future applications
 - Almost the same price as for a PIC (ca. 10..15 EUR); it doesn't cost much money to upgrade multiple MIDIboxes
 - Easily available for private persons in small quantities, e.g. at Mouser and Digikey
@@ -125,7 +125,7 @@ J24/J25/J26 | 3 | 5V/3.3V supply options for serial ports <b>TODO</b>
   <p class="INFO">This part is directed to people who want to solder the STM32 chip by themself.<br>
 You shouldn't try this if you haven't soldered SMD parts before. I recommended to start with a smaller project like <a href="mbhp_usb_gm5.html">MBHP_USB_GM5</a> to gain your soldering experiences! Especially to ensure that you won't burn 10..20 EUR just because you thought that you could master this job immediately to save money.<br>
 In fact, the required equipment is more expensive than buying a board with preasoldered STM32.</p>
-<p class="DESC">Presoldered and bootstrapped chips will be available in <a href="http://www.avishowtech.com/mbhp" target="_blank">SmashTV's shop</a> soon!</p>
+<p class="DESC">Presoldered and bootstrapped chips will be available in <a href="https://modularaddict.com/shop-by-brand/midibox-ucapps-de" target="_blank">SmashTV's shop</a> soon!</p>
 <p class="DESC">Continue at the great surface mount soldering video at <a href="http://curiousinventor.com/guides/Surface_Mount_Soldering/101" target="_clean">curiousinventor.com</a>.</p>
   </dd>
 </dl>

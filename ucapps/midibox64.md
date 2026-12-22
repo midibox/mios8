@@ -160,7 +160,7 @@ The <a href="mios.html">MIOS</a> based PIC18F firmware is available in the <a hr
       <td class="TABCOLOR2"><a href="mailto:torarne@utepils.com">Tor Arne Vestbø</a> wrote a superb Walkthrouh for the MIDIbox64. You must see it! :-)</td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://monopole.ph.qmw.ac.uk/~thomas/synthdiy/TBbox1.htm" target="_blank">Report</a></td>
+      <td class="TABCOLOR2"><a href="https://web.archive.org/web/20070708111034/http://monopole.ph.qmw.ac.uk/~thomas/synthdiy/TBbox1.htm" target="_blank">Report (old copy from archive.org)</a></td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2"><a href="mailto:s.thomas@qmul.ac.uk">Steven Thomas</a> wrote a report about his TB3030+MIDIbox64 Sequencer Project. Check this site if you are searching for an extravagand enclosure!</td>
     </tr>
@@ -173,7 +173,7 @@ The <a href="mios.html">MIOS</a> based PIC18F firmware is available in the <a hr
       <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Misc.</strong></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://forum.ucapps.de">MIDIbox Forum</a></td>
+      <td class="TABCOLOR2"><a href="https://web.archive.org/web/20260206081045/http://forum.ucapps.de">MIDIbox Forum (old copy from archive.org)</a></td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2">Support at the MIDIbox Forum</td>
     </tr>

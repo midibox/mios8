@@ -2,7 +2,7 @@
 
 <h1>MIDIbox 808</h1>
 <h1>Specification</h1>
-<p><a href="http://www.synthfrog.com" target="_blank"><img src="midibox_808/mb808_1.jpg" width="550" style="display:block;width:100%;height:auto"></a></p>
+<p><a href="https://web.archive.org/web/20120605001803/https://www.synthfrog.com/" target="_blank"><img src="midibox_808/mb808_1.jpg" width="550" style="display:block;width:100%;height:auto"></a> (old copy from archive.org)</p>
 
 <h2>  Introduction </h2>
 <p class="DESC">MIDIbox 808 is a variant of <a href="midibox_seq.html">MIDIbox SEQ V3</a> and is mainly intended as drum sequencer for Jeff Farr's <a href="http://www.eight-oh-eight.org" target="_blank">MB808</a> project. But it is possible to use the firmware for other "analog drums" projects as well, or as MIDI drum sequencer.</p>
@@ -390,6 +390,6 @@ Note that alternatively one or more tracks can be selected with the GP buttons w
 <p class="DESC">Before uploading the new firmware, please update to <a href="mios_download.html">MIOS V1.9g</a> first if this hasn't been done yet, otherwise the Tap Tempo function and the encoders won't work.</p>
 <p class="DESC">The release package contains a prepared .hex file for MIDIbox SEQ V3 hardware (-> setup_808_mbseqv3_hardware.hex) and for the MB808 hardware (-> setup_808_default.hex or setup_808_with_swingpot.hex)</p>
 <p class="DESC">MB808 users: please note, that the data structure is not compatible to Moogah's MBSEQ V2 based version! The BankStick will be reformatted after the new firmware has been uploaded!! So, please remove the BankStick (or create a <a href="https://github.com/midibox/mios8/blob/master/doc/mios/mios_backup.txt">backup</a>. If somebody is interested, I could write a pattern converter for the new format.</p>
-<a href="http://www.synthfrog.com" target="_blank"><img src="midibox_808/mb808_2.jpg" width="550"></a>
+<a href="https://web.archive.org/web/20120605001803/https://www.synthfrog.com/" target="_blank"><img src="midibox_808/mb808_2.jpg" width="550"></a> (old copy from archive.org)
 
 <!-- FOOTER -->

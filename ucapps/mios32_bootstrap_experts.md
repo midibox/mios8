@@ -103,7 +103,7 @@ Here an oversight about the advantages/disadvantages in conjunction with code up
     </tr>
     <tr>
       <td><img src="mbhp/mbhp_core_stm32f4_prog_win.png" width="280" border="0" alt="STM provides a Windows tool for ST-LINK/V2 which can be downloaded from this webpage."></td>
-      <td class="TABCOLOR2">STM provides a Windows tool for ST-LINK/V2 which can be downloaded from <a href="http://www.st.com/web/catalog/tools/FM146/CL1984/SC724/SS1677/PF251168" target="_blank">this webpage</a>. You should also download the Windows driver, and install it before starting the ST-Link utility.<br>
+      <td class="TABCOLOR2">STM provides a Windows tool for ST-LINK/V2 which can be downloaded from <a href="https://www.st.com/en/development-tools/stsw-link004.html" target="_blank">this webpage</a>. You should also download the Windows driver, and install it before starting the ST-Link utility.<br>
 Linux and Mac Users could run the ST-LINK utility on a virtual machine like <a href="https://www.virtualbox.org" target="_blank">VirtualBox</a> (this is what I did). Alternatively, they could try alternative debugging tools like <a href="https://openocd.sourceforge.net" target="_blank">OpenOCD</a> or <a href="https://code.google.com/p/qstlink2/" target="_blank">qstlink2</a>. However, using the "official" utility is the most simple solution, especially because it's ready-to-go (no compile orgies, no hunting for missing libraries, etc...).<br>
 You only need to install the MIOS32 bootloader once, thereafter you can continue with the platform independent <a href="mios_studio.html">MIOS Studio</a>!
       </td>
@@ -157,7 +157,7 @@ You only need to install the MIOS32 bootloader once, thereafter you can continue
 
 JTAG is a standardized serial interface (IEEE 1149.1) made especially for debugging and testing purposes, and supported by many hardware devices today, especially by microcontrollers.
 
-A premade wiggler typically costs around 30..40 EUR, such as <a href="http://shop.embedded-projects.net/product_info.php?info=p75_OpenOCD-USB-Adapter.html" target="_blank">the OpenOCD USB Adapter</a> (40 EUR) or the <a href="https://www.amontec.com/jtagkey-tiny.shtml" target="_blank">JTAGkey-Tiny</a> (30 EUR). I for myself own the OpenOCD USB Adapter and really like the additional COM port, which allows me to send printf based debug messages to a COM terminal on my Mac by connecting it to a UART output (typically MBHP_CORE_STM32::J11:MO2, configured at 115200 baud). It also works flawless under Windows and Linux, however this can be expected for all FT2232 based JTAG interfaces, such as JTAGkey-Tiny.
+A premade wiggler typically costs around 30..40 EUR, such as <s>the OpenOCD USB Adapter</s> (40 EUR) or the <s>JTAGkey-Tiny</s> (30 EUR). I for myself own the OpenOCD USB Adapter and really like the additional COM port, which allows me to send printf based debug messages to a COM terminal on my Mac by connecting it to a UART output (typically MBHP_CORE_STM32::J11:MO2, configured at 115200 baud). It also works flawless under Windows and Linux, however this can be expected for all FT2232 based JTAG interfaces, such as JTAGkey-Tiny.
 
 There are also cheaper, LPT (parallel port) based JTAG interfaces on the market (especially on EBay), but LPT ports are normaly not available on modern computers anymore, and USB Printer adapters won't allow you to access the wiggler.
 
@@ -166,7 +166,7 @@ The 20 pin JTAG cable has to be connected to J3 of the [MBHP_CORE_STM32](mbhp_co
 With <a href="https://openocd.berlios.de/web/" target="_blank">OpenOCD</a> a platform independent open source tool is available to access the STM32. The scripts in the MIOS32 programming platform are prepared for v0.1.0 and not probably compatible to newer versions, therefore it is recommended to try v0.1.0 first before using a newer version.
 
 **Installation:**
-- You can download an installation package of OpenOCD v0.1.0 (.msi file for Windows, .rpm for Linux, source code for MacOS) <a href="https://developer.berlios.de/project/showfiles.php?group_id=4148" target="_blank">here</a>\
+- You can download an installation package of OpenOCD v0.1.0 (.msi file for Windows, .rpm for Linux, source code for MacOS) <a href="https://openocd.org" target="_blank">here</a>\
   If you prefer to compile the source code by yourself, you might need to install <a href="https://sourceforge.net/project/showfiles.php?group_id=1674&package_id=1632&release_id=398442" target="_blank">usblib</a> before, which gives OpenOCD access to the USB interface.
 
 **Quickstart:** While starting OpenOCD, you need to specify two configuration scripts - one which specifies the JTAG interface, another which specifies the STM32 target. Prepared scripts are located in the MIOS32 repository under <a href="https://github.com/midibox/mios32/tree/master/etc/openocd" target="_blank">$MIOS32_PATH/etc/openocd</a>.
@@ -243,9 +243,9 @@ Personally I prefer to edit source code with xemacs, run "make" in the shell to 
 ## STM32F1: Uploading code via ROM based UART Bootloader
 
 This is probably the cheapest solution to download code into a "virgin" device. STM provides a comfortable windows application which connects to the bootloader and allows to upload a .bin file.\
-References: <a href="http://www.st.com/stonline/products/support/micro/files/um0462.zip" target="_blank">Flash Loader</a>, <a href="http://www.st.com/stonline/products/literature/um/13916.pdf" target="_blank">Documentation</a>.
+References: <a href="https://www.st.com/en/development-tools/flasher-stm32.html" target="_blank">Flash Loader</a>, <a href="https://www.st.com/en/development-tools/flasher-stm32.html" target="_blank">Documentation</a>.
 
-The transfer protocol is documented as well (<a href="http://www.st.com/stonline/products/literature/an/13801.pdf" target="_blank">here</a>), so creating a similar program for Linux and MacOS is feasible.
+The transfer protocol is documented as well (<a href="https://web.archive.org/web/20081121200007/http://www.st.com/stonline/products/literature/an/13801.pdf" target="_blank">here (old copy from archive.org)</a>), so creating a similar program for Linux and MacOS is feasible.
 
 Here an [interconnection diagram for the LTC module](http://www.ucapps.de/mbhp/mbhp_ltc_stm32_bsl.pdf).\
 Picture of my test setup:\

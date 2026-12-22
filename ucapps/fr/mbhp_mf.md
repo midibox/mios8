@@ -246,10 +246,10 @@ sont beaucoup plus lents que les faders motoris&eacute;s.</p>
 <dt></dt><h2>  Disponibilit&eacute;s Des Faders Motoris&eacute;s</h2>
 <dd>
 <ul>
-<li><a href="http://www.allelectronics.com/cgi-bin/category.cgi?category=search&item=MSP-10K&type=store" target="_blank">PANASONIC #EVANMKP08B14</a> chez <a href="http://www.allelectronics.com" target="_blank">All Electronics Corp./USA</a> pour environ 7$ US </li>
-<li><a href="http://www.alps.de" target="_blank">ALPS Fader #RSAON11M9</a> chez <a href="https://www.albs.de" target="_blank">albs ALLTRONIC/Germany</a>&nbsp;pour environ&nbsp;20 EUR</li>
-<li><a href="https://www.deltron-emcon.com/jkcm/default.aspx?pg=14" target="_blank">ALPS Fader #RSAON11M9</a> chez <a href="https://www.deltron-emcon.com/jkcm/default.aspx?pg=14" target="_blank">Deltron Roxburgh/UK</a>&nbsp;pour environ 10&pound;</li>
-<li><a href="https://www.conrad.com/" target="_blank">ALPS Fader RSAON11M9, num&eacute;ro de commande #442081-07</a> chez <a href="http://www.conrad.cm/" target="_blank">Conrad</a>&nbsp;pour environ 23 EUR</li>
+<li><s>PANASONIC #EVANMKP08B14</s> chez <a href="http://www.allelectronics.com" target="_blank">All Electronics Corp./USA</a> pour environ 7$ US </li>
+<li><a href="https://www.alpsalpine.com" target="_blank">ALPS Fader #RSAON11M9</a> chez <a href="https://www.albs.de" target="_blank">albs ALLTRONIC/Germany</a>&nbsp;pour environ&nbsp;20 EUR</li>
+<li><a href="https://web.archive.org/web/20170928200916/https://www.deltron-emcon.com/jkcm/default.aspx?pg=14" target="_blank">ALPS Fader #RSAON11M9 (ancienne copie sur archive.org)</a> chez <a href="https://web.archive.org/web/20170928200916/https://www.deltron-emcon.com/jkcm/default.aspx?pg=14" target="_blank">Deltron Roxburgh/UK (ancienne copie sur archive.org)</a>&nbsp;pour environ 10&pound;</li>
+<li><a href="https://www.conrad.com/" target="_blank">ALPS Fader RSAON11M9, num&eacute;ro de commande #442081-07</a> chez <a href="https://www.conrad.com" target="_blank">Conrad</a>&nbsp;pour environ 23 EUR</li>
 </ul>
 </dd>
 </dl>
@@ -304,7 +304,7 @@ sp&eacute;cial qui supporte des r&eacute;solutions sup&eacute;rieures,
 de fait une deadband AIN plus basse est pr&eacute;f&eacute;rable&nbsp;.
 Une
 deadband de 0 entra&icirc;ne des valeurs instables (jitter) - (voir
-aussi <a href="http://www.avishowtech.com/midibox/wiki/index.php/Question%20and%20Answers#QA19" target="_blank">#QA19 de la FAQ MIDIbox</a>), des valeurs de 1..3 seront plus adapt&eacute;es.</p>
+aussi <s>#QA19 de la FAQ MIDIbox</s>), des valeurs de 1..3 seront plus adapt&eacute;es.</p>
                   <p class="INFO">Des d&eacute;tails concernant la valeur Deadband MF sont donn&eacute;s plus haut. Gr&acirc;ce &agrave; son
 comportement dynamique, le r&eacute;glage de cette valeur est moins critique. Il d&eacute;finit la
 deadband qui est utilis&eacute;e au dernier stade, lorsque le pilote MF
@@ -372,7 +372,7 @@ mesurer la&nbsp; charge capacitive des sensors. D&eacute;s qu'un sensor
 est touch&eacute;, sa </a><a>charge capacitive augmente</a><a>, et
 l'impulsion est alors per&ccedil;ue par les pins du module DIN, le
 pilote MIOS SRIO interpr&egrave;te alors le changement d'&eacute;tat.
-Vous trouverez plus d'informations dans </a><a href="https://www.midibox.org/forum/index.php?topic=1544.0" target="_blank">cet article du forum</a>.</p>
+Vous trouverez plus d'informations dans </a><a href="https://forum.midibox.org/t/touch-sensor-questions/1582" target="_blank">cet article du forum</a>.</p>
 </dd>
 </dl>
 <dl>

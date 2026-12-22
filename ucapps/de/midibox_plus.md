@@ -83,7 +83,7 @@ Aufgrund der vielen Anfragen habe ich mich letztendlich dazu entschlossen, eine 
 und Mausbedienung bisher am Sound-T&uuml;fteln hinderten, und wieviel man
 aus Soundkarten wie die SBLive, AWE oder XG herausholen kann, ohne irgendwelche Samples zu klauen.<br>
 </p><p class="DESC">Demo-Songs, die ich mit einer AWE64, SBLive Value, Yamaha AN1x und nat&uuml;rlich der MIDIbox erstellt habe, sind unter
-<a href="https://www.mp3.de/home/frequencies" target="_blank">https://www.mp3.de/home/frequencies</a>
+<s>https://www.mp3.de/home/frequencies</s>
 zu finden.
    </p></dd>
 </dl>
@@ -150,7 +150,7 @@ zu finden.
     <tr>
       <td class="TABCOLOR2"><a href="midibox/mplus_pcb_v1.brd">mplus_pcb_v1.brd</a></td>
       <td class="TABCOLOR2">51k</td>
-      <td class="TABCOLOR2">Dies ist das neue, gegen&uuml;ber dem finalen Schaltplan konsistente Board. Die .brd Datei kann mit <a href="https://www.cadsoft.de/cgi-bin/download.pl?page=/home/cadsoft/html_public/download.htm.de&dir=pub/program/4.0" target="_blank">Eagle Light</a> angesehen, modifiziert und konvertiert werden.</td>
+      <td class="TABCOLOR2">Dies ist das neue, gegen&uuml;ber dem finalen Schaltplan konsistente Board. Die .brd Datei kann mit <a href="https://www.autodesk.com/de/compare/eagle-vs-eagle-premium" target="_blank">Eagle Light</a> angesehen, modifiziert und konvertiert werden.</td>
     </tr>
     <tr>
       <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Firmwares</strong></span></td>

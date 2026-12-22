@@ -533,7 +533,7 @@ cambiar el PIC y el cristal..</li>
       <td colspan="3" class="TABCOLOR1"><span class="fs-medium"><strong>Paseos y Tutoriales</strong></span></td>
     </tr>
     <tr>
-      <td class="TABCOLOR2"><a href="http://monopole.ph.qmw.ac.uk/%7Ethomas/synthdiy/TBbox1.htm" target="_blank">Reportaje</a></td>
+      <td class="TABCOLOR2"><a href="https://web.archive.org/web/20070708111034/http://monopole.ph.qmw.ac.uk/%7Ethomas/synthdiy/TBbox1.htm" target="_blank">Reportaje (copia antigua en archive.org)</a></td>
       <td class="TABCOLOR2">LINK</td>
       <td class="TABCOLOR2"><a href="mailto:s.thomas@qmul.ac.uk">Steven Thomas</a>
 escribi&oacute; un reportaje sobre su proyecto de
@@ -630,7 +630,7 @@ env&iacute;a los controladores cutoff <i>(Seq Mode Arpeggiator, Loop Mode ---1, 
     Recuerdas la C=64? :-)<br>
     <i>(Seq Mode Arpeggiator, Loop Mode ----, Play Mode ----, Loop Length 4)</i></span></td>
   </tr> <tr>
-    <td> <a href="https://mp3.de/frequencies" target="_blank">LINK</a></td>
+    <td> <s>LINK</s></td>
     <td> <span class="NORM">Puedes
 encontrar aqu&iacute; las "secuencias flotantes" ('Floating Sequences')
 y "Secu&eacute;nciate"('Get Sequenced'). Muestra especialmente los

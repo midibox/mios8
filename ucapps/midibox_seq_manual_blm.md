@@ -76,7 +76,7 @@ Here a <a href="mbhp/mbhp_core_stm32_midi3_extension.pdf" target="_blank">schema
 - <a href="midibox_blm/blm_connector_mbseq.pdf" target="_blank">schematic for BLM connector (MBSEQ Side)</a>
 - <a href="midibox_blm/blm_connector_core.pdf" target="_blank">schematic for BLM connector (MBHP_CORE Side)</a>
 - <a href="midibox_blm/blm_connector_minicore.pdf" target="_blank">schematic for BLM connector (Latigid On's MINICORE Side)</a>
-- <a href="https://midibox.org/forums/gallery/album/51-tk-blm16x16-x/" target="_blank">Pictures of the prototype</a>
+- <a href="https://forum.midibox.org/t/video-midibox-seq-v4-and-blm16x16-x-prototype/14197" target="_blank">Pictures of the prototype</a>
 
 No special configuration has to be done in the MBSEQ_HW.V4 file. Please don't be confused about BLM\_\* and BLM8x8\_\* parameters. BLM\_\* parameters configure the (expired) 4x16 BLM which was provided by MBSEQ V3 but isn't so powerful as BLM16x16+X. BLM8x8\_\* parameters configure a special matrix for Wilba's Frontpanel to save some shift registers.
 

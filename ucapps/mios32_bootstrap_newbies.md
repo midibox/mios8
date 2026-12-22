@@ -5,7 +5,7 @@
 The MIOS32 Bootloader allows you to upload a MIOS32 application into the internal flash memory of STM32F1, STM32F4 and LPC17 via USB or UART based MIDI interface.
 
 The big advantage of the so called bootstrap method is, that you don't need a programming device like JTAG or a COM port to install or update the software on your MIDIbox. Instead you can
-- **STM32F1:** buy a preprogrammed STM32F103RE from <a href="http://mbhp.avishowtech.com/buy.html" target="_blank">SmashTV</a> (already presoldered on a [MBHP_CORE_STM32 PCB](mbhp_core_stm32.html)) for a reasonable price, or you can ask a friend or a member of the <a href="https://forum.midibox.org" target="_blank">MIDIbox Forum</a> who already owns the equipment for flashing the firmware into the STM32.
+- **STM32F1:** buy a preprogrammed STM32F103RE from <a href="https://modularaddict.com/shop-by-brand/midibox-ucapps-de" target="_blank">SmashTV</a> (already presoldered on a [MBHP_CORE_STM32 PCB](mbhp_core_stm32.html)) for a reasonable price, or you can ask a friend or a member of the <a href="https://forum.midibox.org" target="_blank">MIDIbox Forum</a> who already owns the equipment for flashing the firmware into the STM32.
 - **STM32F4:** use the ST-Link which is part of STM32F4DISCOVERY evaluation board to flash the bootloader via USB based JTAG
 - **LPC17:** use the LPC-Link which is part of LPCXPRESSO evaluation board to flash the bootloader via USB based JTAG
 

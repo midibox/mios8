@@ -352,7 +352,7 @@ Les versions pr&eacute;c&eacute;dentes du firmware sont disponibles ici :&nbsp;[
     permet de cr&eacute;er des s&eacute;quences de formes d'ondes et de CC.
     Cette fonction est un \*must\* pour les sons de percussions dans la
     tradition des C64
-    :) . Vous trouverez &eacute;galement un nouveau morceau de d&eacute;mo ([mbsid_demo8.mp3](http://members.tripod.de/ucapps/midibox_sid/mbsid_demo8.mp3)) donnant un aper&ccedil;u du potentiel de cette fonction (note:&nbsp;**tous**
+    :) . Vous trouverez &eacute;galement un nouveau morceau de d&eacute;mo ([mbsid_demo8.mp3](mp3/midibox_sid/mbsid_demo8.mp3)) donnant un aper&ccedil;u du potentiel de cette fonction (note:&nbsp;**tous**
     les sons ont &eacute;t&eacute;s cr&eacute;&eacute;s avec la MIDIbox
     SID! Ils ont &eacute;t&eacute;s pass&eacute;s dans des effets externes).\
     Le nouveau JSynthLib editor est requiq pour &eacute;diter les tables. Voici quelques Exemples de Patches

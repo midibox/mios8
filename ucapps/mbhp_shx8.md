@@ -74,7 +74,7 @@ The MBHP_SHX8 module expands [MBHP_AOUT](mbhp_aout.html) to up to 64 CV outputs.
 <dl>
   <dt><h2>  Latest News </h2></dt>
   <dd>
-     <p class="INFO">Currently SmashTV (<a href="http://mbhp.coinoptech.com" target="_blank">http://mbhp.coinoptech.com</a>) creates an alternative layout with much less (or maybe without any) bridges!</p>
+     <p class="INFO">Currently SmashTV (<a href="https://modularaddict.com/shop-by-brand/midibox-ucapps-de" target="_blank">https://modularaddict.com/shop-by-brand/midibox-ucapps-de</a>) creates an alternative layout with much less (or maybe without any) bridges!</p>
   </dd>
 </dl>
 

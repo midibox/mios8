@@ -8,7 +8,7 @@
 
 ## Introduction
 
-A <a href="http://www.ctrlr.org" target="_blank">Ctrlr based</a> SysEx Editor has been created which gives you access over all engines remotely from your computer.
+A <a href="https://github.com/RomanKubiak/ctrlr" target="_blank">Ctrlr based</a> SysEx Editor has been created which gives you access over all engines remotely from your computer.
 
 Here some teasing snapshots:
 <div><img src="midibox_sid/mbsid_ctrlr_panel1.png" width="575"></div>
@@ -25,7 +25,7 @@ Here some teasing snapshots:
 
 Ctrlr works standalone, but also as AU and VST plug-in under MacOS, Windows and Linux!
 
-The panel is part of the the <a href="http://www.ctrlr.org/page.php?p=ddb" target="_blank">Device Data Base</a>, so that it can be downloaded directly from Ctrlr (or from this webpage)
+The Ctrlr Device Data Base, where the panel was published, doesn't exist anymore. The latest version of the panel can be downloaded from the <a href="https://github.com/midibox/mios8/tree/master/apps/synthesizers/midibox_sid_v2/ctrlr/20231026" target="_blank">MIOS8 repository</a>.
 
 Please follow <a href="https://forum.midibox.org/t/ctrlr-based-editor-for-mbsid-v2/16397" target="_blank">this forum article</a> for the latest informations.
 

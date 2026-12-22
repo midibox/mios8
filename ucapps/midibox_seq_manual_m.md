@@ -960,7 +960,7 @@ This menu page allows to randomize the layers based on individual "intensity" pa
 
 ## Euclidean Rhythm Generator Page (Shortcut: SELECT-&gt;GP16 in EDIT page)
 
-This menu page provides an Euclidean Rhythm Generator which was inspired from <a href="http://ruinwesen.com/blog?id=216" target="_blank">this Ruin&amp;Wesen blog article</a>.
+This menu page provides an Euclidean Rhythm Generator which was inspired from <a href="https://web.archive.org/web/20131114124454/http://ruinwesen.com/blog?id=216" target="_blank">this Ruin&amp;Wesen blog article (old copy from archive.org)</a>.
 
 In distance to common solutions which you can find around the web, the MBSEQ based generator writes static sequences into the track storage so that they can also be modified if desired! There are separate views for Drum and "Normal" tracks - for Drum tracks individual sequences can be generated for each instrument, while in a normal track the gates are only generated for a single instrument.\
 Another difference to common solutions is the random accent generator which adds some more variety to each step.

@@ -9,12 +9,12 @@ This page describes the technical details of the MBHP_OPL3 module, which is used
 FM synthesis became very popular in the 80s after Yamaha released the GS1, and two years later the DX7, which was some kind of revolution these days since most synthesizers were normaly based on analogue parts and limited to the possibilities of additive/subtractive synthesis. FM synthesis is very hard to realize with analog componets, because it requires a stable relation between the modulator(s) and carrier oscillators for audible (or lets say musical) results. Yamaha developed (and patented) a digital solution which was the basis for various chipsets. Fortunately Yamaha did not only build these chips exclusively into their own synthesizers, they also started a product line of OEM chips dedicated for video games and home computers - for example YM2149 (used in the Atari ST, MSX, Intellivision and ZX Spectrum), YM3812 (used in AdLib and early Sound Blaster sound cards) and finally the YMF262 (used in Sound Blaster Pro 2.0 and later cards until the OPL3 was ousted by wavetable synth chips in the late 90s) - computer ventors preferred these FM chips since they were cheap and covered a wide range of instruments.
 
 More in-depth informations about FM and the OPL3 can be found here:
-- <a href="http://www.angelfire.com/music/creon/bgfm.htm" target="_blank">A Beginner's Guide to FM Synthesis</a>
+- <a href="https://web.archive.org/web/20251008003943/http://www.angelfire.com/music/creon/bgfm.htm" target="_blank">A Beginner's Guide to FM Synthesis (old copy from archive.org)</a>
 - <a href="https://www.soundonsound.com/sos/may00/articles/synth.htm" target="_blank">Sound-On-Sound article about FM synthesis</a>
-- <a href="http://news.harmony-central.com/Newp/1998/PLG100DX.html" target="_blank">A nice abstract about the history of Yamaha FM synthesis</a>
+- <a href="https://web.archive.org/web/20081023082817/http://news.harmony-central.com/Newp/1998/PLG100DX.html" target="_blank">A nice abstract about the history of Yamaha FM synthesis (old copy from archive.org)</a>
 - <a href="http://www.vorc.org/text/column/hally/ymxxxx.html" target="_blank">Vortexions page on sound chips</a>
-- <a href="https://www.fit.vutbr.cz/~arnost/opl/opl3.html" target="_blank">Programmer's Guide to Yamaha YMF 262/OPL3 FM Music Synthesizer</a>
-- <a href="https://www.fit.vutbr.cz/~arnost/opl/lost+found/ymf262.pdf" target="_blank">YMF262 datasheet</a>
+- <a href="https://web.archive.org/web/20240520073008/https://www.fit.vutbr.cz/~arnost/opl/opl3.html" target="_blank">Programmer's Guide to Yamaha YMF 262/OPL3 FM Music Synthesizer (old copy from archive.org)</a>
+- <a href="https://web.archive.org/web/20030520163334/https://www.fit.vutbr.cz/~arnost/opl/lost+found/ymf262.pdf" target="_blank">YMF262 datasheet (old copy from archive.org)</a>
 - <a href="http://www.jaero.sk/elektro/yac512-m.pdf" target="_blank">YAC512 datasheet</a>
 
 <dl>
@@ -29,7 +29,7 @@ More in-depth informations about FM and the OPL3 can be found here:
 <dl>
   <dt><h2>  Availability </h2></dt>
   <dd>
-    <p class="DESC">It isn't so easy to find a distributor who still has the YMF262/YAC512 in stock and sells them in low-quantities (-> try <a href="http://www.ic-distributors.com/HTML_ICD_Y.shtml" target="_blank">this site</a>). However, the MIDIbox community has already organized a bulk order (<a href="https://www.midibox.org/forum/index.php?topic=3696.0">see this Forum posting</a>), and future orders are feasible if enough people are interested.</p>
+    <p class="DESC">It isn't so easy to find a distributor who still has the YMF262/YAC512 in stock and sells them in low-quantities (-> try <s>this site</s>). However, the MIDIbox community has already organized a bulk order (<s>see this Forum posting</s>), and future orders are feasible if enough people are interested.</p>
     <p class="DESC">Another way to get the treasured chips is to canibalize them from old soundcards. Thats how I got the chips for the prototype - I purchased some old soundcards from <a href="https://www.ebay.com" target="_blank">Ebay</a> for ca. 1 EUR each (people don't know what they miss ;-)) and desoldered the SMD chips like described below. Unfortunately the sellers normaly don't specifiy if an OPL3 chipset is on board or not, but sometimes this information is available somewhere in the web. Here a list of some cards which are known as applicable:<br>
     </p><ul class="CL">
       <li>Creative Soundblaster Pro II (or Soundblaster Pro 2)</li>

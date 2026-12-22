@@ -501,6 +501,6 @@ MIDI integrado de la MIDIbox para evitar bucles sin fin!
 
 ## FAQ, Trucos&nbsp;& Pistas
 
-Puedes encontrar los conocimientos compilados en la [Wiki MIDIbox&nbsp;](https://wiki.midibox.org) y el&nbsp; <a href="https://forum.midibox.org" target="_blank">Foro MIDIbox</a>, y no olvides echar un vistazo al documento de&nbsp; Tor Arne, <a href="http://midibox64.mystifistisk.net/" target="_blank">Walkthrough</a>
+Puedes encontrar los conocimientos compilados en la [Wiki MIDIbox&nbsp;](https://wiki.midibox.org) y el&nbsp; <a href="https://forum.midibox.org" target="_blank">Foro MIDIbox</a>, y no olvides echar un vistazo al documento de&nbsp; Tor Arne, <a href="https://web.archive.org/web/20250419165024/http://midibox64.mystifistisk.net/" target="_blank">Walkthrough (copia antigua en archive.org)</a>
 
 <!-- FOOTER -->

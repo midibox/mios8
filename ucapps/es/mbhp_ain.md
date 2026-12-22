@@ -47,7 +47,7 @@ J7 | 2 | Pines de alimentaci&oacute;n de los potes/faders
 
 <dl><h2> Componentes Utilizados </h2>
    <dd>
-<p class="DESC">Aqu&iacute; hay una lista de los componentes utilizados. Puedes encontrar una lista completa de pedido para <a href="https://www.reichelt.de" target="_blank">Reichelt</a>&nbsp; <a href="mbhp/mbhp_ainx4_orderlist.txt">aqu&iacute;</a>, lista de partes Mouser para los US: ver <a href="http://mbhp.coinoptech.com" target="_blank">la p&aacute;gina web de SmashTV's</a>, si tienes una lista de pedido para un distribuidor de tu pa&iacute;s, &iexcl;si&eacute;ntete libre de publicarla en esta web!</p></dd><dd>
+<p class="DESC">Aqu&iacute; hay una lista de los componentes utilizados. Puedes encontrar una lista completa de pedido para <a href="https://www.reichelt.de" target="_blank">Reichelt</a>&nbsp; <a href="mbhp/mbhp_ainx4_orderlist.txt">aqu&iacute;</a>, lista de partes Mouser para los US: ver <a href="https://modularaddict.com/shop-by-brand/midibox-ucapps-de" target="_blank">la p&aacute;gina web de SmashTV's</a>, si tienes una lista de pedido para un distribuidor de tu pa&iacute;s, &iexcl;si&eacute;ntete libre de publicarla en esta web!</p></dd><dd>
 <!-- TABLE pins -->
 ! Nombre de&nbsp;Parte | Valor | Descripci&oacute;n
 IC1, IC2, IC3, IC4 | 4051 | Multiplexadores anal&oacute;gicos

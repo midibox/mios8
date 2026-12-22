@@ -2,7 +2,7 @@
 
 # MIOS V1.7 hardware mods
 
-This page summarizes all hardware modifications which are required from MIOS V1.7 and higher. The reasons for these changes are described in <a href="https://www.midibox.org/forum/index.php?topic=2682.0" target="_blank">this forum article</a>.
+This page summarizes all hardware modifications which are required from MIOS V1.7 and higher. The reasons for these changes are described in <s>this forum article</s>.
 
 ## separate DIN/DOUT Shift Register clock
 

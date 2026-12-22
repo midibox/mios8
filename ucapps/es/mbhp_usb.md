@@ -130,7 +130,7 @@ J9 | 4 | Enlace directo a J11 del m&oacute;dulo core, puerto #2
 <dl>
    <dt></dt><h2>  Componentes Utilizados </h2>
    <dd>
-<p class="DESC">Aqu&iacute; hay una lista de los componentes usados. Puedes encontrar una lista de pedido completa para <a href="https://www.reichelt.de" target="_blank">Reichelt</a> pulsando <a href="mbhp/mbhp_usb_orderlist.txt">aqu&iacute;</a>, lista de partes Mouser para US: ver <a href="http://mbhp.coinoptech.com" target="_blank">P&aacute;gina Web de SmashTV; </a>si tienes una lista de pedido para un distribuidor de tu pa&iacute;s, si&eacute;ntete libre de publicarla aqu&iacute;!</p>
+<p class="DESC">Aqu&iacute; hay una lista de los componentes usados. Puedes encontrar una lista de pedido completa para <a href="https://www.reichelt.de" target="_blank">Reichelt</a> pulsando <a href="mbhp/mbhp_usb_orderlist.txt">aqu&iacute;</a>, lista de partes Mouser para US: ver <a href="https://modularaddict.com/shop-by-brand/midibox-ucapps-de" target="_blank">P&aacute;gina Web de SmashTV; </a>si tienes una lista de pedido para un distribuidor de tu pa&iacute;s, si&eacute;ntete libre de publicarla aqu&iacute;!</p>
   </dd>
 </dl>
 
@@ -174,7 +174,7 @@ sin el controlador EZ-USB y en otros sistemas operativos.</p>
 <dl>
   <dt></dt><h2>  Funcionamiento </h2>
   <dd>
-<p class="DESC">El funcionamiento no es problema ;-) ver tambi&eacute;n <a href="https://www.midibox.org/forum/index.php?topic=2342.0">los resultados de Benchmark</a></p></dd></dl>
+<p class="DESC">El funcionamiento no es problema ;-) ver tambi&eacute;n <a href="https://forum.midibox.org/t/gm5-least-cost-usb-midi-interface-chip-for-4-50-eur/10653">los resultados de Benchmark</a></p></dd></dl>
 
 <dl><h2>  Cr&eacute;ditos </h2>
   <dd><p class="DESC">Muchas

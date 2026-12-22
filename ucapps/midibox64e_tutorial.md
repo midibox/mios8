@@ -423,6 +423,6 @@ MIDI In/Out should be connected to the MIDI Out/In of your computer. Now you hav
 
 ## FAQ, Tips & Tricks
 
-Please find the collected knowledge in the [MIDIbox Wiki](https://wiki.midibox.org) and at the [MIDIbox Forum](http://forum.ucapps.de)
+Please find the collected knowledge in the [MIDIbox Wiki](https://wiki.midibox.org) and at the [MIDIbox Forum (old copy from archive.org)](https://web.archive.org/web/20260206081045/http://forum.ucapps.de)
 
 <!-- FOOTER -->

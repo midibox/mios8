@@ -234,9 +234,9 @@ vous aurez du buzz suppl&eacute;mentaire sur la sortie audio!
 
 Alpha, un type inventif, a d&eacute;couvert
 qu'en renvoyant la Sortie Audio dans l'Entr&eacute;e Audio via une
-r&eacute;sistance, il &eacute;tait possible d'obtenirdu SID: <a href="https://www.bigmech.com/misc/c64mods/feedbackloop.html" target="_blank">Lien vers le site</a>.
+r&eacute;sistance, il &eacute;tait possible d'obtenirdu SID: <a href="https://web.archive.org/web/20220918220115/https://www.bigmech.com/misc/c64mods/feedbackloop.html" target="_blank">Lien vers le site (ancienne copie sur archive.org)</a>.
 
-Voir aussi: <a href="https://www.midibox.org/forum/index.php?topic=7662.msg64774#msg64774" target="_blank">cet sujet sur le forum</a>&nbsp;.
+Voir aussi: <a href="https://forum.midibox.org/t/r1-10k-resistor-required-or-not/5366" target="_blank">cet sujet sur le forum</a>&nbsp;.
 
 ## Surface de Contr&ocirc;le
 
@@ -255,7 +255,7 @@ permettront une &eacute;dition plus pr&eacute;cise dans les menus, et
 ceux sans d&eacute;tente seront plus appropri&eacute;s pour
 r&eacute;aliser des modulations rapides et plus&nbsp;fines. Notez que
 la "d&eacute;tente" peut &ecirc;tre selon les mod&egrave;les
-d'encodeurs facilement retir&eacute;e (voir <a href="https://www.midibox.org/dokuwiki/doku.php?id=encoder_specifications" target="_blank">cette page du Wiki</a> et [ce sujet sur le forum](https://www.midibox.org/forum/index.php?topic=3140.0)).
+d'encodeurs facilement retir&eacute;e (voir <a href="https://www.midibox.org/dokuwiki/doku.php?id=encoder_specifications" target="_blank">cette page du Wiki</a> et [ce sujet sur le forum](https://forum.midibox.org/t/non-detented-encoders-question-regarding-mb-6582/19934)).
 
 ## Matrice de Modulation avec transistor de puissance
 
@@ -294,7 +294,7 @@ une configuration peu pratique, &agrave; &eacute;viter.
 
 ## Co&ucirc;t Mat&eacute;riel
 
-Des PCBs pr&ecirc;t &agrave; l'emploi sont disponibles sur les sites <a href="https://www.mikes-elektronikseite.de/midiseite.htm" target="_blank">www.mikes-elektronikseite.de</a> ou <a href="http://mbhp.coinoptech.com/" target="_blank">http://mbhp.coinoptech.com</a>.
+Des PCBs pr&ecirc;t &agrave; l'emploi sont disponibles sur les sites <a href="https://www.mikes-elektronikseite.de/midiseite.htm" target="_blank">www.mikes-elektronikseite.de</a> ou <a href="https://modularaddict.com/shop-by-brand/midibox-ucapps-de" target="_blank">https://modularaddict.com/shop-by-brand/midibox-ucapps-de</a>.
 Ils proposent &eacute;galement des kits complets pour les modules et
 des composants p&eacute;riph&eacute;riques (comme des encodeurs
 rotatifs).
@@ -302,7 +302,7 @@ rotatifs).
 Les prix et num&eacute;ro de catalogue sont pour <a href="https://www.reichelt.de" target="_blank">Reichelt</a> si rien est indiqu&eacute;. Une liste de magasins en dehors d'Allemagne est disponible sur le [Wiki](https://www.midibox.org/dokuwiki/doku.php?id=where_to_order_components)
 
 **Note:** Le PIC18F4685 est un micro-contr&ocirc;leur assez r&eacute;cent, rarement disponibles dans les boutiques web classiques.\
-<a href="http://mbhp.coinoptech.com" target="_blank">SmashTV</a>
+<a href="https://modularaddict.com/shop-by-brand/midibox-ucapps-de" target="_blank">SmashTV</a>
 a fait un achat group&eacute; et propose des PICs avec le Bootloader et
 le MIOS charg&eacute;s &agrave; un prix plus qu'int&eacute;ressant (**$9.95 !!!** Comparez aux prix sur&nbsp; [findchips.com](https://www.findchips.com), vous ne trouverez pas de meilleure offre &agrave; l'unit&eacute;!)\
 Doc s'occupe de la distribution pour l'Europe pour ceux qui voudraient
@@ -347,7 +347,7 @@ command&eacute; chez des sp&eacute;cialistes (mot cl&eacute;: Hong Kong)</td>
     </tr>
     <tr>
       <td class="TABCOLOR2"><a href="mbhp_bankstick.html">BankStick</a></td>
-      <td class="TABCOLOR2">au moins 1 x 24LC512-I/P, Part #4915665 chez <a href="https://www.farnell.com" target="_blank">Farnell</a>, Part #579-24LC512-I/P chez <a href="https://www.mouser.com" target="_blank">Mouser</a>, Part #24LC512 chez <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV</a>.</td>
+      <td class="TABCOLOR2">au moins 1 x 24LC512-I/P, Part #4915665 chez <a href="https://www.farnell.com" target="_blank">Farnell</a>, Part #579-24LC512-I/P chez <a href="https://www.mouser.com" target="_blank">Mouser</a>, Part #24LC512 chez <a href="https://modularaddict.com/shop-by-brand/midibox-ucapps-de" target="_blank">SmashTV</a>.</td>
       <td class="TABCOLOR2">env. 3 EUR</td>
     </tr>
     <tr>
@@ -414,7 +414,7 @@ platine d'essai. Sinon vous pouvez utiliser un module DINX4.</td>
       <td class="TABCOLOR2">1 encodeur</td>
       <td class="TABCOLOR2">Un encodeur avec d&eacute;tente est
 recommad&eacute; ici, pour permettre une &eacute;dition pr&eacute;cise
-des param&egrave;tres. M-SW-ROT chez <a href="https://www.voti.nl/winkel/producten.html#M-SW-ROT" target="_blank">Voti</a> ou encodeurs Bourns chez <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV's Shop</a> </td>
+des param&egrave;tres. M-SW-ROT chez <a href="https://www.voti.nl/winkel/producten.html#M-SW-ROT" target="_blank">Voti</a> ou encodeurs Bourns chez <a href="https://modularaddict.com/shop-by-brand/midibox-ucapps-de" target="_blank">SmashTV's Shop</a> </td>
       <td class="TABCOLOR2">env.&nbsp;1..2 EUR</td>
     </tr>
     <tr>
@@ -470,7 +470,7 @@ car elle dispose d'une sortie +5V s&eacute;par&eacute;e pour les modules Core
         <li>14 encodeurs rotatifs de plus (au contraire de
 l'encodeur pour la Datawheel, ici des encodeurs sans d&eacute;tente
 sont pr&eacute;f&eacute;rables, m&ecirc;me si ceux avec d&eacute;tente
-fonctionneront aussi. par ex. M-SW-ROT chez <a href="https://www.voti.nl/winkel/producten.html#M-SW-ROT" target="_blank">Voti</a>&nbsp;ou encodeurs Bourns chez <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV's Shop</a>)</li>
+fonctionneront aussi. par ex. M-SW-ROT chez <a href="https://www.voti.nl/winkel/producten.html#M-SW-ROT" target="_blank">Voti</a>&nbsp;ou encodeurs Bourns chez <a href="https://modularaddict.com/shop-by-brand/midibox-ucapps-de" target="_blank">SmashTV's Shop</a>)</li>
         <li>32&nbsp;boutons suppl&eacute;mentaires</li>
         <li>99 LEDs</li>
         <li>env. 2-3 platines d'essai pour monter les boutons/encodeurs/LEDs</li>
@@ -502,7 +502,7 @@ Les commandes group&eacute;es ne sont plus organis&eacute;es par Wilba, mais pou
 
 ## Ressources
 
-- **Firmware**: voir <a href="https://www.midibox.org/forum/index.php?topic=9457.0" target="_blank">ce sujet du forum</a>
+- **Firmware**: voir <s>ce sujet du forum</s>
 - **Diagramme de Connection pour les boutons & encodeurs**: [mbsid_v2_din_default.pdf](midibox_sid_cs/mbsid_v2_din_default.pdf)
 - **Diagramme de Connection** **pour les LEDs**: [mbsid_v2_dout_default.pdf](midibox_sid_cs/mbsid_v2_dout_default.pdf)
 - **Diagramme de Connection** **pour l'alimentation**: [mbhp_8xsid_c64_psu_optimized.pdf](mbhp/mbhp_8xsid_c64_psu_optimized.pdf)

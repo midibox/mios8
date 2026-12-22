@@ -68,7 +68,7 @@ J15 | 16 | Interface to a <a href="mbhp_lcd.html">LC display module</a>.
 <dl>
    <dt><h2>  Used Components </h2></dt>
    <dd>
-<p class="DESC">Here a list of the used components. A complete orderlist for <a href="https://www.reichelt.de" target="_blank">Reichelt</a> can be found <a href="mbhp/mbhp_core_orderlist.txt">here</a>, Mouser partlist for the US: see <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV's Website</a>, if you have a orderlist for a distributor on your country, feel free publish it on this page!</p>
+<p class="DESC">Here a list of the used components. A complete orderlist for <a href="https://www.reichelt.de" target="_blank">Reichelt</a> can be found <a href="mbhp/mbhp_core_orderlist.txt">here</a>, Mouser partlist for the US: see <a href="https://modularaddict.com/shop-by-brand/midibox-ucapps-de" target="_blank">SmashTV's Website</a>, if you have a orderlist for a distributor on your country, feel free publish it on this page!</p>
   <dd>
 <!-- TABLE pins -->
 ! Part Name | Value | Description
@@ -111,7 +111,7 @@ MIDI | SOCKETS | 2 MIDI sockets are required for MIDI In/Out.
 <p class="DESC">Today (anno 2015) it became difficult to DIY a PIC programming device, since historic programmer solutions rely on a RS232 (such as <a href="mbhp_jdm.html">MBHP_JDM</a>) or LPT port (such as <a href="mbhp_burner.html">MBHP_BURNER</a>), which isn't available on modern PCs anymore. There are USB based solutions, but they are not straightforward to build and error prone.</p>
 <p class="DESC">Therefore here an updated list of recommended options:
 </p><ul class="CL">
-  <li>buy a pre-programmed PIC from <a href="http://midibox-shop.com" target="_blank">SmashTV</a> or <a href="https://www.mikes-elektronikseite.de/" target="_blank">Mike</a>
+  <li>buy a pre-programmed PIC from <a href="https://modularaddict.com/shop-by-brand/midibox-ucapps-de" target="_blank">SmashTV</a> or <a href="https://www.mikes-elektronikseite.de/" target="_blank">Mike</a>
   </li><li>contact TK (the author of this page) in the <a href="https://forum.midibox.org" target="_blank">MIDIbox Forum via PM</a> (higher lead time of up to 1 month, but can program the PIC + install MIOS and the application)
   </li><li>buy a PICkist2 (clone). See also <a href="mios_bootstrap_experts.html" target="_blank">this page</a>. But this option only makes sense if you plan to program multiple PICs in future.
 </li></ul>

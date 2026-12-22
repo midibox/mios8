@@ -29,7 +29,7 @@ The setup and configuration of the core module is easier than known from 8bit co
 The MIDIbox NG application requires a [SD Card](mbhp_sdcard.html) to store configuration files and snapshots.
 
 **MBHP_CORE_LPC17:** the cheapest and preferred solution is the usage of a Micro SD Card adapter, because combined adapter/card packages are available in many super-(or media-) markets - there is no need to buy an expensive SD Card socket from your electronic dealer!\
-It will still be possible to plug the Micro-SD-Card into another adapter, e.g. if you would like to access it from your computer with a <a href="https://www.reichelt.de/Kartenleser-und-Adapter/SWEEX-CR013/3/index.html?;ACTION=3;LA=446;ARTICLE=122269;GROUPID=4825;artnr=SWEEX+CR013;SID=11TVLbZ38AAAIAAG9MIgIec1e46ae3eb4fc2fe4e011f269170227" target="_blank">SD Card Reader</a>.
+It will still be possible to plug the Micro-SD-Card into another adapter, e.g. if you would like to access it from your computer with a <a href="https://www.reichelt.de/de/de/shop/produkt/card_reader_extern_usb_2_0-332822" target="_blank">SD Card Reader</a>.
 
 **MBHP_CORE_STM32F4:** the SD Card socket is already part of the core module
 

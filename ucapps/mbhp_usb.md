@@ -92,7 +92,7 @@ J9 | 4 | Direct link to J11 of a core module, port #2
 <dl>
    <dt><h2>  Used Components </h2></dt>
    <dd>
-<p class="DESC">Here a list of the used components. A complete orderlist for <a href="https://www.reichelt.de" target="_blank">Reichelt</a> can be found <a href="mbhp/mbhp_usb_orderlist.txt">here</a>, Mouser partlist for the US: see <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV's Website</a>, if you have a orderlist for a distributor on your country, feel free publish it on this page!</p>
+<p class="DESC">Here a list of the used components. A complete orderlist for <a href="https://www.reichelt.de" target="_blank">Reichelt</a> can be found <a href="mbhp/mbhp_usb_orderlist.txt">here</a>, Mouser partlist for the US: see <a href="https://modularaddict.com/shop-by-brand/midibox-ucapps-de" target="_blank">SmashTV's Website</a>, if you have a orderlist for a distributor on your country, feel free publish it on this page!</p>
   </dd>
 </dl>
 
@@ -127,7 +127,7 @@ J9 | 4 | Direct link to J11 of a core module, port #2
 <dl>
   <dt><h2>  Performance </h2></dt>
   <dd>
-<p class="DESC">The performance is no issue ;-) See also <a href="https://www.midibox.org/forum/index.php?topic=2342.0">the Benchmark Results</a></p>
+<p class="DESC">The performance is no issue ;-) See also <a href="https://forum.midibox.org/t/gm5-least-cost-usb-midi-interface-chip-for-4-50-eur/10653">the Benchmark Results</a></p>
   </dd>
 </dl>
 

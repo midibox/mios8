@@ -23,7 +23,7 @@ sintetizadores, etc... :).
 Aqu&iacute; est&aacute; el diagrama del circuito simple para un BankStick:
 <div><img src="mbhp/mbhp_bankstick.gif" height="233" width="554" alt="Aqu&iacute; est&aacute; el diagrama del circuito simple para un BankStick"></div>
 
-Lemonhorse escribi&oacute; un&nbsp; <a href="https://www.subfrequenz.net/techlog/mbox64b.htm" target="_blank">reporte</a>
+Lemonhorse escribi&oacute; un&nbsp; <a href="https://web.archive.org/web/20050308002013/https://www.subfrequenz.net/techlog/mbox64b.htm" target="_blank">reporte (copia antigua en archive.org)</a>
 sobre un interruptor mec&aacute;nico para m&uacute;ltiples BankSticks,
 integrado en una MIDIbox. Este interruptor es &uacute;til para
 MIDIboxes basadas en el PIC16F que no soportan la selecci&oacute;n de

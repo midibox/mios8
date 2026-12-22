@@ -8,11 +8,11 @@ The MIOS bootstrap loader allows you to install applications, but also the opera
 
 The MIDIbox project started around 1998. In these years it was quite common that PCs were equipped with a RS232 and SSP ("printer") port, so that PICs could be programmed with cheap DIY programmers such as [MBHP_JDM](mbhp_jdm_expired.html) or [MBHP_BURNER](mbhp_burner.html).
 
-Today (more than 10 years later), these interfaces have been completely replaced by USB. If you don't own an old PC, USB will be the only choice. Some DIY USB programmers exist, such as <a href="https://www.sprut.de/electronic/pic/projekte/brenner8/index.htm" target="_blank">Brenner8</a>, but fortunately <a href="https://www.microchip.com" target="_blank">Microchip</a> noticed the need for a hobbyist solution as well, and published the <a href="https://www.microchip.com/pickit2" target="_blank">PICkit2</a> (and later also the <a href="https://www.microchip.com/pickit3" target="_blank">PICkit3</a>), which are available for around 50 EUR. Special hint: use [PICkit-](http://kair.us/projects/pickitminus/) to program the chip, it's easier to use compared to Microchip software.
+Today (more than 10 years later), these interfaces have been completely replaced by USB. If you don't own an old PC, USB will be the only choice. Some DIY USB programmers exist, such as <a href="https://web.archive.org/web/20181227235857/https://www.sprut.de/electronic/pic/projekte/brenner8/index.htm" target="_blank">Brenner8 (old copy from archive.org)</a>, but fortunately <a href="https://www.microchip.com" target="_blank">Microchip</a> noticed the need for a hobbyist solution as well, and published the <a href="https://www.microchip.com/pickit2" target="_blank">PICkit2</a> (and later also the <a href="https://www.microchip.com/pickit3" target="_blank">PICkit3</a>), which are available for around 50 EUR. Special hint: use [PICkit-](http://kair.us/projects/pickitminus/) to program the chip, it's easier to use compared to Microchip software.
 
 Since Microchip published the schematics as open source, some clones exist which are even cheaper. And these clones are actually my proposed solution for people who want to program PICs for the MBHP platform, because they are sufficient for our purposes. Clones are only available for PICkit2. They will also work under Linux and MacOS with command line tools which are provided by Microchip at the <a href="https://www.microchip.com/pickit2" target="_blank">PICkit2</a> page!
 
-I tried a PICkit2 clone from <a href="https://www.diamex.de" target="_blank">Diamex</a>, which is available in their shop, but also at <a href="https://www.reichelt.de/Programmer-Entwicklungstools/DIAMEX-PIC-PROG/3/index.html?&ACTION=3&LA=446&ARTICLE=137174&GROUPID=2969&artnr=DIAMEX+PIC+PROG" target="_blank">Reichelt</a> for 30 EUR. Similar clones can be found at <a href="https://www.ebay.com" target="_blank">ebay</a>.
+I tried a PICkit2 clone from <a href="https://www.diamex.de" target="_blank">Diamex</a>, which is available in their shop, but also at <a href="https://www.amazon.de/USB-PIC-Programmierer-EEPROM-Speicherchips-Programmierer-Programmierung-Einplatinencomputer/dp/B0C9HW7B5J" target="_blank">Amazon</a> for 30 EUR. Similar clones can be found at <a href="https://www.ebay.com" target="_blank">ebay</a>.
 
 [MBHP_CORE](mbhp_core.html) isn't designed for "In Circuit Serial Programming" (ICSB), therefore you have to build a special programming board which consists of a DIP socket and a 6-pin header, which connects to the PICkit2 (clone):
 <div><img src="mbhp/pickit_dip40_adapter_board.jpg" width="575"></div>
@@ -40,7 +40,7 @@ Operation Succeeded
 
 ## You don't want to buy a PIC programmer to save money?
 
-You could buy preprogrammed PICs from <a href="http://mbhp.avishowtech.com/buy.html" target="_blank">SmashTV</a> or <s>Mike</s>, or you can ask a friend or a member of the <a href="https://forum.midibox.org" target="_blank">MIDIbox Forum</a> who already owns a PIC programmer for burning the bootstrap loader into the chip
+You could buy preprogrammed PICs from <a href="https://modularaddict.com/shop-by-brand/midibox-ucapps-de" target="_blank">SmashTV</a> or <s>Mike</s>, or you can ask a friend or a member of the <a href="https://forum.midibox.org" target="_blank">MIDIbox Forum</a> who already owns a PIC programmer for burning the bootstrap loader into the chip
 
 ## MIOS and Application Upload via MIDI
 
@@ -63,7 +63,7 @@ The boot options are located in the PIC ID header. The SysEx device ID is locate
 - **ID = 0000000000007000**: common MIDI interface, custom LCD driver (see also <a href="https://github.com/midibox/mios8/tree/master/apps/examples/lcd7" target="_blank">these examples</a>)
 - **ID = 0000000000120000**: common MIDI interface, redirect MIDI Out stream to MBHP_IIC_MIDI with address 0x12
 
-SmashTV wrote a nice online user interface to select the <a href="http://www.avishowtech.com/mbhp/idgen.html" target="_blank">PIC ID values</a>!
+SmashTV wrote a nice online user interface to select the <s>PIC ID values</s>!
 
 Unfortunately, "modern" PIC programmers (like for PICKIT2) don't allow to change the ID from the GUI anymore. :-(\
 Therefore the proposed solution (aside from .hex file hacking) is the usage of the [change_id](mios_download.html) application, which allows to change these parameters via MIDI.

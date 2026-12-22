@@ -47,8 +47,8 @@ version 1.0, et sera probablement am&eacute;lior&eacute; prochainement
 (je l'esp&egrave;re!). Si vous avez des questions ou des suggestions,
 &eacute;crivez-moi &agrave; [matteo@alchemystudio.it](mailto:matteo@alchemystudio.it)
 
-Je voudrais remercier tout d'abord Ian Fritz ([ijfritz@earthlink.net](mailto:ijfritz@earthlink.net)), le concepteur du "<a href="http://home.earthlink.net/%7Eijfritz/" target="_blank">Stealth
-Wind Controller</a>",
+Je voudrais remercier tout d'abord Ian Fritz ([ijfritz@earthlink.net](mailto:ijfritz@earthlink.net)), le concepteur du "<a href="https://web.archive.org/web/20070202121318/http://home.earthlink.net/%7Eijfritz/" target="_blank">Stealth
+Wind Controller (ancienne copie sur archive.org)</a>",
 qui m'a aid&eacute; dans le choix des sensors et dans le design de
 l'&eacute;lectronique. Je vousdrais aussi remercier Thorsten Klose
 (vous devez savoir o&ugrave; le trouver!) , cr&eacute;ateur des MIDIBOX
@@ -222,7 +222,7 @@ extension peut &ecirc;tre utilis&eacute;e comme une efficace&nbsp;
    <dt> <img src="images/bullet.gif" alt=""> <a href="midibox_ext/lfo/breadboard.jpg">breadboard.jpg</a> <span class="fs-smaller"> <i>(31 k)</i> Le circuit sur une platine d'&eacute;ssai<br>
 </span></dt>
    <dt> <img src="images/bullet.gif" alt=""> <a href="https://www.intersil.com/design/parametric/productinfo.asp?pn=ICL8038CCPD" target="_blank">ICL8038</a> <span class="fs-smaller"> Datasheet </span></dt>
-   <dt> <img src="images/bullet.gif" alt=""> <a href="http://www.national.com/pf/LM/LM324.html" target="_blank">LM324</a> <span class="fs-smaller"> Datasheet </span></dt>
+   <dt> <img src="images/bullet.gif" alt=""> <a href="https://www.ti.com/product/LM324" target="_blank">LM324</a> <span class="fs-smaller"> Datasheet </span></dt>
 </dl>
 
 <!-- FOOTER -->

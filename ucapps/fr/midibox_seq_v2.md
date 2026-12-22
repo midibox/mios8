@@ -234,7 +234,7 @@ organisant des achats collectifs sur le <a href="https://forum.midibox.org/" tar
 MIDIbox</a>!</p>
                 <p class="INFO">Notez que des PCBs
 pr&ecirc;ts &agrave; l'emploi peuvent &ecirc;tre
-command&eacute;s sur le site <a href="https://www.mikes-elektronikseite.de/midiseite.htm" target="_blank">www.mikes-elektronikseite.de</a> ou <a href="http://mbhp.coinoptech.com/" target="_blank">http://mbhp.coinoptech.com</a>.
+command&eacute;s sur le site <a href="https://www.mikes-elektronikseite.de/midiseite.htm" target="_blank">www.mikes-elektronikseite.de</a> ou <a href="https://modularaddict.com/shop-by-brand/midibox-ucapps-de" target="_blank">https://modularaddict.com/shop-by-brand/midibox-ucapps-de</a>.
 SmashTV propose &eacute;galement des kits complets pour les modules
 CORE/DINX4 et DOUTX4&nbsp;!!!</p>
                 <p class="INFO">Les prix et les
@@ -312,7 +312,7 @@ exemple&nbsp;"LED 3mm St <i>colour</i>"</td>
                     <tr>
                       <td class="TABCOLOR2">17 encoders</td>
                       <td class="TABCOLOR2">par
-exemple&nbsp;M-SW-ROT chez <a href="https://www.voti.nl/winkel/producten.html#M-SW-ROT" target="_blank">Voti</a> ou les encodeurs Bourns de <a href="http://mbhp.coinoptech.com" target="_blank">SmashTV's
+exemple&nbsp;M-SW-ROT chez <a href="https://www.voti.nl/winkel/producten.html#M-SW-ROT" target="_blank">Voti</a> ou les encodeurs Bourns de <a href="https://modularaddict.com/shop-by-brand/midibox-ucapps-de" target="_blank">SmashTV's
 Shop</a> </td>
                       <td class="TABCOLOR2">ca. 20 EUR</td>
                     </tr>
@@ -1010,7 +1010,7 @@ s&eacute;lectionn&eacute; de la piste en cours
 d'&eacute;dition sera
 jou&eacute;. Si vous pr&eacute;f&eacute;rez que le mode
 Solo affecte
-les 3 Layers d'une piste en Mode Drum, vous trouverez sur <a href="https://www.midibox.org/forum/index.php?topic=4239.msg28093#msg28093">ce
+les 3 Layers d'une piste en Mode Drum, vous trouverez sur <a href="https://forum.midibox.org/t/midibox-seq-v2-2/4233">ce
 post du forum MIDIbox</a> les modifications &agrave; faire
 dans l'application.<br>
 Notez que le comportement de ce bouton peut &ecirc;tre

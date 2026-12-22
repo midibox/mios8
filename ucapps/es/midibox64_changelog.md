@@ -123,7 +123,7 @@
   - Se ha integrado una funci&oacute;n&nbsp;MIDI Rx/Tx LED implementada por software
   - se ha actualizado el [Tutorial de MIDIbox64](midibox64_tutorial.html)
 - *V1.00*
-  - Se ha eliminado la parte del secuenciador y est&aacute; disponible ahora como aplicaci&oacute;n dedicada y mejorada (lee [este art&iacute;culo](http://forum.ucapps.de/cgi-bin/yabb/YaBB.cgi?board=news;action=display;num=1035749682))
+  - Se ha eliminado la parte del secuenciador y est&aacute; disponible ahora como aplicaci&oacute;n dedicada y mejorada (lee [este art&iacute;culo (copia antigua en archive.org)](https://web.archive.org/web/20260206081112/http://forum.ucapps.de/cgi-bin/yabb/YaBB.cgi?board=news;action=display;num=1035749682))
   - Tambi&eacute;n se ha separado la parte&nbsp;motorfader, <a href="mbhp_mf.html" target="_blank">ver descripci&oacute;n de m&oacute;dulo MF</a>
   - MIDIbox64 ahora soporta hasta 64 potes, 64 botones, 64 LEDs
   - Ahora

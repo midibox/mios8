@@ -13,7 +13,7 @@
 The latest release is Java V1.6, which is called "J2SE 6.0" at the sun website. The runtime environment (JRE) can be downloaded from <a href="https://java.sun.com" target="_blank">java.sun.com</a>. Here a <a href="https://www.oracle.com/technetwork/java/javase/downloads/index.html" target="_blank">direct link</a>. Note that the development kit (JDK) is only required, if you are planning to (re)compile java sources. As long as you only want to use precompiled java programs, then the JRE package is all you need.
 
 **Note:** MacOS users don't need to install Java, it's already pre-installed. But a separate MIDI driver is required as Apple's Java MIDI implementation doesn't support SysEx transfers!\
-Please download the latest and greatest MMJ driver from <a href="https://www.humatic.de/htools/mmj.htm" target="_blank">this location!</a>; copy the mmj.jar and libmmj.jnilib files to /Library/Java/Extensions - done!
+Please download the latest and greatest MMJ driver from <a href="https://web.archive.org/web/20181003153840/https://www.humatic.de/htools/mmj.htm" target="_blank">this location! (old copy from archive.org)</a>; copy the mmj.jar and libmmj.jnilib files to /Library/Java/Extensions - done!
 
 ## JSynthLib installation
 
@@ -59,6 +59,6 @@ Btw.: this solution also helps, if your MIDI interface is not multi client capab
 
 ## Java MIDI Bugs under various MacOS versions
 
-In the past we had many annoying issues with the MIDI support under MacOS! Actually always a third party driver like <a href="https://www.humatic.de/htools/mmj.htm" target="_blank">mmj</a> or <a href="http://www.mandolane.co.uk/swMandoMidi.html" target="_blank">Mandolane</a> was required to get SysEx communication running. With MacOS 10.7 (Lion) both drivers are not working properly anymore, and the integrated Apple solution doesn't support SysEx at all! Beeing a MacOS user by myself, these issues forced me to get rid of Java based solutions, and use <a href="https://juce.com/" target="_blank">Juce</a> as hardware independent platform instead. [MIOS Studio2](mios_studio.html) and the <a href="http://www.ctrlr.org" target="_blank">Ctrlr based MIDIbox Panels</a> are the first results!
+In the past we had many annoying issues with the MIDI support under MacOS! Actually always a third party driver like <a href="https://web.archive.org/web/20181003153840/https://www.humatic.de/htools/mmj.htm" target="_blank">mmj (old copy from archive.org)</a> or <a href="https://web.archive.org/web/20120513071545/http://www.mandolane.co.uk/swMandoMidi.html" target="_blank">Mandolane (old copy from archive.org)</a> was required to get SysEx communication running. With MacOS 10.7 (Lion) both drivers are not working properly anymore, and the integrated Apple solution doesn't support SysEx at all! Beeing a MacOS user by myself, these issues forced me to get rid of Java based solutions, and use <a href="https://juce.com/" target="_blank">Juce</a> as hardware independent platform instead. [MIOS Studio2](mios_studio.html) and the <a href="https://github.com/RomanKubiak/ctrlr" target="_blank">Ctrlr based MIDIbox Panels</a> are the first results!
 
 <!-- FOOTER -->
