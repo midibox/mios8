@@ -196,6 +196,8 @@ Note that the skills have been created and tested with Claude Code under MacOS. 
 
 **Note for MacOS users:** the application isn't signed with an Apple developer certificate, therefore MacOS will probably block it when you start it the first time. In this case open *System Settings -> Privacy & Security*, scroll down to the message about MIOS_Studio and click on *Open Anyway*. This has to be done only once for each downloaded version.
 
+**Note for Linux users:** unpack the package into a folder of your choice, open a terminal in this folder and enter `./install_desktop.sh` to add MIOS Studio to the application menu. Thereafter you can also pin it to the Ubuntu Dock: start MIOS Studio, right-click on the icon in the dock and select *Pin to Dash*. Please enter the command again if you've moved the folder. `./install_desktop.sh --uninstall` removes the menu entry.
+
 Older versions:
 - [MIOS_Studio_2_4_9 for 64bit Win7/Win10/Win11](mios_studio/MIOS_Studio_2_4_9.zip)
 - [MIOS_Studio_2_4_9_r3 for MacOS 10.9 (Mavericks) and higher, compatible with Intel and Apple Silicon](mios_studio/MIOS_Studio_2_4_9_r3.app.zip)
