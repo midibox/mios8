@@ -113,7 +113,8 @@ MIOS Studio supports following command line parameters:
 <div><pre style="margin-left:10px; font-size:8pt">
 --help                  this page
 --version               shows version number
---batch                 don't open GUI
+--batch                 don't open GUI (headless mode), exit code 1 on errors
+--headless              same as --batch
 --in=&lt;port&gt;             optional search string for MIDI IN port
 --out=&lt;port&gt;            optional search string for MIDI OUT port
 --device_id=&lt;id&gt;        sets the device id, should be done before upload if necessary
@@ -160,26 +161,60 @@ In order to simplify the access to the binary, just create following aliases (it
 
 By entering these aliases into your ~/.bash_profile, they will be available whenever a new terminal is opened.
 
+## Using MIOS Studio with AI Assistants
+
+AI coding assistants like [Claude Code](https://www.anthropic.com/claude-code) or [GitHub Copilot](https://github.com/features/copilot) are very good in calling command line tools and reading the output, but operating a GUI is cumbersome for them. Therefore the batch mode has been overworked in V2.4.10, so that an assistant can access your MIDIbox on a reliable way:
+- **Headless mode:** with *--batch* (or the new alias *--headless*) no window and no dialog will be opened anymore. E.g. an unknown MIDI port is now reported as an error message, previously a dialog blocked the run until somebody clicked on it.
+- **Exit code:** 0 if all jobs succeeded, 1 on errors (e.g. MIDI port or file not found, no response from the core, failed upload). After an error the remaining jobs are skipped.
+- **No endless waiting:** a file upload to SD Card is aborted if the core doesn't respond or reports an error.
+- **Console output under Windows:** the messages are now printed in the console from which MIOS Studio has been called.
+
+This is also useful for your own scripts, of course!
+
+In following example the assistant checks which application is running on which core module, and thereafter reads the network settings in the MIOS Terminal:
+<div><pre style="margin-left:10px; font-size:8pt">
+MIOS_Studio --batch --in="MIDIbox" --out="MIDIbox" --query
+MIOS_Studio --batch --in="MIDIbox" --out="MIDIbox" --terminal="network" --wait=2
+</pre></div>
+
+You don't need to know these commands, just describe in your own words what you want to achieve, e.g. "my MIDIbox doesn't get an IP address, please find out why". The <a href="https://github.com/midibox/mios32" target="_blank">MIOS32 repository</a> contains so called skills, which explain the usage of MIOS Studio to the assistant:
+- <a href="https://github.com/midibox/mios32/tree/master/.claude/skills/osc-setup" target="_blank">/osc-setup</a>: configures and debugs the Ethernet and OSC connection of a MIDIbox. Only MIOS Studio and the folder of this skill are required, not the complete repository.
+- <a href="https://github.com/midibox/mios32/tree/master/.claude/skills/device-upload" target="_blank">/device-upload</a>: uploads a firmware after it has been tested in a virtual prototype, and after the board type of the connected core has been checked.
+- <a href="https://github.com/midibox/mios32/tree/master/.claude/skills/mios-studio" target="_blank">/mios-studio</a>: for developers who want to build, test or enhance MIOS Studio itself.
+
+**IMPORTANT:** an assistant which has access to MIOS Studio can also change files on the SD Card or upload a firmware. Check the commands before you allow them, and never let it upload a .hex file which has been built for a different core module!
+
+Note that the skills have been created and tested with Claude Code under MacOS. They should also work with GitHub Copilot, but this is untested so far; feedback is welcome. More informations about the development with AI assistants can be found in the chapter "AI Assistants" of the [MIOS32 C page](mios32_c.html).
+
 ## Download
 
-- [MIOS_Studio_2_4_9 for 64bit Win7/Win10/Win11](mios_studio/MIOS_Studio_2_4_9.zip)
-- [MIOS_Studio_2_4_9_r2 for MacOS 10.9 (Mavericks) and higher, compatible with Intel and Apple Silicon](mios_studio/MIOS_Studio_2_4_9_r3.app.zip)
-- [MIOS_Studio_2_4_9 for 64bit Linux (compiled under Ubuntu)](mios_studio/MIOS_Studio_2_4_9.tar.gz)
+- [MIOS_Studio_2_4_10 for 64bit Windows](mios_studio/MIOS_Studio_2_4_10.zip)
+- [MIOS_Studio_2_4_10 for MacOS 13 (Ventura) and higher, compatible with Intel and Apple Silicon](mios_studio/MIOS_Studio_2_4_10.app.zip)
+- [MIOS_Studio_2_4_10 for 64bit Linux (compiled under Ubuntu 24.04)](mios_studio/MIOS_Studio_2_4_10.tar.gz)
+
+**Note for Windows users:** MIOS_Studio_2_4_10 requires the <a href="https://aka.ms/vs/17/release/vc_redist.x64.exe" target="_blank">Microsoft Visual C++ Redistributable 2015-2022 (x64)</a>. If it isn't installed on your computer yet, Windows will report a missing DLL (e.g. VCRUNTIME140.dll) when you start the application.
+
+**Note for MacOS users:** the application isn't signed with an Apple developer certificate, therefore MacOS will probably block it when you start it the first time. In this case open *System Settings -> Privacy & Security*, scroll down to the message about MIOS_Studio and click on *Open Anyway*. This has to be done only once for each downloaded version.
 
 Older versions:
+- [MIOS_Studio_2_4_9 for 64bit Win7/Win10/Win11](mios_studio/MIOS_Studio_2_4_9.zip)
+- [MIOS_Studio_2_4_9_r3 for MacOS 10.9 (Mavericks) and higher, compatible with Intel and Apple Silicon](mios_studio/MIOS_Studio_2_4_9_r3.app.zip)
+- [MIOS_Studio_2_4_9 for 64bit Linux (compiled under Ubuntu 18.04)](mios_studio/MIOS_Studio_2_4_9.tar.gz)
 - [MIOS_Studio_2_4_8 for Win7/Win10](mios_studio/MIOS_Studio_2_4_8.zip)
 - [MIOS_Studio_2_4_8 for 64bit MacOS 10.8 (Mountain Lion)](mios_studio/MIOS_Studio_2_4_8.app.zip)
 - [MIOS_Studio_2_4_8 for Linux (compiled under Ubuntu)](mios_studio/MIOS_Studio_2_4_8.tar.gz)
 
 ## Source Code
 
-The source code is available in the <a href="https://github.com/midibox/mios32/tree/master/tools/mios_studio" target="_blank">GIT Repository</a>. It requires the Juce v2 release to compile; just unpack the files under <a href="https://github.com/midibox/mios32/tree/master/tools/mios_studio" target="_blank">tools/juce/unpack_me.zip</a>
+The source code is available in the <a href="https://github.com/midibox/mios32/tree/master/tools/mios_studio" target="_blank">GIT Repository</a>. It requires JUCE 7.0.8 to compile, which can be downloaded from the <a href="https://github.com/juce-framework/JUCE/releases" target="_blank">JUCE release page</a>. The build steps for MacOS, Linux and Windows are described in the <a href="https://github.com/midibox/mios32/blob/master/tools/mios_studio/README.md" target="_blank">README.md</a> file.
 
 ## Known Issues
 
 Firstly it should be highlighted, that the Juce based MIOS Studio 2 solved all MIDI uploading issues of V1 which were mainly related to the MIDI API of Java implemented by Sun and Apple (or third party vendors)!
 
-Currently there is only one known issue:
+Currently there are following known issues:
+- **MacOS:** MIOS Studio is blocked when it's started the first time, because the application isn't signed with an Apple developer certificate.\
+  **Workaround:** open *System Settings -> Privacy & Security*, scroll down to the message about MIOS_Studio and click on *Open Anyway* (see also the note in the [Download](#download) section).
 - **Windows7 64bit:** the SysEx communication gets stucked if a MIOS32 core opens more than one USB port (like MIDIbox SEQ V4).\
   **Workarounds** ensure that your are using MIOS32 Bootloader V1.010 or higher, and install the [GM5 device driver](mios32_download.html). Alternatively you could install the Korg USB driver as reported <a href="https://forum.midibox.org/t/alternative-usb-midi-driver-for-windows-7-64bit/15812" target="_blank">here</a>, but the GM5 driver seems to be better.
 
