@@ -355,6 +355,8 @@ This is highly appreciated, and especially supported for MIOS32 applications! Th
 
 These skills will be continuously enhanced with the knowledge of the authors, which is otherwise hidden in old forum threads, in the sources and in our heads. This way I want to keep the value of the MIDIbox projects, although the hardware is a bit outdated today.
 
+Did you create something useful this way? Then please share it! I'm not always able to review and integrate all contributions into the official repository in a timely manner, therefore the page [Beyond the Repo](beyond_the_repo.html) collects them: open pull requests, forks with modified applications, and new applications which have been written from scratch for MIOS32. So other users can find your project, try it out and give you feedback. Note that the entries are not tested by me, each project is maintained by its author. The page also explains [how to get listed](beyond_the_repo.html#how-to-get-listed), and it contains an introduction for users who are [new to GitHub](beyond_the_repo.html#new-to-github); the AI assistants can help you with this part as well.
+
 ## Questions & Answers Addendum
 
 This Addendum is now part of the <a href="https://www.midibox.org/dokuwiki/doku.php?id=mios_faq" target="_blank">MIDIbox Wiki</a>. Note that it has been written for MIOS8 based designs, it doesn't consider MIOS32.
