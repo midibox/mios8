@@ -1,0 +1,1 @@
+A MIDI synthesizer firmware (MIOS8, PIC18F4685, assembler) which turns C64 sound chips (SID 6581, 8580/6582, SwinSID, FPGASID) into a Lead, Bassline, Drum or Multi instrument: one core module drives two SIDs, up to four cores are linked over CAN and play as one ensemble.

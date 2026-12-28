@@ -1,0 +1,8 @@
+# flash: application code 0x3500-0x16fff (below: MIOS8, setup tables, MBNet clone code; above: filter table)
+# ram: 0x000-0xcff incl. MIOS8, see ram_map.txt; eeprom: internal EEPROM; messages: of gpasm
+setup_6581 flash_used=75460 flash_total=80640 ram_used=3276 ram_total=3328 eeprom_used=770 eeprom_total=1024 errors=0 warnings=0 messages=867
+setup_8580 flash_used=75460 flash_total=80640 ram_used=3276 ram_total=3328 eeprom_used=770 eeprom_total=1024 errors=0 warnings=0 messages=867
+setup_mb6582 flash_used=75780 flash_total=80640 ram_used=3276 ram_total=3328 eeprom_used=770 eeprom_total=1024 errors=0 warnings=0 messages=868
+setup_sammich_sid flash_used=75454 flash_total=80640 ram_used=3276 ram_total=3328 eeprom_used=770 eeprom_total=1024 errors=0 warnings=0 messages=865
+setup_tk flash_used=76268 flash_total=80640 ram_used=3276 ram_total=3328 eeprom_used=770 eeprom_total=1024 errors=0 warnings=0 messages=899
+setup_tk2 flash_used=75942 flash_total=80640 ram_used=3276 ram_total=3328 eeprom_used=770 eeprom_total=1024 errors=0 warnings=0 messages=869

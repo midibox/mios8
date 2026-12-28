@@ -1,0 +1,4 @@
+  ok      bank1__v2_vintage_bank.syx: 128 of 128 patch dumps have the right length and checksum
+  ok      bank2__tk2_soundbank.syx: 128 of 128 patch dumps have the right length and checksum
+  ok      bank3__127_arps.syx: 128 of 128 patch dumps have the right length and checksum
+  ok      bank4__Midibox_SammichSiD_Patches-chiptraxxx.syx: 128 of 128 patch dumps have the right length and checksum

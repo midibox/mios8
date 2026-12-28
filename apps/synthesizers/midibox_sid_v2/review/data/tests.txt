@@ -1,0 +1,8 @@
+# results of the checks run for this review (gpasm builds in a temporary folder)
+# generated=2026-12-28
+# level|test|result|note
+compile|build|passed|2s
+compile|memcheck|passed|0s
+compile|reference|passed|0s
+compile|options|passed|10s
+compile|presets|passed|0s

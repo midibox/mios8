@@ -1,0 +1,8 @@
+  ok      make: exit code 0
+  ok      setup_6581.hex: 0 errors, 0 warnings, 867 messages
+  ok      setup_8580.hex: 0 errors, 0 warnings, 867 messages
+  ok      setup_mb6582.hex: 0 errors, 0 warnings, 868 messages
+  ok      setup_sammich_sid.hex: 0 errors, 0 warnings, 865 messages
+  ok      setup_tk.hex: 0 errors, 0 warnings, 899 messages
+  ok      setup_tk2.hex: 0 errors, 0 warnings, 869 messages
+  ok      sid_filter_table.hex: 0 errors, 0 warnings, 0 messages

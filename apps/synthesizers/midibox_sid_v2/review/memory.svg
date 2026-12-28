@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="434" viewBox="0 0 820 434" role="img" aria-labelledby="t d">
+<title id="t">Memory consumption</title>
+<desc id="d">Flash used per setup file, RAM and EEPROM, drawn from measured values.</desc>
+<style>
+  svg { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+  .bg { fill: #ffffff; }
+  .title { font-size: 20px; font-weight: 600; fill: #191919; }
+  .sub, .note { font-size: 12px; fill: #666666; }
+  .core { font-size: 15px; font-weight: 600; fill: #191919; }
+  .label, .fig, .state { font-size: 13px; fill: #191919; }
+  .fig { font-variant-numeric: tabular-nums; }
+  .track { fill: #d6e6f9; }
+  .fill-ok { fill: #257de0; }
+  .fill-warn, .icon-warn { fill: #fbb315; }
+  .fill-crit, .icon-crit { fill: #dc3c3d; }
+  @media (prefers-color-scheme: dark) {
+    .bg { fill: #191919; }
+    .title, .core, .label, .fig, .state { fill: #efefef; }
+    .sub, .note { fill: #9c9c9c; }
+    .track { fill: #1f3a5c; }
+    .fill-ok { fill: #338ced; }
+  }
+</style>
+<rect class="bg" width="100%" height="100%" rx="8"/>
+<text class="title" x="24" y="34">Memory consumption</text>
+<text class="sub" x="24" y="56">Measured on 2026-12-28 for commit e447364c, built with gpasm 1.5.2</text>
+<text class="core" x="24" y="100">Flash: application code (0x3500-0x16fff), per setup file</text>
+<g><title>setup_6581 Flash: application code (0x3500-0x16fff), per setup file: 73.7 of 78.8 KB used (94 %), 5.1 KB free</title>
+  <text class="label" x="24" y="127">setup_6581</text>
+  <rect class="track" x="150" y="118" width="340" height="12" rx="6"/>
+  <rect class="fill-warn" x="150" y="118" width="318.2" height="12" rx="6"/>
+  <text class="fig" x="506" y="127">73.7 / 78.8 KB · 94 %</text>
+  <text class="state" x="690" y="127"><tspan class="icon-warn">▲</tspan> nearly full</text>
+</g>
+<g><title>setup_8580 Flash: application code (0x3500-0x16fff), per setup file: 73.7 of 78.8 KB used (94 %), 5.1 KB free</title>
+  <text class="label" x="24" y="157">setup_8580</text>
+  <rect class="track" x="150" y="148" width="340" height="12" rx="6"/>
+  <rect class="fill-warn" x="150" y="148" width="318.2" height="12" rx="6"/>
+  <text class="fig" x="506" y="157">73.7 / 78.8 KB · 94 %</text>
+  <text class="state" x="690" y="157"><tspan class="icon-warn">▲</tspan> nearly full</text>
+</g>
+<g><title>setup_mb6582 Flash: application code (0x3500-0x16fff), per setup file: 74.0 of 78.8 KB used (94 %), 4.7 KB free</title>
+  <text class="label" x="24" y="187">setup_mb6582</text>
+  <rect class="track" x="150" y="178" width="340" height="12" rx="6"/>
+  <rect class="fill-warn" x="150" y="178" width="319.5" height="12" rx="6"/>
+  <text class="fig" x="506" y="187">74.0 / 78.8 KB · 94 %</text>
+  <text class="state" x="690" y="187"><tspan class="icon-warn">▲</tspan> nearly full</text>
+</g>
+<g><title>setup_sammich_sid Flash: application code (0x3500-0x16fff), per setup file: 73.7 of 78.8 KB used (94 %), 5.1 KB free</title>
+  <text class="label" x="24" y="217">setup_sammich_sid</text>
+  <rect class="track" x="150" y="208" width="340" height="12" rx="6"/>
+  <rect class="fill-warn" x="150" y="208" width="318.1" height="12" rx="6"/>
+  <text class="fig" x="506" y="217">73.7 / 78.8 KB · 94 %</text>
+  <text class="state" x="690" y="217"><tspan class="icon-warn">▲</tspan> nearly full</text>
+</g>
+<g><title>setup_tk Flash: application code (0x3500-0x16fff), per setup file: 74.5 of 78.8 KB used (95 %), 4.3 KB free</title>
+  <text class="label" x="24" y="247">setup_tk</text>
+  <rect class="track" x="150" y="238" width="340" height="12" rx="6"/>
+  <rect class="fill-warn" x="150" y="238" width="321.6" height="12" rx="6"/>
+  <text class="fig" x="506" y="247">74.5 / 78.8 KB · 95 %</text>
+  <text class="state" x="690" y="247"><tspan class="icon-warn">▲</tspan> nearly full</text>
+</g>
+<g><title>setup_tk2 Flash: application code (0x3500-0x16fff), per setup file: 74.2 of 78.8 KB used (94 %), 4.6 KB free</title>
+  <text class="label" x="24" y="277">setup_tk2</text>
+  <rect class="track" x="150" y="268" width="340" height="12" rx="6"/>
+  <rect class="fill-warn" x="150" y="268" width="320.2" height="12" rx="6"/>
+  <text class="fig" x="506" y="277">74.2 / 78.8 KB · 94 %</text>
+  <text class="state" x="690" y="277"><tspan class="icon-warn">▲</tspan> nearly full</text>
+</g>
+<text class="core" x="24" y="322">Data memory, the same for all setups</text>
+<g><title>RAM Data memory, the same for all setups: 3.2 of 3.2 KB used (98 %), 0.1 KB free</title>
+  <text class="label" x="24" y="349">RAM</text>
+  <rect class="track" x="150" y="340" width="340" height="12" rx="6"/>
+  <rect class="fill-crit" x="150" y="340" width="334.7" height="12" rx="6"/>
+  <text class="fig" x="506" y="349">3.2 / 3.2 KB · 98 %</text>
+  <text class="state" x="690" y="349"><tspan class="icon-crit">■</tspan> full</text>
+</g>
+<g><title>EEPROM (internal) Data memory, the same for all setups: 0.8 of 1 KB used (75 %), 0.2 KB free</title>
+  <text class="label" x="24" y="379">EEPROM (internal)</text>
+  <rect class="track" x="150" y="370" width="340" height="12" rx="6"/>
+  <rect class="fill-ok" x="150" y="370" width="255.7" height="12" rx="6"/>
+  <text class="fig" x="506" y="379">0.8 / 1 KB · 75 %</text>
+</g>
+<text class="note" x="24" y="414">Bars: used part of each memory region. RAM includes MIOS8; the filter table (4 KB at 0x17000) is not part of the flash bars.</text>
+</svg>

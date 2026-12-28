@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="634" viewBox="0 0 960 634" role="img" aria-labelledby="t d">
+<title id="t">MIDIbox SID V2 - what it is</title>
+<desc id="d">Purpose, main features and hardware of the MIDIbox SID V2 synthesizer.</desc>
+<style>
+  svg { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+  .bg { fill: #ffffff; }
+  .title { font-size: 20px; font-weight: 600; fill: #191919; }
+  .s { font-size: 12px; fill: #666666; } .sub { font-size: 13px; fill: #666666; }
+  .h { font-size: 15px; font-weight: 600; fill: #191919; }
+  .bt { font-size: 13px; font-weight: 600; fill: #191919; }
+  .t { font-size: 12px; fill: #191919; }
+  .sep { stroke: #e3e3e3; stroke-width: 1; }
+  .b0 { fill: none; stroke: #999999; stroke-width: 1.5; }
+  .b1 { fill: #257de0; stroke: #257de0; fill-opacity: 0.08; stroke-width: 1.5; }
+  .b2 { fill: #f47230; stroke: #f47230; fill-opacity: 0.08; stroke-width: 1.5; }
+  .b3 { fill: #00b894; stroke: #00b894; fill-opacity: 0.08; stroke-width: 1.5; }
+  .b4 { fill: #f2a600; stroke: #f2a600; fill-opacity: 0.08; stroke-width: 1.5; }
+  .b5 { fill: #ee7fac; stroke: #ee7fac; fill-opacity: 0.08; stroke-width: 1.5; }
+  .b6 { fill: #008a17; stroke: #008a17; fill-opacity: 0.08; stroke-width: 1.5; }
+  .badge { fill: #191919; } .bn { font-size: 12px; font-weight: 600; fill: #ffffff; }
+  .arrow { stroke: #666666; stroke-width: 2; fill: none; } .head { fill: #666666; }
+  @media (prefers-color-scheme: dark) {
+    .bg { fill: #191919; } .title, .h, .bt, .t { fill: #efefef; } .s, .sub { fill: #9c9c9c; }
+    .sep { stroke: #3a3a3a; } .b0 { stroke: #777777; }
+    .b1 { fill: #338ced; stroke: #338ced; }
+    .b2 { fill: #e76624; stroke: #e76624; }
+    .b3 { fill: #00a888; stroke: #00a888; }
+    .b4 { fill: #d28e05; stroke: #d28e05; }
+    .b5 { fill: #e24d8b; stroke: #e24d8b; }
+    .b6 { fill: #0aac23; stroke: #0aac23; }
+    .badge { fill: #efefef; } .bn { fill: #191919; } .arrow { stroke: #9c9c9c; } .head { fill: #9c9c9c; }
+  }
+</style>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="head" d="M0,0 L10,5 L0,10 z"/></marker></defs>
+<rect class="bg" width="100%" height="100%" rx="8"/>
+<text class="title" x="30" y="40">MIDIbox SID V2 - what it is</text>
+<text class="sub" x="30" y="64">A MIDI synthesizer which plays real C64 sound chips (SID), running on up to four MIOS8 core modules.</text>
+<text class="h" x="30" y="100">Main features (blue)</text>
+<rect class="b1" x="30" y="112" width="216" height="94" rx="6"/>
+<text class="bt" x="42" y="134">Lead engine</text>
+<text class="t" x="42" y="153">stereo sound, 6 oscillators</text>
+<text class="t" x="42" y="170">6 LFOs, 2 envelopes</text>
+<text class="t" x="42" y="187">8 modulation paths</text>
+<rect class="b1" x="258" y="112" width="216" height="94" rx="6"/>
+<text class="bt" x="270" y="134">Bassline engine</text>
+<text class="t" x="270" y="153">2 basslines, left and right</text>
+<text class="t" x="270" y="170">8 sequences of 16 steps</text>
+<text class="t" x="270" y="187">accent and slide</text>
+<rect class="b1" x="486" y="112" width="216" height="94" rx="6"/>
+<text class="bt" x="498" y="134">Drum engine</text>
+<text class="t" x="498" y="153">16 instruments, 20 models</text>
+<text class="t" x="498" y="170">8 sequences, 8 tracks</text>
+<rect class="b1" x="714" y="112" width="216" height="94" rx="6"/>
+<text class="bt" x="726" y="134">Multi engine</text>
+<text class="t" x="726" y="153">6 instruments, polyphonic</text>
+<text class="t" x="726" y="170">2 LFOs, envelope and</text>
+<text class="t" x="726" y="187">wavetable per voice</text>
+<rect class="b1" x="30" y="218" width="216" height="94" rx="6"/>
+<text class="bt" x="42" y="240">Ensembles</text>
+<text class="t" x="42" y="259">patches, MIDI channels, splits</text>
+<text class="t" x="42" y="276">and clock of all four cores</text>
+<text class="t" x="42" y="293">128 on a BankStick</text>
+<rect class="b1" x="258" y="218" width="216" height="94" rx="6"/>
+<text class="bt" x="270" y="240">Modulation</text>
+<text class="t" x="270" y="259">wavetables, arpeggiators,</text>
+<text class="t" x="270" y="276">portamento, pitch bend,</text>
+<text class="t" x="270" y="293">synced to the MIDI clock</text>
+<rect class="b1" x="486" y="218" width="216" height="94" rx="6"/>
+<text class="bt" x="498" y="240">Superpoly mode</text>
+<text class="t" x="498" y="259">Lead voices spread</text>
+<text class="t" x="498" y="276">over several cores</text>
+<rect class="b1" x="714" y="218" width="216" height="94" rx="6"/>
+<text class="bt" x="726" y="240">SID player</text>
+<text class="t" x="726" y="259">C64 tunes from a computer</text>
+<text class="t" x="726" y="276">over the ASID protocol</text>
+<text class="h" x="30" y="350">Hardware</text>
+<rect class="b2" x="30" y="364" width="270" height="136" rx="6"/>
+<text class="bt" x="42" y="386">Control (orange)</text>
+<text class="t" x="42" y="405">MIDI IN: notes, CC, NRPN, SysEx, clock</text>
+<text class="t" x="42" y="422">control surface: LCD, encoders,</text>
+<text class="t" x="42" y="439">buttons, LED matrix (master only)</text>
+<text class="t" x="42" y="456">up to 5 knobs or CV inputs (J5)</text>
+<text class="t" x="42" y="473">Ctrlr editor panels on a computer</text>
+<rect class="b0" x="340" y="364" width="280" height="136" rx="6"/>
+<text class="bt" x="352" y="386">MIOS8 core modules</text>
+<text class="t" x="352" y="405">PIC18F4685, firmware in assembler</text>
+<text class="t" x="352" y="422">1 master core</text>
+<text class="t" x="352" y="439">up to 3 slave cores, linked via</text>
+<text class="t" x="352" y="456">MBNet (CAN)</text>
+<text class="t" x="352" y="473">e.g. as MB-6582 or sammichSID</text>
+<rect class="b3" x="660" y="364" width="270" height="136" rx="6"/>
+<text class="bt" x="672" y="386">Sound and outputs (aqua)</text>
+<text class="t" x="672" y="405">2 SIDs per core, up to 8 in total</text>
+<text class="t" x="672" y="422">6581, 8580/6582, SwinSID, FPGASID</text>
+<text class="t" x="672" y="439">8 CV outputs per core (AOUT)</text>
+<text class="t" x="672" y="456">8 gates or switches</text>
+<text class="t" x="672" y="473">for external filters and synths</text>
+<rect class="b4" x="340" y="546" width="280" height="62" rx="6"/>
+<text class="bt" x="352" y="568">BankSticks (yellow)</text>
+<text class="t" x="352" y="587">7 for patches, 1 for ensembles</text>
+<line class="arrow" x1="302" y1="432" x2="338" y2="432" marker-end="url(#ah)" marker-start="url(#ah)"/>
+<line class="arrow" x1="622" y1="432" x2="658" y2="432" marker-end="url(#ah)"/>
+<line class="arrow" x1="480" y1="502" x2="480" y2="544" marker-end="url(#ah)" marker-start="url(#ah)"/>
+<text class="s" x="30" y="560">Sources: README.md, setup_*.asm,</text>
+<text class="s" x="30" y="577">src/app_defines.h, src/sid_dmodel.inc,</text>
+<text class="s" x="30" y="594">ucapps/midibox_sid.md</text>
+</svg>

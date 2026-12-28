@@ -1,0 +1,8 @@
+Reference: the .hex files in the application folder (local files, not in git)
+  ok      setup_6581.hex: same content as the file of 2023-10-28
+  ok      setup_8580.hex: same content as the file of 2023-10-28
+  ok      setup_mb6582.hex: same content as the file of 2023-10-28
+  ok      setup_sammich_sid.hex: same content as the file of 2023-10-28
+  ok      setup_tk.hex: same content as the file of 2023-10-28
+  ok      setup_tk2.hex: same content as the file of 2023-10-28
+  ok      sid_filter_table.hex: same content as the file of 2023-10-28

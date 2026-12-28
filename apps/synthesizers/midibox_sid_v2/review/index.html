@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MIDIbox SID V2 - Review</title>
+<style>
+  body { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; margin: 0 auto; padding: 24px; max-width: 1000px; background: #f4f4f4; color: #191919; font-size: 15px; line-height: 1.5; }
+  h1 { font-size: 26px; } h2 { font-size: 20px; margin-top: 36px; } h3 { font-size: 16px; }
+  p.img img { display: block; max-width: 100%; height: auto; }
+  table { border-collapse: collapse; font-size: 13px; background: #ffffff; margin: 8px 0 16px 0; }
+  td, th { border: 1px solid #dddddd; padding: 6px 10px; text-align: left; vertical-align: top; }
+  th { background: #f0f0f0; }
+  td:first-child { white-space: nowrap; }
+  code { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 13px; background: #e9e9e9; padding: 1px 4px; border-radius: 4px; white-space: nowrap; }
+  pre { background: #ffffff; border: 1px solid #dddddd; padding: 8px 10px; overflow-x: auto; }
+  pre code { background: none; padding: 0; white-space: pre; font-size: 12px; }
+  details { margin: 4px 0; } summary { cursor: pointer; }
+  a { color: #1a6fcf; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #0f0f0f; color: #efefef; }
+    table { background: #191919; } th { background: #222222; }
+    td, th { border-color: #3a3a3a; }
+    code { background: #2a2a2a; }
+    pre { background: #191919; border-color: #3a3a3a; } pre code { background: none; }
+    a { color: #5aa2f0; }
+  }
+</style>
+</head>
+<body>
+<h1>MIDIbox SID V2 - Review</h1>
+<p>A MIDI synthesizer firmware (MIOS8, PIC18F4685, assembler) which turns C64 sound chips (SID 6581, 8580/6582, SwinSID, FPGASID) into a Lead, Bassline, Drum or Multi instrument: one core module drives two SIDs, up to four cores are linked over CAN and play as one ensemble.</p>
+<p>Measured 2026-12-28, commit <code>e447364c</code> · AI part 2026-12-28, commit <code>e447364c</code></p>
+<h2>Checklist</h2>
+<table>
+<tr><th>Result</th><th>Test</th><th>Checks</th><th>Note</th></tr>
+<tr><td>✅ passed</td><td><code>compile/build</code></td><td>all setup files: no gpasm errors or warnings</td><td>2s, 8 of 8 checks ok</td></tr>
+<tr><td>✅ passed</td><td><code>compile/memcheck</code></td><td>flash limits, fixed addresses, 64k page rules of the tables, internal EEPROM</td><td>0s, 36 of 36 checks ok</td></tr>
+<tr><td>⬜ not available</td><td><code>compile/static_check</code></td><td>each gpasm message against a baseline; new messages fail</td><td>not written yet</td></tr>
+<tr><td>⬜ not available</td><td><code>virtual/boot</code></td><td>emulated core: boot, LCD message, a button press, MIDI note to SID registers</td><td>not written yet</td></tr>
+<tr><td>⬜ not available</td><td><code>device/boot</code></td><td>physical core (MIOS Studio): upload, boot message, SysEx ping</td><td>not written yet</td></tr>
+<tr><td>✅ passed</td><td><code>compile/reference</code></td><td>-</td><td>additional test, 0s, 7 of 7 checks ok</td></tr>
+<tr><td>✅ passed</td><td><code>compile/options</code></td><td>-</td><td>additional test, 10s, 22 of 22 checks ok</td></tr>
+<tr><td>✅ passed</td><td><code>compile/presets</code></td><td>-</td><td>additional test, 0s, 4 of 4 checks ok</td></tr>
+</table>
+<p>5 expected · 5 passed · 0 failed · 3 not run</p>
+<details><summary>Output of <code>compile/build</code>: passed</summary>
+<pre><code>  ok      make: exit code 0
+  ok      setup_6581.hex: 0 errors, 0 warnings, 867 messages
+  ok      setup_8580.hex: 0 errors, 0 warnings, 867 messages
+  ok      setup_mb6582.hex: 0 errors, 0 warnings, 868 messages
+  ok      setup_sammich_sid.hex: 0 errors, 0 warnings, 865 messages
+  ok      setup_tk.hex: 0 errors, 0 warnings, 899 messages
+  ok      setup_tk2.hex: 0 errors, 0 warnings, 869 messages
+  ok      sid_filter_table.hex: 0 errors, 0 warnings, 0 messages</code></pre>
+</details>
+<details><summary>Output of <code>compile/memcheck</code>: passed</summary>
+<pre><code>setup_6581:
+  ok      code ends at 0x15bc3, below the filter table at 0x17000 (5180 bytes free)
+  ok      button and LED tables end at 0x3209, below the encoder table at 0x3280
+  ok      MBNet clone code at 0x3300 ends at 0x3481, below 0x3500
+  ok      menu tables end at 0x0a9ba, inside the lower 64k
+  ok      drum models at 0x15744, inside the upper 64k
+  ok      internal EEPROM: 770 of 1024 bytes
+setup_8580:
+  ok      code ends at 0x15bc3, below the filter table at 0x17000 (5180 bytes free)
+  ok      button and LED tables end at 0x3205, below the encoder table at 0x3280
+  ok      MBNet clone code at 0x3300 ends at 0x3481, below 0x3500
+  ok      menu tables end at 0x0a9ba, inside the lower 64k
+  ok      drum models at 0x15744, inside the upper 64k
+  ok      internal EEPROM: 770 of 1024 bytes
+setup_mb6582:
+  ok      code ends at 0x15d03, below the filter table at 0x17000 (4860 bytes free)
+  ok      button and LED tables end at 0x3205, below the encoder table at 0x3280
+  ok      MBNet clone code at 0x3300 ends at 0x3481, below 0x3500
+  ok      menu tables end at 0x0aafa, inside the lower 64k
+  ok      drum models at 0x15884, inside the upper 64k
+  ok      internal EEPROM: 770 of 1024 bytes
+setup_sammich_sid:
+  ok      code ends at 0x15bbd, below the filter table at 0x17000 (5186 bytes free)
+  ok      button and LED tables end at 0x3205, below the encoder table at 0x3280
+  ok      MBNet clone code at 0x3300 ends at 0x3481, below 0x3500
+  ok      menu tables end at 0x0a9c4, inside the lower 64k
+  ok      drum models at 0x1573e, inside the upper 64k
+  ok      internal EEPROM: 770 of 1024 bytes
+setup_tk:
+  ok      code ends at 0x15eeb, below the filter table at 0x17000 (4372 bytes free)
+  ok      button and LED tables end at 0x31c9, below the encoder table at 0x3280
+  ok      MBNet clone code at 0x3300 ends at 0x3481, below 0x3500
+  ok      menu tables end at 0x0abb2, inside the lower 64k
+  ok      drum models at 0x15a6c, inside the upper 64k
+  ok      internal EEPROM: 770 of 1024 bytes
+setup_tk2:
+  ok      code ends at 0x15da5, below the filter table at 0x17000 (4698 bytes free)
+  ok      button and LED tables end at 0x3205, below the encoder table at 0x3280
+  ok      MBNet clone code at 0x3300 ends at 0x3481, below 0x3500
+  ok      menu tables end at 0x0ab94, inside the lower 64k
+  ok      drum models at 0x15926, inside the upper 64k
+  ok      internal EEPROM: 770 of 1024 bytes</code></pre>
+</details>
+<details><summary>Output of <code>compile/reference</code>: passed</summary>
+<pre><code>Reference: the .hex files in the application folder (local files, not in git)
+  ok      setup_6581.hex: same content as the file of 2023-10-28
+  ok      setup_8580.hex: same content as the file of 2023-10-28
+  ok      setup_mb6582.hex: same content as the file of 2023-10-28
+  ok      setup_sammich_sid.hex: same content as the file of 2023-10-28
+  ok      setup_tk.hex: same content as the file of 2023-10-28
+  ok      setup_tk2.hex: same content as the file of 2023-10-28
+  ok      sid_filter_table.hex: same content as the file of 2023-10-28</code></pre>
+</details>
+<details><summary>Output of <code>compile/options</code>: passed</summary>
+<pre><code>One build per option of the setup files (checks that it assembles, not that it works)
+  ok      setup_6581 with DEFAULT_ENABLE_FPGASID=1 (code ends at 0x15c8f)
+  ok      setup_8580 with DEFAULT_ENABLE_SWINSID=1 (code ends at 0x15d77)
+  ok      setup_6581 with DEFAULT_ENABLE_UPPER_WAVEFORMS=1 (code ends at 0x15b6f)
+  ok      setup_6581 with DEFAULT_J5_FUNCTION=1 (code ends at 0x15bcf)
+  ok      setup_6581 with DEFAULT_J5_FUNCTION=2 (code ends at 0x15bc9)
+  ok      setup_6581 with DEFAULT_J5_FUNCTION=3 AOUT_INTERFACE_TYPE=1 (code ends at 0x15c87)
+  ok      setup_6581 with AOUT_INTERFACE_TYPE=1 (code ends at 0x15c79)
+  ok      setup_6581 with AOUT_INTERFACE_TYPE=2 (code ends at 0x15c4b)
+  ok      setup_6581 with AOUT_INTERFACE_TYPE=3 (code ends at 0x15c55)
+  ok      setup_6581 with DEFAULT_EXT_SWITCH_DOUT=1 (code ends at 0x15bcd)
+  ok      setup_6581 with CS_MENU_DISPLAYED_ITEMS=4 (code ends at 0x15bbf)
+  ok      setup_6581 with CS_MENU_DISPLAYED_ITEMS=10 (code ends at 0x15bf3)
+  ok      setup_6581 with DEFAULT_LCD_LINES=4 (code ends at 0x15b83)
+  ok      setup_6581 with DEFAULT_LCD_PRINT_CURSOR=1 (code ends at 0x15bcb)
+  ok      setup_6581 with CS_MENU_USE_INCDEC_BUTTONS=1 (code ends at 0x15bb5)
+  ok      setup_6581 with DEFAULT_ENS_BS_CS=-1 (code ends at 0x15b31)
+  ok      setup_6581 with DEFAULT_CC32_FILTER=1 (code ends at 0x15bcb)
+  ok      setup_6581 with DEFAULT_TESTMODE_ENC_SPEED=1 (code ends at 0x15991)
+  ok      setup_6581 with DEFAULT_SHIFT_SPEED_CONTROL_MODE=1 (code ends at 0x15bc7)
+  ok      setup_6581 with DEFAULT_DISABLE_EDIT_STORE_FUNCTION=1 (code ends at 0x15bc5)
+  ok      setup_sammich_sid with DEFAULT_LEDMATRIX_MODE=2 (code ends at 0x15bbd)
+  ok      setup_tk2 with DEFAULT_ENABLE_FPGASID=1 (code ends at 0x15e71)</code></pre>
+</details>
+<details><summary>Output of <code>compile/presets</code>: passed</summary>
+<pre><code>  ok      bank1__v2_vintage_bank.syx: 128 of 128 patch dumps have the right length and checksum
+  ok      bank2__tk2_soundbank.syx: 128 of 128 patch dumps have the right length and checksum
+  ok      bank3__127_arps.syx: 128 of 128 patch dumps have the right length and checksum
+  ok      bank4__Midibox_SammichSiD_Patches-chiptraxxx.syx: 128 of 128 patch dumps have the right length and checksum</code></pre>
+</details>
+<h2>Findings</h2>
+<ul>
+<li>⬜ 3 of 8 tests didn't run: <code>compile/static_check</code>, <code>virtual/boot</code>, <code>device/boot</code>.</li>
+<li>⚠️ Memory nearly full (≥ 90 %), all 6 setups: flash 94-95 % (4.3-5.1 KB free below the filter table), RAM 98 % (52 bytes free, in small gaps).</li>
+<li>ℹ️ gpasm: no errors, no warnings, 865-899 messages per setup.</li>
+</ul>
+<p class="img"><img src="memory.svg" alt="Memory consumption"></p>
+<p>From the code review (AI, commit <code>e447364c</code>):</p>
+<ul>
+<li><strong>Flash is the limit for new features</strong>: the code has to end below the filter calibration table at 0x17000. The "Bytes Free" value of gpasm is misleading, it also counts the MIOS8 area below 0x3000. Too much code stops the build ("Overwriting previous address contents"); the 64k page rules of the menu tables and the drum models are checked at build time as well.</li>
+<li><strong>RAM is fully assigned by hand</strong> in <code>src/app_defines.h</code>, only small gaps are left (<code>data/ram_map.txt</code>); the file names one reserve: 0xa80-0xaff, the wavetable part of the shadow buffer. gpasm doesn't detect overlaps, and there is one: <code>SID_SEQ1_BASE</code> is 0x2ea, inside envelope 6, while its comment ends at 0x2fc (so probably 0x2fa was meant). No engine uses both today, so it has no audible effect; it becomes a bug as soon as one does.</li>
+<li><strong>BankSticks are formatted without asking</strong>: if the two magic bytes don't match when a BankStick is detected, <code>SID_BANK_CheckStick</code> (<code>src/sid_bank.inc</code>) formats the whole chip. A foreign BankStick or a single read error at this moment can cost all patches in it; there is no second read and no confirmation.</li>
+<li><strong>Timing is critical and not measured here</strong>: the sound engine runs inside the 1 ms timer interrupt, and <code>SID_SR_Handler</code> (<code>src/sid_sr.inc</code>) sends the SID registers with interrupts disabled. More modulation or more registers can delay MIDI IN and the button scan. <code>SID_SE_MEASURE_PERFORMANCE_PORT</code> (<code>src/sid_se.inc</code>) shows the engine load on a scope.</li>
+<li><strong>There is no functional test</strong>: the checks above prove that everything assembles and fits, not that it sounds right. The FPGASID option isn't enabled in any setup file, so it is only covered by the option build. Hundreds of gpasm messages per build (mostly 1302, RAM bank undefined) would hide a real bank error. Unfinished parts are marked with <code>TODO</code>, e.g. some modulation matrix buttons in the Multi engine (<code>src/cs_menu_buttons.inc</code>).</li>
+<li><strong>Formats which must stay compatible</strong>: the patch and ensemble layout (<code>doc/mbsidv2_sysex_implementation.txt</code>) is shared by BankSticks, preset banks and the Ctrlr editor panels; the MBNet clone code at 0x3300 is frozen, because the slaves are updated through it. The precompiled <code>.hex</code> files named in <code>README.md</code> are excluded from git (<code>.gitignore</code>), and <code>make</code> deletes them before it builds new ones.</li>
+</ul>
+<h2>Architecture overview</h2>
+<p class="img"><img src="ai/purpose.svg" alt="Purpose"></p>
+<p class="img"><img src="ai/architecture.svg" alt="Architecture"></p>
+<ul>
+<li><strong>Setup and hooks</strong>: <code>setup_*.asm</code> hold the hardware options and the button, LED and encoder tables and include <code>src/main.inc</code>, which connects the MIOS8 hooks (<code>USER_*</code>) to the modules.</li>
+<li><strong>Sound engines</strong>: <code>src/sid_se.inc</code> (clock, arpeggiator, pitch, filter and other shared parts) with one file per engine: <code>sid_se_l.inc</code> (Lead), <code>sid_se_b.inc</code> (Bassline), <code>sid_se_d.inc</code> (Drum), <code>sid_se_m.inc</code> (Multi); drum models in <code>sid_dmodel.inc</code>.</li>
+<li><strong>MIDI</strong>: <code>src/sid_midi.inc</code> and <code>sid_midi_l/b/d/m.inc</code> per engine, voice allocation in <code>sid_voice.inc</code>, SysEx in <code>sid_sysex.inc</code>, C64 tunes (ASID protocol) in <code>sidplay.inc</code>.</li>
+<li><strong>Parameters</strong>: <code>src/sid_par_table.inc</code>, <code>sid_parin.inc</code>, <code>sid_parout.inc</code>, <code>sid_cc_table.inc</code> and <code>sid_knob.inc</code> give NRPN, CC, knobs and wavetables the same access to the sound parameters.</li>
+<li><strong>Patches and ensembles</strong>: <code>src/sid_patch.inc</code>, <code>sid_ens.inc</code>, storage in <code>sid_bank.inc</code>, <code>sid_pbank.inc</code>, <code>sid_ebank.inc</code>; random patches in <code>sid_rnd.inc</code>. A patch exists as stored version, as shadow copy for modulations, and in the edit buffer of the control surface.</li>
+<li><strong>Outputs</strong>: <code>src/sid_sr.inc</code> writes changed registers to both SIDs, <code>sid_ext.inc</code> serves CV and gates with <code>modules/aout</code> and <code>modules/j5_io</code>.</li>
+<li><strong>Control surface</strong> (master only): 18 files <code>src/cs_menu*.inc</code>, menu pages defined in <code>cs_menu_tables.inc</code>.</li>
+<li><strong>MBNet</strong>: <code>src/mbnet.inc</code> (CAN driver), <code>sid_mbnet.inc</code> (slave side), <code>cs_menu_mbnet.inc</code> (master side), <code>mbnet_clone.inc</code> (firmware update of the slaves).</li>
+</ul>
+<table>
+<tr><th>Context</th><th>Called</th><th>Job</th></tr>
+<tr><td><code>USER_Timer</code></td><td>interrupt, every 1 ms</td><td>sound engine, one half per call (full update every 2 ms); LFOs, envelopes, wavetables, voices</td></tr>
+<tr><td><code>USER_SR_Service_Prepare</code>, <code>USER_SR_Service_Finish</code></td><td>interrupt, every 1 ms</td><td>LED and button matrix</td></tr>
+<tr><td><code>USER_MIDI_NotifyRx</code></td><td>interrupt, each MIDI byte</td><td>MIDI clock, start, continue and stop</td></tr>
+<tr><td><code>USER_Tick</code></td><td>main loop</td><td>SID registers, CV and gates, BankStick check, MBNet, MIDI clock out</td></tr>
+<tr><td><code>USER_DISPLAY_Tick</code></td><td>main loop</td><td>menu on the LCD</td></tr>
+<tr><td><code>USER_MPROC_*</code>, <code>USER_DIN_NotifyToggle</code>, <code>USER_ENC_NotifyChange</code></td><td>main loop, on events</td><td>MIDI events and SysEx, buttons, encoders</td></tr>
+</table>
+</body>
+</html>

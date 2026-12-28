@@ -1,0 +1,3 @@
+title=MIDIbox SID V2
+generated=2026-12-28
+commit=e447364c

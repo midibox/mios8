@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="842" viewBox="0 0 1000 842" role="img" aria-labelledby="t d">
+<title id="t">MIDIbox SID V2 - how it is built</title>
+<desc id="d">Layers of MIDIbox SID V2 from the hardware to the application, the interrupt and main loop contexts and the main data flows.</desc>
+<style>
+  svg { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+  .bg { fill: #ffffff; }
+  .title { font-size: 20px; font-weight: 600; fill: #191919; }
+  .s { font-size: 12px; fill: #666666; } .sub { font-size: 13px; fill: #666666; }
+  .h { font-size: 15px; font-weight: 600; fill: #191919; }
+  .bt { font-size: 13px; font-weight: 600; fill: #191919; }
+  .t { font-size: 12px; fill: #191919; }
+  .sep { stroke: #e3e3e3; stroke-width: 1; }
+  .b0 { fill: none; stroke: #999999; stroke-width: 1.5; }
+  .b1 { fill: #257de0; stroke: #257de0; fill-opacity: 0.08; stroke-width: 1.5; }
+  .b2 { fill: #f47230; stroke: #f47230; fill-opacity: 0.08; stroke-width: 1.5; }
+  .b3 { fill: #00b894; stroke: #00b894; fill-opacity: 0.08; stroke-width: 1.5; }
+  .b4 { fill: #f2a600; stroke: #f2a600; fill-opacity: 0.08; stroke-width: 1.5; }
+  .b5 { fill: #ee7fac; stroke: #ee7fac; fill-opacity: 0.08; stroke-width: 1.5; }
+  .b6 { fill: #008a17; stroke: #008a17; fill-opacity: 0.08; stroke-width: 1.5; }
+  .badge { fill: #191919; } .bn { font-size: 12px; font-weight: 600; fill: #ffffff; }
+  .arrow { stroke: #666666; stroke-width: 2; fill: none; } .head { fill: #666666; }
+  @media (prefers-color-scheme: dark) {
+    .bg { fill: #191919; } .title, .h, .bt, .t { fill: #efefef; } .s, .sub { fill: #9c9c9c; }
+    .sep { stroke: #3a3a3a; } .b0 { stroke: #777777; }
+    .b1 { fill: #338ced; stroke: #338ced; }
+    .b2 { fill: #e76624; stroke: #e76624; }
+    .b3 { fill: #00a888; stroke: #00a888; }
+    .b4 { fill: #d28e05; stroke: #d28e05; }
+    .b5 { fill: #e24d8b; stroke: #e24d8b; }
+    .b6 { fill: #0aac23; stroke: #0aac23; }
+    .badge { fill: #efefef; } .bn { fill: #191919; } .arrow { stroke: #9c9c9c; } .head { fill: #9c9c9c; }
+  }
+</style>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="head" d="M0,0 L10,5 L0,10 z"/></marker></defs>
+<rect class="bg" width="100%" height="100%" rx="8"/>
+<text class="title" x="30" y="40">MIDIbox SID V2 - how it is built</text>
+<text class="sub" x="30" y="64">Layers from the hardware (bottom) to the application (top). Numbered badges mark the main flows explained below.</text>
+<text class="bt" x="30" y="112">Application</text>
+<text class="s" x="30" y="130">src/*.inc</text>
+<text class="s" x="30" y="146">blue</text>
+<rect class="b1" x="150" y="94" width="152" height="88" rx="6"/>
+<text class="bt" x="162" y="116">Control surface</text>
+<text class="t" x="162" y="135">cs_menu*.inc</text>
+<text class="t" x="162" y="152">master core only</text>
+<rect class="b1" x="317" y="94" width="152" height="88" rx="6"/>
+<text class="bt" x="329" y="116">MIDI and SysEx</text>
+<text class="t" x="329" y="135">sid_midi*.inc</text>
+<text class="t" x="329" y="152">sid_voice.inc</text>
+<text class="t" x="329" y="169">sid_sysex.inc</text>
+<rect class="b1" x="484" y="94" width="152" height="88" rx="6"/>
+<text class="bt" x="496" y="116">Sound engines</text>
+<text class="t" x="496" y="135">sid_se.inc</text>
+<text class="t" x="496" y="152">sid_se_l, _b, _d, _m</text>
+<text class="t" x="496" y="169">sid_dmodel.inc</text>
+<rect class="b1" x="651" y="94" width="152" height="88" rx="6"/>
+<text class="bt" x="663" y="116">SID output</text>
+<text class="t" x="663" y="135">sid_sr.inc</text>
+<text class="t" x="663" y="152">sid_ext.inc (CV)</text>
+<rect class="b1" x="818" y="94" width="152" height="88" rx="6"/>
+<text class="bt" x="830" y="116">MBNet</text>
+<text class="t" x="830" y="135">mbnet.inc</text>
+<text class="t" x="830" y="152">sid_mbnet.inc</text>
+<text class="t" x="830" y="169">mbnet_clone.inc</text>
+<circle class="badge" cx="469" cy="94" r="9"/><text class="bn" x="465" y="98">1</text>
+<circle class="badge" cx="636" cy="94" r="9"/><text class="bn" x="632" y="98">2</text>
+<circle class="badge" cx="803" cy="94" r="9"/><text class="bn" x="799" y="98">3</text>
+<circle class="badge" cx="302" cy="94" r="9"/><text class="bn" x="298" y="98">4</text>
+<rect class="b1" x="150" y="196" width="180" height="66" rx="6"/>
+<text class="bt" x="162" y="218">Parameter access</text>
+<text class="t" x="162" y="237">sid_parin, sid_parout,</text>
+<text class="t" x="162" y="254">sid_par_table, sid_knob</text>
+<rect class="b1" x="342" y="196" width="220" height="66" rx="6"/>
+<text class="bt" x="354" y="218">Patches, ensembles</text>
+<text class="t" x="354" y="237">sid_patch, sid_ens, sid_rnd</text>
+<text class="t" x="354" y="254">sid_bank, sid_pbank, sid_ebank</text>
+<rect class="b1" x="574" y="196" width="150" height="66" rx="6"/>
+<text class="bt" x="586" y="218">SID player</text>
+<text class="t" x="586" y="237">sidplay.inc (ASID)</text>
+<rect class="b1" x="736" y="196" width="234" height="66" rx="6"/>
+<text class="bt" x="748" y="218">Calibration</text>
+<text class="t" x="748" y="237">sid_filter_table.inc (0x17000)</text>
+<text class="s" x="150" y="284">Patch data in RAM: patch buffer, shadow buffer (with the modulations), edit buffer (control surface), 512 bytes each.</text>
+<line class="sep" x1="30" y1="300" x2="970" y2="300"/>
+<text class="bt" x="30" y="330">USER_* hooks</text>
+<text class="s" x="30" y="348">src/main.inc</text>
+<text class="s" x="30" y="364">orange</text>
+<text class="s" x="150" y="328">Interrupts</text>
+<text class="s" x="571" y="328">Main loop</text>
+<rect class="b2" x="150" y="338" width="128" height="66" rx="6"/>
+<text class="bt" x="162" y="360">Timer</text>
+<text class="t" x="162" y="379">every 1 ms</text>
+<text class="t" x="162" y="396">sound engine</text>
+<circle class="badge" cx="278" cy="338" r="9"/><text class="bn" x="274" y="342">2</text>
+<rect class="b2" x="284" y="338" width="134" height="66" rx="6"/>
+<text class="bt" x="296" y="360">SR_Service_*</text>
+<text class="t" x="296" y="379">every 1 ms</text>
+<text class="t" x="296" y="396">LED/button matrix</text>
+<rect class="b2" x="424" y="338" width="140" height="66" rx="6"/>
+<text class="bt" x="436" y="360">MIDI_NotifyRx</text>
+<text class="t" x="436" y="379">each MIDI byte</text>
+<text class="t" x="436" y="396">MIDI clock</text>
+<rect class="b2" x="571" y="338" width="130" height="66" rx="6"/>
+<text class="bt" x="583" y="360">Tick</text>
+<text class="t" x="583" y="379">SID registers, CV,</text>
+<text class="t" x="583" y="396">BankSticks, MBNet</text>
+<circle class="badge" cx="701" cy="338" r="9"/><text class="bn" x="697" y="342">3</text>
+<rect class="b2" x="707" y="338" width="132" height="66" rx="6"/>
+<text class="bt" x="719" y="360">DISPLAY_Tick</text>
+<text class="t" x="719" y="379">menu on the LCD</text>
+<rect class="b2" x="845" y="338" width="125" height="66" rx="6"/>
+<text class="bt" x="857" y="360">Event hooks</text>
+<text class="t" x="857" y="379">MIDI, SysEx,</text>
+<text class="t" x="857" y="396">buttons, encoders</text>
+<circle class="badge" cx="970" cy="338" r="9"/><text class="bn" x="966" y="342">1</text>
+<line class="sep" x1="30" y1="422" x2="970" y2="422"/>
+<text class="bt" x="30" y="452">MIOS8 modules</text>
+<text class="s" x="30" y="470">modules/</text>
+<text class="s" x="30" y="486">aqua</text>
+<rect class="b3" x="150" y="436" width="400" height="48" rx="6"/>
+<text class="bt" x="162" y="458">aout</text>
+<text class="t" x="162" y="477">CV outputs: MBHP_AOUT, AOUT_LC, AOUT_NG</text>
+<rect class="b3" x="562" y="436" width="408" height="48" rx="6"/>
+<text class="bt" x="574" y="458">j5_io</text>
+<text class="t" x="574" y="477">port J5 as digital outputs (gates, switches)</text>
+<line class="sep" x1="30" y1="502" x2="970" y2="502"/>
+<text class="bt" x="30" y="532">MIOS8 kernel</text>
+<text class="s" x="30" y="550">mios/</text>
+<text class="s" x="30" y="566">yellow</text>
+<rect class="b4" x="150" y="516" width="264" height="66" rx="6"/>
+<text class="bt" x="162" y="538">Hooks and functions</text>
+<text class="t" x="162" y="557">USER_* hooks from 0x3000</text>
+<text class="t" x="162" y="574">MIOS_* functions below 0x3000</text>
+<rect class="b4" x="426" y="516" width="264" height="66" rx="6"/>
+<text class="bt" x="438" y="538">Main loop and interrupts</text>
+<text class="t" x="438" y="557">Timer1: buttons, encoders</text>
+<text class="t" x="438" y="574">Timer3: USER_Timer</text>
+<rect class="b4" x="702" y="516" width="268" height="66" rx="6"/>
+<text class="bt" x="714" y="538">Drivers</text>
+<text class="t" x="714" y="557">MIDI, SRIO (DIN/DOUT), LCD,</text>
+<text class="t" x="714" y="574">BankStick, EEPROM, flash</text>
+<line class="sep" x1="30" y1="600" x2="970" y2="600"/>
+<text class="bt" x="30" y="630">Hardware</text>
+<text class="s" x="30" y="648">magenta</text>
+<rect class="b5" x="150" y="614" width="112" height="36" rx="6"/>
+<text class="t" x="162" y="636">PIC18F4685</text>
+<rect class="b5" x="272" y="614" width="136" height="36" rx="6"/>
+<text class="t" x="284" y="636">2 SIDs per core</text>
+<rect class="b5" x="418" y="614" width="136" height="36" rx="6"/>
+<text class="t" x="430" y="636">LCD, DIN/DOUT</text>
+<rect class="b5" x="564" y="614" width="62" height="36" rx="6"/>
+<text class="t" x="576" y="636">MIDI</text>
+<rect class="b5" x="636" y="614" width="104" height="36" rx="6"/>
+<text class="t" x="648" y="636">BankSticks</text>
+<rect class="b5" x="750" y="614" width="134" height="36" rx="6"/>
+<text class="t" x="762" y="636">CV/gate outputs</text>
+<rect class="b5" x="894" y="614" width="74" height="36" rx="6"/>
+<text class="t" x="906" y="636">CAN bus</text>
+<text class="h" x="30" y="690">Main data flows</text>
+<circle class="badge" cx="40" cy="712" r="9"/><text class="bn" x="36" y="716">1</text>
+<text class="t" x="58" y="716">MIDI IN: SID_MIDI_NotifyReceivedEvent -&gt; handler of the selected engine -&gt; voice allocation -&gt; gate and pitch requests for the sound engine</text>
+<circle class="badge" cx="40" cy="738" r="9"/><text class="bn" x="36" y="742">2</text>
+<text class="t" x="58" y="742">Sound: USER_Timer -&gt; SIDSE_Handler -&gt; selected engine -&gt; LFOs, envelopes, wavetables, modulation -&gt; SID register values in RAM</text>
+<circle class="badge" cx="40" cy="764" r="9"/><text class="bn" x="36" y="768">3</text>
+<text class="t" x="58" y="768">Output: USER_Tick -&gt; SID_SR_Handler sends only changed registers to the SIDs; SID_EXT_Update sends CV and gates</text>
+<circle class="badge" cx="40" cy="790" r="9"/><text class="bn" x="36" y="794">4</text>
+<text class="t" x="58" y="794">Editing: button or encoder -&gt; menu page -&gt; edit buffer -&gt; own sound engine, or over MBNet to the selected slave cores</text>
+<text class="s" x="30" y="824">Sources: src/main.inc, src/app_defines.h, src/sid_se.inc, src/sid_sr.inc, src/cs_menu_ms.inc, mios/mios_isr.inc, mios/mios_mainloop.inc</text>
+</svg>

@@ -1,0 +1,30 @@
+# source files and lines
+src/ (all)                   files=72 lines=49461
+src/cs_menu*                 files=18 lines=15956
+src/sid_se*                  files=5 lines=9820
+src/sid_midi*                files=5 lines=3265
+src/*mbnet*                  files=4 lines=3367
+setup_*.asm                  files=6 lines=3340
+
+# MIOS8 modules (Makefile)
+modules/aout
+modules/j5_io
+
+# MIOS8 hooks implemented in src/main.inc
+USER_AIN_NotifyChange
+USER_DIN_NotifyToggle
+USER_DISPLAY_Init
+USER_DISPLAY_Tick
+USER_ENC_NotifyChange
+USER_Init
+USER_MIDI_NotifyRx
+USER_MIDI_NotifyTx
+USER_MPROC_DebugTrigger
+USER_MPROC_NotifyFoundEvent
+USER_MPROC_NotifyReceivedByte
+USER_MPROC_NotifyReceivedEvent
+USER_MPROC_NotifyTimeout
+USER_SR_Service_Finish
+USER_SR_Service_Prepare
+USER_Tick
+USER_Timer

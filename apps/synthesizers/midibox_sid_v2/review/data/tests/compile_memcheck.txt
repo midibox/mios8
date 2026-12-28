@@ -1,0 +1,42 @@
+setup_6581:
+  ok      code ends at 0x15bc3, below the filter table at 0x17000 (5180 bytes free)
+  ok      button and LED tables end at 0x3209, below the encoder table at 0x3280
+  ok      MBNet clone code at 0x3300 ends at 0x3481, below 0x3500
+  ok      menu tables end at 0x0a9ba, inside the lower 64k
+  ok      drum models at 0x15744, inside the upper 64k
+  ok      internal EEPROM: 770 of 1024 bytes
+setup_8580:
+  ok      code ends at 0x15bc3, below the filter table at 0x17000 (5180 bytes free)
+  ok      button and LED tables end at 0x3205, below the encoder table at 0x3280
+  ok      MBNet clone code at 0x3300 ends at 0x3481, below 0x3500
+  ok      menu tables end at 0x0a9ba, inside the lower 64k
+  ok      drum models at 0x15744, inside the upper 64k
+  ok      internal EEPROM: 770 of 1024 bytes
+setup_mb6582:
+  ok      code ends at 0x15d03, below the filter table at 0x17000 (4860 bytes free)
+  ok      button and LED tables end at 0x3205, below the encoder table at 0x3280
+  ok      MBNet clone code at 0x3300 ends at 0x3481, below 0x3500
+  ok      menu tables end at 0x0aafa, inside the lower 64k
+  ok      drum models at 0x15884, inside the upper 64k
+  ok      internal EEPROM: 770 of 1024 bytes
+setup_sammich_sid:
+  ok      code ends at 0x15bbd, below the filter table at 0x17000 (5186 bytes free)
+  ok      button and LED tables end at 0x3205, below the encoder table at 0x3280
+  ok      MBNet clone code at 0x3300 ends at 0x3481, below 0x3500
+  ok      menu tables end at 0x0a9c4, inside the lower 64k
+  ok      drum models at 0x1573e, inside the upper 64k
+  ok      internal EEPROM: 770 of 1024 bytes
+setup_tk:
+  ok      code ends at 0x15eeb, below the filter table at 0x17000 (4372 bytes free)
+  ok      button and LED tables end at 0x31c9, below the encoder table at 0x3280
+  ok      MBNet clone code at 0x3300 ends at 0x3481, below 0x3500
+  ok      menu tables end at 0x0abb2, inside the lower 64k
+  ok      drum models at 0x15a6c, inside the upper 64k
+  ok      internal EEPROM: 770 of 1024 bytes
+setup_tk2:
+  ok      code ends at 0x15da5, below the filter table at 0x17000 (4698 bytes free)
+  ok      button and LED tables end at 0x3205, below the encoder table at 0x3280
+  ok      MBNet clone code at 0x3300 ends at 0x3481, below 0x3500
+  ok      menu tables end at 0x0ab94, inside the lower 64k
+  ok      drum models at 0x15926, inside the upper 64k
+  ok      internal EEPROM: 770 of 1024 bytes

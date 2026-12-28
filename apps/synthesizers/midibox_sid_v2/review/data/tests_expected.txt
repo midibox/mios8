@@ -1,0 +1,6 @@
+# expected tests: level/name|what it checks|plan if not built yet
+compile/build|all setup files: no gpasm errors or warnings|
+compile/memcheck|flash limits, fixed addresses, 64k page rules of the tables, internal EEPROM|
+compile/static_check|each gpasm message against a baseline; new messages fail|
+virtual/boot|emulated core: boot, LCD message, a button press, MIDI note to SID registers|
+device/boot|physical core (MIOS Studio): upload, boot message, SysEx ping|
