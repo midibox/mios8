@@ -51,6 +51,9 @@ Another bassline demo - the patches can be downloaded from <a href="https://foru
 The second part of this demo created some years later - the bank is part of the release package meanwhile ("presets/bank2_tk2_soundbank.syx")\
 **MP3**"http://www.ucapps.de/mp3/midibox_sid/mbsid_v2_tk2_soundbank_demo_part2.mp3"#ffffff**
 
+A new bassline demo from 2026, which is also available as video -> <a href="https://www.youtube.com/watch?v=-4jPz548xKc" target="_blank">YouTube</a>.\
+**MP3**"http://www.ucapps.de/mp3/midibox_sid/mbsidv2_bassline_demo_2026.mp3"#ffffff**
+
 ## Root Menu
 
 This is the root menu of the bassline engine. In difference to the [Lead Engine](midibox_sid_manual_l.html), you will miss the MOD (Modulation Matrix), TRG (Trigger Matrix) and WTC/WTE (Wavetable) entries. Instead, you will notice a new SEQ and SQC (Sequencer/Configuration menu)
