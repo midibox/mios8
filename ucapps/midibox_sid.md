@@ -31,6 +31,9 @@
 <div><iframe width="560" height="315" src="https://www.youtube.com/embed/2DkwQ9ldVxk" frameborder="0" allowfullscreen></iframe>
 <br><a href="https://www.youtube.com/watch?v=2DkwQ9ldVxk" target="_blank">Demo Tune by Robert Engstrand</a></div>
 
+<div><iframe width="560" height="315" src="https://www.youtube.com/embed/-4jPz548xKc" frameborder="0" allowfullscreen></iframe>
+<br><a href="https://www.youtube.com/watch?v=-4jPz548xKc" target="_blank">MIDIbox SID V2 Bassline Demo 2026</a></div>
+
 [Users Manual of MIDIbox SID V2](midibox_sid_manual.html) (provides a lot of details and additional sound samples)
 
 [Link to old MIDIbox SID V1 page](midibox_sid_v1.html)
