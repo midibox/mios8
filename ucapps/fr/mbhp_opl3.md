@@ -88,7 +88,7 @@ moyen d'obtenir ces chipsets, c'est de les "cannibaliser" sur des
 vieilles cartes son. C'est comme &ccedil;a que je me suis
 procur&eacute; les chips pour le prototype - j'ai achet&eacute;
 quelques vieilles cartes son sur <a href="https://www.ebay.com" target="_blank">Ebay</a>
-pour environ 1 EUR chaque (les gens ne savent pas ce qu'ils perdent
+(les gens ne savent pas ce qu'ils perdent
 ;-)) et j'ai d&eacute;ssoud&eacute; les chips SMD (Surface
 Mount Device) comme d&eacute;crit plus bas. Par contre, les
 vendeurs ne sp&eacute;cifie pas si la carte embarque un chipset
@@ -140,7 +140,7 @@ chipsets recherch&eacute;s:<br>
 <!-- TABLE files bold=0 -->
 # Informations compl&eacute;mentaires
 ! Fichiers | Taille | Description
-<a href="mbhp/mbhp_opl3_orderlist.txt">mbhp_opl3_orderlist.txt</a> | 1k | Liste de commande chez <a href="https://www.reichelt.de/" target="_blank">Reichelt</a>&nbsp;
+<a href="mbhp_opl3.html#parts">Liste des composants</a> | - | Composants avec r&eacute;f&eacute;rences Reichelt et Mouser (page en anglais)
 <a href="mbhp/mbhp_opl3_interconnections.pdf">mbhp_opl3_interconnections.pdf</a> | 7k | Diagramme des interconnections des modules CORE/OPL3
 <a href="https://www.midibox.org/dokuwiki/doku.php?id=bipolar_12v_psu">bipolar_12v_psu</a> | Wiki | Wiki article about bipolar PSUs (required to get a +/- 12V voltage)
 <!-- /TABLE -->

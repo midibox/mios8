@@ -24,7 +24,7 @@ completo con 64 potes o faders requiere dos de estos m&oacute;dulos.
 <!-- TABLE files bold=0 -->
 # Informaci&oacute;n adicional
 ! Archivo | Tama&ntilde;o | Descripci&oacute;n
-<a href="mbhp/mbhp_ainx4_orderlist.txt">mbhp_ainx4_orderlist.txt</a> | 1k | <a href="https://www.reichelt.de/" target="_blank">lista de pedido Reichelt</a>&nbsp;
+<a href="mbhp_ain.html#parts">Lista de partes</a> | - | Partes con n&uacute;meros de pedido para Reichelt y Mouser (p&aacute;gina en ingl&eacute;s)
 <a href="mbhp/mbhp_ainx4_64pots.pdf">mbhp_ainx4_64pots.pdf</a> | 16k | C&oacute;mo conectar 64 potes a la <a href="midibox64.html">MIDIbox64</a> con 2 * AINX4
 <a href="mbhp/auaimbctg.pdf">auaimbctg.pdf</a> | 11k | &iexcl;Recordatorio Importante!
 <!-- /TABLE -->
@@ -47,7 +47,7 @@ J7 | 2 | Pines de alimentaci&oacute;n de los potes/faders
 
 <dl><h2> Componentes Utilizados </h2>
    <dd>
-<p class="DESC">Aqu&iacute; hay una lista de los componentes utilizados. Puedes encontrar una lista completa de pedido para <a href="https://www.reichelt.de" target="_blank">Reichelt</a>&nbsp; <a href="mbhp/mbhp_ainx4_orderlist.txt">aqu&iacute;</a>, lista de partes Mouser para los US: ver <a href="https://modularaddict.com/shop-by-brand/midibox-ucapps-de" target="_blank">la p&aacute;gina web de SmashTV's</a>, si tienes una lista de pedido para un distribuidor de tu pa&iacute;s, &iexcl;si&eacute;ntete libre de publicarla en esta web!</p></dd><dd>
+<p class="DESC">Aqu&iacute; hay una lista de los componentes utilizados. Puedes encontrar una lista completa de pedido para <a href="https://www.reichelt.de" target="_blank">Reichelt</a>&nbsp; <a href="mbhp_ain.html#parts">aqu&iacute;</a>, lista de partes Mouser para los US: ver <a href="https://modularaddict.com/shop-by-brand/midibox-ucapps-de" target="_blank">la p&aacute;gina web de SmashTV's</a>, si tienes una lista de pedido para un distribuidor de tu pa&iacute;s, &iexcl;si&eacute;ntete libre de publicarla en esta web!</p></dd><dd>
 <!-- TABLE pins -->
 ! Nombre de&nbsp;Parte | Valor | Descripci&oacute;n
 IC1, IC2, IC3, IC4 | 4051 | Multiplexadores anal&oacute;gicos

@@ -21,7 +21,7 @@ The AIN module comes with 4051 multiplexers for analog signals, each multiplexer
 <!-- TABLE files bold=0 -->
 # Additional informations
 ! File | Size | Description
-<a href="mbhp/mbhp_ainx4_orderlist.txt">mbhp_ainx4_orderlist.txt</a> | 1k | <a href="https://www.reichelt.de/" target="_blank">Reichelt</a> orderlist
+<a href="#parts">Parts List</a> | - | What you have to buy for this module (see below)
 <a href="mbhp/mbhp_ainx4_64pots.pdf">mbhp_ainx4_64pots.pdf</a> | 16k | How to connect 64 pots to the <a href="midibox64.html">MIDIbox64</a> with 2 * AINX4
 <a href="mbhp/auaimbctg.pdf">auaimbctg.pdf</a> | 11k | Important reminder!
 <!-- /TABLE -->
@@ -46,16 +46,18 @@ J7 | 2 | Power supply pins for the pots/faders.
 </dl>
 
 <dl>
-   <dt><h2>  Used Components </h2></dt>
+   <dt><h2 id="parts">  Parts List </h2></dt>
    <dd>
-<p class="DESC">Here a list of the used components. A complete orderlist for <a href="https://www.reichelt.de" target="_blank">Reichelt</a> can be found <a href="mbhp/mbhp_ainx4_orderlist.txt">here</a>, Mouser partlist for the US: see <a href="https://modularaddict.com/shop-by-brand/midibox-ucapps-de" target="_blank">SmashTV's Website</a>, if you have a orderlist for a distributor on your country, feel free publish it on this page!</p>
+<p class="DESC">Parts for one AINX4 module with 32 inputs. Two modules are required for a <a href="midibox64.html">MIDIbox64</a> with 64 pots or faders! The description contains everything you need to find a part at any distributor (e.g. DigiKey, TME), the last columns link to matching parts at <a href="https://www.reichelt.de/" target="_blank">Reichelt</a> and <a href="https://www.mouser.com/" target="_blank">Mouser</a>. If a distributor sells a part in a different size, the number of pieces is noted in front of the link.</p>
+<p class="DESC">In addition you need up to 32 pots or faders per module, linear, with a value of 10k (no logarithmic pots, which are mostly intended for audio).</p>
   <dd>
-<!-- TABLE pins -->
-! Part Name | Value | Description
-IC1, IC2, IC3, IC4 | 4051 | The analog multiplexers
-C1-C4 | 100nF | The additional bypass caps have to be placed on the bottom side of the PCB, as close to the +5V power input of the 4051 as possible.
-J* | * | All connectors are optional, the cables can also be soldered directly into the board. Otherwise I suggest SIL headers (header sockets), known from PC motherboards. They are cheap and usefull.
-DIL | SOCKETS | Don't forget to buy sockets for the 4051 multiplexers. 4 * 16 pin DIL sockets are required.
+<!-- TABLE bom -->
+! Part Name | Qty | Description | Reichelt | Mouser
+IC1-IC4 | 4 | 4051 analog multiplexer, DIP-16 package (e.g. Texas Instruments CD4051BE) | [MOS 4051](https://www.reichelt.com/cd4051be-mos-4051-p12610.html) | [CD4051BE](https://www.mouser.com/en/ProductDetail/Texas-Instruments/CD4051BE?qs=q2XTDbzbm6DxulBsMcV7tA%3D%3D)
+for IC1-IC4 | 4 | IC socket, 16 pins (DIP-16) | [GS 16](https://www.reichelt.com/de/en/shop/product/ic_socket_16-pin_double_spring_contact-8208) | [1-2199298-4](https://www.mouser.com/en/ProductDetail/TE-Connectivity/1-2199298-4?qs=fK8dlpkaUMvpL10rY9Abiw%3D%3D)
+C1-C4 | 4 | Ceramic capacitor 100 nF, 2.5 mm pitch. These bypass caps have to be placed on the bottom side of the PCB, as close to the +5V power input of the 4051 as possible | [Z5U-2,5 100N](https://www.reichelt.com/de/en/multilayer-capacitor-100-nf-50-100-v-z5u-20-rm-2-5-z5u-2-5-100n-p22977.html) | [C320C104K5R5TA7301](https://www.mouser.com/en/ProductDetail/KEMET/C320C104K5R5TA7301?qs=cWONFOU2MXytiO%2Fz22pl%2Bg%3D%3D)
+J1-J7 | 1 | Pin header 1x50, straight, 2.54 mm pitch. Cut off 4 pieces with 8 pins (J1-J4) and one piece with 6 (J5), 3 (J6) and 2 pins (J7). Optional, the cables can also be soldered directly into the board | [SL 1X50G 2,54](https://www.reichelt.com/de/en/shop/product/50-pin_header_straight_pitch_2_54-19508) | [TSW-150-07-L-S](https://www.mouser.com/ProductDetail/Samtec/TSW-150-07-L-S?qs=FESYatJ8odKFzvZWcO8zSQ%3D%3D)
+Cables | 1 | Ribbon cable, 16 wires, 1.27 mm pitch, 3 m (Mouser sells it per foot). Can be split into smaller cables | [AWG 28-16G 3M](https://www.reichelt.com/de/en/shop/product/flat_ribbon_cable_awg_28_16-pin_grey_3-m_ring-47640) | 10 x [3365/16FT](https://www.mouser.com/c/?q=517-3365%2F16FT)
 <!-- /TABLE -->
 </dd>
   </dd>

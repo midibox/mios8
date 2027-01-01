@@ -32,7 +32,7 @@ If you are planning to program your own application, it's recommended to use a P
 <!-- TABLE files bold=0 -->
 # Additional informations
 ! File | Size | Description
-<a href="mbhp/mbhp_core_orderlist.txt">mbhp_core_orderlist.txt</a> | 1k | <a href="https://www.reichelt.de/" target="_blank">Reichelt</a> orderlist
+<a href="#parts">Parts List</a> | - | What you have to buy for this module (see below)
 <!-- /TABLE -->
 </dd>
   </dd>
@@ -68,12 +68,12 @@ J15 | 16 | Interface to a <a href="mbhp_lcd.html">LC display module</a>.
 <dl>
    <dt><h2>  Used Components </h2></dt>
    <dd>
-<p class="DESC">Here a list of the used components. A complete orderlist for <a href="https://www.reichelt.de" target="_blank">Reichelt</a> can be found <a href="mbhp/mbhp_core_orderlist.txt">here</a>, Mouser partlist for the US: see <a href="https://modularaddict.com/shop-by-brand/midibox-ucapps-de" target="_blank">SmashTV's Website</a>, if you have a orderlist for a distributor on your country, feel free publish it on this page!</p>
+<p class="DESC">This table explains what the components are good for. The order numbers can be found in the <a href="#parts">Parts List</a> below.</p>
   <dd>
 <!-- TABLE pins -->
 ! Part Name | Value | Description
-IC1 | PIC18F452 (or PIC18F4620 or PIC18F4685) | The PIC microcontroller, which is running under <a href="mios.html">MIOS</a>.
-C1, C2, Q1 | 2*33pF<br>10 MHz for PIC18F* derivatives | The resonant circuit for the internal oscillator of the PIC. <b>Note:</b> a 10 MHz crystal with <i>parallel cut</i> has to be used. There are also crystals for serial resonant circuits available (mostly used in radio applications) which will not deliver the correct frequency in connection with the PIC oscillator.
+IC1 | PIC18F452<br>(or PIC18F4620<br>or PIC18F4685) | The PIC microcontroller, which is running under <a href="mios.html">MIOS</a>.
+C1, C2, Q1 | 2*33pF<br>10 MHz for<br>PIC18F*<br>derivatives | The resonant circuit for the internal oscillator of the PIC. <b>Note:</b> a 10 MHz crystal with <i>parallel cut</i> has to be used. There are also crystals for serial resonant circuits available (mostly used in radio applications) which will not deliver the correct frequency in connection with the PIC oscillator.
 R1 | 100 | This resistor connects the low-active reset input of the PIC (MCLR#) with +5V. During power-on, a "slow" flank on this input guarantees that the PIC will be reset correctly. You can plug a Reset button to the PIC if you want, this button has to be connected between the MCLR#-Pin and Vss (ground). In this case, the resistor avoids a short during reset.
 R2, R12 | 1k | These 1k Resistors to +5V (Pull-Up) are necessary for the IIC interface. Without this resistor the MIDIbox could hang up, frequently reset or send invalid MIDI data once it tries to access an IIC device - therefore please never omit these parts!
 R3 | 10k | not really necessary ,-)
@@ -100,7 +100,50 @@ MIDI | SOCKETS | 2 MIDI sockets are required for MIDI In/Out.
 </dl>
 
 <dl>
-  <dt><h2>  Programming the PIC </h2></dt>
+   <dt><h2 id="parts">  Parts List </h2></dt>
+   <dd>
+<p class="DESC">Parts for one MBHP_CORE_V3 module. The description contains everything you need to find a part at any distributor (e.g. DigiKey, TME), the last columns link to matching parts at <a href="https://www.reichelt.de/" target="_blank">Reichelt</a> and <a href="https://www.mouser.com/" target="_blank">Mouser</a>. If a distributor sells a part in a different size, the number of pieces is noted in front of the link.</p>
+<p class="DESC">Note that a new PIC is empty: it has to be programmed before it can be used, or you buy a pre-programmed one. See <a href="#programming-the-pic">Programming the PIC</a>.</p>
+  <dd>
+<!-- TABLE bom -->
+! Part Name | Qty | Description | Reichelt | Mouser
+# PIC (only one is required)
+IC1 | 1 | PIC18F452-I/P, DIP-40 package | [PIC 18F452-I/P](https://www.reichelt.com/de/en/8-bit-picmicro-microcontroller-32-kb-40-mhz-dip-40-pic-18f452-i-p-p58077.html) | [PIC18F452-I/P](https://www.mouser.com/ProductDetail/Microchip-Technology/PIC18F452-I-P/?qs=huzeVNXgovVccIn1hiWGAA%3D%3D)
+or | 1 | PIC18F4620-I/P, DIP-40 package, for applications which require this PIC (e.g. <a href="midibox_seq_v3.html">MIDIbox SEQ V3</a>) | [PIC 18F4620-I/P](https://www.reichelt.com/de/en/8-bit-picmicro-microcontroller-64-kb-40-mhz-dip-40-pic-18f4620-i-p-p87025.html) | [PIC18F4620-I/P](https://www.mouser.com/en/ProductDetail/Microchip-Technology/PIC18F4620-I-P?qs=sX%2FisSQq3c4Cme3RX0st5A%3D%3D)
+or | 1 | PIC18F4685-I/P, DIP-40 package, for applications which require this PIC (e.g. <a href="midibox_sid.html">MIDIbox SID V2</a>) | - | [PIC18F4685-I/P](https://www.mouser.com/ProductDetail/Microchip-Technology/PIC18F4685-I-P?qs=AG1tZYOK7s5Lf8e6uTe3Bg%3D%3D)
+# Components
+for IC1 | 1 | IC socket, 40 pins (DIP-40, 15.24 mm row spacing) | [GS 40](https://www.reichelt.com/de/en/ic-socket-40-pin-double-spring-contact-gs-40-p8224.html) | [4840-6000-CP](https://www.mouser.com/c/?q=4840-6000-CP)
+IC2 | 1 | 6N138 optocoupler, DIP-8 package | [6N 138](https://www.reichelt.com/de/en/optocoupler-6n-138-p2859.html) | [6N138](https://www.mouser.com/ProductDetail/Lite-On/6N138?qs=PByDJ0nQNwrHY388gp7wNw%3D%3D)
+for IC2 | 1 | IC socket, 8 pins (DIP-8) | [GS 8](https://www.reichelt.com/de/en/ic-socket-8-pin-double-spring-contact-gs-8-p8230.html) | [1-2199298-2](https://www.mouser.com/c/?q=1-2199298-2)
+IC3 | 1 | 7805 voltage regulator, 5V, TO-220 | [L 7805 CV](https://www.reichelt.com/de/en/voltage-regulator-fixed-5-v-1-5a-4-to-220-l-7805-cv-p200897.html) | [L7805CV](https://www.mouser.com/ProductDetail/STMicroelectronics/L7805CV/?qs=9NrABl3fj/qplZAHiYUxWg%3D%3D)
+Q1 | 1 | 10 MHz crystal, parallel resonant (parallel cut), HC49 package | [10,0000-HC49U-S](https://www.reichelt.com/de/en/shop/product/quartz_10_000000_mhz_-30_ppm_32pf_hc-49us-32846) | [ABL-10.000MHZ-B2](https://www.mouser.com/ProductDetail/ABRACON/ABL-10.000MHZ-B2?qs=aMAwYrhw3fiMCgsGHQrIOQ%3D%3D)
+X1 | 1 | Bridge rectifier, 80V, 0.8A or more, round package | [B80C800G VIS](https://www.reichelt.com/de/en/shop/product/bridge_rectifier_round_80_vrms_0_9_a_tht-219411) | [W04G-E4/51](https://www.mouser.com/en/ProductDetail/Vishay-Semiconductors/W04G-E4-51?qs=D6r9GjgEnNO6smGLjWlqbg%3D%3D)
+T1 | 1 | BC337 transistor, TO-92. Alternatively 2N3904, but note that the outer pins (E and C) are exchanged, so that it has to be mounted the other way round | [BC 337-16](https://www.reichelt.com/de/en/shop/product/bipolar_transistor_npn_45v_0_8a_0_625w_to-92-4985) | [BC33716TA](https://www.mouser.com/c/?q=BC33716TA)
+D1 | 1 | 1N4148 diode | [1N 4148](https://www.reichelt.com/de/en/shop/product/switching_diode_100_v_150_ma_do-35-1730) | [1N4148](https://www.mouser.com/ProductDetail/onsemi/1N4148?qs=i4Fj9T%2FoRm8RMUhj5DeFQg%3D%3D)
+C1, C2 | 2 | Ceramic capacitor 33 pF, 2.5 mm pitch | [KERKO 33P](https://www.reichelt.com/de/en/shop/product/ceramic_capacitor_33_p-9290) | [K330J15C0GF5TL2](https://www.mouser.com/c/?q=K330J15C0GF5TL2)
+C3, C7, C8 | 3 | Ceramic capacitor 100 nF, 2.5 mm pitch. C7 and C8 have to be placed on the bottom side of the PCB, as close to the power pins of the PIC as possible | [Z5U-2,5 100N](https://www.reichelt.com/de/en/multilayer-capacitor-100-nf-50-100-v-z5u-20-rm-2-5-z5u-2-5-100n-p22977.html) | [C320C104K5R5TA7301](https://www.mouser.com/en/ProductDetail/KEMET/C320C104K5R5TA7301?qs=cWONFOU2MXytiO%2Fz22pl%2Bg%3D%3D)
+C4 | 1 | Electrolytic capacitor 10 uF, 35V or more, radial, 2 or 2.5 mm pitch, 5 mm diameter | [RAD 10/35](https://www.reichelt.com/de/en/shop/product/electrolytic_capacitor_5_x_11_mm_spacing_2_0_mm-23716) | [ECA-1HM100](https://www.mouser.com/c/?q=ECA-1HM100)
+C5 | 1 | Electrolytic capacitor 2200 uF, 16V, radial, 5 mm pitch | [RAD 2.200/16](https://www.reichelt.com/de/en/elko-radial-2-200-f-16-v-rm-5-0-85-c-2000h-20--rad-2-200-16-p15109.html) | [UVR1C222MHD](https://www.mouser.com/c/?q=UVR1C222MHD)
+C6 | 1 | Film capacitor 330 nF, 63V, 5 mm pitch | [MKS2-63 330N](https://www.reichelt.com/de/en/shop/product/mks2_pet_capacitor_330_nf_5_63_vdc_rm_5-12355) | [MKS2C033301C00KSSD](https://www.mouser.com/c/?q=MKS2C033301C00KSSD)
+R1 | 1 | Resistor 100 Ohm, 1/4W | [1/4W 100](https://www.reichelt.com/de/en/carbon-film-resistor-1-4-w-5-100-ohms-1-4w-100-p1336.html) | [CFR-25JB-52-100R](https://www.mouser.com/ProductDetail/YAGEO/CFR-25JB-52-100R?qs=oypCK0zG326FyEspvm4iyg%3D%3D)
+R7, R8, R11 | 3 | Resistor 220 Ohm, 1/4W | [1/4W 220](https://www.reichelt.com/de/en/shop/product/carbon_film_resistor_1_4_w_5_220_ohm-1382) | [CFR-25JB-52-220R](https://www.mouser.com/c/?q=CFR-25JB-52-220R)
+R2, R4, R12 | 3 | Resistor 1k, 1/4W | [1/4W 1,0K](https://www.reichelt.com/de/en/shop/product/carbon_film_resistor_1_4_w_5_1_0_kilo-ohms-1315) | [CFR-25JB-52-1K](https://www.mouser.com/c/?q=CFR-25JB-52-1K)
+R6 | 1 | Resistor 1.2k, 1/4W | [1/4W 1,2K](https://www.reichelt.com/de/en/shop/product/carbon_film_resistor_1_4_w_5_1_2_kilo-ohms-1321) | [CFR-25JB-52-1K2](https://www.mouser.com/c/?q=CFR-25JB-52-1K2)
+R5 | 1 | Resistor 5.6k, 1/4W | [1/4W 5,6K](https://www.reichelt.com/de/en/carbon-film-resistor-1-4-w-5-5-6-kohm-1-4w-5-6k-p1439.html) | [CFR-25JB-52-5K6](https://www.mouser.com/c/?q=CFR-25JB-52-5K6)
+R3, R9, R10 | 3 | Resistor 10k, 1/4W | [1/4W 10K](https://www.reichelt.com/de/en/shop/product/carbon_film_resistor_1_4w_5_10_kilo-ohms-1338) | [CFR-25JB-52-10K](https://www.mouser.com/en/ProductDetail/YAGEO/CFR-25JB-52-10K?qs=oypCK0zG32646UD7yHncYg%3D%3D)
+P1, P2 | 2 | Trimpot 10k, 10 mm, upright (Piher PT10LH) | [PT 10-S 10K](https://www.reichelt.com/de/en/setting-potentiometer-vertical-10mm-10-k-ohm-pt-10-s-10k-p14636.html) | [PT10LH01-103A2020](https://www.mouser.com/c/?q=PT10LH01-103A2020)
+# Connectors and cables (optional, the cables can also be soldered directly into the board)
+J12, J13 | 2 | MIDI socket: DIN socket, 5 pins (180 degrees), for panel mounting. The Mouser part is a socket for PCB mounting, the cables can be soldered to its pins | [MAB 5S](https://www.reichelt.com/de/en/din-socket-5-pin-semi-circular-mab-5s-p11172.html) | [KCDX-5S-N](https://www.mouser.com/ProductDetail/Kycon/KCDX-5S-N/?qs=uMQTibCNu0QKDGeRAj6hLg%3D%3D)
+J1, J2, J4, J5, J11-J14 | 1 | Pin header 1x36, straight, 2.54 mm pitch. Cut it into 1 piece with 10 pins (J5), 2 pieces with 4 pins (J4, J11), 2 pieces with 3 pins (J12, J13), 2 pieces with 2 pins (J1, J2) and 1 piece with 1 pin (J14), the remaining pins are spares | [SL 1X36G 2,54](https://www.reichelt.com/de/en/shop/product/36-pin_header_straight_pitch_2_54-19504) | [68000-136HLF](https://www.mouser.com/c/?q=68000-136HLF)
+J6-J10, J15 | 1 | Pin header 2x40, straight, 2.54 mm pitch. Cut it into 2 pieces with 2x5 pins (J6/J7, J8/J9), 1 piece with 2x4 pins (J10) and 1 piece with 2x8 pins (J15), the remaining pins are spares. Alternatively separate pin headers | [SL 2X40G 2,54](https://www.reichelt.de/2x40pol-stiftleiste-gerade-rm-2-54-sl-2x40g-2-54-p19498.html) | 2 x [61301021121](https://www.mouser.com/c/?q=61301021121),<br>[61300821121](https://www.mouser.com/c/?q=61300821121),<br>[61301621121](https://www.mouser.com/c/?q=61301621121)
+Cables | 1 | Ribbon cable, 16 wires, 1.27 mm pitch, 3 m (Mouser sells it per foot). Can be split for smaller connectors | [AWG 28-16G 3M](https://www.reichelt.com/de/en/shop/product/flat_ribbon_cable_awg_28_16-pin_grey_3-m_ring-47640) | 10 x [3365/16FT](https://www.mouser.com/c/?q=517-3365%2F16FT)
+<!-- /TABLE -->
+</dd>
+  </dd>
+</dl>
+
+<dl>
+  <dt><h2 id="programming-the-pic">  Programming the PIC </h2></dt>
   <dd>
     <p class="DESC">The PIC microcontroller needs a firmware, at least the:
 </p><ul class="DESC">

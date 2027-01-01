@@ -110,7 +110,7 @@ version du circuit &agrave; monter, une<span style="text-decoration: underline;"
 <!-- TABLE files bold=0 -->
 # Informations compl&eacute;mentaires
 ! Fichiers | Taille | Description
-<a href="mbhp/mbhp_sid_orderlist.txt">mbhp_sid_orderlist.txt</a> | 1k | <a href="https://www.reichelt.de/" target="_blank">liste de commande chez </a><a href="https://www.reichelt.de/" target="_blank">Reichelt</a>&nbsp;
+<a href="mbhp_sid.html#parts">Liste des composants</a> | - | Composants avec r&eacute;f&eacute;rences Reichelt et Mouser (page en anglais)
 <a href="mbhp/mbhp_sid_c64_psu.pdf">mbhp_sid_c64_psu.pdf</a> | 5k | Comment connecter l'alimentation du C64 au module CORE et au module SID
 <a href="mbhp/mbhp_4xsid_c64_psu_optimized.pdf">mbhp_4xsid_c64_psu_optimized.pdf</a> | 5k | How to connect the C64 power supply unit to <a href="midibox_sid_csB.html">MIDIbox SID V1 CS Step B</a> (optimized version for best signal/noise ratio)
 <a href="mbhp/mbhp_8xsid_c64_psu_optimized.pdf">mbhp_8xsid_c64_psu_optimized.pdf</a> | 5k | Same for MIDIbox SID V2 (stereo SIDs, optimized version for best signal/noise ratio)
@@ -143,7 +143,7 @@ J4 | 2 | L' Audio In&nbsp;du module SID (voir la description plus haut).
    <dt></dt>
               <h2>  Composants Utilis&eacute;s </h2>
    <dd>
-                <p class="DESC">Voici la liste des composants utilis&eacute;s. Une liste de commande compl&egrave;te chez&nbsp;<a href="https://www.reichelt.de/" target="_blank">Reichelt</a>&nbsp;est disponible <a href="mbhp/mbhp_sid_orderlist.txt">ici</a>,&nbsp;pour les U.S.A. une liste de commande chez MOUSER est disponible sur le site de <a href="https://modularaddict.com/shop-by-brand/midibox-ucapps-de" target="_blank">SmashTV</a>,&nbsp;et si vous avez fait une liste pour un fournisseur dans votre pays,
+                <p class="DESC">Voici la liste des composants utilis&eacute;s. Une liste de commande compl&egrave;te chez&nbsp;<a href="https://www.reichelt.de/" target="_blank">Reichelt</a>&nbsp;est disponible <a href="mbhp_sid.html#parts">ici</a>,&nbsp;pour les U.S.A. une liste de commande chez MOUSER est disponible sur le site de <a href="https://modularaddict.com/shop-by-brand/midibox-ucapps-de" target="_blank">SmashTV</a>,&nbsp;et si vous avez fait une liste pour un fournisseur dans votre pays,
 n'h&eacute;sitez pas &agrave; me la faire parvenir, elle sera
 publi&eacute;e ici.</p>
   </dd>

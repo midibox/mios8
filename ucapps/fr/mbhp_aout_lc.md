@@ -113,7 +113,7 @@ CEM3378: <a href="https://forum.midibox.org/t/cem3378-filter-first-impressions/5
 <!-- TABLE files bold=0 -->
 # Informations Compl&eacute;mentaires
 ! Fichiers | Taille | Description
-<a href="mbhp/mbhp_aout_lc_orderlist.txt">mbhp_aout_lc_orderlist.txt</a> | 1k | Liste de commande chez <a href="https://www.reichelt.de/" target="_blank">Reichelt</a>
+<a href="mbhp_aout_lc.html#parts">Liste des composants</a> | - | Composants avec r&eacute;f&eacute;rences Reichelt et Mouser (page en anglais)
 <a href="https://www.midibox.org/dokuwiki/doku.php?id=bipolar_12v_psu">bipolar_12v_psu</a> | Wiki | Wiki article about bipolar PSUs (required to get a +/- 12V voltage)
 <!-- /TABLE -->
               </dd>

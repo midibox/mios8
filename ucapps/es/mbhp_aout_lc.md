@@ -77,7 +77,7 @@ un&nbsp; MIDIbox SID y un filtro CEM3378&nbsp;: <a href="https://forum.midibox.o
 <!-- TABLE files bold=0 -->
 # Informaci&oacute;n adicional
 ! Archivo | Tama&ntilde;o | Descripci&oacute;n
-<a href="mbhp/mbhp_aout_lc_orderlist.txt">mbhp_aout_lc_orderlist.txt</a> | 1k | Lista de pedido <a href="https://www.reichelt.de/" target="_blank">Reichelt</a>&nbsp;
+<a href="mbhp_aout_lc.html#parts">Lista de partes</a> | - | Partes con n&uacute;meros de pedido para Reichelt y Mouser (p&aacute;gina en ingl&eacute;s)
 <a href="https://www.midibox.org/dokuwiki/doku.php?id=bipolar_12v_psu">bipolar_12v_psu</a> | Wiki | Art&iacute;culo del Wiki sobre PSUs bipolares (necesarias para conseguir un voltaje de&nbsp; +/- 12V)
 <!-- /TABLE -->
 </dd>

@@ -53,7 +53,7 @@ Para el filtro hacen falta los dos capacitadores entre
 el Pin 1/2 y 3/4 del SID. Los valores ideales depender&aacute;n de la
 versi&oacute;n de SID que est&eacute;s usando, as&iacute; que
 posiblemente sea buena idea comprar no s&oacute;lo los capacitadores de
-470 pF para 6581, y los capacitadores de 6.8nF para 8580
+470 pF para 6581, y los capacitadores de 22nF para 8580
 (que se han tomado del esquema original), sino tabi&eacute;n algunos
 pares m&aacute;s: 1nF, 2.2nF, 4.7nF - solo para probar a ver si dan
 mejores resultados.
@@ -89,7 +89,7 @@ En cualquier caso, se pueden seguir usando los m&oacute;dulos viejos. Se ha crea
 <!-- TABLE files bold=0 -->
 # Informaci&oacute;n adicional
 ! Archivo | Tama&ntilde;o | Descripci&oacute;n
-<a href="mbhp/mbhp_sid_orderlist.txt">mbhp_sid_orderlist.txt</a> | 1k | <a href="https://www.reichelt.de/" target="_blank">Lista de pedido para Reichelt</a>
+<a href="mbhp_sid.html#parts">Lista de partes</a> | - | Partes con n&uacute;meros de pedido para Reichelt y Mouser (p&aacute;gina en ingl&eacute;s)
 <a href="mbhp/mbhp_sid_c64_psu.pdf">mbhp_sid_c64_psu.pdf</a> | 5k | C&oacute;mo conectar la unidad de alimentaci&oacute;n C64 con el core y el m&oacute;dulo SID
 <a href="mbhp/mbhp_4xsid_c64_psu_optimized.pdf">mbhp_4xsid_c64_psu_optimized.pdf</a> | 5k | Como conectar la unidad de alimentaci&oacute;n C64 con el <a href="midibox_sid_csB.html">MIDIbox SID CS Step B</a> (versi&oacute;n optimizada para mejor se&ntilde;al/ratio de ruido)
 <!-- /TABLE -->
@@ -114,7 +114,7 @@ J4 | 2 | El Audio In&nbsp;del m&oacute;dulo SID (ver descripci&oacute;n arriba).
 <dl>
    <dt></dt><h2>  Componentes utilizados </h2>
    <dd>
-<p class="DESC">Aqu&iacute; hay una lista de los componentes utilizados. Puedes encontrar una lista de pedido completa para <a href="https://www.reichelt.de" target="_blank">Reichelt</a> pulsando <a href="mbhp/mbhp_sid_orderlist.txt">aqu&iacute;</a>, lista de partes Mouser para US: ver <a href="https://modularaddict.com/shop-by-brand/midibox-ucapps-de" target="_blank">Website de SmashTV</a>, si tienes una lista de pedido para un distribuidor de tu pa&iacute;s, si&eacute;ntete libre de publicarlo en esta web!</p>
+<p class="DESC">Aqu&iacute; hay una lista de los componentes utilizados. Puedes encontrar una lista de pedido completa para <a href="https://www.reichelt.de" target="_blank">Reichelt</a> pulsando <a href="mbhp_sid.html#parts">aqu&iacute;</a>, lista de partes Mouser para US: ver <a href="https://modularaddict.com/shop-by-brand/midibox-ucapps-de" target="_blank">Website de SmashTV</a>, si tienes una lista de pedido para un distribuidor de tu pa&iacute;s, si&eacute;ntete libre de publicarlo en esta web!</p>
   </dd><dd>
 <!-- TABLE pins -->
 ! Nombre de Parte | Valor | Descripci&oacute;n

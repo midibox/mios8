@@ -24,12 +24,18 @@ IIC EEPROMs are mainly manufactured by Microchip, Atmel and ST. They are compati
 - **Atmel EEPROMs:** named "24C256", there is no 64k device! Only two chip select inputs (A0 and A1) are provided, which limits the maximum number to 4.
 - **ST EEPROMs:** named "M24256" - don't buy them, they only have a single chip select input, so that only a single BankStick can be accessed on the IIC bus.
 
-## Availability
+<h2 id="parts">Parts List</h2>
 
-- *24C256*, Part #ST 24C256 BN6 at <a href="https://www.reichelt.de" target="_blank">Reichelt</a> for EUR 1.20 (the part number implies that this is an EEPROM from ST, but since 2004 they deliver an Atmel device with CS (chip select) inputs
-- *24LC256-I/P*, Part #150234-14 at <a href="https://www.conrad.com" target="_blank">Conrad</a> for around EUR 2.80
-- *24LC256-E/P-ND* at <a href="https://www.digikey.com" target="_blank">Digikey</a> for around US $2.40
-- *579-24LC256-I/P* at <a href="https://www.mouser.com" target="_blank">Mouser</a> for around US $1.70
+Parts for one BankStick. The description contains everything you need to find a part at any distributor (e.g. DigiKey, TME), the last columns link to matching parts at <a href="https://www.reichelt.de/" target="_blank">Reichelt</a> and <a href="https://www.mouser.com/" target="_blank">Mouser</a>. See the last section for the choice between 24LC256 and 24LC512.
+
+<!-- TABLE bom -->
+! Part Name | Qty | Description | Reichelt | Mouser
+EEPROM | 1 | 24LC512-I/P from Microchip, 64k, DIP-8 package | [24LC512-I/P](https://www.reichelt.com/de/en/serial-i2c-eeprom-512-kb-64-k-x-8-2-5--5-5-v-dip-8-24lc512-i-p-p96564.html) | [24LC512-I/P](https://www.mouser.com/ProductDetail/Microchip-Technology/24LC512-I-P?qs=JmwSjbzn2OL8zYUOM6epRw%3D%3D)
+or | 1 | 24LC256-I/P from Microchip, 32k, DIP-8 package | [24LC256-I/P](https://www.reichelt.com/de/en/shop/product/eeprom_256_kb_32_k_x_8_i_c_400_khz_2_5_5_5_v_dip-8-96561) | [24LC256-I/P](https://www.mouser.com/en/ProductDetail/Microchip-Technology/24LC256-I-P?qs=wJ05WdDZ4qSE4f7vrKy23Q%3D%3D)
+for the EEPROM | 1 | IC socket, 8 pins (DIP-8). Optional | [GS 8](https://www.reichelt.com/de/en/ic-socket-8-pin-double-spring-contact-gs-8-p8230.html) | [1-2199298-2](https://www.mouser.com/c/?q=1-2199298-2)
+BankStick | 1 | Sub-D connector, 9 pins, female, solder cup. Optional, only required for the exchangeable version | [D-SUB BU 09](https://www.reichelt.com/de/en/shop/product/d-sub_socket_9-pin_solder_bucket-6948) | [L77SDE09S](https://www.mouser.com/c/?q=L77SDE09S)
+MIDIbox | 1 | Sub-D connector, 9 pins, male, solder cup. Optional, only required for the exchangeable version | [D-SUB ST 09](https://www.reichelt.com/de/en/shop/product/d-sub_plug_9-pin_solder_bucket-6985) | [L717SDE09P](https://www.mouser.com/c/?q=L717SDE09P)
+<!-- /TABLE -->
 
 ## MIOS Support
 

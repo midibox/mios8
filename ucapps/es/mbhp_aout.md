@@ -22,7 +22,7 @@ anal&oacute;gicos y/o engranaje de FX.
 <!-- TABLE files bold=0 -->
 # Informaci&oacute;n adicional
 ! Archivo | Tama&ntilde;o | Descripci&oacute;n
-<a href="mbhp/mbhp_aout_orderlist.txt">mbhp_aout_orderlist.txt</a> | 1k | Lista de pedido<a href="https://www.reichelt.de/" target="_blank"> Reichelt</a>&nbsp;
+<a href="mbhp_aout.html#parts">Lista de partes</a> | - | Partes con n&uacute;meros de pedido para Reichelt y Mouser (p&aacute;gina en ingl&eacute;s)
 <a href="https://www.midibox.org/dokuwiki/doku.php?id=bipolar_12v_psu">bipolar_12v_psu</a> | Wiki | Art&iacute;culo del Wiki sobre PSU bipolar (necesario para obtener voltaje de +/- 12V)
 <a href="mbhp/mbhp_aout_balanced_cv.pdf">mbhp_aout_balanced_cv.pdf</a> | 2k | Extensi&oacute;n de salida balanceada, por ejemplo en un rango CV de -5V/+5V
 <!-- /TABLE -->

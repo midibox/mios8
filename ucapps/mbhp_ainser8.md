@@ -33,7 +33,7 @@ Powering the module via USB (provided at J19 by the core module) is sufficient. 
 <!-- TABLE files bold=0 -->
 # Additional informations
 ! File | Size | Description
-<a href="mbhp/mbhp_ainser8_orderlist.txt">mbhp_ainser8_orderlist.txt</a> | 1k | <a href="https://www.reichelt.de/" target="_blank">Reichelt</a> orderlist
+<a href="#parts">Parts List</a> | - | What you have to buy for this module (see below)
 <a href="mbhp/mbhp_ainser8_interconnections.pdf">mbhp_ainser8_interconnections.pdf</a> | 18k | Interconnection diagram between MBHP_CORE_LPC17 and two MBHP_AINSER8 modules
 <!-- /TABLE -->
 </dd>
@@ -53,6 +53,31 @@ J4 | 3 | A jumper has to be connected to this port to select the first or second
 J6 | 10 | 8 analog inputs and 5V (=Vd) / Ground (=Vs) connections.<br> <b>Please note:</b> all unused analog inputs have to be clamped to ground (Vss), otherwise your MIDIbox will send out a lot of random MIDI events!
 <!-- /TABLE -->
 </dd>
+</dl>
+
+<dl>
+   <dt><h2 id="parts">  Parts List </h2></dt>
+   <dd>
+<p class="DESC">Parts for one AINSER8 module. The description contains everything you need to find a part at any distributor (e.g. DigiKey, TME), the last columns link to matching parts at <a href="https://www.reichelt.de/" target="_blank">Reichelt</a> and <a href="https://www.mouser.com/" target="_blank">Mouser</a>. If a distributor sells a part in a different size, the number of pieces is noted in front of the link.</p>
+<p class="DESC">In addition you need up to 8 pots or faders, linear, with a value between 1k and 10k (no logarithmic pots, which are mostly intended for audio).</p>
+  <dd>
+<!-- TABLE bom -->
+! Part Name | Qty | Description | Reichelt | Mouser
+IC1 | 1 | MCP3208, 12bit ADC, DIP-16 package (Microchip MCP3208-CI/P) | [MCP 3208-CI/P](https://www.reichelt.com/de/en/shop/product/12-bit_serial_a_d_converter_8-channel_2_7v_spi_dip-16-90079) | [MCP3208-CI/P](https://www.mouser.com/ProductDetail/Microchip-Technology/MCP3208-CI-P?qs=9y3LFqDLL8IuAGJEebQX9g%3D%3D)
+for IC1 | 1 | IC socket, 16 pins (DIP-16) | [GS 16](https://www.reichelt.com/de/en/shop/product/ic_socket_16-pin_double_spring_contact-8208) | [1-2199298-4](https://www.mouser.com/en/ProductDetail/TE-Connectivity/1-2199298-4?qs=fK8dlpkaUMvpL10rY9Abiw%3D%3D)
+C4, C6 | 2 | Ceramic capacitor 100 nF, 2.5 mm pitch | [Z5U-2,5 100N](https://www.reichelt.com/de/en/multilayer-capacitor-100-nf-50-100-v-z5u-20-rm-2-5-z5u-2-5-100n-p22977.html) | [C320C104K5R5TA7301](https://www.mouser.com/en/ProductDetail/KEMET/C320C104K5R5TA7301?qs=cWONFOU2MXytiO%2Fz22pl%2Bg%3D%3D)
+C5 | 1 | Electrolytic capacitor 10 uF, 16V or more, radial, 2 or 2.5 mm pitch, 5 mm diameter | [RAD 10/35](https://www.reichelt.com/de/en/shop/product/electrolytic_capacitor_5_x_11_mm_spacing_2_0_mm-23716) | [ECA-1HM100](https://www.mouser.com/c/?q=ECA-1HM100)
+R1 | 1 | Resistor 10 Ohm, 1/4W | [1/4W 10](https://www.reichelt.com/de/en/shop/product/carbon_film_resistor_1_4_w_5_10_ohms-1335) | [CFR-25JT-52-10R](https://www.mouser.com/en/ProductDetail/YAGEO/CFR-25JT-52-10R?qs=KUIzHt%2Fe91kMrs61ISDNWw%3D%3D)
+R4 | 1 | Resistor 470 Ohm, 1/4W | [1/4W 470](https://www.reichelt.com/de/en/carbon-film-resistor-1-4-w-5-470-ohm-1-4w-470-p1432.html) | [CFR-25JB-52-470R](https://www.mouser.com/ProductDetail/YAGEO/CFR-25JB-52-470R?qs=oypCK0zG326IJod0wvnCOg%3D%3D)
+Supply | 1 | LED 3 mm, red | [LED 3MM ST RT](https://www.reichelt.com/de/en/led-3-mm-standard-red-led-3mm-st-rt-p6828.html) | [WP710A10LID](https://www.mouser.com/c/?q=WP710A10LID)
+J2, J3, J6 | 3 | Box header 2x5, straight, 2.54 mm pitch (German: "Wannenstecker") | [WSL 10G](https://www.reichelt.com/de/en/shop/product/box_connector_10-pin_straight-22816) | [61201021621](https://www.mouser.com/c/?q=61201021621)
+J4 | 1 | Pin header 1x36, straight, 2.54 mm pitch. Cut off 1 piece with 3 pins, the remaining pins are spares | [SL 1X36G 2,54](https://www.reichelt.com/de/en/shop/product/36-pin_header_straight_pitch_2_54-19504) | [68000-136HLF](https://www.mouser.com/c/?q=68000-136HLF)
+for J4 | 1 | Jumper, 2.54 mm pitch | [JUMPER 2,54GL RT](https://www.reichelt.com/de/en/shop/product/jumper_red_with_lug-9018) | [M7567-05](https://www.mouser.com/c/?q=M7567-05)
+Cables | 3 | IDC socket 2x5, 2.54 mm pitch (German: "Pfostenbuchse") | [PFL 10](https://www.reichelt.com/de/en/shop/product/10-pin_idc_socket_with_strain_relief-14571) | [61201023021](https://www.mouser.com/c/?q=61201023021)
+Cables | 1 | Ribbon cable, 10 wires, 1.27 mm pitch, 3 m (Mouser sells it per foot) | [AWG 28-10G 3M](https://www.reichelt.com/de/en/shop/product/flat_ribbon_cable_awg_28_10-pin_grey_3-m_ring-47637) | 10 x [3365/10FT](https://www.mouser.com/en/ProductDetail/3M-Electronic-Solutions-Division/3365-10-CUT-LENGTH?qs=IOh0O5QtZ92VWnFEwLTckA%3D%3D)
+<!-- /TABLE -->
+</dd>
+  </dd>
 </dl>
 
 <dl>
