@@ -47,7 +47,7 @@ The .NGR script can be called with following methods:
   EVENT_BUTTON id=1  type=Meta  meta=RunSection:1  button_mode=OnOnly
   </pre></tt></div>
 
-  Some configuration examples can be found under <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/runscr1.ngc" target="_blank">runscr1.ngc</a> (which calls <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/runscr1.ngc" target="_blank">runscr1.ngr</a>) and <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/runscr1.ngc" target="_blank">runscr2.ngc</a> (which calls <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/runscr1.ngc" target="_blank">runscr2.ngr</a>)
+  Some configuration examples can be found under <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/runscr1.ngc" target="_blank">runscr1.ngc</a> (which calls <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/runscr1.ngr" target="_blank">runscr1.ngr</a>) and <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/runscr2.ngc" target="_blank">runscr2.ngc</a> (which calls <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/runscr2.ngr" target="_blank">runscr2.ngr</a>)
 - it can be started from the MIOS Terminal with *run &lt;section&gt; &lt;value&gt;*\
   The ^section variable will contain the value of *&lt;section&gt;*\
   And the ^value variable will contain &lt;value&gt;\
@@ -98,7 +98,7 @@ LOG "Hello World!"
     <td><i>SEND &lt;midi-event&gt;</i></td>
     <td>Sends a MIDI event. The event definition typically contains:
       <ul class="CL">
-        <li>the MIDI event type (NoteOff, NoteOn, PolyPressure, CC, ProgramChange, Aftertouch, Pitchbend, NRPN, SysEx)
+        <li>the MIDI event type (NoteOff, NoteOn, NoteOnOff, PolyPressure, CC, ProgramChange, Aftertouch, Pitchbend, NRPN, SysEx)
         </li><li>the MIDI port (USB1..USB4, OUT1..OUT4, OSC1..OSC4)
         </li><li>the MIDI channel (1..16)
         </li><li>one or more values depending on the event type
@@ -130,16 +130,34 @@ send NRPN USB1   1 0x0123 ^value
 #    type  port stream
 send SysEx USB1 0xf0 0x11 0x22 0x33 0x44 ^value 0xf7
 </pre></tt>
+      Note that the value of a PitchBend event ranges from -8192..8191, 0 is the center position.<br>
+      The SysEx stream can also contain ASCII strings. This is a comfortable way to send terminal commands to other MIDIboxes, e.g. to display a message on a MIDIbox SEQ which is connected to OUT1:
+<tt><pre>
+send SysEx OUT1 0xf0 0x00 0x00 0x7e 0x32 0x00 0x0d 0x00 "lcd Hello!" 0x0a 0xf7
+</pre></tt>
+      All variables of the <i>stream</i> parameter (see <a href="midibox_ng_manual_ngc.html">.NGC chapter</a>) can be used as well, e.g. ^dev, ^val_h or ^chk. The message has to be shorter than 256 bytes.
     </td>
   </tr>
   <tr>
     <td><i>SEND_SEQ &lt;delay&gt; &lt;length&gt; &lt;type&gt; &lt;port&gt; &lt;chn&gt; &lt;key|cc&gt; &lt;velocity|value&gt;</i></td>
     <td>A very powerful command which allows to sequence MIDI events, e.g. to play tunes or even to create a simple step sequencer!<br>
+      <ul class="CL">
+        <li><i>&lt;delay&gt;</i> (0..65535): the event will be sent after the given number of clock ticks. 384 ticks are a quarter note, 96 ticks a 16th note.
+        </li><li><i>&lt;length&gt;</i> (0..65535): the length of the note in clock ticks. Only relevant for NoteOnOff
+        </li><li>the remaining parameters are identical to the <i>SEND</i> command. NRPN and SysEx are not supported.
+      </li></ul>
+      If the MIDI clock generator isn't running, the event will be sent immediately.<br>
+      Example:
+<tt><pre>
+#        delay length type      port chn key velocity
+send_seq     0     48 NoteOnOff USB1   1  36      127
+send_seq    96     48 NoteOnOff USB1   1  38      127
+</pre></tt>
       Please find examples under:
       <ul class="CL">
-        <li><a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/seq1.ngr" target="_blank">seq1.ngr</a>/<a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/seq1.ngr" target="_blank">seq1.ngc</a>: a 16 step note sequencer controlled from 16 rotary encoders
-        </li><li><a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/seq2.ngr" target="_blank">seq2.ngr</a>/<a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/seq2.ngr" target="_blank">seq1.ngc</a>: a 8 step note sequencer controlled from 16 rotary encoders (upper row: notes, lower row: velocity
-        </li><li><a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/seq3.ngr" target="_blank">seq3.ngr</a>/<a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/seq3.ngr" target="_blank">seq1.ngc</a>: a 16 step CC sequencer controlled from 16 rotary encoders
+        <li><a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/seq1.ngr" target="_blank">seq1.ngr</a>/<a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/seq1.ngc" target="_blank">seq1.ngc</a>: a 16 step note sequencer controlled from 16 rotary encoders
+        </li><li><a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/seq2.ngr" target="_blank">seq2.ngr</a>/<a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/seq2.ngc" target="_blank">seq2.ngc</a>: a 8 step note sequencer controlled from 16 rotary encoders (upper row: notes, lower row: velocity)
+        </li><li><a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/seq3.ngr" target="_blank">seq3.ngr</a>/<a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/seq3.ngc" target="_blank">seq3.ngc</a>: a 16 step CC sequencer controlled from 16 rotary encoders
       </li></ul>
     </td>
   </tr>
@@ -204,7 +222,7 @@ set ^pat ENC:1
     </td>
   </tr>
   <tr>
-    <td><i>CHANGE &lt;id&gt; &lt;1|0&gt;</i></td>
+    <td><i>CHANGE &lt;id&gt; &lt;value&gt;</i></td>
     <td>Similar to <i>SET</i>, but won't trigger a MIDI event.<br>
 Example:
 <tt><pre>
@@ -213,7 +231,7 @@ change BUTTON:1 42
 will change the button value to 42, but the MIDI event which has been specified for this button won't be generated.
   </td></tr>
   <tr>
-    <td><i>SET_RGB &lt;id&gt; &lt;red&gt;:&lt;green&gt;&lt;blue&gt;</i></td>
+    <td><i>SET_RGB &lt;id&gt; &lt;red&gt;:&lt;green&gt;:&lt;blue&gt;</i></td>
     <td>Similar to the <i>rgb</i> parameter in the .NGC file, this command allows to change the brightness levels for the three LED layers of a LED matrix. All three values range from 0..15.<br>
 Example:
 <tt><pre>
@@ -260,7 +278,7 @@ set LED:1008 127
     </td>
   </tr>
   <tr>
-    <td><i>SET_HSV &lt;id&gt; &lt;h&gt;:&lt;s&gt;&lt;v&gt;</i></td>
+    <td><i>SET_HSV &lt;id&gt; &lt;h&gt;:&lt;s&gt;:&lt;v&gt;</i></td>
     <td>Sets the hue/saturation/value colour code of a WS2812 based RGBLED. H ranges from 0..359 (grad); saturation and value (brightness) range from 0..100 (percentage)<br>
 Example:
 <tt><pre>
@@ -305,8 +323,8 @@ set_hsv RGBLED:3 240:100:25
      This feature can be used to handle different snapshot setups.</td>
   </tr>
   <tr>
-    <td><i>SET_MIN &lt;id&gt; &lt;1|0&gt;</i><br><i>SET_MAX &lt;id&gt; &lt;1|0&gt;</i></td>
-    <td>Sets the minimal/maximal value of an event (in the .NGR file specified with range=&lt;min&gt;:&lt;max&gt;.<br>
+    <td><i>SET_MIN &lt;id&gt; &lt;value&gt;</i><br><i>SET_MAX &lt;id&gt; &lt;value&gt;</i></td>
+    <td>Sets the minimal/maximal value of an event (in the .NGC file specified with range=&lt;min&gt;:&lt;max&gt;).<br>
        Example:
 <tt><pre>
 # let the button toggle between 63 and 65
@@ -341,16 +359,16 @@ Example:
 <tt><pre>
 set_kb_transpose KB:1 ^value
 </pre></tt>
-will change the transpose according to a given ^value, e.g. from an rotary encoder. See also <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/kb_6.ngr" target="_blank">kb_6.ngr</a>/<a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/kb_6.ngr" target="_blank">kb_6.ngc</a>
+will change the transpose according to a given ^value, e.g. from an rotary encoder. See also <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/kb_6.ngr" target="_blank">kb_6.ngr</a>/<a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/kb_6.ngc" target="_blank">kb_6.ngc</a>
   </td></tr>
   <tr>
     <td><i>SET_KB_VELOCITY_MAP &lt;KB:1|2&gt; &lt;velocity-map&gt;</i></td>
-    <td>Sets the keyboard transpose value.
+    <td>Selects the velocity map of the keyboard (see also <i>kb_velocity_map</i> in the <a href="midibox_ng_manual_ngc.html">.NGC chapter</a>).
 Example:
 <tt><pre>
 set_kb_velocity_map KB:1 3
 </pre></tt>
-will change the velocity map according to a given value (here: 3), e.g. triggered by a button. See also <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/kb_6.ngr" target="_blank">kb_6.ngr</a>/<a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/kb_6.ngr" target="_blank">kb_6.ngc</a>
+will change the velocity map according to a given value (here: 3), e.g. triggered by a button. See also <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/kb_6.ngr" target="_blank">kb_6.ngr</a>/<a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/kb_6.ngc" target="_blank">kb_6.ngc</a>
   </td></tr>
   <tr>
     <td><i>LOAD &lt;setup&gt;</i></td>
@@ -378,7 +396,7 @@ endif
 ## Expressions
 
 All values specified with the SET/SEND/IF/etc... command are handled as expressions which can be:
-- a constant decimal value from -16384..16384
+- a constant decimal value from -16384..16383
 - a constant hexadecimal value from 0x0..0x3fff
 - a constant octal value from 0..037777
 - a control element *hw_id*, e.g. BUTTON:1, ENC:1, AINSER:1, etc... (see next section about IDs)
@@ -386,6 +404,7 @@ All values specified with the SET/SEND/IF/etc... command are handled as expressi
 - *^section*: this variable can be passed from the Meta event or "run" terminal command. It's 0 when a .NGC file.
 - *^value*: the item value when the script is called from a Meta event.
 - *^bank*: the current bank
+- *^dev, ^pat, ^bnk, ^ins, ^chn*: the global SysEx variables
 
 More ^ variables can be implemented on request.
 
@@ -398,7 +417,7 @@ This means for example, that a
 set LED:1 127
 </pre></div>
 
-command will change the value of the first LED connected to the first pin of a DOUT shift register (or emulated LED matrix LED if *emu_led_id_offset* is used in the DOUT_MATRIX configuration).
+command will change the value of the first LED connected to the first pin of a DOUT shift register (or emulated LED matrix LED if *led_emu_id_offset* is used in the DOUT_MATRIX configuration).
 
 If no EVENT_LED has been defined in the .NGC file, the hardware will be directly accessed via a virtual event like known from *fwd_id*.
 
@@ -426,6 +445,15 @@ if (id)BUTTON:20 != 0
 endif
 </pre></div>
 
+It's also possible to address a range of ids. This is supported by all commands which change a control element (SET, CHANGE, SET_ACTIVE, ...), but not for reading values:
+<div><pre style="margin-left:50px; font-size:8pt">
+# deactivate all encoders
+set_active (id)ENC:1..4095 0
+<!---->
+# and activate encoder 1..16 again
+set_active (id)ENC:1..16 1
+</pre></div>
+
 ## Operations
 
 Some basic mathematical operations are supported. They have to be surrounded with square-brackets (\[...\]).
@@ -439,9 +467,11 @@ Examples:
   will decrement the value stored in LED:2000
 
 Note that nested operations are supported as well, such as:
-- *send CC USB1 1 \[LED:2000 + \[LED:2001 + \[LED:2002 + LED:2003\]\]\]*
+- *send CC USB1 1 16 \[LED:2000 + \[LED:2001 + \[LED:2002 + LED:2003\]\]\]*
 
-More examples can be found in <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/runscr5.ngc" target="_blank">runscr5.ngc</a> and <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/runscr5.ngc" target="_blank">runscr5.ngr</a>
+Please consider that only the right operand can contain a nested operation: *\[LED:2000 + \[LED:2001 + 1\]\]* will work, but *\[\[LED:2000 + LED:2001\] + 1\]* leads to an error message.
+
+More examples can be found in <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/runscr5.ngc" target="_blank">runscr5.ngc</a> and <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/runscr5.ngr" target="_blank">runscr5.ngr</a>
 
 Support operators:
 - *+*: addition
@@ -458,7 +488,7 @@ Support operators:
 With the IF/ELSIF/ELSE/ENDIF commands it's possible to define condition under which blocks of commands are executed. Nested IF conditions are allowed, the max. depth is 16!
 
 A condition consists of a left and right value + a condition in the middle:
-- *&lt;left expression&gt; &lt;condition &lt;right expression&gt;*
+- *&lt;left expression&gt; &lt;condition&gt; &lt;right expression&gt;*
 
 Examples:
 <div><pre style="margin-left:50px; font-size:8pt">
@@ -557,9 +587,11 @@ if ^section == 1
 endif
 </pre></div>
 
-The files can be found under <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/runscr3.ngc" target="_blank">runscr3.ngc</a> and <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/runscr3.ngc" target="_blank">runscr3.ngr</a>.
+A running section will always be finished before the next one is started. Up to 8 sections can wait for their execution. A script which starts its own sections endlessly without a *delay_ms* command will be stopped with an error message, therefore please add a delay to such loops.
 
-For the case, that you (unintentionally) created an endless loop, it's possible to stop the execution with the "runstop" command in the MIOS Terminal. In addition, it's possible to generate a *RunStop* meta event with a dedicated button.
+The files can be found under <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/runscr3.ngc" target="_blank">runscr3.ngc</a> and <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/runscr3.ngr" target="_blank">runscr3.ngr</a>.
+
+For the case, that you (unintentionally) created an endless loop, it's possible to stop the execution with the "runstop" command in the [MIOS Terminal](midibox_ng_manual_term.html). In addition, it's possible to generate a *RunStop* meta event with a dedicated button.
 
 ## Limitations
 

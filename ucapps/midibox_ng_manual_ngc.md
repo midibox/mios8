@@ -85,7 +85,7 @@ Available controllers are:
   Up to 256 LEDs can be connected to up to 32 DOUT shift registers.\
   The *hw_id* ranges from 1..256
 - *RGBLED*: WS2812 based LED strips are currently only supported for the MBHP_CORE_STM32F4 module. The data input has to be connected to J4B.SC, ground to J4B.VS and +5V to an external PSU (required, since each RGB LED can consume up to 20 mA!)\
-  Up to 64 RGB LEDs can be driven by the core. More could be enabled if desired by increasing the number with '#define WS2812_NUM_LEDS &lt;number&gt;' in the mios32_config.h file, but note that each LED will consume 48 bytes and therefore the RAM limit of the STM32F4 could be reached quickly! However, 128 LEDs are working ok so far, but this could change than more firmware features are added in future.
+  Up to 1024 RGB LEDs can be driven by the core. Please consider the power consumption of long LED strips! The number can be changed with '#define WS2812_NUM_LEDS &lt;number&gt;' in the mios32_config.h file if you are compiling the firmware by yourself.
 - *ENC*: rotary encoders allocate two DIN pins, which have to be assigned with the ENC command which is described later in this chapter.\
   Up to 128 rotary encoders are currently supported.
   The *hw_id* ranges from 1..128
@@ -304,20 +304,20 @@ List of parameters:
   </tr>
   <tr>
     <td><i>if_*=&lt;value&gt;</i><br>
-                                  <i>if_*=&lt;element&gt;:&lt;hw_id&gt;:&lt;value&gt;</i></td>
-    <td>Specifies a conditional event which either compares the "own" event value, or the event value of another event, with a constant.<br>
+                                  <i>if_*=&lt;element&gt;:&lt;id&gt;:&lt;value&gt;</i></td>
+    <td>Specifies a conditional event which either compares the "own" event value, or the event value of another event, with a constant (0..4095). Note that the other event is searched by its <i>id</i> and not by its <i>hw_id</i>!<br>
       Following conditional checks are available:
       <ul class="CL">
          <li><i>if_equal</i>: event will be processed if the specified constant is matching
          </li><li><i>if_unequal</i>: event will be processed if the specified constant is not matching
-         </li><li><i>if_less</i>: event will be processed if the specified constant less than the event value
-         </li><li><i>if_lessequal</i>: event will be processed if the specified constant less or equal the event value
+         </li><li><i>if_less</i>: event will be processed if the event value is less than the specified constant
+         </li><li><i>if_lessequal</i>: event will be processed if the event value is less or equal the specified constant
       </li></ul>
       Usage examples:
       <ul class="CL">
          <li><i>if_equal=64</i>: event will only be processed if the event value is 64
          </li><li><i>if_less=64</i>: event will be processed if the event value is &lt;64
-         </li><li><i>if_less=Enc:1:64</i>: event will be processed if the value of Enc:1 (the first encoder) is &lt;64
+         </li><li><i>if_less=Enc:1:64</i>: event will be processed if the value of the EVENT_ENC with id=1 is &lt;64
       </li></ul>
       The conditions will be checked for all events assigned to the same <i>hw_id</i>.<br>
       In some usecases it's required to stop the search for events when a condition matched.<br>
@@ -351,17 +351,20 @@ EVENT_ENC  id=101  hw_id=1                            type=CC cc=32 chn=2
         </li><li><i>CV:&lt;1..4095&gt;</i>
         </li><li><i>RECEIVER:&lt;1..4095&gt;</i>
         </li><li><i>SENDER:&lt;1..4095&gt;</i>
+        </li><li><i>MF:&lt;1..4095&gt;</i>
+        </li><li><i>KB:&lt;1..4095&gt;</i>
+        </li><li><i>RGBLED:&lt;1..4095&gt;</i>
       </li></ul>
       There are many usecases for this function. E.g. it allows to pass the received value of a button to the corresponding LED, or the value of an encoder to a LED_MATRIX based LED Ring.<br>
       In conjunction with EVENT_RECEIVER and EVENT_SENDER it's also possible to convert MIDI events, even from "simple" to SysEx and vice versa. Some examples can be found in the <a href="midibox_ng_manual_fs.html">First Steps</a> chapter.<br>
-      Multiple events can be chained this way, but the maximum chain length is limited to 4!<br>
+      Multiple events can be chained this way, but the maximum chain length is limited to 5 forwards!<br>
       If a value is passed to an unspecified EVENT id (because you want to avoid unnecessary writing effort), it's assumed that it will have the same parameters like the EVENT which forwards the value. E.g.:
 <tt><pre>EVENT_ENC id=1 fwd_id=LED_MATRIX:1 led_matrix_pattern=1</pre></tt>
       will forward the received value to an EVENT_LED_MATRIX entry with id=1. If this entry hasn't been specified, then it will inherit the parameters of the ENC element. Since the ENC element specified led_matrix_pattern=1, the LED Ring will display the value with pattern #1<br>
       Alternatively, it's also possible to forward a constant value. A typical usecase for this option: multiple EVENTs forward to a single, central event to send a specific MIDI command.<br>
       Example:
 <tt><pre>
-# whenever CC#16, CC#17 or CC#18 is received, we want to send CC#1 with value 100, 101 or 102 via SENDER:1
+# whenever CC#16, CC#17 or CC#18 is received, we want to send CC#1 with value 101, 102 or 103 via SENDER:1
 EVENT_RECEIVER id=1  fwd_id=SENDER:1:101  type=CC chn= 1  cc= 16
 EVENT_RECEIVER id=2  fwd_id=SENDER:1:102  type=CC chn= 1  cc= 17
 EVENT_RECEIVER id=3  fwd_id=SENDER:1:103  type=CC chn= 1  cc= 18
@@ -385,13 +388,13 @@ EVENT_SENDER   id=1                       type=CC chn= 1  cc=  1
          </li><li><i>PolyPressure</i>: will send/receive a Poly Pressure event with the specified key value
          </li><li><i>CC</i>: will send/receive a CC event with the specified cc value
          </li><li><i>ProgramChange</i>: will send/recieve a Program Change event
-         </li><li><i>Aftertouch</i>: will send/recieve an Aftertouch event with the specified key value
+         </li><li><i>Aftertouch</i>: will send/recieve an Aftertouch (Channel Pressure) event
          </li><li><i>PitchBend</i>: will send/recieve a Pitch Bender event with the specified 14bit (!) value
          </li><li><i>SysEx</i>: will send/recieve SysEx values with the specified stream
-         </li><li><i>Clock</i>: will send a MIDI clock event (0xf8)
-         </li><li><i>Start</i>: will send a MIDI start event (0xfa)
-         </li><li><i>Stop</i>: will send a MIDI stop event (0xfb)
-         </li><li><i>Cont</i>: will send a MIDI cont event (0xfc)
+         </li><li><i>Clock</i>: MIDI clock event (0xf8), e.g. to trigger a .NGR script from an EVENT_RECEIVER - see <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/seq1.ngc" target="_blank">seq1.ngc</a>
+         </li><li><i>Start</i>: MIDI start event (0xfa)
+         </li><li><i>Stop</i>: MIDI stop event (0xfc)
+         </li><li><i>Cont</i>: MIDI continue event (0xfb)
          </li><li><i>NRPN</i>: will send/recieve NRPN values with the specified nrpn number and format
          </li><li><i>Meta</i>: will perform the specified Meta command with the specified meta event
        </li></ul>
@@ -404,7 +407,7 @@ EVENT_SENDER   id=1                       type=CC chn= 1  cc=  1
   </tr>
   <tr>
     <td><i>key=&lt;0..127&gt;</i><br><i>key=any</i></td>
-    <td>Specifies the key number (0..127) for <i>type=NoteOff, NoteOn, PolyPressure and Aftertouch</i> events.<br>
+    <td>Specifies the key number (0..127) for <i>type=NoteOff, NoteOn, NoteOnOff and PolyPressure</i> events.<br>
     With <i>key=any</i> the event will take any key number. In combination with the <i>use_key_number</i> flag it's possible to process the received key number instead of the velocity value.
     </td>
   </tr>
@@ -452,7 +455,7 @@ EVENT_CV  id= 2  type=NoteOn  chn= 1 key=any use_key_number=0
     </td>
   </tr>
   <tr>
-    <td><i>nrpn_format=&lt;Unsigned|Signed&gt;</i></td>
+    <td><i>nrpn_format=&lt;Unsigned|Signed|MsbOnly&gt;</i></td>
     <td>Specifies the NRPN format for a <i>type=NRPN</i> event: <i>Unsigned</i>, <i>Signed</i> or <i>MsbOnly</i>.
     </td>
   </tr>
@@ -471,6 +474,7 @@ EVENT_CV  id= 2  type=NoteOn  chn= 1 key=any use_key_number=0
           </li><li><i>^chk_start</i>: starts the calculation of a checksum (this is a control word, it doesn't send/receive a byte)
           </li><li><i>^chk</i>: sends the checksum over all bytes between the last ^chk_start and ^chk
           </li><li><i>^chk_inv</i>: sends the inverted checksum over all bytes between the last ^chk_start and ^chk_inv
+          </li><li><i>^chk_roland</i>: sends the checksum in the format which is expected by Roland devices over all bytes between the last ^chk_start and ^chk_roland
           </li><li><i>^val</i>: sends the lower 7bit of the EVENT value
           </li><li><i>^val_h</i>: sends bit 13..7 of the EVENT value
           </li><li><i>^val_n1</i>: sends the first nibble of the EVENT value (bit 0..3)
@@ -528,6 +532,7 @@ EVENT_BUTTON ... type=Meta meta=DumpSnapshot
         With <i>meta=MidiLearn range=0:2</i> NRPNs can be learned as well - in the case, CC#6/38/98/99 will be transformed into a NRPN event.
         </li><li><i>UpdateLcd</i>: allows to force a refresh of the complete LCD content.<br>
         This is especially useful in conjunction with conditional events: whenever a source value has been changed (e.g. a button state), all events which have this value in their condition will print out the label if the specified condition matches.
+        </li><li><i>ResetMeters</i>: resets the meters of the Logic/Mackie Control emulation (see also <i>lc_meter_port</i> in the DOUT_MATRIX chapter)
         </li><li><i>SwapValues</i>: swaps the primary and secondary value of an event.<br>
            E.g. on a note event, velocity can be swapped with the key value.<br>
            A usage example can be found in <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/kb_4.ngc" target="_blank">cfg/tests/kb_4.ngc</a>, where the key and velocity value should be output by separate CV channels.
@@ -539,20 +544,20 @@ EVENT_BUTTON ... type=Meta meta=DumpSnapshot
         </li><li><i>MClkPlayStop</i>: toggles between Play and Stop
         </li><li><i>MClkDecTempo</i>: decrements the current tempo by 1 BPM
         </li><li><i>MClkIncTempo</i>: increments the current tempo by 1 BPM
-        </li><li><i>MClkSetTempo</i>: sets the BPM value of the current tempo
+        </li><li><i>MClkSetTempo</i>: sets the BPM value of the current tempo. The tempo is limited by the <i>range</i> of the EVENT, e.g. specify <i>range=40:300</i>, because with the default range the maximum is 127 BPM! The same has to be considered for MClkDecTempo and MClkIncTempo.
         </li><li><i>MClkDecDivider</i>: decrements the MIDI clock divider
         </li><li><i>MClkIncDivider</i>: increments the MIDI clock divider
         </li><li><i>MClkSetDivider</i>: sets the MIDI clock divider (6 by default)
         </li><li><i>CvPitchBend14Bit:&lt;cv-channel&gt;</i>: sets the pitch (within the given pitchrange) of a CV channel in 14bit resolution, e.g. forwarded from a PitchBend event. See <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/cvtransp.ngc" target="_blank">cvtransp.ngc example</a>.
         </li><li><i>CvPitchBend7Bit:&lt;cv-channel&gt;</i>: sets the pitch (within the given pitchrange) of a CV channel in 7bit resolution, e.g. forwarded from a CC event. See <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/cvtransp.ngc" target="_blank">cvtransp.ngc example</a>.
-        </li><li><i>CvPitchRange:&lt;cv-channel&gt;</i>: sets the pitch range. Example: <i>CvPitchRange:1</i> will set the pitch range of CV channel #1 to +/- 2 semitones.
-        </li><li><i>CvTransposeOctave:&lt;cv-channel&gt;</i>: transposes the given CV channel octave-wise. See <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/cvtransp.ngc" target="_blank">cvtransp.ngc example</a>.
-        </li><li><i>CvTransposeSemitones:&lt;cv-channel&gt;</i>: transposes the given CV channel semitone-wise. See <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/cvtransp.ngc" target="_blank">cvtransp.ngc example</a>.
+        </li><li><i>CvPitchRange:&lt;cv-channel&gt;</i>: sets the pitch range of a CV channel in semitones. The range is taken from the EVENT value. Example: <i>meta=CvPitchRange:1</i> with <i>range=0:24</i> assigned to an encoder allows to change the pitch range of CV channel #1 between 0 and +/- 24 semitones (default: +/- 2 semitones).
+        </li><li><i>CvTransposeOctave:&lt;cv-channel&gt;</i>: transposes the given CV channel octave-wise. Value 64 stands for "no transpose", 63 for -1 octave, 65 for +1 octave, etc. See <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/cvtransp.ngc" target="_blank">cvtransp.ngc example</a>.
+        </li><li><i>CvTransposeSemitones:&lt;cv-channel&gt;</i>: transposes the given CV channel semitone-wise. Value 64 stands for "no transpose", 63 for -1 semitone, 65 for +1 semitone, etc. See <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/cvtransp.ngc" target="_blank">cvtransp.ngc example</a>.
         </li><li><i>KbBreakIsMake:&lt;keyboard-number&gt;</i>: this command changes the behaviour of a keyboard (EVENT_KB): with value > 0 the keyboard will already trigger a note event when the break contact is activated (nice for playing organ style).<br>
       Trigger it from a toggle button function as shown in <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/kb_5.ngc" target="_blank">kb_5.ngc</a><br>
       Can be optionally set from the terminal as well with following
       command: <i>set kb &lt;keyboard-number&gt; break_is_make &lt;on|off&gt;</i> (e.g. <i>set kb 1 break_is_make on</i>).
-        </li><li><i>SendEvent&lt;controller&gt;:&lt;id&gt;:&lt;min&gt;:&lt;max&gt;</i>: allows to remote control one or more events from a single event within a given value range and direction.<br>
+        </li><li><i>SendEvent:&lt;controller&gt;:&lt;id&gt;:&lt;min&gt;:&lt;max&gt;</i>: allows to remote control one or more events from a single event within a given value range and direction.<br>
            Usage Examples:
            <tt><pre>
 # MetaA sends EVENT_ENC id=3, 4, 5, 6 in different ranges
@@ -574,11 +579,12 @@ EVENT_ENC    id=  2  hw_id =  2          fwd_id=LED_MATRIX:2    fwd_to_lcd=1  \
              range=  0:127 offset=  0  lcd_pos=1:1:1  label="ENC MetaB   %3d@(1:2:2)%B"
            </pre></tt>
        See also <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/metalrn.ngc" target="_blank">metalrn.ngc</a> for further information</li>
-        <li><i>LearnEvent&lt;controller&gt;:&lt;id&gt;</i>: allows to learn SendEvent based controller assignments during runtime.<br>
+        <li><i>LearnEvent:&lt;controller&gt;:&lt;id&gt;</i>: allows to learn SendEvent based controller assignments during runtime.<br>
        See also <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/metalrn.ngc" target="_blank">metalrn.ngc</a> for further information</li>
         <li><i>RgbLedClearAll</i>: (clears all LEDs)
-        </li><li><i>RgbLedSetRgb:&lt;led&gt;:&lt;r&gt;:&lt;g&gt;:&lt;b&gt;</i>: (led=1..64, r/g/b=0..255)
-        </li><li><i>RgbLedSetHsv:&lt;led&gt;:&lt;h&gt;:&lt;s&gt;:&lt;v&gt;</i>: (led=1..64, h=0..359, s=0..100, v=0..100)
+        </li><li><i>RgbLedSetRgb:&lt;led&gt;:&lt;r&gt;:&lt;g&gt;:&lt;b&gt;</i>: (led=1..255, r/g/b=0..255)
+        </li><li><i>RgbLedSetHsv:&lt;led&gt;:&lt;h&gt;:&lt;s&gt;:&lt;v&gt;</i>: (led=1..255, h=0..255, s=0..100, v=0..100)<br>
+           Note that meta parameters are limited to 255. For the full hue range (0..359) and for the remaining LEDs please use EVENT_RGBLED, or the SET_HSV command of the <a href="midibox_ng_manual_ngr.html">.NGR script</a>.
         </li><li><i>RgbLedRainbow:&lt;speed&gt;:&lt;brightness&gt;</i>: (speed=1..255, brightness=0..100)<br>
            Most simple way to test a LED strip: enter following command in MIOS Terminal:
            <tt><pre>
@@ -801,8 +807,8 @@ EVENT_LED    id= 16                type=CC chn=1 cc= 1  range=70:79 radio_group=
     <td>Specifies the color layer of the LED_MATRIX:
       <ul class="CL">
         <li><i>colour=0</i>: (default) the first "red" layer
-        </li><li><i>colour=1</i>: (default) the second "green" layer
-        </li><li><i>colour=2</i>: (default) the third "blue" layer
+        </li><li><i>colour=1</i>: the second "green" layer
+        </li><li><i>colour=2</i>: the third "blue" layer
       </li></ul>
       A typical usage example can be found in <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/blm16x4.ngc" target="_blank">cfg/test/blm16x4.ngc</a>.
     </td>
@@ -821,7 +827,7 @@ EVENT_LED    id= 16                type=CC chn=1 cc= 1  range=70:79 radio_group=
     </td>
   </tr>
   <tr>
-    <td><i>rgb=&lt;red&gt;:&lt;green&gt;&lt;blue&gt;</i></td>
+    <td><i>rgb=&lt;red&gt;:&lt;green&gt;:&lt;blue&gt;</i></td>
     <td>In distance to the <i>dimmed</i> option, the <i>rgb</i> parameter allows to set preconfigured brightness levels for the three LED layers of a LED matrix.<br>
     All three values range from 0..15.<br>
      Configuration Examples:
@@ -835,13 +841,31 @@ EVENT_LED    id= 16                type=CC chn=1 cc= 1  range=70:79 radio_group=
     </td>
   </tr>
   <tr>
-    <td><i>hsv=&lt;hue&gt;:&lt;saturation&gt;&lt;brightness&gt;</i></td>
+    <td><i>hsv=&lt;hue&gt;:&lt;saturation&gt;:&lt;brightness&gt;</i></td>
     <td>This command will only work for WS2812 based RGBLEDs!<br>
                         Sets the hue/saturation/value colour code of a WS2812 based RGBLED. H ranges from 0..359 (grad); saturation and value (brightness) range from 0..100 (percentage)<br>
      Configuration Example:
      <ul class="CL">
        <li><a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/rgbled_1.ngc" target="_blank">rgbled_1.ngc</a>: various usage examples for WS2812 based RGBLEDs
      </li></ul>
+    </td>
+  </tr>
+  <tr>
+    <td><i>rgbled_pattern=&lt;0..15&gt;</i></td>
+    <td>Only relevant for WS2812 based RGBLEDs: displays the value with a predefined pattern on 32 consecutive LEDs, e.g. on a RGB LED Ring. The first LED is selected with the <i>hw_id</i>, the colour with <i>hsv</i> or <i>rgb</i>.
+      <ul class="CL">
+        <li><i>rgbled_pattern=0</i>: (default) only a single LED is controlled
+        </li><li><i>rgbled_pattern=1</i>: thermometer
+        </li><li><i>rgbled_pattern=2</i>: moving dot
+        </li><li><i>rgbled_pattern=3</i>: thermometer with rainbow colours (the hue value is ignored)
+        </li><li><i>rgbled_pattern=4..15</i>: spare patterns, currently all 32 LEDs will get the same colour
+      </li></ul>
+      The pattern can also be passed from a control element, e.g.:
+<tt><pre>
+EVENT_ENC id=1  fwd_id=RGBLED:1   rgbled_pattern=1  hsv=0:100:10    type=CC chn=1 cc=16
+EVENT_ENC id=2  fwd_id=RGBLED:33  rgbled_pattern=2  hsv=100:100:10  type=CC chn=1 cc=17
+</pre></tt>
+      Configuration Example: <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/rgbled_3.ngc" target="_blank">rgbled_3.ngc</a>
     </td>
   </tr>
   <tr>
@@ -867,7 +891,7 @@ EVENT_LED    id= 16                type=CC chn=1 cc= 1  range=70:79 radio_group=
   </tr>
   <tr>
     <td><i>ports=&lt;port-selections&gt;</i></td>
-    <td>Expects a 16bit binary value (0|1) to select the MIDI ports over which the event should send and receive:
+    <td>Expects a 20 digit binary value (0|1) to select the MIDI ports over which the event should send and receive:
        <ul class="CL">
           <li>the first 4 digits enable/disable USB1..USB4
           </li><li>the next 4 digits enable/disable MIDI1..MIDI4
@@ -898,9 +922,9 @@ EVENT_LED    id= 16                type=CC chn=1 cc= 1  range=70:79 radio_group=
     <td><i>label=&lt;string&gt;</i></td>
     <td>Specifies the label (string) which should be output at the specified <i>lcd_pos</i>. The string can contain printf-linke control characters to output formatted values or strings, and it can contain references to globally defined labels of the <a href="midibox_ng_manual_ngl.html">.NGL file</a>.
       <ul class="CL">
-        <li><i>%d</i>: will output the value (minus specified <i>offset</i>) in decimal format
+        <li><i>%d</i>: will output the value (plus specified <i>offset</i>) in decimal format
         </li><li><i>%u</i>: same like %d, but value always in unsigned format
-        </li><li><i>%x</i>: will output the value (minus specified <i>offset</i>) in hexadecimal format
+        </li><li><i>%x</i>: will output the value (plus specified <i>offset</i>) in hexadecimal format
         </li><li><i>%X</i>: same like %x, but with capital letters
         </li><li><i>%c</i>: will output the value as character
         </li><li><i>%s</i>: will output an empty string. In conjunction with padding values it could save some memory, e.g. "%20s" will output 20 spaces
@@ -1077,7 +1101,7 @@ The ENC command configures rotary encoders which are connected to a [MBHP_DIN](m
     <td>Specifies the encoder number which should be configured; it can range from 1..128</td>
   </tr>
   <tr>
-    <td><i>sr=&lt;1..16&gt;</i></td>
+    <td><i>sr=&lt;1..32&gt;</i></td>
     <td>Sets the DIN shift register to which the encoder is connected. 1 stands for the first DIN in the chain, 2 for the second, etc...</td>
   </tr>
   <tr>
@@ -1089,12 +1113,12 @@ The ENC command configures rotary encoders which are connected to a [MBHP_DIN](m
         </li><li><i>4:5</i> encoder connected to input pin D4 and D5
         </li><li><i>6:7</i> encoder connected to input pin D6 and D7
       </li></ul>
-      If you notice that the encoder increments in the wrong direction, the pins have to be swapped at the hardware side!
+      If you notice that the encoder increments in the wrong direction, just swap the two numbers: <i>1:0</i>, <i>3:2</i>, <i>5:4</i> resp. <i>7:6</i>. It isn't required to change the wiring!
     </td>
   </tr>
   <tr>
     <td><i>type=&lt;name&gt;</i></td>
-    <td>Sets the encoder type: <i>non_detented</i>, <i>detented1</i>, <i>detented2</i> or <i>detented3</i>.<br>
+    <td>Sets the encoder type: <i>non_detented</i>, <i>detented1</i>, <i>detented2</i>, <i>detented3</i>, <i>detented4</i> or <i>detented5</i>.<br>
       A documentation about these types can be found in <a href="https://www.midibox.org/dokuwiki/doku.php?id=encoders" target="_blank">this Wiki article</a>.
     </td>
   </tr>
@@ -1109,8 +1133,8 @@ The DIN_MATRIX command configures button matrices which are connected between DI
     </th><th>Description
   </th></tr>
   <tr>
-    <td><i>n=&lt;1..8&gt;</i></td>
-    <td>Specifies the matrix number which should be configured; it can range from 1..8</td>
+    <td><i>n=&lt;1..16&gt;</i></td>
+    <td>Specifies the matrix number which should be configured; it can range from 1..16</td>
   </tr>
   <tr>
     <td><i>rows=&lt;4|8|16&gt;</i></td>
@@ -1136,19 +1160,19 @@ The DIN_MATRIX command configures button matrices which are connected between DI
     <td>DIN row patterns can be inverted with <i>inverted_row=1</i>
   </td></tr>
   <tr>
-    <td><i>sr_dout_sel1=&lt;0..16&gt;</i></td>
+    <td><i>sr_dout_sel1=&lt;0..32&gt;</i></td>
     <td>Sets the first DOUT shift register which should output the row selection signals.</td>
   </tr>
   <tr>
-    <td><i>sr_dout_sel2=&lt;0..16&gt;</i></td>
+    <td><i>sr_dout_sel2=&lt;0..32&gt;</i></td>
     <td>Sets the second DOUT shift register which should output the row selection signals in a <i>row=16</i> setup.<br>Set this parameter to 0 if a second DOUT is not required.</td>
   </tr>
   <tr>
-    <td><i>sr_din1=&lt;0..16&gt;</i></td>
+    <td><i>sr_din1=&lt;0..32&gt;</i></td>
     <td>Sets the first DIN shift register of the button matrix.</td>
   </tr>
   <tr>
-    <td><i>sr_din2=&lt;0..16&gt;</i></td>
+    <td><i>sr_din2=&lt;0..32&gt;</i></td>
     <td>Sets the (optional) second DIN shift register of the button matrix.</td>
   </tr>
   <tr>
@@ -1182,8 +1206,8 @@ Available configuration parameters:
     </th><th>Description
   </th></tr>
   <tr>
-    <td><i>n=&lt;1..8&gt;</i></td>
-    <td>Specifies the matrix number which should be configured; it can range from 1..8</td>
+    <td><i>n=&lt;1..16&gt;</i></td>
+    <td>Specifies the matrix number which should be configured; it can range from 1..16</td>
   </tr>
   <tr>
     <td><i>rows=&lt;4|8|16&gt;</i></td>
@@ -1209,27 +1233,27 @@ Available configuration parameters:
     <td>DOUT row patterns can be inverted with <i>inverted_row=1</i>
   </td></tr>
   <tr>
-    <td><i>sr_dout_sel1=&lt;0..16&gt;</i></td>
+    <td><i>sr_dout_sel1=&lt;0..32&gt;</i></td>
     <td>Sets the first DOUT shift register which should output the row selection signals.</td>
   </tr>
   <tr>
-    <td><i>sr_dout_sel2=&lt;0..16&gt;</i></td>
+    <td><i>sr_dout_sel2=&lt;0..32&gt;</i></td>
     <td>Sets the second DOUT shift register which should output the row selection signals in a <i>row=16</i> setup.<br>Set this parameter to 0 if a second DOUT is not required.</td>
   </tr>
   <tr>
-    <td><i>sr_dout_r1=&lt;0..16&gt;</i></td>
+    <td><i>sr_dout_r1=&lt;0..32&gt;</i></td>
     <td>Sets the first DOUT shift register of the LED matrix row.</td>
   </tr>
   <tr>
-    <td><i>sr_dout_r2=&lt;0..16&gt;</i></td>
+    <td><i>sr_dout_r2=&lt;0..32&gt;</i></td>
     <td>Sets the (optional) second DOUT shift register of the LED matrix row.</td>
   </tr>
   <tr>
-    <td><i>sr_dout_g1=&lt;0..16&gt;</i><br><i>sr_dout_g2=&lt;0..16&gt;</i></td>
+    <td><i>sr_dout_g1=&lt;0..32&gt;</i><br><i>sr_dout_g2=&lt;0..32&gt;</i></td>
     <td>These parameters allow to drive duo-colour or RGB LEDs by using a second set of DOUTs connected to the green LEDs.</td>
   </tr>
   <tr>
-    <td><i>sr_dout_b1=&lt;0..16&gt;</i><br><i>sr_dout_b2=&lt;0..16&gt;</i></td>
+    <td><i>sr_dout_b1=&lt;0..32&gt;</i><br><i>sr_dout_b2=&lt;0..32&gt;</i></td>
     <td>These parameters allow to drive RGB LEDs by using a third set of DOUTs connected to the blue LEDs.</td>
   </tr>
   <tr>
@@ -1245,13 +1269,20 @@ Available configuration parameters:
     <td><i>lc_meter_port=&lt;USB1..USB4|IN1..IN4&gt;</i></td>
     <td>Special option for the Logic/Mackie Control emulation. It allows to transfer incoming Poly Preasure events (which are used by the protocol to trigger the meters) to LED bars. An usage example can be found in following template (search for "meter"):  <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/templates/logictrl.ngc" target="_blank">logictrl.ngc</a>
   </td></tr>
+  <tr>
+    <td><i>max72xx_enabled=&lt;1|0&gt;</i><br><i>max72xx_cs=&lt;0|1&gt;</i></td>
+    <td>With <i>max72xx_enabled=1</i> the LEDs are controlled from a chain of MAX72xx devices at port J19 instead of DOUT shift registers. Each device drives 64 LEDs, up to 16 devices can be chained.<br>
+      Set <i>rows</i> to 8*&lt;number-of-devices&gt;, e.g. <i>rows=24</i> for 3 devices. The <i>sr_*</i> parameters are not relevant in this case.<br>
+      <i>max72xx_cs=0</i>: CS line connected to J19.RC1, <i>max72xx_cs=1</i>: CS line connected to J19.RC2. Please take care that the CS line doesn't conflict with the AINSER and AOUT configuration!<br>
+      Only a single MAX72xx chain is supported. Configuration example: <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/max72xx.ngc" target="_blank">max72xx.ngc</a></td>
+  </tr>
 </table>
 
 Please note that all assigned shift registers can't be used for other purposes anymore! E.g. if only 4 rows are scanned, and accordingly only 4 pins are used to select the columns, the remaining 4 pins of the shift register can't be used to control 4 LEDs directly!
 
 ## LED_MATRIX_PATTERN
 
-The LED_MATRIX_PATTERN command is used in conjunction with LED Rings to configure the output based on an incoming value for EVENT_MATRIX_DOUT elements with the *led_matrix_pattern* parameter. Optionally the pattern can also be selected by a EVENT_ENC element if no EVENT_MATRIX_DOUT event has been defined.
+The LED_MATRIX_PATTERN command is used in conjunction with LED Rings to configure the output based on an incoming value for EVENT_LED_MATRIX elements with the *led_matrix_pattern* parameter. Optionally the pattern can also be selected by a EVENT_ENC element if no EVENT_LED_MATRIX event has been defined.
 
 Each pattern-set consists of 17 entries. 16 entries are scaled over the specified min/max range of incoming value. The 17th entry is called 'M' and is used when the middle of the value range has been reached.
 Examples for a typical patterns for a LED Ring with 11 LEDs, and a 12th "center" LED (see also <a href="http://www.ucapps.de/mbhp/mbhp_doutx4_ledrings.pdf" target="_blank">this schematic</a>):
@@ -1331,6 +1362,26 @@ LED_MATRIX_PATTERN n= 3  pos=15  pattern=0000000000100000
   </td></tr><tr>
 </tr></table>
 
+## LC_METER_PATTERN
+
+Similar to LED_MATRIX_PATTERN, but this command changes the pattern of the Logic/Mackie Control meters (see *lc_meter_port* in the DOUT_MATRIX chapter):
+<table class="ref" width="100%" border cellspacing="0" cellpadding="0">
+  <tr>
+    <th>LC_METER_PATTERN Parameter
+    </th><th>Description
+  </th></tr>
+  <tr>
+    <td><i>pos=&lt;0..15|O&gt;</i></td>
+    <td>Specifies the meter level for the following pattern (0..15), or O (the letter, not the number) for the overload LED</td>
+  </tr>
+  <tr>
+    <td><i>pattern=&lt;16-bit-binary&gt;</i></td>
+    <td>Sets the pattern for the given position. It consists of 16 binary digits (0 or 1 for LED off/on)</td>
+  </tr>
+</table>
+
+A complete configuration can be found in the <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/templates/logictrl.ngc" target="_blank">logictrl.ngc template</a>.
+
 ## SRIO
 
 <table class="ref" width="100%" border cellspacing="0" cellpadding="0">
@@ -1341,7 +1392,7 @@ LED_MATRIX_PATTERN n= 3  pos=15  pattern=0000000000100000
   <tr>
     <td><i>num_sr=&lt;1..32&gt;</i></td>
     <td>By default 32 DIN and DOUT shift registers are scanned, which result into an update rate of ca. 420 uS on a STM32F4 based core.<br>
-    With (for example) <i>SRIO sr_num=8</i> only up to 8 DIN and 8 DOUT SRs will be scanned anymore, but the update rate is reduced to ca. 110..120 uS (a little bit more than a quarter due to SR handling overhead).</td>
+    With (for example) <i>SRIO num_sr=8</i> only up to 8 DIN and 8 DOUT SRs will be scanned anymore, but the update rate is reduced to ca. 110..120 uS (a little bit more than a quarter due to SR handling overhead).</td>
   </tr>
   <tr>
     <td><i>debounce_cycles=&lt;0..65535&gt;</i></td>
@@ -1352,7 +1403,7 @@ The time of a SRIO cycle depends on the num_sr configuration, typically it's aro
 
 ## DIO
 
-The DIO command has been added for [MBHP_CORE_STM32F4](mbhp_core_stm32f4.html) users who want to start with a very simple MIDIbox NG setup and only need a small number of digital inputs and outputs (e.g. for buttons, encoders and/or LEDs), and don't want to connect serial shift registers (MBHP_DINX4, MBHP_DOUTX4, MBHP_DIO_MATRIX). In this case, J10A and J10B can be used for up to 16 digital pins. Each J10 port can overrule a DIN or DOUT shift register.
+The DIO command has been added for [MBHP_CORE_STM32F4](mbhp_core_stm32f4.html) users who want to start with a very simple MIDIbox NG setup and only need a small number of digital inputs and outputs (e.g. for buttons, encoders and/or LEDs), and don't want to connect serial shift registers (MBHP_DINX4, MBHP_DOUTX4, MBHP_DIO_MATRIX). In this case, J10A and J10B can be used for up to 16 digital pins, and J5A/J5B for 8 additional pins. Each port can overrule a DIN and/or DOUT shift register.
 <table class="ref" width="100%" border cellspacing="0" cellpadding="0">
   <tr>
     <th>DIO Parameter
@@ -1362,25 +1413,36 @@ The DIO command has been added for [MBHP_CORE_STM32F4](mbhp_core_stm32f4.html) u
     <td><i>port=&lt;port-name&gt;</i></td>
     <td>Specifies the IO port which should be configured:
 <ul class="CL">
-  <li><b>STM32F4:</b> <i>port=&lt;J10A or J10B&gt;</i><br>
-  </li><li><b>LPC17:</b> <i>port=&lt;J10 or J28&gt;
-</i></li></ul></td>
+  <li><b>STM32F4:</b> <i>port=&lt;J10A, J10B or J5AB&gt;</i><br>
+  </li><li><b>LPC17:</b> <i>port=&lt;J10, J28 or J5AB&gt;</i>
+</li></ul></td>
   </tr>
   <tr>
     <td><i>emu_din_sr=&lt;1..32&gt;</i></td>
     <td>The selected port will overrule a DIN shift register position, so that 8 inputs are available. Note that internal pull-up devices will be enabled, which means that buttons could be connected directly between J10 pins and ground.<br>
-Note that you can't specify emu_dout_sr in addition for the same port. The entire port is either configured for inputs our outputs!</td>
+If <i>emu_dout_sr</i> is specified for the same port as well, the <i>output_mask</i> parameter selects which pins are used as inputs.</td>
   </tr>
   <tr>
     <td><i>emu_dout_sr=&lt;1..32&gt;</i></td>
     <td>The selected port will overrule a DOUT shift register position, so that 8 outputs at 3.3V are available.<br>
-Note that you can't specify emu_din_sr in addition for the same port. The entire port is either configured for inputs our outputs!</td>
+If <i>emu_din_sr</i> is specified for the same port as well, the <i>output_mask</i> parameter selects which pins are used as outputs.</td>
+  </tr>
+  <tr>
+    <td><i>output_mask=&lt;8-bit-binary&gt;</i></td>
+    <td>Allows to mix inputs and outputs at the same port. It consists of 8 binary digits which stand for D0..D7: 0 selects an input, 1 selects an output. If this parameter isn't specified, all pins are used as outputs once <i>emu_dout_sr</i> is set. Example:
+<tt><pre>
+# D0..D3 used as inputs, D4..D7 used as outputs
+DIO  port=J10B  emu_din_sr=1  emu_dout_sr=1  output_mask=00001111
+</pre></tt>
+    If analog inputs should be used at J5 as well, the AIN command has to be located before the DIO command.</td>
   </tr>
 </table>
 
 Configuration examples:
 - <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/diocfg_1.ngc" target="_blank">diocfg_1.ngc</a>: use J10A and J10B for up to 16 buttons
 - <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/diocfg_2.ngc" target="_blank">diocfg_2.ngc</a>: use J10A for 8 buttons, and J10B for 8 LEDs
+- <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/diocfg_3.ngc" target="_blank">diocfg_3.ngc</a>: use J10B for 4 buttons and 4 LEDs
+- <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/diocfg_4.ngc" target="_blank">diocfg_4.ngc</a>: mixes digital inputs, outputs and analog inputs at J5A/J5B
 
 ## KEYBOARD
 
@@ -1397,29 +1459,102 @@ KEYBOARD n=1   rows=8  dout_sr1=1  dout_sr2=2  din_sr1=1  din_sr2=2 \
 EVENT_KB id=1  type=NoteOn chn=1 key=any use_key_number=1 range=0:127  lcd_pos=1:1:1 label="Note %n"
 </pre></div>
 
+List of parameters:
+<table class="ref" width="100%" border cellspacing="0" cellpadding="0">
+  <tr>
+    <th>KEYBOARD Parameter
+    </th><th>Description
+  </th></tr>
+  <tr>
+    <td><i>n=&lt;1..2&gt;</i></td>
+    <td>Specifies the keyboard which should be configured</td>
+  </tr>
+  <tr>
+    <td><i>rows=&lt;0..16&gt;</i></td>
+    <td>Number of rows which should be scanned (0 disables the keyboard)</td>
+  </tr>
+  <tr>
+    <td><i>dout_sr1=&lt;0..32&gt;</i><br><i>dout_sr2=&lt;0..32&gt;</i></td>
+    <td>DOUT shift registers which select the rows (0: not used)</td>
+  </tr>
+  <tr>
+    <td><i>din_sr1=&lt;0..32&gt;</i><br><i>din_sr2=&lt;0..32&gt;</i></td>
+    <td>DIN shift registers which scan the contacts (0: not used)</td>
+  </tr>
+  <tr>
+    <td><i>din_key_offset=&lt;0..127&gt;</i></td>
+    <td>Key offset between the first and the second DIN: 32 (default) for keyboards with 61 and 76 keys, 40 for 88 keys</td>
+  </tr>
+  <tr>
+    <td><i>din_inverted=&lt;0|1&gt;</i></td>
+    <td>Set to 1 if the DIN signals are inverted</td>
+  </tr>
+  <tr>
+    <td><i>break_inverted=&lt;0|1&gt;</i></td>
+    <td>Set to 1 if only the break contacts are inverted</td>
+  </tr>
+  <tr>
+    <td><i>make_debounced=&lt;0|1&gt;</i></td>
+    <td>If set to 1, the make contacts will be debounced</td>
+  </tr>
+  <tr>
+    <td><i>break_is_make=&lt;0|1&gt;</i></td>
+    <td>If set to 1, the break contact will already trigger the note. Can also be changed with the <i>KbBreakIsMake</i> meta event</td>
+  </tr>
+  <tr>
+    <td><i>scan_velocity=&lt;0|1&gt;</i></td>
+    <td>Set to 1 (default) if the keyboard has break and make contacts for velocity</td>
+  </tr>
+  <tr>
+    <td><i>scan_optimized=&lt;0|1&gt;</i></td>
+    <td>If set to 1, make contacts will only be scanned if at least one break contact is activated</td>
+  </tr>
+  <tr>
+    <td><i>note_offset=&lt;0..127&gt;</i></td>
+    <td>Note number of the first key: 21 for 88 keys, 28 for 76 keys, 36 (default) for 61 and 49 keys, 48 for 25 keys</td>
+  </tr>
+  <tr>
+    <td><i>delay_fastest=&lt;0..65535&gt;</i></td>
+    <td>Fastest delay for the velocity calculation (default: 5)</td>
+  </tr>
+  <tr>
+    <td><i>delay_fastest_black_keys=&lt;0..65535&gt;</i></td>
+    <td>Optional fastest delay for the black keys. With 0 (default) the value of <i>delay_fastest</i> is taken</td>
+  </tr>
+  <tr>
+    <td><i>delay_slowest=&lt;0..65535&gt;</i></td>
+    <td>Slowest delay for the velocity calculation (default: 100)</td>
+  </tr>
+</table>
+
 Configuration examples:
 - <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/kb_1.ngc" target="_blank">kb_1.ngc</a>: simple configuration
 - <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/kb_2.ngc" target="_blank">kb_2.ngc</a>: usage of a velocity map
 - <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/kb_3.ngc" target="_blank">kb_3.ngc</a>: splitting keyboard into two zones
 - <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/kb_4.ngc" target="_blank">kb_4.ngc</a>: forwarding to CV outputs
 - <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/kb_5.ngc" target="_blank">kb_5.ngc</a>: using the KbBreakIsMake option
-- <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/kb_6.ngc" target="_blank">kb_6.ngc</a>/<a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/kb_6.ngc" target="_blank">kb_6.ngr</a>: selectable transpose and velocity map
+- <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/kb_6.ngc" target="_blank">kb_6.ngc</a>/<a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/kb_6.ngr" target="_blank">kb_6.ngr</a>: selectable transpose and velocity map
 
 Please note, that the configuration commands are identical "set kb..." as documented at the [MIDIbox KB page](http://www.ucapps.de/midibox_kb.html). This means, that the keyboard parameters can also be changed during runtime to determine the best matching values, before they are written into the .NGC file.
 
-Optionally the delay_slowest values can be calibrated for each individual key of the keyboard. The values are stored in the .NGK file, and can be edited with the MIOS Filebrowser.
+Optionally the delay_slowest values can be calibrated for each individual key of the keyboard. The values are stored in the .NGK file, and can be edited with the MIOS Filebrowser. The procedure is described in the [MIOS Terminal chapter](midibox_ng_manual_term.html#keyboard-calibration). Key calibration isn't supported by the MBHP_CORE_LPC17.
 
 ## AIN
 
-The AIN command allows to enable/disable core based analog inputs with the *enable_mask* parameter. It consists of 6 binary digits which stand for J5A.A0..J5B.A5
+The AIN command allows to enable/disable core based analog inputs with the *enable_mask* parameter. It consists of 6 binary digits which stand for J5A.A0..J5B.A5, resp. 8 binary digits which stand for J5A.A0..J5B.A7 on a [MBHP_CORE_STM32F4](mbhp_core_stm32f4.html) module.
 
 Example:
 <div><pre style="margin-left:50px; font-size:8pt">
 # AIN hardware
+# MBHP_CORE_LPC17:
 AIN enable_mask=110000
+# MBHP_CORE_STM32F4:
+AIN enable_mask=11000000
 </pre></div>
 
 will enable the J5A.A0 and J5A.A1 inputs.
+
+The resolution at which changes are notified can be specified with *resolution=&lt;4..12bit&gt;*, e.g. *AIN resolution=7bit*. Please note that higher resolutions reduce the jitter rejection, with 12bit there won't be any.
 
 In addition, it's possible to specify the physical min/max limits for each individual input pin with this command, example:
 <div><pre style="margin-left:50px; font-size:8pt">
@@ -1444,7 +1579,7 @@ It spreads the deadband around the center position by +/- 40 (in 12bit resolutio
 
 ## AINSER
 
-The AINSER command configures the [MBHP_AINSER64](mbhp_ainser64.html) resp. [MBHP_AINSER8](mbhp_ainser64.html) module:
+The AINSER command configures the [MBHP_AINSER64](mbhp_ainser64.html) resp. [MBHP_AINSER8](mbhp_ainser8.html) module:
 <table class="ref" width="100%" border cellspacing="0" cellpadding="0">
   <tr>
     <th>AINSER Parameter
@@ -1600,7 +1735,7 @@ The SCS command allows to define the emulated button and encoder IDs which are u
 List of parameters:
 <table class="ref" width="100%" border cellspacing="0" cellpadding="0">
   <tr>
-    <th>AOUT Parameter
+    <th>SCS Parameter
     </th><th>Description
   </th></tr>
   <tr>
@@ -1725,7 +1860,7 @@ List of parameters:
   </tr>
 </table>
 
-**Please note:** the MIDI router can also be configured during runtime in the MIOS Terminal with the "set router" command. "router" will output an oversight over the complete configuration.
+**Please note:** the MIDI router can also be configured during runtime in the MIOS Terminal with the "set router" command. "router" will output an oversight over the complete configuration. See also the [MIOS Terminal chapter](midibox_ng_manual_term.html).
 
 ## ETH
 
@@ -1798,11 +1933,31 @@ Each OSC port has an individual remote IP, a remote port (to which OSC packets w
 
 *MidiClkOutPorts &lt;ports&gt;*: sets the MIDI clock output ports
 
-*MidiClkInPorts &lt;ports&gt;*: sets the MIDI clock input ports
+*MidiClkInPorts &lt;ports&gt;*: sets the MIDI clock input ports. By default all inputs are disabled to avoid feedback loops, therefore this command is required if MIDIbox NG should follow an external MIDI clock!
+
+The ports are specified with the same binary digits like for the *ports* parameter of EVENT\_\* definitions, e.g.:
+<div><pre style="margin-left:50px; font-size:8pt">
+# receive MIDI clock from USB1 and IN1, send it to OUT1 and OUT2
+MidiClkInPorts  10001000000000000000
+MidiClkOutPorts 00001100000000000000
+</pre></div>
+
+## BPM_Preset and BPM_Mode
+
+*BPM_Preset &lt;1..1000&gt;*: sets the tempo of the internal MIDI clock generator in BPM (120 by default)
+
+*BPM_Mode &lt;0..2&gt;*: selects the mode of the MIDI clock generator:
+- *0*: Auto - MIDIbox NG generates the clock by itself, and switches to slave mode when it receives a MIDI clock
+- *1*: Master - MIDIbox NG always generates the clock by itself
+- *2*: Slave - MIDIbox NG always follows the received MIDI clock
+
+## TokenizedNgr
+
+*TokenizedNgr &lt;0|1&gt;*: if set to 0, the [.NGR script](midibox_ng_manual_ngr.html) won't be executed from RAM, but directly from SD Card. This is much slower and only intended for compatibility checks. Only relevant for the MBHP_CORE_STM32F4, which uses 1 by default.
 
 ## GlobalChannel
 
-*GlobalChannel &lt;0..16&gt;*: if set to a value &gt;0, all MIDI events generated with EVENT\_\* commands will be forced to the given MIDI channel. **not implemented yet!**
+*GlobalChannel &lt;0..16&gt;*: if set to a value &gt;0, all MIDI events generated with EVENT\_\* commands will be forced to the given MIDI channel. SysEx events aren't changed.
 
 ## AllNotesOffChannel
 

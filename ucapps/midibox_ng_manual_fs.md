@@ -27,7 +27,7 @@ After a click on the "Update" button, files can be uploaded/downloaded from/to y
 After transfering your changes back to the SD Card (press the SAVE button), the new file can be loaded from the MIOS Terminal with the "load" command:
 <div><a href="mios_studio/mios_studio_mbng3.png"><img src="mios_studio/mios_studio_mbng3.png" width="401" height="350" alt="After transfering your changes back to the SD Card (press the SAVE button), the new file can be loaded from the MIOS..."></a></div>
 
-**UPDATE:** since MIDIbox NG V1.019 the file will be loaded automatically whenever it has been uploaded. There is no need to enter the "load" command into the MIOS Terminal after the upload anymore! :-)
+**UPDATE:** since MIDIbox NG V1.019 the file will be loaded automatically whenever it has been uploaded (this also works for .NGL, .NGR and .NGK files). There is no need to enter the "load" command into the MIOS Terminal after the upload anymore! :-)
 
 The filename has to be specified without the .NGC extension.
 
@@ -284,14 +284,16 @@ on clockwise movements, and:
 
 on counter-clockwise movements of the first encoder (MIOS32 starts to count encoders from #0)
 
-This debugging mode already allows you to debug your configuration. E.g. if you are using a detented encoder, try:
-- *enc_mode=detented1*
-- or *enc_mode=detented2*
-- or *enc_mode=detented3*
+This debugging mode already allows you to debug your configuration. E.g. if you are using a detented encoder, try following types in the ENC command:
+- *type=detented1*
+- or *type=detented2*
+- or *type=detented3*
+- or *type=detented4*
+- or *type=detented5*
 
 and check if the increments are notified correctly after each "click".
 
-If the increments are inversed (-1 on clockwise movements), then you've probably swapped the connections between channel A and B of the encoder. In this case, please fix your hardware connections (this can't be changed in the configuration).
+If the increments are inversed (-1 on clockwise movements), then you've probably swapped the connections between channel A and B of the encoder. It isn't required to change the wiring, just swap the pin numbers in the ENC command: e.g. *pins=1:0* instead of *pins=0:1*.
 
 ## Encoder: send MIDI - now!
 
@@ -373,7 +375,7 @@ Now move the sliders in MIOS Studio and watch the LCD output! :-)
 
 The next step - and this is really an advanced one - will be to use LED Rings for displaying the state of each rotary encoder.
 
-The [(non-existing) Hardware Chapter](midibox_ng_manual_hw.html) describes, how the circuitry looks like.
+The [Hardware Chapter](midibox_ng_manual_hw.html) gives an overview of LED Rings, the circuitry is shown in <a href="http://www.ucapps.de/mbhp/mbhp_doutx4_ledrings.pdf" target="_blank">this schematic</a>.
 
 Actually it doesn't matter, if you are building the circuit based on the given schematic, or customize it, e.g. only for 8 LED Rings, or with a different number of LEDs per ring.
 
@@ -385,7 +387,7 @@ So, in following configuration example we assume a 16 LED Ring configuration, be
 DOUT_MATRIX n= 1   rows=16 sr_dout_sel1= 1 sr_dout_sel2= 2  sr_dout_r1= 3 sr_dout_r2= 4
 </pre></div>
 
-Today we would prefer to use <a href="https://www.midibox.org/dokuwiki/doku.php?id=fairlightiii" target="_blank">Fairlightiii's premade PCB solution</a> instead - more informations about this once I get my hands on the PCBs! :-)
+Today we would prefer to use <a href="https://www.midibox.org/dokuwiki/doku.php?id=fairlightiii" target="_blank">Fairlightiii's premade PCB solution</a> instead.
 
 Anyhow, as you can see in the definitions above, the matrix allocates four DOUT shift registers to select the 16 rows, and to output the pattern. The pattern is predefined for 11 LEDs, but could also be changed for any number of LEDs with the [LED_MATRIX_PATTERN](midibox_ng_manual_ngc.html) command.
 
@@ -482,8 +484,8 @@ This setup:
 
 So, this is actually what I started a century ago with the <a href="http://www.ucapps.de/midibox16e.html" target="_blank">MIDIbox 16E</a> project. But with the MIDIbox NG approach we got a much more flexible solution - not to mention the advantages of USB-MIDI, OSC, SD Card as storage, no need to recompile the firmware on configuration changes, grouped Buttons/LEDs, support for NRPN and SysEx, more shift registers, more LCDs, even graphical LCDs (see below - in future - implemented but not documented at this place yet), etc, etc...
 
-## To be continued...
+## What's next?
 
-...soon!
+All commands are described in the [.NGC chapter](midibox_ng_manual_ngc.html), and many configuration examples can be found in the <a href="https://github.com/midibox/mios32/tree/master/apps/controllers/midibox_ng_v1/cfg/tests" target="_blank">cfg/tests directory</a>. For testing a configuration the [MIOS Terminal commands](midibox_ng_manual_term.html) are very useful.
 
 <!-- FOOTER -->

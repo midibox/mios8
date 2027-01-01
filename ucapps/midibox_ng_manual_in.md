@@ -11,10 +11,10 @@ The MIDIbox NG firmware is released as a precompiled binary, which can be easily
 ## Step by Step
 
 - it's assumed that you already tested the USB MIDI communication by pressing the Query button in [MIOS Studio](mios_studio.html) as explained in the [Bootloader page](mios32_bootstrap_newbies.html) - you should get some informations about the chip and the running application.\
-  If this procedure sounds unfamiliar to you, please follow the hardware test procedure first as explained in the [MBHP_CORE_LPC17](mbhp_core_lpc17.html) page.
+  If this procedure sounds unfamiliar to you, please follow the hardware test procedure first as explained in the [MBHP_CORE_STM32F4](mbhp_core_stm32f4.html) resp. [MBHP_CORE_LPC17](mbhp_core_lpc17.html) page.
 - download the latest midibox_ng_v1\_\* release package from the [MIOS32 Download Page](mios32_download.html).
 - unzip the .zip archive.
-- load the MBHP_CORE_LPC17/project.hex file with the "Hex Upload" window of MIOS Studio and press the Start button.
+- load the project.hex file of your core module (located in the MBHP_CORE_STM32F4, MBHP_CORE_LPC17 or MBHP_CORE_STM32 directory) with the "Hex Upload" window of MIOS Studio and press the Start button.
 - the new firmware will be transfered to your MIDIbox.
 - once the "Upload completed" message is displayed by MIOS Studio (after ca. 20..30 seconds), your MIDIbox will reboot, and the new firmware will be started.
 
