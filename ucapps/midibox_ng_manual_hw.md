@@ -67,7 +67,7 @@ If you are planning to combine button and LEDs, it makes sense to consider the u
 
 Buttons connected in a matrix allow to multiply the number of buttons are be scanned from a DIN/DOUT shiftregister combo.\
 E.g. with a single DIN and DOUT register it's possible to scan 8x8 = 64 buttons, with two DIN and DOUT registers (the [MBHP_DIO_MATRIX module](mbhp_dio_matrix.html)) even 16x16 = 256 buttons.\
-MIDIbox NG supports up to 8 button matrices, which means that up to 2048 buttons can be scanned!\
+MIDIbox NG supports up to 16 button matrices, which means that up to 4096 buttons can be scanned!\
 Drawback is the decreased latency (1 mS for each row in the matrix) and the increased wiring and debugging effort, especially since Diodes have to be added to each button to ensure that they don't short other buttons (to avoid "ghost triggers").\
 Newbies normally prefer to connect buttons directly to [MBHP_DIN](mbhp_din.html) modules. Experts prefer matrix configurations, especially if they design a dedicated PCB for their frontpanel!
 
@@ -83,7 +83,7 @@ Interconnection examples:
 
 LEDs connected in a matrix allow to multiply the number of LEDs which are scanned from DOUT shiftregisters.\
 E.g. with two DOUT registers it's possible to scan 8x8 = 64 LEDs, with four DOUT registers (the [MBHP_DOUTX4 module](mbhp_dout.html)) even 16x16 = 256 LEDs.\
-MIDIbox NG supports up to 8 LED matrices, which means that up to 2048 LEDs can be serviced!\
+MIDIbox NG supports up to 16 LED matrices, which means that up to 3840 LEDs can be serviced (limited by the 32 DOUT shift registers)!\
 Drawback is the decreased brightness of the LEDs (the duty cycle is 1/4, 1/8 resp. 1/16 depending on the number of matrix rows). It's not a big issue for 8x8 configurations, but especially 8x16 or 16x16 configurations require LEDs with perfect mcd values, otherwise LEDs will be too dark in a bright environment!\
 Newbies normally prefer to connect LEDs directly to [MBHP_DOUT](mbhp_dout.html) modules. Experts prefer matrix configurations, especially if they design a dedicated PCB for their frontpanel. Good to know: it's possible to share the same DOUT shiftregister to select LED and Button matrix rows! :-)
 
@@ -98,7 +98,7 @@ Interconnection examples:
 <img src="http://www.ucapps.de/midibox_ng/rgb_leds.gif" width="240" border="0" alt="" align="left">
 
 With a MBHP_CORE_STM32F4 module it's possible to drive WS2812 based RGB LEDs (usually used for LED strips) with 3x8bit resolution. The data input has to be connected to J4B.SC, ground to J4B.VS and +5V to an external PSU (required, since each RGB LED can consume up to 20 mA!)\
-Up to 64 RGB LEDs can be driven by the core. More could be enabled if desired by increasing the number with '#define WS2812_NUM_LEDS &lt;number&gt;' in the mios32_config.h file, but note that each LED will consume 48 bytes and therefore the RAM limit of the STM32F4 could be reached quickly! However, 128 LEDs are working ok so far, but this could change than more firmware features are added in future.
+Up to 1024 RGB LEDs can be driven by the core. Please consider the power consumption of long LED strips! The number can be changed with '#define WS2812_NUM_LEDS &lt;number&gt;' in the mios32_config.h file if you are compiling the firmware by yourself.
 
 ## Rotary Encoders
 

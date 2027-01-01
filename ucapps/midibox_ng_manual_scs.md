@@ -25,8 +25,6 @@ Meanwhile also a PCB is available which has been created by Ilmentator - see <a 
 
 In the main page (which is active after power-on) it's possible to emulate [BUTTON and ENC](midibox_ng_manual_ngc.html) functions, which means that a very basic MIDI controller with a rotary encoder + 6 buttons could be created without the need to attach a [MBHP_DIN](mbhp_din.html) module to the core!
 
-A premade PCB layout for the SCS doesn't exist yet, but if you are interested to create one: step forward! :-)
-
 ## Hardware: the emulated SCS
 
 Alternatively, it's possible to access the SCS menu system from buttons/encoder which are connected to a [MBHP_DIN](mbhp_din.html) module.
@@ -97,8 +95,8 @@ Note that the 2x20 LCD will only display 4 of these items at once. Use the rotar
 
 By pressing the Shift button a special page will pop up:\
 <img src="midibox_ng/cs/shift1.gif" width="242" height="38" alt="Screen">
-- **Clk:** *no function yet!*
-- **BPM:** *no function yet!*
+- **Clk:** starts/stops the MIDI clock generator (displays PLAY or STOP)
+- **BPM:** selects the mode of the MIDI clock generator: Auto, Mstr (Master) or Slve (Slave)
 - **DOUT:** allows to disable all DOUT pins (like "All Notes Off") from any page
 - **MSD:** enables/disables the Mass Storage Device driver as descriped in the "Integrated SD Card Reader" topic
 
@@ -180,6 +178,16 @@ The Monitor page shows all IN ports at the upper line, and OUT ports at the lowe
 Whenever an event is received or sent, the appr. item will show the event for a short moment.\
 This gives you a great overview of the MIDI activity, especially to analyze the current track and MIDI router setup.
 
+## M(IDI) Cl(oc)k
+
+The MClk page allows to control the internal MIDI clock generator:
+- **BPM:** the tempo (1..400 BPM)
+- **Play:** starts the clock generator
+- **Stop:** stops the clock generator
+- **Pause:** pauses the clock generator, press it again to continue
+
+The clock mode (Auto, Master or Slave) can be changed in the special page which pops up by pressing the Shift button. The MIDI clock ports are configured in the [.NGC file](midibox_ng_manual_ngc.html#midiclkoutports-and-midiclkinports).
+
 ## Learn
 
 The MIDI Learn function allows to assign a received MIDI event (Note/Aftertouch/CC/Program Change/PitchBender) to a controller (button/encoder/pot/motorfader). In NRPN mode it's even possible to assign an incoming NRPN event. In this learn mode, CC#6/38/98/99 will be transformed to an NRPN and can't be learned "standalone", therefore it's provided as a separate selection.
@@ -204,15 +212,11 @@ Please note that it's also possible to assign the MIDI Learn function to a dedic
 <img src="midibox_ng/cs/disk1.gif" width="242" height="38" alt="Screen">
 
 The Disk page allows to store and restore a patch on SD Card of a given name.
-- **Load:** opens a filename browser for all .MIO files found on SD Card:\
+- **Load:** opens a filename browser for all .NGC files found on SD Card:\
   <img src="midibox_ng/cs/disk2.gif" width="242" height="38" alt="Screen">\
   Select one of these files to load the patch (or press the Exit button to cancel this operation).
 - **Save:** enter the filename with the rotary encoder:\
   <img src="midibox_ng/cs/disk3.gif" width="242" height="38" alt="Screen">\
   Press "SAVE" to store the patch (or press the Exit button to cancel this operation).
-
-## Planned Features
-
-It's planned to store/restore "snapshots" from the SCS, which allow to recall controller values (resp. SysEx patches) from files stored on SD Card.
 
 <!-- FOOTER -->

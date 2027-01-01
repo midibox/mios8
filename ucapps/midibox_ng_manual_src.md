@@ -23,11 +23,11 @@ Further background informations about the programming model of [MIOS32](mios.htm
 The source code of the whole application is available <a href="https://github.com/midibox/mios32/tree/master/apps/controllers/midibox_ng_v1/src" target="_blank">on GitHub</a>. The functions are documented with <a href="https://www.doxygen.org" target="_blank">Doxygen</a> comments.
 
 Interesting entry points:
-- <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/src/app.c#L455" target="_blank">What happens if a MIDI event is received</a>
-- <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/src/mbng_event.c#L4776" target="_blank">What happens if SysEx data is received</a>
-- <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/src/app.c#L618" target="_blank">What happens if a Button is toggled</a>
-- <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/src/app.c#L631" target="_blank">What happens if an Encoder is moved</a>
-- <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/src/app.c#L646" target="_blank">What happens if a Pot connected to J5 is moved </a>
+- <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/src/app.c#L478" target="_blank">What happens if a MIDI event is received</a>
+- <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/src/mbng_event.c#L5029" target="_blank">What happens if SysEx data is received</a>
+- <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/src/app.c#L641" target="_blank">What happens if a Button is toggled</a>
+- <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/src/app.c#L654" target="_blank">What happens if an Encoder is moved</a>
+- <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/src/app.c#L669" target="_blank">What happens if a Pot connected to J5 is moved </a>
 - <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/src/mbng_ainser.c#L48" target="_blank">What happens if a Pot connected to an AINSER module is moved</a>
 - <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/src/mbng_mf.c#L196" target="_blank">What happens if a Motorfader is moved</a>
 - <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/src/mbng_dout.c#L78" target="_blank">What happens if a value is sent to a DOUT output</a>

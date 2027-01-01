@@ -142,23 +142,31 @@ Note that *&gt;* and *&gt;=* actually don't make much sense, since the condition
 ## Format Specifiers
 
 Following format specifiers are available:
-- *%d*: will output the value (minus specified *offset*) in decimal format
+- *%d*: will output the value (plus specified *offset*) in decimal format
 - *%u*: same like %d, but value always in unsigned format
-- *%x*: will output the value (minus specified *offset*) in hexadecimal format
+- *%x*: will output the value (plus specified *offset*) in hexadecimal format
 - *%X*: same like %x, but with capital letters
 - *%c*: will output the value as character
 - *%s*: will output an empty string. In conjunction with padding values it could save some memory, e.g. "%20s" will output 20 spaces
 - *%i*: the ID of the EVENT
 - *%p*: for EVENT_BUTTON_MATRIX only: the pin number of the matrix
 - *%e*: the MIDI event of the EVENT (up to 3 hexadecimal values, always 6 characters)
+- *%L*: displays logic control digits (MTC and status digits)
 - *%m*: the minimum value of the EVENT which has been specified with *range*
 - *%M*: the maximum value of the EVENT which has been specified with *range*
+- *%n*: print note name (C-1, C#1, D-1, D#1, ...) based on the EVENT value
+- *%N*: print note name (C-1, C#1, D-1, D#1, ...) based on the MIDI event which is sent
 - *%b*: a binary digit: \* if value >= (range/2), o if value &lt; (range/2)
 - *%B*: a vertical bar which works like a meter.\
   In conjunction with various fonts (selected with *&&lt;font&gt;*) alternative icons will be output instead.
 - *%q*: current selected bank (q is a rotated b - do you see it? ;-)
+- *%S*: current snapshot number (0..127)
+- *%t*: displays MIDI clock state ("Play" or "Stop")
+- *%T*: displays the current tempo in BPM
 - *%C*: clear all LCDs
 - *%%*: outputs the % character
+
+Font selections, cursor positions and the usage of labels inside labels are described under *label* in the [.NGC chapter](midibox_ng_manual_ngc.html).
 
 It's possible to format the output by adding following specifiers after the percent (%) character. In following example the %d (decimal value) is used, but this works with any format type:
 - *%3d*: the value will be padded with spaces to 3 characters, and it will be output right-aligned, e.g. " 1", " 10", "100"
