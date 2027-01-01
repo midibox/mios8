@@ -72,9 +72,9 @@ You can use the integrated EDIT function to modify the MBSEQ_HW.V4 file for your
 
 The file will be loaded (only once!) after startup. In distance to other configuration files, it won't be loaded again if the SD Card is reconnected to avoid sequencer hick-ups during runtime, and to cover the special case where files should be loaded from a SD card which contains a MBSEQ_HW.V4 file for a different hardware.
 
-This means, that you've to power-cycle the core module to see the effects of your changes.
+There is one exception: whenever the MBSEQ_HW.V4 file is uploaded (or edited) with the Filebrowser of MIOS Studio, the new configuration will be loaded immediately, so that you can directly see the effects of your changes.
 
-Alternatively - and this is the preferred method - just enter *reset* in the MIOS Terminal to restart the application.
+If the file has been changed on a different way (e.g. with a SD Card reader), you've to power-cycle the core module, or just enter *reset* in the [MIOS Terminal](midibox_seq_manual_term.html) to restart the application.
 
 ## Initial setup for Wilba's Frontpanel
 

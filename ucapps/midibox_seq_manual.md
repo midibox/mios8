@@ -14,6 +14,7 @@
 - [Menu Pages](midibox_seq_manual_m.html) (the huge one with many additonal sound samples)
 - [Sessions](midibox_seq_manual_sessions.html)
 - [BLM16x16+X Extension](midibox_seq_manual_blm.html)
+- [MIOS Terminal Commands](midibox_seq_manual_term.html)
 - [V3-&gt;V4 Upgrade](midibox_seq_manual_up.html)
 - [Known Issues and Troubleshooting Tips](midibox_seq_manual_ki.html)
 - [Tutorials](midibox_seq_manual_tut.html)

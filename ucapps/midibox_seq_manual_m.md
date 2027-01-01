@@ -760,7 +760,7 @@ It is recommended to activate the "Follow" function under UTILITY-&gt;OPTIONS wh
 Provides a simple possibility to route incoming MIDI events to synthesizers which are connected to the MIDI Out ports (which means: also to the CV port - MBSEQ replaces a CV interface!)
 <div><img class="lcd" src="midibox_seq/cs4/midi3.gif" width="962" height="38" alt="MIDI Cfg"></div>
 
-- **Node:** 8 routing pathes are available
+- **Node:** 16 routing pathes are available
 - **IN:** selects the MIDI IN port.
 - **Source Channel:** either a dedicated source channel (1-16) or "all" channels can be selected
 - **OUT:** selects the MIDI output port
