@@ -15,7 +15,7 @@ In this tutorial we will learn more about the so called "Multi-Arp events". In d
 This might sound complicated, but in fact this is the way how common arpeggiators are working! Following examples demonstrate the possibilities.
 <div class="step">
 
-It's recommended to play the arpeggiator from an external keyboard. Please change to MENU-&gt;MIDI, and select the MIDI IN port to which your keyboard is connected. Please also ensure, that Mode is set to T&amp;A (and not to Live) - T&amp;A stands for Transposer and Arpeggiator:
+It's recommended to play the arpeggiator from an external keyboard. Please change to MENU-&gt;MIDI, and select the MIDI IN port to which your keyboard is connected. Please also ensure, that Mode is set to T&amp;A (and not to Jam) - T&amp;A stands for Transposer and Arpeggiator:
 
 <div><img class="lcd" src="midibox_seq/cs4/tut6_1a.gif" width="962" height="38" alt="Edit Screen"></div>
 

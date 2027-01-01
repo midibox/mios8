@@ -196,7 +196,7 @@ I recommend you to change some track notes and configurations while the sequence
 
 Addendum: you could also play another synth line live, but unfortunately I can only give you a poor example for this, because I'm a lousy keyboard player (that's the reason why I created MIDIbox SEQ! ;-).
 
-In order to ensure, that I don't play wrong notes which are out of scale during this recording, I played the synth via the Live function with Force-to-Scale enabled. This function can be activated with UTILITY-&gt;LIVE. Activate Force-to-Scale with the FTS option, select Bus2 (and not Bus1, because it's used by the transposer), adjust the MIDI IN port, and set the Bus mode to "Play" instead of T&amp;A:
+In order to ensure, that I don't play wrong notes which are out of scale during this recording, I played the synth via the Jam function with Force-to-Scale enabled. This function can be activated with UTILITY-&gt;Jam. Enable Fwd, activate Force-to-Scale with the FTS option of the Misc. subpage, change to the MIDI subpage, select Bus2 (and not Bus1, because it's used by the transposer), adjust the MIDI IN port, and set the Bus mode to "Jam" instead of T&amp;A:
 
 <div><img class="lcd" src="midibox_seq/cs4/tut4_8a.gif" width="962" height="38" alt="Edit Screen"></div>
 

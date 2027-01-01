@@ -114,9 +114,9 @@ If you are planning a new frontpanel, it even could make sense to consider both 
 
 ## Detented or Non-Detented Encoders?
 
-In difference to suggestions for MIOS based MIDI controllers, for MIDIbox SEQ I strongly recomment **detented rotary encoders**! Of course, MIOS provides three types, and all are working. But for a sequencer, where you want to select the notes exactly and not "smoothly", detented encoders are really the preferred ones.
+In difference to suggestions for MIOS based MIDI controllers, for MIDIbox SEQ I strongly recomment **detented rotary encoders**! Of course, MIOS supports detented and non-detented encoders, and all are working. But for a sequencer, where you want to select the notes exactly and not "smoothly", detented encoders are really the preferred ones.
 
-Note that there are three different types of detented rotary encoders (see also [this Wiki page](https://www.midibox.org/dokuwiki/doku.php?id=encoders)). The MBSEQ_HW.V4 file (stored on SD Card) has been preconfigured for "DETENTED3", which is the most commonly used (encoders provided by Voti/SmashTV). If you notice, that your encoders only work in one direction, please change the type to DETENTED2, DETENTED2, DETENTED3 (default), DETENTED4 (works better for some encoders) or DETENTED5 at the bottom of the setup file.
+Note that there are different types of detented rotary encoders (see also [this Wiki page](https://www.midibox.org/dokuwiki/doku.php?id=encoders)). The MBSEQ_HW.V4 file (stored on SD Card) has been preconfigured for "DETENTED3", which is the most commonly used (encoders provided by Voti/SmashTV). If you notice, that your encoders only work in one direction, please change the type to DETENTED1, DETENTED2, DETENTED3 (default), DETENTED4 (works better for some encoders) or DETENTED5 at the bottom of the setup file.
 
 Here a configuration example for the [standard](midibox_seq/mbseq_v4_din.pdf) layout:
 <div><tt><pre style="margin-left:20px">
@@ -124,7 +124,7 @@ Here a configuration example for the [standard](midibox_seq/mbseq_v4_din.pdf) la
 # Encoder Functions
 # SR = 0: encoder disabled
 # SR = 1..16: DIN assignment
-# Types: NON_DETENTED, DETENTED1, DETENTED2, DETENTED3
+# Types: NON_DETENTED, DETENTED1, DETENTED2, DETENTED3, DETENTED4, DETENTED5
 ##################################################
 <!---->
 #              SR  Pin  Type
@@ -319,7 +319,7 @@ A single 4x40 LCD as replacement for the two 2x20 LCDs is possible, but keep in 
 
 ## BPM LED digits
 
-Optionally MIDIbox SEQ can be stuffed with 4 LED digits which display the current BPM value (the 4th digit prints the value after the dot for higher precession - it can be omitted). Note that this only works in master mode, in slave mode SLA will be displayed instead. LED digits with common anode or cathode are supported. They are driven time multiplexed, and have to be connected to two dedicated shift registers like documented in [this schematic](midibox_seq/mbseq_v4_bpm_digits.pdf). The DOUT shift register pinning can be customized in MBSEQ_HW.V4
+Optionally MIDIbox SEQ can be stuffed with 4 LED digits which display the current BPM value (the 4th digit prints the value after the dot for higher precession - it can be omitted). In slave mode the tempo of the received MIDI clock will be displayed. LED digits with common anode or cathode are supported. They are driven time multiplexed, and have to be connected to two dedicated shift registers like documented in [this schematic](midibox_seq/mbseq_v4_bpm_digits.pdf). The DOUT shift register pinning can be customized in MBSEQ_HW.V4
 
 Configuration example (Segments connected to 3rd DOUT SR, selection lines to 4th DOUT SR):
 <div><pre style="margin-left:20px">
@@ -390,7 +390,7 @@ MIDIbox SEQ V4 can control up to 32 analog outputs by connecting up to 4 [MBHP_A
 In addition, 32 digital triggers (gates) and 8 freely configurable clock triggers (which can also be used as Start/Stop) are available on two dedicated DOUT shift registers which have to be configured in the MBSEQ_HW.V4 file (search for CV_GATE_SR1 and CLK_SR).\
 *Note: these outputs are also available at J5 and J10B of the core module, but only at 3V level, and unprotected from the microcontroller IO pins. A 74HC541 based level shifter would be required for a proper output signal to analog synths, but this is also given by the DOUT based solution. Therefore the "direct connection" option is not recommended anymore!*
 
-For those who cannot get enough, 64 additional drum triggers are available in the DOUT chain. They can be controlled with individual key numbers and trigger a pulse of 1 mS. The used DOUT shift registers have to be defined in the MBSEQ_HW.V4 file (DOUT_GATE_SR1..8)
+For those who cannot get enough, 64 additional drum triggers are available in the DOUT chain. They can be controlled with individual key numbers and trigger a pulse. The pulse width can be selected with TrgWidth in the CV configuration page. The used DOUT shift registers have to be defined in the MBSEQ_HW.V4 file (DOUT_GATE_SR1..8)
 
 Tracks can be assigned to the outputs in the MIDI event menu. It's also possible to route incoming MIDI events to the AOUT/gate triggers in addition (this replaces a CV interface completely). The AOUT channel and trigger routing is described in the ["AOUT Port" chapter of the User Manual](midibox_seq_manual_m.html).
 
@@ -452,7 +452,7 @@ DOUT_GATE_SR7   0
 DOUT_GATE_SR8   0
 </pre></div>
 
-The gates are available at the 3rd DOUT shift register, the clocks at the 4th DOUT shift register, and additional gates/drum triggers at the 5th and 7th DOUT shift registers. This works, since Wilba's Frontpanel PCB only uses two DOUT shift registers; a MBHP_DOUTX4 module connected to J2 of the PCB will represent DOUT number 3, 4, 5 and 6.\
+The gates are available at the 3rd DOUT shift register, the clocks at the 4th DOUT shift register, and additional gates/drum triggers at the 5th and 6th DOUT shift registers. This works, since Wilba's Frontpanel PCB only uses two DOUT shift registers; a MBHP_DOUTX4 module connected to J2 of the PCB will represent DOUT number 3, 4, 5 and 6.\
 If more gates are required, just add another MBHP_DOUTX4 module and assign the number 7..10 to DOUT_GATE_SR3..6 accordingly.
 
 ## Ethernet Interface

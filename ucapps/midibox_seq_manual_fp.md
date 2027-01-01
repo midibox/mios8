@@ -29,13 +29,13 @@ GP #1-16 | The 16 "general purpose" buttons, LEDs and rotary encoders are assign
 EDIT | Changes to the EDIT page.<br>This button has a second function - while it is pressed, various edit views and modes can be selected, and there are also shortcut buttons to the Record, Random and Euclid generator page.
 MUTE | Changes to the MUTE page.<br>This button has a second function - while it is pressed, individual parameter layers or drum instruments of the selected track can be muted/unmuted.
 PATTERN | Changes to the PATTERN page.
-SONG | Changes to the SONG page.
+SONG | Changes to the SONG page.<br>This button has a second function - while it is pressed, the song utility page is displayed.
 SOLO | If this function is active, only the selected tracks will be played. All other tracks will be muted.
 FAST | Use this button to speed up the encoder and datawheel increments/decrements.<br>Note that on a parameter layer change, the FAST function will be activated or deactivated automatically depending on the value range which is edited by the rotary encoders.. This useful feature can be deactivated in the MBSEQ_HW.V4 file.<br>In MUTE page, the FAST button can be used to bypassed synchronized mutes &amp; unmutes.
 ALL | If this function active, value changes will be made for all selected tracks, layers and steps. It allows you to change all selected notes, CC numbers, gatelengths, etc. at the same time.<br>The GP LEDs will show the so called "selection pattern". This pattern can be changed with the GP buttons. Only selected steps will be modified by the ALL function.<br>Note that there are different use models:
   > <ul class="CL">
   > <li>press &amp; hold the ALL button and move the encoder of the already selected step (marked with &gt;...&lt;) to change all steps to the same value</li>
-  > <li>if ALL button not pushed (but active), move the encoder of the already selected step (marked with &gt;...&lt;) to change all step values relatively to the original value.</li>
+  > <li>if ALL button not pushed (but active), move the encoder of the already selected step (marked with &gt;...&lt;) to change all step values relatively to the original value. Relative changes and ramps can be disabled in the Options page.</li>
   > <li>NEW since v4.074: if the ALL button is active (regardless if pushed or not), and the encoder of an unselected step is moved, the editor will generate a ramp between the selected step and the moved encoder.<br>This feature has been borrowed from Sequentix Cirklon - thanks for the inspiration! :-)</li>
   > </ul>
   > The "selected step" can either be changed with the datawheel, or it will be changed if the ALL function isn't active.
@@ -47,10 +47,10 @@ F1-F4 | These are spare buttons, the function can be changed in the MBSEQ_HW.V4 
 MENU | press this button together with a GP button in order to jump to a menu page directly. The page assignments are documented [here](midibox_seq/mbseq_v4_din.pdf).
 SELECT | in most menu pages this button is used to select the parameter (cursor position) or special functions (e.g. in EDIT page it will toggle recording mode).<br>Press MENU+SELECT to enter the BOOKMARKS page.
 EXIT | use this button to exit the current menu page.<br>Press MENU+EXIT to enable/disable Follow mode.
-UP/DOWN or Datawheel | used to increment/decrement the selected parameter.<br>In EDIT page the datawheel and these buttons can be used for different purposes: it can scroll the cursor, the step view, can change the value and it can be used to select the parameter/trigger layer.<br>The function can be selected by pressing EDIT + GP7/8.
+UP/DOWN or Datawheel | used to increment/decrement the selected parameter.<br>In EDIT page the datawheel and these buttons can be used for different purposes: it can scroll the cursor, the step view, can change the value and it can be used to select the parameter/trigger layer.<br>The function can be selected by pressing EDIT + GP9/10.
 SCRUB | if active, the sequencer position can be shifted with the datawheel (smoothly!). <i>Currently only the forward direction is supported!</i><br>Press MENU+SCRUB to enable/disable Loop mode.
 METRONOME | if active, a metronome click will be sent on every beat.<br>Press MENU+METRONOME to send an "External Restart" request (MIDI start event) on the next measure to your MIDI devices.
-STOP | stops the sequencer.
+STOP | stops the sequencer.<br>Press the button again to reset the pattern/song position.
 PAUSE | halts the sequencer until pause is pressed again.
 PLAY | resets the pattern/song position and (re)starts the sequencer.<br>For Tap Tempo function: press&amp;hold MENU button, tap tempo with the PLAY button. If the sequencer is currently stopped, it will start automatically with the 5th tap.
 REW | decrements the song position (in song mode only)<br>If not in song mode, this button can be used to decrement the step view
@@ -71,7 +71,7 @@ The frontpanel PCB can be connected to the MBHP_CORE_STM32 resp. MBHP_CORE_LPC17
 ! Button | Function
 (Pattern) Group 1-4 | Four buttons which provide a direct access to the four track groups. In combination with the four track buttons, this allows you to change between the 16 tracks quickly.<br>Four LEDs which show the selected track group should be added as well.<br>With the MBSEQ V2/V3 frontpanel, the track group has to be selected with the F4 button.
 Trigger Layer A/B/C | Three buttons which provide a direct access to the 3 trigger layers.<br>Three LEDs which show the selected trigger layer should be added as well.<br>With the MBSEQ V2/V3 frontpanel, the trigger layer has to be selected with the F3 button.
-Step View | Changes the display view between step 1-16 and 17-32.<br>One or two LEDs show which show the selected step view can be added as well.<br>With the MBSEQ V2/V3 frontpanel, the step view has to be selected with the F2 button.
+Step View | Changes the displayed step view (16 steps per view, up to 256 steps).<br>LEDs which show the selected step view can be added as well.<br>With the MBSEQ V2/V3 frontpanel, the step view has to be selected with the F2 button.
 Utility | changes to the UTILITY page, e.g. to access the Copy/Paste/Clear function.<br>With the MBSEQ V2/V3 frontpanel, the UTILITY page has to be selected with the F1 button.
 Copy/Paste/Clear buttons | direct access to the Copy/Paste/Clear function (no need to change to the UTILITY page).
 COPY+PASTE | Duplicates the steps of a track. E.g. a track of 16 steps will become a 32 steps track, the second half will be equal to the first half and can be varied after the paste operation.
@@ -90,7 +90,7 @@ The <a href="https://www.midiphy.com/en/mbseq-v4-/" target="_blank">MIDIbox SEQ 
 
 The frontpanel elements:
 - **Displays:** two OLED displays, each one shows 8 steps of the 16 step view (up to 256 steps). In menu pages they show the functions of the GP keys and knobs below.
-- **Activity Matrix Display:** shows the session name after loading, and while playing either a MIDI velocity meter for each track, the track positions or the current BPM (selected in UTILITY->Options #26).
+- **Activity Matrix Display:** shows the session name after loading, and while playing either a MIDI velocity meter for each track, the track positions or the current BPM (selected in UTILITY->Options #27).
 - **Parameter Adjustment Knobs:** 16 rotary encoders, the GP encoders of the traditional layout.
 - **Steps/General Purpose (GP) Keys:** 16 keys, like the GP buttons of the traditional layout.
 - **Select Mode Keys:** an additional row of 16 keys. Their function is selected with the Select Mode keys around the datawheel, e.g. direct track, parameter layer, trigger layer, drum instrument, mute or phrase selection.
@@ -149,11 +149,26 @@ The [MBSEQ_HW.V4](https://github.com/midibox/mios32/blob/master/apps/sequencers/
 ! Button | Function
 Tap Tempo | if you don't like the MENU+PLAY button combination (or if you want to use a foot switch)
 Bookmarks | if you don't like the MENU+SELECT button combination
-Record | to enter the live/step RECORDING page directly (alternatively press EDIT+GP11/GP12 or enter the UTILITY page and press GP button for "REC" button)
+Record | to enable/disable the record mode
+Jam Live/Jam Step | to enter the JAM page in live or step recording mode (alternatively press EDIT+GP11/GP12 or enter the UTILITY page and press the GP button for "Jam")
+Live | to enable/disable the forwarding of incoming MIDI events to the port and channel of the selected track
 Loop | to enable loop mode (alternatively can be enabled with MENU+SCRUB, or a GP button under Fx->Loop
 Follow | to enable follow mode (alternatively cam be enabled with MENU+EXIT<br>If activated, the step view in EDIT page will change automatically if the played step of the selected track is outside the page. Within the SONG page, the song pointer follows the current song position while a song is played.
 Ext.Restart | if you don't like the MENU+METRONOME combination to send a MIDI Start event to all MIDI devices on the next measure.
 Tempo Preset | to enter the TEMPO PRESET page (can be alternatively entered from the BPM menu)
+Foot Switch | punch in/out: recording is enabled as long as the switch is pressed. A short tap (&lt; 0.5 seconds) clears the track, together with SELECT only the layer.
+Save | stores the pattern of the selected group
+Save All | stores the complete session
+Undo/Move/Scroll | same functions as in the UTILITY page
+Page Shortcuts | to enter the Mixer, Track Mode, Groove, Length, Direction, Morph, Transpose or Fx page directly
+Phrase | to enter the phrase selection
+Pattern Remix | to enter the [Pattern Remix page](midibox_seq_manual_m.html#pattern-remix-page)
+Layer/Instr. Select | to enter the parameter layer or drum instrument selection page
+Direct Track 1-16 | 16 buttons which directly select a track
+Direct Bookmark 1-16 | 16 buttons which directly recall a bookmark
+Mute/Unmute | mutes or unmutes all tracks, all layers of the selected track, or all tracks and layers with a single button
+Fast2 | a second FAST button with separate behaviour (by default only active as long as it is pressed)
+Encoder Buttons | the push buttons of the rotary encoders can be connected as well
 <!-- /TABLE -->
 
 It cannot be excluded that newer button/LED functions are not documented here. The complete list is always part of the most recent [MBSEQ_HW.V4](https://github.com/midibox/mios32/blob/master/apps/sequencers/midibox_seq_v4/hwcfg/standard_v4/MBSEQ_HW.V4) file.

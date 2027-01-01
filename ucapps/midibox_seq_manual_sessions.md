@@ -41,7 +41,7 @@ Use the 8 leftsided encoders or the datawheel to scroll through the pages, use t
 
 ## OPEN: Changing the Session
 
-The "Open" function enters a screen which allows you to scroll through the /SESSION directory and to enter a session:
+The "Open" function enters a screen which allows you to scroll through the /SESSIONS directory and to enter a session:
 <div><img class="lcd" src="midibox_seq/cs4/session_open.gif" width="962" height="38" alt="Session Screen"></div>
 
 The leftsided encoders or the datawheel scroll through the list, the leftsided buttons directly load and initialize a session in (almost) zero-time.
@@ -69,9 +69,16 @@ The "New" function creates a session with the default settings for all tracks/mi
 
 This function especially has to be used on new SD Cards to create the /SESSIONS directory and to create a default session.
 
+## DELETE: Removing a Session
+
+The "Delete" function removes a session from the SD Card. Select the session and confirm the question with YES. The current session and the DEFAULT session can't be deleted.
+<div><img class="lcd" src="midibox_seq/cs4/session_delete.gif" width="962" height="38" alt="Session Screen"></div>
+
+<div><img class="lcd" src="midibox_seq/cs4/session_delete2.gif" width="962" height="38" alt="Session Screen"></div>
+
 ## IMPORT/EXPORT Sessions
 
-The Utility-&gt;Disk page provides two functions to copy patterns/songs/mixer maps/grooves/configs from one session to another:
+The Utility-&gt;Disk page provides two functions to copy patterns/songs/mixer maps/grooves/configs/bookmarks from one session to another:
 <div><img class="lcd" src="midibox_seq/cs4/disk1.gif" width="962" height="38" alt="Disk"></div>
 
 **Import:** The patterns of another session will be copied into the current session. Note that this function can also be used to copy patterns within the current session:
@@ -89,6 +96,6 @@ Alternatively patterns can be exchanged the following way:
 
 - After startup MBSEQ will load the last session which has been successfully opened/saved/created
 - Since each session directory contains an own global configuration file, it can happen that you will have to do adaptions in many files if you should ever change the MIDI channels/routing of your setup.\
-  There are ways to do this quickly. E.g., you could mount the SD Card on your computer (DISK-&gt;MSD mode) and copy a configuration file from one session directory to all others. Or you could open the MBSEQ_C.V4 files with a common text editor and adapt the changes manually.
+  There are ways to do this quickly. E.g., you could mount the SD Card on your computer (with a SD Card reader) and copy a configuration file from one session directory to all others. Or you could open the MBSEQ_C.V4 files with a common text editor and adapt the changes manually.
 
 <!-- FOOTER -->

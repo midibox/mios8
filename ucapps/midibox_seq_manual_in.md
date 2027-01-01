@@ -55,7 +55,7 @@ Please note that all data gets lost with this command! There is no UNDO function
 
 ## MBSEQ_HW.V4
 
-Some premade configuration files are located in the [hwcfg/ directory](https://github.com/midibox/mios32/tree/master/apps/sequencers/midibox_seq_v4/hwcfg) of the release package. One of these files has to be copied into the root directory of the SD Card. Adaptions can be made if the default setup doesn't already match with your hardware, such as LED/Button/Encoder assignments, optional Button/LED Matrix setup, AOUT interface type, etc.
+Some premade configuration files are located in the [hwcfg/ directory](https://github.com/midibox/mios32/tree/master/apps/sequencers/midibox_seq_v4/hwcfg) of the release package. One of these files has to be copied into the root directory of the SD Card. Adaptions can be made if the default setup doesn't already match with your hardware, such as LED/Button/Encoder assignments, optional Button/LED Matrix setup, etc. The AOUT interface type is selected in the [CV configuration page](midibox_seq_manual_m.html#cv-configuration-page).
 
 As long as no SD Card is connected, or the file cannot be found, the standard V4 definitions will be used as documented in [hwcfg/standard_v4/MBSEQ_HW.V4](https://github.com/midibox/mios32/blob/master/apps/sequencers/midibox_seq_v4/hwcfg/standard_v4/MBSEQ_HW.V4).
 
@@ -91,5 +91,7 @@ Some additional files are required for Patterns/Songs/Mixer pages. The firmware 
 Following directories have to be prepared with a computer by using the [Filebrowser](mios_studio.html):
 - **sysex/**: create additional directories named to your synthesizers in this directory (e.g. sysex/MBSID, sysex/MBFM), and copy .syx files into these subdirectories. The SysEx dumps can be sent from the SysEx menu page.
 - **midi/**: copy your .mid files into this directory. They can be played or imported with the UTILIT-&gt;DISK-&gt;MIDI function. Exported files will be written into the midi/ directory as well.
+
+The /PRESETS directory for track presets will be created automatically by the MENU+COPY function (see [Track Event Configuration](midibox_seq_manual_m.html#track-event-configuration)).
 
 <!-- FOOTER -->
