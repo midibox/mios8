@@ -73,9 +73,8 @@ apa&ntilde;o para el error EUSART. Recuerda que este circuito puede ser
 simplificado a&uacute;n m&aacute;s quit&aacute;ndole los LEDs de Power
 y Tx, pero en ese caso, la correcci&oacute;n de errores ser&iacute;a
 complicada. Asumiendo que este circuito m&iacute;nimo se construye en
-un vector - o tabla de l&iacute;neas, el precio del PIC16F88, cristal
-de 20 MHz, 4 capacitadores, 4 resistencias y LEDs no supera los 5
-&euro; en total!</p>
+un vector - o tabla de l&iacute;neas, solo hacen falta el PIC16F88, un cristal
+de 20 MHz, 4 capacitadores, 4 resistencias y 2 LEDs.</p>
 <p class="DESC">De vuelta a la versi&oacute;n completa:hay que
 seleccionar con jumpers la direcci&oacute;n de&nbsp;MBHP_IIC_MIDI en el
 puerto J3. Por defecto, ambos jumpers deben ser colocados para
@@ -293,7 +292,7 @@ segundo:<br>
 <!-- TABLE files bold=0 -->
 # Informaci&oacute;n adicional
 ! Archivo | Tama&ntilde;o | Descripci&oacute;n
-<a href="mbhp/mbhp_iic_midi_orderlist.txt">mbhp_iic_midi_orderlist.txt</a> | 1k | <a href="https://www.reichelt.de/" target="_blank">lista de pedido Reichelt</a>
+<a href="mbhp_iic_midi.html#parts">Lista de partes</a> | - | Partes con n&uacute;meros de pedido para Reichelt y Mouser (p&aacute;gina en ingl&eacute;s)
 <!-- /TABLE -->
 </dd></dl>
 

@@ -26,7 +26,7 @@ sind in ferner Zukunft geplant. Eine voll ausgestattete MIDIbox64 mit
 <!-- TABLE files bold=0 -->
 # Zusätzliche Informationen
 ! Datei | Größe | Beschreibung
-<a href="http://ucapps.de/mbhp/mbhp_ainx4_orderlist.txt">mbhp_ainx4_orderlist.txt</a> | 1k | <a href="https://www.reichelt.de/" target="_blank">Reichelt</a> Bestelliste
+<a href="mbhp_ain.html#parts">Stückliste</a> | - | Bauteile mit Bestellnummern für Reichelt und Mouser (englische Seite)
 <a href="http://ucapps.de/mbhp/mbhp_ainx4_64pots.pdf">mbhp_ainx4_64pots.pdf</a> | 16k | Anschlussplan von&nbsp; 64 Potis an eine <a href="http://ucapps.de/midibox64.html">MIDIbox64</a> mit 2 * AINX4 - Modulen
 <a href="http://ucapps.de/mbhp/auaimbctg.pdf">auaimbctg.pdf</a> | 11k | Masseverbindung bei weniger als 32 Potis pro AIN-Modul
 <!-- /TABLE -->
@@ -63,7 +63,7 @@ J7 | 2 | Stromanschluß für die Potis/Faders.
               Benutzte Komponenten</h2>
               <dd>
               <p class="DESC">Hier ist die Liste der benutzten Komponenten. Eine 
-              komplette Bestellliste für <a href="https://www.reichelt.de/" target="_blank">Reichelt</a> gibt es <a href="http://ucapps.de/mbhp/mbhp_ainx4_orderlist.txt">hier.</a></p>
+              komplette Bestellliste für <a href="https://www.reichelt.de/" target="_blank">Reichelt</a> gibt es <a href="mbhp_ain.html#parts">hier.</a></p>
               <dd>
               
 <!-- TABLE pins -->

@@ -75,7 +75,39 @@ Note that both SPI ports can handle two devices: a separate DIN and DOUT chain c
 <!-- TABLE files bold=0 -->
 # Additional informations
 ! File | Size | Description
-<a href="mbhp/mbhp_line_driver_orderlist.txt">mbhp_line_driver_orderlist.txt</a> | 1k | <a href="https://www.reichelt.de/" target="_blank">Reichelt</a> orderlist for both modules
+<a href="#parts">Parts List</a> | - | What you have to buy for both modules (see below)
+<!-- /TABLE -->
+</dd>
+  </dd>
+</dl>
+
+<dl>
+   <dt><h2 id="parts">  Parts List </h2></dt>
+   <dd>
+<p class="DESC">Parts for one transmitter and one receiver module. The description contains everything you need to find a part at any distributor (e.g. DigiKey, TME), the last columns link to matching parts at <a href="https://www.reichelt.de/" target="_blank">Reichelt</a> and <a href="https://www.mouser.com/" target="_blank">Mouser</a>. If a distributor sells a part in a different size, the number of pieces is noted in front of the link.</p>
+  <dd>
+<!-- TABLE bom -->
+! Part Name | Qty | Description | Reichelt | Mouser
+# Transmitter
+IC1, IC2 | 2 | MC3487, DIP-16 package (e.g. Texas Instruments MC3487N) | [MC 3487 DIL](https://www.reichelt.com/quad-transmitter-rs-422-rs-423-dip-16-mc-3487-dil-p11346.html) | [MC3487N](https://www.mouser.com/ProductDetail/Texas-Instruments/MC3487N?qs=X1HXWTtiZ0Q%2BdD8h9OL98w%3D%3D)
+for IC1, IC2 | 2 | IC socket, 16 pins (DIP-16) | [GS 16](https://www.reichelt.com/de/en/shop/product/ic_socket_16-pin_double_spring_contact-8208) | [1-2199298-4](https://www.mouser.com/en/ProductDetail/TE-Connectivity/1-2199298-4?qs=fK8dlpkaUMvpL10rY9Abiw%3D%3D)
+C1, C2 | 2 | Ceramic capacitor 100 nF, 2.5 mm pitch | [Z5U-2,5 100N](https://www.reichelt.com/de/en/multilayer-capacitor-100-nf-50-100-v-z5u-20-rm-2-5-z5u-2-5-100n-p22977.html) | [C320C104K5R5TA7301](https://www.mouser.com/en/ProductDetail/KEMET/C320C104K5R5TA7301?qs=cWONFOU2MXytiO%2Fz22pl%2Bg%3D%3D)
+R1, R2 | 2 | Resistor 100 Ohm, 1/4W, mounted upright | [1/4W 100](https://www.reichelt.com/de/en/carbon-film-resistor-1-4-w-5-100-ohms-1-4w-100-p1336.html) | [CFR-25JB-52-100R](https://www.mouser.com/ProductDetail/YAGEO/CFR-25JB-52-100R?qs=oypCK0zG326FyEspvm4iyg%3D%3D)
+J2, J19 | 2 | Box header 2x5, straight, 2.54 mm pitch (German: "Wannenstecker") | [WSL 10G](https://www.reichelt.com/de/en/shop/product/box_connector_10-pin_straight-22816) | [61201021621](https://www.mouser.com/c/?q=61201021621)
+J25 | 1 | D-Sub socket, female, 25 pins, right angle, PCB mounting, US footprint | [D-SUB BU 25US](https://www.reichelt.com/d-sub-socket-25-pin-angled-rm-7-2-d-sub-bu-25us-p6971.html) | [L77SDB25SA4CH4F](https://www.mouser.com/en/ProductDetail/Amphenol-Commercial-Products/L77SDB25SA4CH4F?qs=mq7kV%2Fq8lk7Keap7E4tqQg%3D%3D)
+for J2_SI | 1 | Jumper, 2.54 mm pitch | [JUMPER 2,54GL RT](https://www.reichelt.com/de/en/shop/product/jumper_red_with_lug-9018) | [M7567-05](https://www.mouser.com/c/?q=M7567-05)
+# Receiver
+IC1, IC2 | 2 | MC3486, DIP-16 package (e.g. Texas Instruments MC3486N) | [MC 3486 DIL](https://www.reichelt.com/de/en/quad-receiver-rs-422-rs-423-dip-16-mc-3486-dil-p11345.html) | [MC3486N](https://www.mouser.com/ProductDetail/Texas-Instruments/MC3486N?qs=X1HXWTtiZ0SOXV%2Bs1o9gXw%3D%3D)
+for IC1, IC2 | 2 | IC socket, 16 pins (DIP-16) | [GS 16](https://www.reichelt.com/de/en/shop/product/ic_socket_16-pin_double_spring_contact-8208) | [1-2199298-4](https://www.mouser.com/en/ProductDetail/TE-Connectivity/1-2199298-4?qs=fK8dlpkaUMvpL10rY9Abiw%3D%3D)
+C1, C2 | 2 | Ceramic capacitor 100 nF, 2.5 mm pitch | [Z5U-2,5 100N](https://www.reichelt.com/de/en/multilayer-capacitor-100-nf-50-100-v-z5u-20-rm-2-5-z5u-2-5-100n-p22977.html) | [C320C104K5R5TA7301](https://www.mouser.com/en/ProductDetail/KEMET/C320C104K5R5TA7301?qs=cWONFOU2MXytiO%2Fz22pl%2Bg%3D%3D)
+R1-R10 | 10 | Resistor 100 Ohm, 1/4W, mounted upright | [1/4W 100](https://www.reichelt.com/de/en/carbon-film-resistor-1-4-w-5-100-ohms-1-4w-100-p1336.html) | [CFR-25JB-52-100R](https://www.mouser.com/ProductDetail/YAGEO/CFR-25JB-52-100R?qs=oypCK0zG326FyEspvm4iyg%3D%3D)
+J8/9, J19 | 2 | Box header 2x5, straight, 2.54 mm pitch (German: "Wannenstecker") | [WSL 10G](https://www.reichelt.com/de/en/shop/product/box_connector_10-pin_straight-22816) | [61201021621](https://www.mouser.com/c/?q=61201021621)
+J25 | 1 | D-Sub socket, female, 25 pins, right angle, PCB mounting, US footprint | [D-SUB BU 25US](https://www.reichelt.com/d-sub-socket-25-pin-angled-rm-7-2-d-sub-bu-25us-p6971.html) | [L77SDB25SA4CH4F](https://www.mouser.com/en/ProductDetail/Amphenol-Commercial-Products/L77SDB25SA4CH4F?qs=mq7kV%2Fq8lk7Keap7E4tqQg%3D%3D)
+# For both modules
+J2_SI, JCI, JAOUT | 1 | Pin header 1x36, straight, 2.54 mm pitch. Cut off 1 piece with 2 pins (J2_SI) and 1 piece with 3 pins (JCI) for the transmitter, 1 piece with 3 pins (JCI) and 1 piece with 5 pins (JAOUT) for the receiver | [SL 1X36G 2,54](https://www.reichelt.com/de/en/shop/product/36-pin_header_straight_pitch_2_54-19504) | [68000-136HLF](https://www.mouser.com/c/?q=68000-136HLF)
+Cables | 4 | IDC socket 2x5, 2.54 mm pitch (German: "Pfostenbuchse") | [PFL 10](https://www.reichelt.com/de/en/shop/product/10-pin_idc_socket_with_strain_relief-14571) | [61201023021](https://www.mouser.com/c/?q=61201023021)
+Cables | 1 | Ribbon cable, 10 wires, 1.27 mm pitch, 3 m (Mouser sells it per foot) | [AWG 28-10G 3M](https://www.reichelt.com/de/en/shop/product/flat_ribbon_cable_awg_28_10-pin_grey_3-m_ring-47637) | 10 x [3365/10FT](https://www.mouser.com/en/ProductDetail/3M-Electronic-Solutions-Division/3365-10-CUT-LENGTH?qs=IOh0O5QtZ92VWnFEwLTckA%3D%3D)
+Long cable | 1 | D-Sub cable, 25 pins, male to male, all pins connected 1:1 ("parallel cable"), 3 m. Other lengths are possible, up to 5 m have been tested. Outside of Germany it's best to search for a "DB25 male to male straight through cable" at a PC accessories shop, the cables at Mouser are very expensive | [AK 4013](https://www.reichelt.com/de/en/shop/product/d-sub_cable_1_1_25-pin_st_st_3m-30050) | -
 <!-- /TABLE -->
 </dd>
   </dd>

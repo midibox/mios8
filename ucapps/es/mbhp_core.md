@@ -73,7 +73,7 @@ tabla vieja</p> </dd>
 <!-- TABLE files bold=0 -->
 # Informaciones adicionales
 ! Archivo | Tama&ntilde;o | Descripci&oacute;n
-<a href="mbhp/mbhp_core_orderlist.txt">mbhp_core_orderlist.txt</a> | 1k | <a href="https://www.reichelt.de/" target="_blank">Reichelt</a> lista de pedido
+<a href="mbhp_core.html#parts">Lista de partes</a> | - | Partes con n&uacute;meros de pedido para Reichelt y Mouser (p&aacute;gina en ingl&eacute;s)
 <!-- /TABLE -->
 </dd> </dl>
 
@@ -106,7 +106,7 @@ J15 | 16 | Interfaz para un <a href="mbhp_lcd.html">m&oacute;dulo de pantalla LC
 <dl> <dt></dt><h2>  Componentes
 necesarios </h2> <dd>
 <p class="DESC">Aqu&iacute; hay una lista de los
-componentes utilizados. Podeis encontrar <a href="mbhp/mbhp_core_orderlist.txt">aqu&iacute;</a>
+componentes utilizados. Podeis encontrar <a href="mbhp_core.html#parts">aqu&iacute;</a>
 una lista completa de pedido para&nbsp;<a href="https://www.reichelt.de/" target="_blank">Reichelt</a>,
 lista de partes Mouser para US: ver <a href="https://modularaddict.com/shop-by-brand/midibox-ucapps-de" target="_blank">p&aacute;gina
 web de SmashTV</a>,

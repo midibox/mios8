@@ -32,8 +32,7 @@ Some applications also allow to scan the shift registers in a so called "matrix"
 <!-- TABLE files bold=0 -->
 # Additional informations
 ! File | Size | Description
-<a href="mbhp/mbhp_doutx4_orderlist.txt">mbhp_doutx4_orderlist.txt</a> | 1k | <a href="https://www.reichelt.de/" target="_blank">Reichelt</a> orderlist for old layout
-<a href="mbhp/mbhp_doutx4_r5_orderlist.txt">mbhp_doutx4_r5_orderlist.txt</a> | 1k | <a href="https://www.reichelt.de/" target="_blank">Reichelt</a> orderlist for SmashTV layout
+<a href="#parts">Parts List</a> | - | What you have to buy for the SmashTV layout and for the old layout (see below)
 <a href="mbhp/mbhp_doutx4_32leds.pdf">mbhp_doutx4_32leds.pdf</a> | 16k | How to connect 32 LEDs (old PCB)
 <a href="mbhp/mbhp_doutx1_reed_relays.pdf">mbhp_doutx1_reed_relays.pdf</a> | 9k | How to connect Reed Relays to a DOUT module (old PCB) - see also <a href="mbhp/mbhp_doutx1_reed_relays.jpg">this photo</a>
 <a href="mbhp/mbhp_doutx4_ledrings.pdf">mbhp_doutx4_ledrings.pdf</a> | 31k | How to connect 16 LED-rings (old PCB)<br>Note: a 16x16 LED matrix configuration leads to bad LED brightness - a 8x16 matrix configuration is recommended today!
@@ -71,6 +70,35 @@ R1-R32 | 220 | These resistors are required if LEDs should be driven with the ou
 C1-C4 | 100nF | The additional bypass caps have to be placed on the bottom side of the PCB, as close to the +5V power input of the 74HC595 as possible.
 J* | * | All connectors are optional, the cables can also be soldered directly into the board. Otherwise I suggest SIL headers (header sockets), known from PC motherboards. They are cheap and usefull.
 DIL | SOCKETS | Don't forget to buy sockets for the shift registers. 4 * 16 pin DIL sockets are required for the old PCB layout, resp. 4 2x5 DIL sockets for the SmashTV layout.
+<!-- /TABLE -->
+</dd>
+  </dd>
+</dl>
+
+<dl>
+   <dt><h2 id="parts">  Parts List </h2></dt>
+   <dd>
+<p class="DESC">Parts for one DOUTX4 module. The description contains everything you need to find a part at any distributor (e.g. DigiKey, TME), the last columns link to matching parts at <a href="https://www.reichelt.de/" target="_blank">Reichelt</a> and <a href="https://www.mouser.com/" target="_blank">Mouser</a>. If a distributor sells a part in a different size, the number of pieces is noted in front of the link. Please choose the list which matches with your PCB, the connectors and resistors are different!</p>
+  <dd>
+<!-- TABLE bom -->
+! Part Name | Qty | Description | Reichelt | Mouser
+# SmashTV layout (MBHP_DOUTX4_R5)
+IC1-IC4 | 4 | 74HC595, DIP-16 package (e.g. Texas Instruments SN74HC595N) | [74HC 595](https://www.reichelt.com/de/en/shop/product/shift_register_3-state_output_2_6_v_dil-16-3269) | [SN74HC595N](https://www.mouser.com/en/ProductDetail/Texas-Instruments/SN74HC595N?qs=IEl3ej0IqwBTHkYa8XPoMQ%3D%3D)
+for IC1-IC4 | 4 | IC socket, 16 pins (DIP-16) | [GS 16](https://www.reichelt.com/de/en/shop/product/ic_socket_16-pin_double_spring_contact-8208) | [1-2199298-4](https://www.mouser.com/en/ProductDetail/TE-Connectivity/1-2199298-4?qs=fK8dlpkaUMvpL10rY9Abiw%3D%3D)
+C1-C4 | 4 | Ceramic capacitor 100 nF, 2.5 mm pitch | [Z5U-2,5 100N](https://www.reichelt.com/de/en/multilayer-capacitor-100-nf-50-100-v-z5u-20-rm-2-5-z5u-2-5-100n-p22977.html) | [C320C104K5R5TA7301](https://www.mouser.com/en/ProductDetail/KEMET/C320C104K5R5TA7301?qs=cWONFOU2MXytiO%2Fz22pl%2Bg%3D%3D)
+R1-R32 | 32 | Resistor 220 Ohm, 1/4W. Alternatively 4 resistor arrays 8 x 220 Ohm, DIP-16 (isolated resistors, they look like ICs) | [1/4W 220](https://www.reichelt.com/de/en/shop/product/carbon_film_resistor_1_4_w_5_220_ohm-1382) | 4 x [4116R-1-221LF](https://www.mouser.com/en/ProductDetail/Bourns/4116R-1-221LF?qs=HO6k8Uo500nFG8aGDjOhHw%3D%3D)
+J1, J2 | 2 | Box header 2x5, straight, 2.54 mm pitch (German: "Wannenstecker") | [WSL 10G](https://www.reichelt.com/de/en/shop/product/box_connector_10-pin_straight-22816) | [61201021621](https://www.mouser.com/c/?q=61201021621)
+J3-J6 | 1 | Pin header 2x40, straight, 2.54 mm pitch. Cut it into 4 pieces with 2x5 pins, the remaining pins are spares. Alternatively 4 pin headers 2x5 | [SL 2X40G 2,54](https://www.reichelt.de/2x40pol-stiftleiste-gerade-rm-2-54-sl-2x40g-2-54-p19498.html) | 4 x [61301021121](https://www.mouser.com/c/?q=61301021121)
+Cables | 6 | IDC socket 2x5, 2.54 mm pitch (German: "Pfostenbuchse") | [PFL 10](https://www.reichelt.com/de/en/shop/product/10-pin_idc_socket_with_strain_relief-14571) | [61201023021](https://www.mouser.com/c/?q=61201023021)
+Cables | 1 | Ribbon cable, 10 wires, 1.27 mm pitch, 3 m (Mouser sells it per foot) | [AWG 28-10G 3M](https://www.reichelt.com/de/en/shop/product/flat_ribbon_cable_awg_28_10-pin_grey_3-m_ring-47637) | 10 x [3365/10FT](https://www.mouser.com/en/ProductDetail/3M-Electronic-Solutions-Division/3365-10-CUT-LENGTH?qs=IOh0O5QtZ92VWnFEwLTckA%3D%3D)
+# Old layout (MBHP_DOUTX4_V1)
+IC1-IC4 | 4 | 74HC595, DIP-16 package (e.g. Texas Instruments SN74HC595N) | [74HC 595](https://www.reichelt.com/de/en/shop/product/shift_register_3-state_output_2_6_v_dil-16-3269) | [SN74HC595N](https://www.mouser.com/en/ProductDetail/Texas-Instruments/SN74HC595N?qs=IEl3ej0IqwBTHkYa8XPoMQ%3D%3D)
+for IC1-IC4 | 4 | IC socket, 16 pins (DIP-16) | [GS 16](https://www.reichelt.com/de/en/shop/product/ic_socket_16-pin_double_spring_contact-8208) | [1-2199298-4](https://www.mouser.com/en/ProductDetail/TE-Connectivity/1-2199298-4?qs=fK8dlpkaUMvpL10rY9Abiw%3D%3D)
+C1-C4 | 4 | Ceramic capacitor 100 nF, 2.5 mm pitch | [Z5U-2,5 100N](https://www.reichelt.com/de/en/multilayer-capacitor-100-nf-50-100-v-z5u-20-rm-2-5-z5u-2-5-100n-p22977.html) | [C320C104K5R5TA7301](https://www.mouser.com/en/ProductDetail/KEMET/C320C104K5R5TA7301?qs=cWONFOU2MXytiO%2Fz22pl%2Bg%3D%3D)
+100 uF | 1 | Electrolytic capacitor 100 uF, 16V, radial, 2.5 mm pitch. To be added at the power input of the module | [RAD 100/16](https://www.reichelt.com/de/en/electrolytic-capacitor-6-3-x-11-mm-spacing-2-5-mm-rad-100-16-p15101.html) | [ECA-1CM101I](https://www.mouser.com/c/?q=ECA-1CM101I)
+R1-R32 | 32 | Resistor 220 Ohm, 1/4W | [1/4W 220](https://www.reichelt.com/de/en/shop/product/carbon_film_resistor_1_4_w_5_220_ohm-1382) | [CFR-25JB-52-220R](https://www.mouser.com/c/?q=CFR-25JB-52-220R)
+J* | 1 | Pin header 1x50, straight, 2.54 mm pitch. Cut it into 2 pieces with 5 pins (J1, J2) and 4 pieces with 9 pins (outputs). Optional, the cables can also be soldered directly into the board | [SL 1X50G 2,54](https://www.reichelt.com/de/en/shop/product/50-pin_header_straight_pitch_2_54-19508) | [TSW-150-07-L-S](https://www.mouser.com/ProductDetail/Samtec/TSW-150-07-L-S?qs=FESYatJ8odKFzvZWcO8zSQ%3D%3D)
+Cables | 1 | Ribbon cable, 16 wires, 1.27 mm pitch, 3 m (Mouser sells it per foot). Can be split into smaller cables | [AWG 28-16G 3M](https://www.reichelt.com/de/en/shop/product/flat_ribbon_cable_awg_28_16-pin_grey_3-m_ring-47640) | 10 x [3365/16FT](https://www.mouser.com/c/?q=517-3365%2F16FT)
 <!-- /TABLE -->
 </dd>
   </dd>

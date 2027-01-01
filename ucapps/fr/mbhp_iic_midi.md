@@ -140,9 +140,9 @@ les LEDs&nbsp;
 Power et Tx, mais dans ce cas le d&eacute;buggage pourrait
 s'av&eacute;rer plus difficile. En supposant que le circuit est
 r&eacute;alis&eacute; sur une platine d'essai&nbsp;- ou une
-stripeboard, le co&ucirc;t pour le PIC16F88, le quartz 20 MHz, 4
-condos, 4
-r&eacute;sistances et 2 LEDs est de seulement env. 5 EUR au total!</p>
+stripeboard, il suffit d'un PIC16F88, d'un quartz 20 MHz, de 4
+condos, de 4
+r&eacute;sistances et de 2 LEDs.</p>
                 <p class="DESC">Retournons &agrave; la
 version
 compl&egrave;te: l'adresse
@@ -490,7 +490,7 @@ Download </h2>
 <!-- TABLE files bold=0 -->
 # Informations compl&eacute;mentaires
 ! Fichier | Taille | Description
-<a href="mbhp/mbhp_iic_midi_orderlist.txt">mbhp_iic_midi_orderlist.txt</a> | 1k | liste de commande chez <a href="https://www.reichelt.de/" target="_blank">Reichelt</a>&nbsp;
+<a href="mbhp_iic_midi.html#parts">Liste des composants</a> | - | Composants avec r&eacute;f&eacute;rences Reichelt et Mouser (page en anglais)
 <!-- /TABLE -->
               </dd>
             </dl>

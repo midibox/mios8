@@ -24,7 +24,7 @@ d'effets disposant d'entr&eacute;es gate et/ou CV.
 <!-- TABLE files bold=0 -->
 # Informations compl&eacute;mentaires
 ! Fichiers | taille | Description
-<a href="mbhp/mbhp_aout_orderlist.txt">mbhp_aout_orderlist.txt</a> | 1k | liste de commande chez <a href="https://www.reichelt.de/" target="_blank">Reichelt</a>&nbsp;
+<a href="mbhp_aout.html#parts">Liste des composants</a> | - | Composants avec r&eacute;f&eacute;rences Reichelt et Mouser (page en anglais)
 <a href="https://www.midibox.org/dokuwiki/doku.php?id=bipolar_12v_psu">bipolar_12v_psu</a> | Wiki | Wiki article about bipolar PSUs (required to get a +/- 12V voltage)
 <a href="mbhp/mbhp_aout_balanced_cv.pdf">mbhp_aout_balanced_cv.pdf</a> | 2k | extension pour une sortie sym&eacute;trique, par exemple pour un CV de -5V/+5V
 <!-- /TABLE -->

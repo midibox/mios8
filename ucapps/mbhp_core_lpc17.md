@@ -8,7 +8,7 @@ MBHP_CORE_LPC17 is the successor of the [MBHP_CORE_STM32](mbhp_core_stm32.html) 
 
 Main features of the <a href="https://www.nxp.com" target="_blank">NXP LPC1769</a> based MBHP_CORE_LPC17 module:
 - 512k Flash and 64k RAM like [MBHP_CORE_STM32](mbhp_core_stm32.html)
-- The prebuilt LPCXPRESSO is available for 20 EUR at <a href="https://www.embeddedartists.com/products/lpcxpresso/lpc1769_xpr.php" target="_blank">Embedded Artists</a> (+ VAT + shipping - in total ca. 30 EUR with "First Class Mail" option). **News:** now also available directly in Germany for 24 EUR + Shipping from <a href="https://www.watterott.com/de/LPC1769-LPCXpresso-Board" target="_blank">Watterott</a>, in France from <a href="https://www.lextronic.fr/P19864-module-lpc1769-lpcxpresso-board.html" target="_blank">Lextronic</a>, and in the USA from <a href="https://www2.mouser.com/ProductDetail/Embedded-Artists/EA-XPR-003/?qs=S92LKl1JvFyxqKp2Q1rskQ%3d%3d" target="_blank">Mouser (#924-EA-XPR-003)</a>!\
+- The prebuilt LPCXPRESSO board is available at <a href="https://www.mouser.com/ProductDetail/NXP-Semiconductors/OM13085UL/?qs=sGAEpiMZZMutXGli8Ay4kI2JV4Z2PTQJusKkDSwRXj4%3D" target="_blank">Mouser (OM13085UL)</a>, see also the product page of <a href="https://www.embeddedartists.com/products/lpcxpresso1769/" target="_blank">Embedded Artists</a>. This is the successor of the discontinued board with LPC-Link which is shown on this page, see the note in the [Parts List](#parts).\
   It will just be attached to the MBHP_CORE_LPC17 PCB
 - Easily available for private persons in small quantities and no SMD soldering skills required
 - ARM Cortex-M3 CPU is widely supported by the GNU toolchain, accordingly source code can be compiled under Windows/Linux/MacOS w/o spending money for an expensive ARM compiler
@@ -108,7 +108,7 @@ However, although some of these limitations are really annoying, I find the LPC1
 <!-- TABLE files bold=0 -->
 # Additional informations
 ! File | Size | Description
-<a href="mbhp/mbhp_core_lpc17_orderlist.txt">mbhp_core_lpc17_orderlist.txt</a> | 1k | <a href="https://www.reichelt.de/" target="_blank">Reichelt</a> orderlist
+<a href="#parts">Parts List</a> | - | What you have to buy for this module (see below)
 <a href="mbhp/mbhp_core_lpc17_midi3_midi4_extension.pdf">mbhp_core_lpc17_midi3_midi4_extension.pdf</a> | 10k | Optional MIDI IN3/OUT3 and MIDI IN4/OUT4 extension for MBHP_CORE_LPC17 module (must be explicitely enabled by firmware)
 <a href="mbhp/mbhp_core_lpc17_output_buffers.pdf">mbhp_core_lpc17_output_buffers.pdf</a> | 10k | Optional 3.3V-&gt;5V level shifters at various IO pins
 <!-- /TABLE -->
@@ -165,6 +165,63 @@ J10 | 10 | General purpose IO port with 8 pins, accessible via MIOS32_BOARD_J10*
 <!-- TABLE steps bold=0 -->
 <a href="mbhp/mbhp_core_lpc17_miniproto1.jpg"><img src="mbhp/mbhp_core_lpc17_miniproto1.jpg" width="320" alt=""></a> | <a href="mbhp/mbhp_core_lpc17_miniproto2.jpg"><img src="mbhp/mbhp_core_lpc17_miniproto2.jpg" width="320" border="0" alt=""></a>
 <!-- /TABLE -->
+  </dd>
+</dl>
+
+<dl>
+   <dt><h2 id="parts">  Parts List </h2></dt>
+   <dd>
+<p class="DESC">Parts for one MBHP_CORE_LPC17 module. The description contains everything you need to find a part at any distributor (e.g. DigiKey, TME), the last columns link to matching parts at <a href="https://www.reichelt.de/" target="_blank">Reichelt</a> and <a href="https://www.mouser.com/" target="_blank">Mouser</a>. If a distributor sells a part in a different size, the number of pieces is noted in front of the link.</p>
+<p class="note"><b>LPCXpresso board:</b> the original board with LPC-Link (OM13000) which is shown on this page is discontinued. NXP replaced it by the OM13085 with a CMSIS-DAP debug probe, and specifies that the expansion connector is compatible. This new board hasn't been tested with the MBHP_CORE_LPC17 module yet! The descriptions of the LPC-Link (bootloader installation, separation of the boards, 3.3V connection) are based on the original board and can differ.</p>
+  <dd>
+<!-- TABLE bom -->
+! Part Name | Qty | Description | Reichelt | Mouser
+# Board
+Module | 1 | LPCXpresso board for LPC1769 (NXP OM13085, Embedded Artists LPCXpresso1769/CD) | - | [OM13085UL](https://www.mouser.com/ProductDetail/NXP-Semiconductors/OM13085UL/?qs=sGAEpiMZZMutXGli8Ay4kI2JV4Z2PTQJusKkDSwRXj4%3D)
+# Components
+IC1 | 1 | 74HCT541, DIP-20 package (e.g. Texas Instruments SN74HCT541N) | [74HCT 541](https://www.reichelt.com/de/en/shop/product/buffer_8-channel_ttl-compatible_dip-20-3420) | [SN74HCT541N](https://www.mouser.com/en/ProductDetail/Texas-Instruments/SN74HCT541N?qs=xJkDX%2FqrskMfAdKvqtBRuw%3D%3D)
+for IC1 | 1 | IC socket, 20 pins (DIP-20) | [GS 20](https://www.reichelt.com/de/en/ic-socket-20-pin-double-spring-contact-gs-20-p8212.html) | [1-2199298-6](https://www.mouser.com/c/?q=1-2199298-6)
+IC2 | 1 | 74HC595, DIP-16 package (e.g. Texas Instruments SN74HC595N) | [74HC 595](https://www.reichelt.com/de/en/shop/product/shift_register_3-state_output_2_6_v_dil-16-3269) | [SN74HC595N](https://www.mouser.com/en/ProductDetail/Texas-Instruments/SN74HC595N?qs=IEl3ej0IqwBTHkYa8XPoMQ%3D%3D)
+for IC2 | 1 | IC socket, 16 pins (DIP-16) | [GS 16](https://www.reichelt.com/de/en/shop/product/ic_socket_16-pin_double_spring_contact-8208) | [1-2199298-4](https://www.mouser.com/en/ProductDetail/TE-Connectivity/1-2199298-4?qs=fK8dlpkaUMvpL10rY9Abiw%3D%3D)
+IC4, IC5 | 2 | 6N138 optocoupler, DIP-8 package | [6N 138](https://www.reichelt.com/de/en/optocoupler-6n-138-p2859.html) | [6N138](https://www.mouser.com/ProductDetail/Lite-On/6N138?qs=PByDJ0nQNwrHY388gp7wNw%3D%3D)
+for IC4, IC5 | 2 | IC socket, 8 pins (DIP-8) | [GS 8](https://www.reichelt.com/de/en/ic-socket-8-pin-double-spring-contact-gs-8-p8230.html) | [1-2199298-2](https://www.mouser.com/c/?q=1-2199298-2)
+IC6 | 1 | 7805 voltage regulator, 5V, TO-220. Not required if the module is only powered via USB | [L 7805 CV](https://www.reichelt.com/de/en/voltage-regulator-fixed-5-v-1-5a-4-to-220-l-7805-cv-p200897.html) | [L7805CV](https://www.mouser.com/ProductDetail/STMicroelectronics/L7805CV/?qs=9NrABl3fj/qplZAHiYUxWg%3D%3D)
+IC7 | 1 | LF33CV low drop voltage regulator, 3.3V, TO-220 | [LF 33 CV](https://www.reichelt.com/de/en/voltage-regulator-3-3-v-to-220-lf-33-cv-p39414.html) | [LF33CV](https://www.mouser.com/ProductDetail/STMicroelectronics/LF33CV?qs=LPKLnBpMevjK%2B28MZYQO9Q%3D%3D)
+T1 | 1 | BC337 transistor, TO-92. Alternatively 2N3904, but note that the outer pins (E and C) are exchanged, so that it has to be mounted the other way round | [BC 337-16](https://www.reichelt.com/de/en/shop/product/bipolar_transistor_npn_45v_0_8a_0_625w_to-92-4985) | [BC33716TA](https://www.mouser.com/c/?q=BC33716TA)
+D1-D3 | 3 | 1N4148 diode | [1N 4148](https://www.reichelt.com/de/en/shop/product/switching_diode_100_v_150_ma_do-35-1730) | [1N4148](https://www.mouser.com/ProductDetail/onsemi/1N4148?qs=i4Fj9T%2FoRm8RMUhj5DeFQg%3D%3D)
+X1 | 1 | Bridge rectifier, 80V, 0.8A or more, round package. Not required if the module is only powered via USB | [B80C800G VIS](https://www.reichelt.com/de/en/shop/product/bridge_rectifier_round_80_vrms_0_9_a_tht-219411) | [W04G-E4/51](https://www.mouser.com/en/ProductDetail/Vishay-Semiconductors/W04G-E4-51?qs=D6r9GjgEnNO6smGLjWlqbg%3D%3D)
+C11, C13,<br>C14, C15 | 4 | Ceramic capacitor 100 nF, 2.5 mm pitch | [Z5U-2,5 100N](https://www.reichelt.com/de/en/multilayer-capacitor-100-nf-50-100-v-z5u-20-rm-2-5-z5u-2-5-100n-p22977.html) | [C320C104K5R5TA7301](https://www.mouser.com/en/ProductDetail/KEMET/C320C104K5R5TA7301?qs=cWONFOU2MXytiO%2Fz22pl%2Bg%3D%3D)
+C9 | 1 | Film capacitor 330 nF, 63V, 5 mm pitch. Not required if the module is only powered via USB | [MKS2-63 330N](https://www.reichelt.com/de/en/shop/product/mks2_pet_capacitor_330_nf_5_63_vdc_rm_5-12355) | [MKS2C033301C00KSSD](https://www.mouser.com/c/?q=MKS2C033301C00KSSD)
+C10 | 1 | Electrolytic capacitor 47 uF, 25V, radial, 2 or 2.5 mm pitch | [RAD 47/25](https://www.reichelt.com/de/en/electrolytic-capacitor-5-x-11-mm-spacing-2-0-mm-rad-47-25-p15143.html) | [UVR1E470MDD](https://www.mouser.com/c/?q=UVR1E470MDD)
+C12 | 1 | Electrolytic capacitor 100 uF, 16V, radial, 2.5 mm pitch | [RAD 100/16](https://www.reichelt.com/de/en/electrolytic-capacitor-6-3-x-11-mm-spacing-2-5-mm-rad-100-16-p15101.html) | [ECA-1CM101I](https://www.mouser.com/c/?q=ECA-1CM101I)
+C8 | 1 | Electrolytic capacitor 2200 uF, 16V, radial, 5 mm pitch | [RAD 2.200/16](https://www.reichelt.com/de/en/elko-radial-2-200-f-16-v-rm-5-0-85-c-2000h-20--rad-2-200-16-p15109.html) | [UVR1C222MHD](https://www.mouser.com/c/?q=UVR1C222MHD)
+R21, R22,<br>R26, R27 | 4 | Resistor 47 Ohm, 1/4W | [1/4W 47](https://www.reichelt.com/de/en/shop/product/carbon_film_resistor_1_4_w_5_47_ohm-1431) | [CFR-25JB-52-47R](https://www.mouser.com/c/?q=CFR-25JB-52-47R)
+R20, R25 | 2 | Resistor 220 Ohm, 1/4W | [1/4W 220](https://www.reichelt.com/de/en/shop/product/carbon_film_resistor_1_4_w_5_220_ohm-1382) | [CFR-25JB-52-220R](https://www.mouser.com/c/?q=CFR-25JB-52-220R)
+R11, R13,<br>R18, R23 | 4 | Resistor 1k, 1/4W | [1/4W 1,0K](https://www.reichelt.com/de/en/shop/product/carbon_film_resistor_1_4_w_5_1_0_kilo-ohms-1315) | [CFR-25JB-52-1K](https://www.mouser.com/c/?q=CFR-25JB-52-1K)
+R7-R10 | 4 | Resistor 2.2k, 1/4W | [1/4W 2,2K](https://www.reichelt.com/de/en/shop/product/carbon_film_resistor_1_4_w_5_2_2_kohm-1369) | [CFR-25JB-52-2K2](https://www.mouser.com/c/?q=CFR-25JB-52-2K2)
+R19, R24 | 2 | Resistor 4.7k, 1/4W | [1/4W 4,7K](https://www.reichelt.com/de/en/carbon-film-resistor-1-4-w-5-4-7-kohm-1-4w-4-7k-p1425.html) | [CFR-25JB-52-4K7](https://www.mouser.com/ProductDetail/Yageo/CFR-25JB-52-4K7?qs=oypCK0zG3252T%2FvSUvCH9g%3D%3D)
+R12 | 1 | Resistor 10k, 1/4W | [1/4W 10K](https://www.reichelt.com/de/en/shop/product/carbon_film_resistor_1_4w_5_10_kilo-ohms-1338) | [CFR-25JB-52-10K](https://www.mouser.com/en/ProductDetail/YAGEO/CFR-25JB-52-10K?qs=oypCK0zG32646UD7yHncYg%3D%3D)
+R2 | 1 | Resistor array 4 x 10k, SIL-5 (5 pins, pin 1 is the common pin). The title of the Reichelt page says 100k, but the technical data says 10k | [SIL 5-4 10K](https://www.reichelt.com/de/en/shop/product/resistor_network_4_res_5_pin_100_k_-17677) | [4605X-101-103LF](https://www.mouser.com/c/?q=4605X-101-103LF)
+R33 | 1 | Resistor array 4 x 1k, SIL-5 (5 pins, pin 1 is the common pin) | [SIL 5-4 1,0K](https://www.reichelt.de/de/de/shop/produkt/widerstandsnetzwerk_1_0_kohm_sternschaltung_4wid_5pins-17670) | [4605X-101-102LF](https://www.mouser.com/c/?q=4605X-101-102LF)
+P1, P2 | 2 | Trimpot 10k, 6 mm, horizontal (Piher PT6KV) | [PT 6-L 10K](https://www.reichelt.com/de/en/shop/product/setting_potentiometer_horizontal_6mm_10_k-ohm-14982) | [PT6KV-103A2020](https://www.mouser.com/c/?q=PT6KV-103A2020)
+# Connectors
+USB | 1 | USB socket, type B, right angle, PCB mounting | [USB BW](https://www.reichelt.com/de/en/usb-panel-socket-series-b-angled-pcb-assembly-usb-bw-p22186.html) | [61400416121](https://www.mouser.com/c/?q=61400416121)
+J12, J13,<br>J20, J21 | 4 | MIDI socket: DIN socket, 5 pins (180 degrees), right angle, PCB mounting | [MABP 5S](https://www.reichelt.com/de/en/din-socket-5-pin-semi-circular-printed-version-mabp-5s-p11178.html) | [KCDX-5S-N](https://www.mouser.com/ProductDetail/Kycon/KCDX-5S-N/?qs=uMQTibCNu0QKDGeRAj6hLg%3D%3D)
+Ethernet | 1 | MagJack (RJ-45 socket with integrated transformer), Bel SI-60024-F. Optional, only required for applications which use Ethernet | - | [SI-60024-F](https://www.mouser.com/ProductDetail/Bel-Magnetic-Solutions/SI-60024-F?qs=SRYZG9HaIQ1DThA5Zv6fiQ%3D%3D)
+J5A, J5B, J8/9,<br>J10, J16, J19,<br>J28 | 7 | Box header 2x5, straight, 2.54 mm pitch (German: "Wannenstecker") | [WSL 10G](https://www.reichelt.com/de/en/shop/product/box_connector_10-pin_straight-22816) | [61201021621](https://www.mouser.com/c/?q=61201021621)
+J15A, J15B | 2 | Box header 2x8, straight, 2.54 mm pitch (German: "Wannenstecker") | [WSL 16G](https://www.reichelt.com/de/en/shop/product/box_connector_16-pin_straight-22822) | [61201621621](https://www.mouser.com/c/?q=61201621621)
+J3 | 1 | Box header 2x10, straight, 2.54 mm pitch (German: "Wannenstecker"). Optional, only required for a JTAG debugger | [WSL 20G](https://www.reichelt.com/de/en/box-connector-20-pin-straight-wsl-20g-p22825.html) | [61202021621](https://www.mouser.com/c/?q=61202021621)
+J1, J2, J4A,<br>J4B, J15_S,<br>J17, J18, J26,<br>J27, module | 3 | Pin header 1x36, straight, 2.54 mm pitch. Cut them into 2 pieces with 27 pins and 1 piece with 6 pins (module), 2 pieces with 4 pins (J4A, J4B), 1 piece with 3 pins (J15_S) and 6 pieces with 2 pins (J1, J2, J17, J18, J26, J27), the remaining pins are spares | [SL 1X36G 2,54](https://www.reichelt.com/de/en/shop/product/36-pin_header_straight_pitch_2_54-19504) | [68000-136HLF](https://www.mouser.com/c/?q=68000-136HLF)
+for the module | 1 | Pin header 2x6, straight, 2.54 mm pitch (Reichelt: 2x10, cut it to 2x6) | [SL 2X10G 2,54](https://www.reichelt.com/de/en/2-x-10-pin-header-straight-pitch-2-54-sl-2x10g-2-54-p19488.html) | [61301221121](https://www.mouser.com/c/?q=61301221121)
+for the module | 5 | Female header 1x20, straight, 2.54 mm pitch. Optional, only required if the module should be removable. The headers have to be shortened with a file, see below | [BL 1X20G8 2,54](https://www.reichelt.com/de/en/20-pin-socket-terminal-strip-straight-rm-2-54-h-8-5-mm-bl-1x20g8-2-54-p51827.html) | [61302011821](https://www.mouser.com/c/?q=61302011821)
+for J15_S,<br>J17, J27 | 3 | Jumper, 2.54 mm pitch | [JUMPER 2,54GL RT](https://www.reichelt.com/de/en/shop/product/jumper_red_with_lug-9018) | [M7567-05](https://www.mouser.com/c/?q=M7567-05)
+# Cables
+J* (2x5) | 7 | IDC socket 2x5, 2.54 mm pitch (German: "Pfostenbuchse"), the quantity depends on the modules you want to connect | [PFL 10](https://www.reichelt.com/de/en/shop/product/10-pin_idc_socket_with_strain_relief-14571) | [61201023021](https://www.mouser.com/c/?q=61201023021)
+J15A, J15B | 2 | IDC socket 2x8, 2.54 mm pitch (German: "Pfostenbuchse") for LCDs | [PFL 16](https://www.reichelt.com/de/en/shop/product/16-pin_idc_socket_with_strain_relief-14573) | [61201623021](https://www.mouser.com/ProductDetail/Wurth-Elektronik/61201623021?qs=ZtY9WdtwX57DLOr1z4RBOw%3D%3D)
+Ribbon cable | 1 | Ribbon cable, 16 wires, 1.27 mm pitch, 3 m (Mouser sells it per foot). Can be split for smaller connectors | [AWG 28-16G 3M](https://www.reichelt.com/de/en/shop/product/flat_ribbon_cable_awg_28_16-pin_grey_3-m_ring-47640) | 10 x [3365/16FT](https://www.mouser.com/c/?q=517-3365%2F16FT)
+USB cable | 1 | USB 2.0 cable, A plug to B plug, 1.8 m | [AK 672/HS-2,0](https://www.reichelt.com/de/en/shop/product/usb_2_0_cable_hi-speed_tm_a_connector_to_b_connector_1_8_m-63612) | -
+<!-- /TABLE -->
+</dd>
   </dd>
 </dl>
 

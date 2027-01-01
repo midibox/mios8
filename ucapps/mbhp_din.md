@@ -29,8 +29,7 @@ Some applications also allow to scan the shift registers in a so called "matrix"
 <!-- TABLE files bold=0 -->
 # Additional informations
 ! File | Size | Description
-<a href="mbhp/mbhp_dinx4_orderlist.txt">mbhp_dinx4_orderlist.txt</a> | 1k | <a href="https://www.reichelt.de/" target="_blank">Reichelt</a> orderlist for old layout
-<a href="mbhp/mbhp_dinx4_r5_orderlist.txt">mbhp_dinx4_r5_orderlist.txt</a> | 1k | <a href="https://www.reichelt.de/" target="_blank">Reichelt</a> orderlist for SmashTV layout
+<a href="#parts">Parts List</a> | - | What you have to buy for the SmashTV layout and for the old layout (see below)
 <a href="mbhp/mbhp_dinx4_32buttons.pdf">mbhp_dinx4_32buttons.pdf</a> | 16k | How to connect 32 buttons (old PCB)
 <a href="mbhp/mbhp_dinx4_16enc.pdf">mbhp_dinx4_16enc.pdf</a> | 16k | How to connect 16 rotary encoders (old PCB)
 <a href="mbhp/mbhp_dinx4_16enc_alps_stec16b03.pdf">mbhp_dinx4_16enc_alps_stec16b03.pdf</a> | 16k | Same for ALPS STEC16B rotary encoders (old PCB)
@@ -70,6 +69,34 @@ C1-C4 | 100nF | The additional bypass caps have to be placed on the bottom side 
 R33-R36 | 10k | 4 additional pull-up resistors. They ensure a defined level if an IC is not plugged into the socket.<br><b>Your MIDIbox will send a lot of random MIDI traffic without these pull-ups, so don't miss them!</b>
 J* | * | All connectors are optional, the cables can also be soldered directly into the board. Otherwise I suggest SIL headers (header sockets), known from PC motherboards. They are cheap and usefull.
 DIL | SOCKETS | Don't forget to buy sockets for the shift registers. 8 * 5 pin DIL sockets are required for the old PCB layout, resp. 4 2x5 DIL sockets for the SmashTV layout.
+<!-- /TABLE -->
+</dd>
+  </dd>
+</dl>
+
+<dl>
+   <dt><h2 id="parts">  Parts List </h2></dt>
+   <dd>
+<p class="DESC">Parts for one DINX4 module. The description contains everything you need to find a part at any distributor (e.g. DigiKey, TME), the last columns link to matching parts at <a href="https://www.reichelt.de/" target="_blank">Reichelt</a> and <a href="https://www.mouser.com/" target="_blank">Mouser</a>. If a distributor sells a part in a different size, the number of pieces is noted in front of the link. Please choose the list which matches with your PCB, the connectors and resistors are different!</p>
+  <dd>
+<!-- TABLE bom -->
+! Part Name | Qty | Description | Reichelt | Mouser
+# SmashTV layout (MBHP_DINX4_R5)
+IC1-IC4 | 4 | 74HC165, DIP-16 package (e.g. Texas Instruments SN74HC165N) | [74HC 165](https://www.reichelt.com/de/en/8bit-piso-shift-regis--74hc-165-p3155.html) | [SN74HC165N](https://www.mouser.com/en/ProductDetail/Texas-Instruments/SN74HC165N?qs=bvpNxolhIUPhyI98TAZx%2Fg%3D%3D)
+for IC1-IC4 | 4 | IC socket, 16 pins (DIP-16) | [GS 16](https://www.reichelt.com/de/en/shop/product/ic_socket_16-pin_double_spring_contact-8208) | [1-2199298-4](https://www.mouser.com/en/ProductDetail/TE-Connectivity/1-2199298-4?qs=fK8dlpkaUMvpL10rY9Abiw%3D%3D)
+C1-C4 | 4 | Ceramic capacitor 100 nF, 2.5 mm pitch | [Z5U-2,5 100N](https://www.reichelt.com/de/en/multilayer-capacitor-100-nf-50-100-v-z5u-20-rm-2-5-z5u-2-5-100n-p22977.html) | [C320C104K5R5TA7301](https://www.mouser.com/en/ProductDetail/KEMET/C320C104K5R5TA7301?qs=cWONFOU2MXytiO%2Fz22pl%2Bg%3D%3D)
+R1-R36 | 8 | Resistor array 5 x 10k, SIL-6 (6 pins, pin 1 is the common pin). Alternatively 36 discrete 10k resistors | [SIL 6-5 10K](https://www.reichelt.com/de/en/shop/product/resistor_network_5_x_10_kohm_2_sil-6-17791) | [4606X-101-103LF](https://www.mouser.com/en/ProductDetail/Bourns/4606X-101-103LF?qs=Qv7qbSW4mEHqAfbN3SBBUw%3D%3D)
+J1, J2 | 2 | Box header 2x5, straight, 2.54 mm pitch (German: "Wannenstecker") | [WSL 10G](https://www.reichelt.com/de/en/shop/product/box_connector_10-pin_straight-22816) | [61201021621](https://www.mouser.com/c/?q=61201021621)
+J3-J6 | 1 | Pin header 2x40, straight, 2.54 mm pitch. Cut it into 4 pieces with 2x5 pins, the remaining pins are spares. Alternatively 4 pin headers 2x5 | [SL 2X40G 2,54](https://www.reichelt.de/2x40pol-stiftleiste-gerade-rm-2-54-sl-2x40g-2-54-p19498.html) | 4 x [61301021121](https://www.mouser.com/c/?q=61301021121)
+Cables | 6 | IDC socket 2x5, 2.54 mm pitch (German: "Pfostenbuchse") | [PFL 10](https://www.reichelt.com/de/en/shop/product/10-pin_idc_socket_with_strain_relief-14571) | [61201023021](https://www.mouser.com/c/?q=61201023021)
+Cables | 1 | Ribbon cable, 10 wires, 1.27 mm pitch, 3 m (Mouser sells it per foot) | [AWG 28-10G 3M](https://www.reichelt.com/de/en/shop/product/flat_ribbon_cable_awg_28_10-pin_grey_3-m_ring-47637) | 10 x [3365/10FT](https://www.mouser.com/en/ProductDetail/3M-Electronic-Solutions-Division/3365-10-CUT-LENGTH?qs=IOh0O5QtZ92VWnFEwLTckA%3D%3D)
+# Old layout (MBHP_DINX4_V2)
+IC1-IC4 | 4 | 74HC165, DIP-16 package (e.g. Texas Instruments SN74HC165N) | [74HC 165](https://www.reichelt.com/de/en/8bit-piso-shift-regis--74hc-165-p3155.html) | [SN74HC165N](https://www.mouser.com/en/ProductDetail/Texas-Instruments/SN74HC165N?qs=bvpNxolhIUPhyI98TAZx%2Fg%3D%3D)
+for IC1-IC4 | 4 | IC socket, 16 pins (DIP-16) | [GS 16](https://www.reichelt.com/de/en/shop/product/ic_socket_16-pin_double_spring_contact-8208) | [1-2199298-4](https://www.mouser.com/en/ProductDetail/TE-Connectivity/1-2199298-4?qs=fK8dlpkaUMvpL10rY9Abiw%3D%3D)
+C1-C4 | 4 | Ceramic capacitor 100 nF, 2.5 mm pitch | [Z5U-2,5 100N](https://www.reichelt.com/de/en/multilayer-capacitor-100-nf-50-100-v-z5u-20-rm-2-5-z5u-2-5-100n-p22977.html) | [C320C104K5R5TA7301](https://www.mouser.com/en/ProductDetail/KEMET/C320C104K5R5TA7301?qs=cWONFOU2MXytiO%2Fz22pl%2Bg%3D%3D)
+R1-R36 | 36 | Resistor 10k, 1/4W | [1/4W 10K](https://www.reichelt.com/de/en/shop/product/carbon_film_resistor_1_4w_5_10_kilo-ohms-1338) | [CFR-25JB-52-10K](https://www.mouser.com/en/ProductDetail/YAGEO/CFR-25JB-52-10K?qs=oypCK0zG32646UD7yHncYg%3D%3D)
+J* | 1 | Pin header 1x50, straight, 2.54 mm pitch. Cut it into 10 pieces with 5 pins. Optional, the cables can also be soldered directly into the board | [SL 1X50G 2,54](https://www.reichelt.com/de/en/shop/product/50-pin_header_straight_pitch_2_54-19508) | [TSW-150-07-L-S](https://www.mouser.com/ProductDetail/Samtec/TSW-150-07-L-S?qs=FESYatJ8odKFzvZWcO8zSQ%3D%3D)
+Cables | 1 | Ribbon cable, 16 wires, 1.27 mm pitch, 3 m (Mouser sells it per foot). Can be split into smaller cables | [AWG 28-16G 3M](https://www.reichelt.com/de/en/shop/product/flat_ribbon_cable_awg_28_16-pin_grey_3-m_ring-47640) | 10 x [3365/16FT](https://www.mouser.com/c/?q=517-3365%2F16FT)
 <!-- /TABLE -->
 </dd>
   </dd>

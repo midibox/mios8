@@ -44,13 +44,7 @@ elles ne disposent pas toutes du m&ecirc;me nombre d'entr&eacute;es
 
 ## Disponibilit&eacute;:
 
-- *24C256*, Part #ST 24C256 BN6 chez <a href="https://www.reichelt.de" target="_blank">Reichelt</a>
-  , pour 1.20E (le num&eacute;ro de catalogue laisse penser qu'il s'agit
-  d'EEPROM de la marque ST, mais depuis 2004 ils fournissent des puces
-  ATMEL disposant d'entr&eacute;es CS (chip select)
-- *24LC256-I/P*, Part #150234-14 chez&nbsp; <a href="https://www.conrad.com" target="_blank">Conrad</a> pour environ 2.80E
-- *24LC256-E/P-ND* chez&nbsp; <a href="https://www.digikey.com" target="_blank">Digikey</a>&nbsp;pour environ US $2.40
-- *579-24LC256-I/P* chez&nbsp; <a href="https://www.mouser.com" target="_blank">Mouser</a> pour environ US $1.70
+- <a href="mbhp_bankstick.html#parts">Liste des composants</a> avec r&eacute;f&eacute;rences Reichelt et Mouser (page en anglais)
 
 ## Prise en charge MIOS:
 

@@ -76,7 +76,7 @@ cantidades(-&gt;prueba en <s>este sitio</s>). En cualquier caso, la comunidad&nb
 manera de conseguir los valiosos chips es sacarlos de viejas tarjetas
 de sonido. As&iacute; es como consegu&iacute; los chips del prototipo-
 compr&eacute; algunas tarjetas viejas en&nbsp;<a href="https://www.ebay.com" target="_blank">Ebay</a>
-por m&aacute;s o menos 1 EUR cada una (la gente no sabe lo que se
+(la gente no sabe lo que se
 pierde ;-)) y chips SMD desoldados como se describe abajo.
 Desafortunadamente, los vendedores no especifican si tiene un chipset
 OPL3, pero a veces esta informaci&oacute;n est&aacute; disponible en
@@ -137,7 +137,7 @@ tarjetas que s&iacute; tienen OPL3:<br>
 <!-- TABLE files bold=0 -->
 # Informaci&oacute;n adicional
 ! Archivo | Tama&ntilde;o | Descripci&oacute;n
-<a href="mbhp/mbhp_opl3_orderlist.txt">mbhp_opl3_orderlist.txt</a> | 1k | <a href="https://www.reichelt.de/" target="_blank">lista de pedido para Reichelt</a>
+<a href="mbhp_opl3.html#parts">Lista de partes</a> | - | Partes con n&uacute;meros de pedido para Reichelt y Mouser (p&aacute;gina en ingl&eacute;s)
 <a href="mbhp/mbhp_opl3_interconnections.pdf">mbhp_opl3_interconnections.pdf</a> | 7k | Diagrama de interconexi&oacute;n para el m&oacute;dulo CORE/OPL3
 <a href="https://www.midibox.org/dokuwiki/doku.php?id=bipolar_12v_psu">bipolar_12v_psu</a> | Wiki | Art&iacute;culo del Wiki sobre PSUs bipolares (tienen que obtener un voltaje de&nbsp; +/- 12V&nbsp;)
 <!-- /TABLE -->

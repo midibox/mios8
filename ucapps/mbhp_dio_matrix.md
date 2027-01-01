@@ -34,7 +34,7 @@ It's even possible to connect buttons (or encoders) and LEDs directly to the MBH
 <!-- TABLE files bold=0 -->
 # Additional informations
 ! File | Size | Description
-<a href="mbhp/mbhp_dio_matrix_orderlist.txt">mbhp_dio_matrix_orderlist.txt</a> | 1k | <a href="https://www.reichelt.de/" target="_blank">Reichelt</a> orderlist
+<a href="#parts">Parts List</a> | - | What you have to buy for this module (see below)
 <a href="mbhp/mbhp_dio_matrix_8x8buttons.pdf">mbhp_dio_matrix_8x8buttons.pdf</a> | 23k | How to connect a 8x8 Button matrix
 <a href="mbhp/mbhp_dio_matrix_8x16buttons.pdf">mbhp_dio_matrix_8x16buttons.pdf</a> | 38k | How to connect a 8x16 Button matrix
 <a href="mbhp/mbhp_dio_matrix_8x8leds.pdf">mbhp_dio_matrix_8x8leds.pdf</a> | 17k | How to connect a 8x8 LED matrix
@@ -58,6 +58,30 @@ J5 | 2 | Provides a +5V (=Vd) and ground (=Vs) output.<br> While in a matrix con
 J6 | 3 | A jumper has to be connected to this port to select pull-up or pull-down behaviour for the digital inputs. For most projects the pull-up behaviour should be selected! The pull-down behaviour might be required for adaption to existing keyboard matrices with reversed diodes.
 <!-- /TABLE -->
 </dd>
+</dl>
+
+<dl>
+   <dt><h2 id="parts">  Parts List </h2></dt>
+   <dd>
+<p class="DESC">Parts for one DIO_MATRIX module. The description contains everything you need to find a part at any distributor (e.g. DigiKey, TME), the last columns link to matching parts at <a href="https://www.reichelt.de/" target="_blank">Reichelt</a> and <a href="https://www.mouser.com/" target="_blank">Mouser</a>. If a distributor sells a part in a different size, the number of pieces is noted in front of the link.</p>
+  <dd>
+<!-- TABLE bom -->
+! Part Name | Qty | Description | Reichelt | Mouser
+IC1, IC2 | 2 | 74HC595, DIP-16 package (e.g. Texas Instruments SN74HC595N) | [74HC 595](https://www.reichelt.com/de/en/shop/product/shift_register_3-state_output_2_6_v_dil-16-3269) | [SN74HC595N](https://www.mouser.com/en/ProductDetail/Texas-Instruments/SN74HC595N?qs=IEl3ej0IqwBTHkYa8XPoMQ%3D%3D)
+IC3, IC4 | 2 | 74HC165, DIP-16 package (e.g. Texas Instruments SN74HC165N) | [74HC 165](https://www.reichelt.com/de/en/8bit-piso-shift-regis--74hc-165-p3155.html) | [SN74HC165N](https://www.mouser.com/en/ProductDetail/Texas-Instruments/SN74HC165N?qs=bvpNxolhIUPhyI98TAZx%2Fg%3D%3D)
+for IC1-IC4 | 4 | IC socket, 16 pins (DIP-16) | [GS 16](https://www.reichelt.com/de/en/shop/product/ic_socket_16-pin_double_spring_contact-8208) | [1-2199298-4](https://www.mouser.com/en/ProductDetail/TE-Connectivity/1-2199298-4?qs=fK8dlpkaUMvpL10rY9Abiw%3D%3D)
+C1-C4 | 4 | Ceramic capacitor 100 nF, 2.5 mm pitch | [Z5U-2,5 100N](https://www.reichelt.com/de/en/multilayer-capacitor-100-nf-50-100-v-z5u-20-rm-2-5-z5u-2-5-100n-p22977.html) | [C320C104K5R5TA7301](https://www.mouser.com/en/ProductDetail/KEMET/C320C104K5R5TA7301?qs=cWONFOU2MXytiO%2Fz22pl%2Bg%3D%3D)
+RN1-RN4 | 4 | Resistor array 5 x 10k, SIL-6 (6 pins, pin 1 is the common pin) | [SIL 6-5 10K](https://www.reichelt.com/de/en/shop/product/resistor_network_5_x_10_kohm_2_sil-6-17791) | [4606X-101-103LF](https://www.mouser.com/en/ProductDetail/Bourns/4606X-101-103LF?qs=Qv7qbSW4mEHqAfbN3SBBUw%3D%3D)
+J1, J2 | 2 | Box header 2x5, straight, 2.54 mm pitch (German: "Wannenstecker") | [WSL 10G](https://www.reichelt.com/de/en/shop/product/box_connector_10-pin_straight-22816) | [61201021621](https://www.mouser.com/c/?q=61201021621)
+J3, J4 | 2 | Box header 2x8, straight, 2.54 mm pitch (German: "Wannenstecker") | [WSL 16G](https://www.reichelt.com/de/en/shop/product/box_connector_16-pin_straight-22822) | [61201621621](https://www.mouser.com/c/?q=61201621621)
+J5, J6 | 1 | Pin header 1x36, straight, 2.54 mm pitch. Cut off 1 piece with 2 pins and 1 piece with 3 pins, the remaining pins are spares | [SL 1X36G 2,54](https://www.reichelt.com/de/en/shop/product/36-pin_header_straight_pitch_2_54-19504) | [68000-136HLF](https://www.mouser.com/c/?q=68000-136HLF)
+for J6 | 1 | Jumper, 2.54 mm pitch | [JUMPER 2,54GL RT](https://www.reichelt.com/de/en/shop/product/jumper_red_with_lug-9018) | [M7567-05](https://www.mouser.com/c/?q=M7567-05)
+Cables | 2 | IDC socket 2x5, 2.54 mm pitch (German: "Pfostenbuchse") | [PFL 10](https://www.reichelt.com/de/en/shop/product/10-pin_idc_socket_with_strain_relief-14571) | [61201023021](https://www.mouser.com/c/?q=61201023021)
+Cables | 2 | IDC socket 2x8, 2.54 mm pitch (German: "Pfostenbuchse") | [PFL 16](https://www.reichelt.com/de/en/shop/product/16-pin_idc_socket_with_strain_relief-14573) | [61201623021](https://www.mouser.com/ProductDetail/Wurth-Elektronik/61201623021?qs=ZtY9WdtwX57DLOr1z4RBOw%3D%3D)
+Cables | 1 | Ribbon cable, 16 wires, 1.27 mm pitch, 3 m (Mouser sells it per foot). Can be split for the 2x5 connectors | [AWG 28-16G 3M](https://www.reichelt.com/de/en/shop/product/flat_ribbon_cable_awg_28_16-pin_grey_3-m_ring-47640) | 10 x [3365/16FT](https://www.mouser.com/c/?q=517-3365%2F16FT)
+<!-- /TABLE -->
+</dd>
+  </dd>
 </dl>
 
 <dl>

@@ -39,7 +39,7 @@ As a sidenote it should be mentioned, that not only MBHP_IIC_MIDI modules can be
   <dt><h2>  Configuration and Interconnections </h2></dt>
   <dd>
     <p class="DESC">The <a href="mbhp/mbhp_iic_midi.pdf">MBHP_IIC_MIDI</a> schematic contains a superset of all components which are supported by the firmware.</p>
-    <p class="DESC">There is also a reduced <a href="mbhp/mbhp_iic_midi_out_only.pdf">"OUT only"</a> version available, which only contains the parts that are required for a single MIDI Out port - this version is especially interesting for people, who want to use the module as workaround for the EUSART bug. Note that this circuit could be downstripped even more by removing the Power and Tx LED, but in this case debugging could get difficult. Assumed, that this minimal circuit is built on a vector- or stripeboard, the costs for the PIC16F88, 20 MHz crystal, 4 caps, 4 resistors and 2 LEDs are just only ca. 5 EUR in total!</p>
+    <p class="DESC">There is also a reduced <a href="mbhp/mbhp_iic_midi_out_only.pdf">"OUT only"</a> version available, which only contains the parts that are required for a single MIDI Out port - this version is especially interesting for people, who want to use the module as workaround for the EUSART bug. Note that this circuit could be downstripped even more by removing the Power and Tx LED, but in this case debugging could get difficult. If this minimal circuit is built on a vector- or stripeboard, only the PIC16F88, a 20 MHz crystal, 4 caps, 4 resistors and 2 LEDs are required.</p>
 <p class="DESC">Back to the complete version: the MBHP_IIC_MIDI address needs to be selected with jumpers at the J3 port. By default, both jumpers should be stuffed in order to select address 0x10. By removing jumpers, address 0x12, 0x14 or 0x16 can be selected. <b>Each slave module needs an unique address at the IIC bus, therefore never use the same configuration for more than one module!</b><br>
 </p><div><img src="mbhp/mbhp_iic_midi_jumpers.gif" width="551" height="204"></div>
 <p class="DESC">Port J4 is a "MIDIbox Link" port, which provides MIDI IN/OUT at TTL level. It can be connected to a <a href="mbhp_ltc.html">MBHP_LTC</a> module in order to duplicate the MIDI OUT, and to get a MIDI THRU. J4 can also be used for a direct connection to another core module without using optocouplers.</p>
@@ -293,7 +293,41 @@ void Tick(void) __wparam
 <!-- TABLE files bold=0 -->
 # Additional informations
 ! File | Size | Description
-<a href="mbhp/mbhp_iic_midi_orderlist.txt">mbhp_iic_midi_orderlist.txt</a> | 1k | <a href="https://www.reichelt.de/" target="_blank">Reichelt</a> orderlist
+<a href="#parts">Parts List</a> | - | What you have to buy for this module (see below)
+<!-- /TABLE -->
+</dd>
+  </dd>
+</dl>
+
+<dl>
+   <dt><h2 id="parts">  Parts List </h2></dt>
+   <dd>
+<p class="DESC">Parts for one complete MBHP_IIC_MIDI module (MIDI IN and OUT). The description contains everything you need to find a part at any distributor (e.g. DigiKey, TME), the last columns link to matching parts at <a href="https://www.reichelt.de/" target="_blank">Reichelt</a> and <a href="https://www.mouser.com/" target="_blank">Mouser</a>. If a distributor sells a part in a different size, the number of pieces is noted in front of the link.</p>
+<p class="DESC">Users of the old MBHP_CORE_V2 module need an additional 1k resistor, see <a href="#configuration-and-interconnections">Configuration and Interconnections</a>.</p>
+  <dd>
+<!-- TABLE bom -->
+! Part Name | Qty | Description | Reichelt | Mouser
+IC1 | 1 | PIC16F88-I/P, DIP-18 package. Has to be programmed with the MBHP_IIC_MIDI firmware, see above | [PIC 16F88-I/P](https://www.reichelt.com/de/en/shop/product/mcu_picmicro_7_kb_20_mhz_dil-18-58512) | [PIC16F88-I/P](https://www.mouser.com/en/ProductDetail/Microchip-Technology/PIC16F88-I-P/?qs=3huTxzs8ogrcnY75RptLuQ%3D%3D)
+for IC1 | 1 | IC socket, 18 pins (DIP-18). Strongly recommended, because the PIC has to be removed for firmware updates | [GS 18](https://www.reichelt.com/de/en/shop/product/ic_socket_18-pin_double_spring_contact-8210) | [4818-3000-CP](https://www.mouser.com/c/?q=4818-3000-CP)
+IC2 | 1 | 6N138 optocoupler, DIP-8 package | [6N 138](https://www.reichelt.com/de/en/optocoupler-6n-138-p2859.html) | [6N138](https://www.mouser.com/ProductDetail/Lite-On/6N138?qs=PByDJ0nQNwrHY388gp7wNw%3D%3D)
+for IC2 | 1 | IC socket, 8 pins (DIP-8) | [GS 8](https://www.reichelt.com/de/en/ic-socket-8-pin-double-spring-contact-gs-8-p8230.html) | [1-2199298-2](https://www.mouser.com/c/?q=1-2199298-2)
+Q1 | 1 | 20 MHz crystal, parallel resonant (parallel cut), HC49 package | [20,0000-HC49U-S](https://www.reichelt.com/de/en/shop/product/standard_quartz_fundamental_20_0_mhz-32853) | [ABL-20.000MHZ-B2](https://www.mouser.com/en/ProductDetail/ABRACON/ABL-20000MHZ-B2/?qs=zLkLEWnxMJwfJ1OKBMthLQ%3D%3D)
+C1, C2 | 2 | Ceramic capacitor 15 pF, 2.5 mm pitch (the Reichelt part has 5 mm pitch, bend the wires) | [KERKO-500 15P](https://www.reichelt.com/de/en/ceramic-capacitor-500-v-15-p-kerko-500-15p-p9322.html) | [K150J15C0GF5TL2](https://www.mouser.com/c/?q=K150J15C0GF5TL2)
+C3 | 1 | Electrolytic capacitor 10 uF, 35V or more, radial, 2 or 2.5 mm pitch, 5 mm diameter | [RAD 10/35](https://www.reichelt.com/de/en/shop/product/electrolytic_capacitor_5_x_11_mm_spacing_2_0_mm-23716) | [ECA-1HM100](https://www.mouser.com/c/?q=ECA-1HM100)
+C4 | 1 | Ceramic capacitor 100 nF, 2.5 mm pitch | [Z5U-2,5 100N](https://www.reichelt.com/de/en/multilayer-capacitor-100-nf-50-100-v-z5u-20-rm-2-5-z5u-2-5-100n-p22977.html) | [C320C104K5R5TA7301](https://www.mouser.com/en/ProductDetail/KEMET/C320C104K5R5TA7301?qs=cWONFOU2MXytiO%2Fz22pl%2Bg%3D%3D)
+D1 | 1 | 1N4148 diode | [1N 4148](https://www.reichelt.com/de/en/shop/product/switching_diode_100_v_150_ma_do-35-1730) | [1N4148](https://www.mouser.com/ProductDetail/onsemi/1N4148?qs=i4Fj9T%2FoRm8RMUhj5DeFQg%3D%3D)
+R1, R2, R3, R8, R9, R10 | 6 | Resistor 220 Ohm, 1/4W | [1/4W 220](https://www.reichelt.com/de/en/shop/product/carbon_film_resistor_1_4_w_5_220_ohm-1382) | [CFR-25JB-52-220R](https://www.mouser.com/c/?q=CFR-25JB-52-220R)
+R6 | 1 | Resistor 1.2k, 1/4W | [1/4W 1,2K](https://www.reichelt.com/de/en/shop/product/carbon_film_resistor_1_4_w_5_1_2_kilo-ohms-1321) | [CFR-25JB-52-1K2](https://www.mouser.com/c/?q=CFR-25JB-52-1K2)
+R7 | 1 | Resistor 5.6k, 1/4W | [1/4W 5,6K](https://www.reichelt.com/de/en/carbon-film-resistor-1-4-w-5-5-6-kohm-1-4w-5-6k-p1439.html) | [CFR-25JB-52-5K6](https://www.mouser.com/c/?q=CFR-25JB-52-5K6)
+R4, R5 | 2 | Resistor 10k, 1/4W | [1/4W 10K](https://www.reichelt.com/de/en/shop/product/carbon_film_resistor_1_4w_5_10_kilo-ohms-1338) | [CFR-25JB-52-10K](https://www.mouser.com/en/ProductDetail/YAGEO/CFR-25JB-52-10K?qs=oypCK0zG32646UD7yHncYg%3D%3D)
+Pwr | 1 | LED 3 mm, green | [LED 3MM GN](https://www.reichelt.com/de/en/shop/product/led_3_mm_wired_green_74_mcd_38_-10227) | [WP710A10LGD](https://www.mouser.com/c/?q=WP710A10LGD)
+Rx | 1 | LED 3 mm, yellow | [LED 3MM ST GE](https://www.reichelt.com/de/en/led-3-mm-standard-yellow-led-3mm-st-ge-p6830.html) | [WP710A10LYD](https://www.mouser.com/c/?q=WP710A10LYD)
+Tx | 1 | LED 3 mm, red | [LED 3MM ST RT](https://www.reichelt.com/de/en/led-3-mm-standard-red-led-3mm-st-rt-p6828.html) | [WP710A10LID](https://www.mouser.com/c/?q=WP710A10LID)
+J5, J6 | 2 | MIDI socket: DIN socket, 5 pins (180 degrees), right angle, PCB mounting | [MABP 5S](https://www.reichelt.com/de/en/din-socket-5-pin-semi-circular-printed-version-mabp-5s-p11178.html) | [KCDX-5S-N](https://www.mouser.com/ProductDetail/Kycon/KCDX-5S-N/?qs=uMQTibCNu0QKDGeRAj6hLg%3D%3D)
+J1-J3 | 1 | Pin header 2x40, straight, 2.54 mm pitch. Cut it into 2 pieces with 2x5 pins (J1, J2) and 1 piece with 2x2 pins (J3), the remaining pins are spares. Alternatively separate pin headers | [SL 2X40G 2,54](https://www.reichelt.de/2x40pol-stiftleiste-gerade-rm-2-54-sl-2x40g-2-54-p19498.html) | 2 x [61301021121](https://www.mouser.com/c/?q=61301021121),<br>[61300421121](https://www.mouser.com/c/?q=61300421121)
+J4 | 1 | Pin header 1x36, straight, 2.54 mm pitch. Cut off 1 piece with 4 pins, the remaining pins are spares | [SL 1X36G 2,54](https://www.reichelt.com/de/en/shop/product/36-pin_header_straight_pitch_2_54-19504) | [68000-136HLF](https://www.mouser.com/c/?q=68000-136HLF)
+for J3 | 2 | Jumper, 2.54 mm pitch | [JUMPER 2,54GL RT](https://www.reichelt.com/de/en/shop/product/jumper_red_with_lug-9018) | [M7567-05](https://www.mouser.com/c/?q=M7567-05)
+Cables | 1 | Ribbon cable, 16 wires, 1.27 mm pitch, 3 m (Mouser sells it per foot). Can be split for smaller connectors | [AWG 28-16G 3M](https://www.reichelt.com/de/en/shop/product/flat_ribbon_cable_awg_28_16-pin_grey_3-m_ring-47640) | 10 x [3365/16FT](https://www.mouser.com/c/?q=517-3365%2F16FT)
 <!-- /TABLE -->
 </dd>
   </dd>

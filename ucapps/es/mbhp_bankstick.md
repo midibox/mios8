@@ -30,13 +30,7 @@ MIDIboxes basadas en el PIC16F que no soportan la selecci&oacute;n de
 EEPROM basada en software.
 
 **Disponibilidad del 24LC256 de Microchip y 24C256 de Atmel:**
-- *24C256*, Parte #ST 24C256 BN6 en <a href="https://www.reichelt.de" target="_blank">Reichelt</a>
-  por 2.10 &euro; (el n&uacute;mero de parte implica que esto es un
-  EEPROM de ST, pero desde el 2004 env&iacute;an un dispositivo Atmel con
-  entradas CS (selecci&oacute;n de chip)
-- *24LC256-I/P*, Parte #150234-14 en <a href="https://www.conrad.com" target="_blank">Conrad</a> por alrededor de 2.80 &euro;
-- *24LC256-E/P-ND* en <a href="https://www.digikey.com" target="_blank">Digikey</a> por unos US $2.40
-- *579-24LC256-I/P* en <a href="https://www.mouser.com" target="_blank">Mouser</a> por unos US $1.70
+- <a href="mbhp_bankstick.html#parts">Lista de partes</a> con n&uacute;meros de pedido para Reichelt y Mouser (p&aacute;gina en ingl&eacute;s)
 
 Alternativamente se puede usar una EEPROM *M24256 de*
 ST&nbsp;, pero recuerda que este dispositivo no dota de las entradas de
