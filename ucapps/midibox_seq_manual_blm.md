@@ -21,47 +21,53 @@
 MIDIbox BLM doesn't provide any intelligence to play sequences by itself, instead it only acts as a control surface enhancement for the host application such as [MIDIbox SEQ V4](midibox_seq.html). This means in other words, that all features are implemented at the host side.
 
 Following BLM modes are supported by MBSEQ. You can switch between the modes by holding the SHIFT button while pressing an "extra column" button.
+<!-- -->
+
+The ALT+Extra Column functions listed below are only available on BLMs with a separate shift column, such as the virtual BLM: hold ALT in the shift column, and press a button of the extra column.
 - **Grid mode:** displays a 16 step view of the selected track. The usage depends on the parameter layer assignment:
   - **Note Layer:** each 16x16 row will play a different note. The 16 notes per column are pre-selected based on the current scale (MENU+FX-&gt;Scale) to increase the octave range, and to simplify the entry of harmonic notes.\
     **Important:** one note per step can be selected if the track only contains a single note layer (default). By adding more note layers in the MENU+Event page it's possible to select multiple notes per step for polyphonic sequences.
   - **Any other parameter layer** such as velocity/length/CC/PitchBender/Roll/Probability/etc.: each 16x16 column works like a VU meter.
   - **Drum Tracks:** each 16x16 row is assigned to a different note (drum instrument) as configured in the MENU+Event page.\
     **Hint:** instead of drums you could also play a synth. Since each note can be predefined, you are able to create your own "scale" this way.
-  - **Extra Column:** selects the track that should be edited. Push the button twice to mute/unmute a track.
+  - **Extra Column:** selects the track that should be edited (green LED: selected track, red LED: muted track).
   - **Extra Row:** selects the step view. Increase the track length to play more step views. Use loop mode or the section function to play only a single step view.
-  - **ALT+Extra Row:** selects the octave
+  - **ALT+Extra Column:** selects the octave (drum tracks on a BLM with 8 rows: instrument 1-8 or 9-16)
   - **Planned future enhancements:** pressing SHIFT+16x16 button should set accent, pressing SHIFT+extra row button should select the section that should be played
 - **Track mode:** displays a 16 step view of all tracks.
   - **16x16 buttons:** set/clear a trigger.
-  - **Extra Column:** selects a track. Push the button twice to mute/unmute a track.
+  - **Extra Column:** selects a track.
   - **Extra Row:** selects the step view. Increase the track length to play more step views. Use loop mode or the section function to play only a single step view.
-  - **ALT+Extra Row:** selects the trigger layer
+  - **ALT+Extra Column:** selects the trigger layer
   - **Planned future enhancements:** pressing SHIFT+16x16 button should set accent, pressing SHIFT+extra row button should select the section that should be played
 - **Pattern mode:** displays the patterns of all 4 groups.
   - **16x16 buttons:** each quarter directly selects the pattern of a group (up to 64 patterns per group)
   - **ALT+16x16 buttons:** each quarter stores the pattern into the selected slot
   - **16x16 LEDs:** green: pattern is selected for next measure, red: pattern is played, yellow: pattern is selected and played
-  - **Extra Column:** selects a track. Push the button twice to mute/unmute a track.
+  - **Extra Column:** selects a track.
   - **Extra Row:** no function yet.
   - **Planned future enhancements:** pressing SHIFT+16x16 button should select the pattern synchronized to measure independent from the global "synch-to-measure" function.\
     The extra row could select a song phrase (so that all 4 groups change to predefined patterns)
 - **Keyboard mode:** allows to play notes of the selected track "live".
-  - **16x16 buttons:** each 16x16 column will play a different note. Than higher the row, than higher the velocity of the played note. The 16 notes per column are pre-selected based on the current scale (MENU+FX-&gt;Scale) to increase the octave range, and to simplify the entry of harmonic notes.
-  - **Extra Column:** selects a track. Push the button twice to mute/unmute a track.
-  - **Extra Row:** sends a note to the transposer (starting from C-2, unscaled)
-  - **ALT+Extra Row:** selects the octave
-  - **Planned future enhancements:** pressing SHIFT+16x16 button should play&hold a note until the same column is selected again.\
-    Support for playing notes on drum tracks.
+  - **16x16 buttons:** each 16x16 column will play a different note. Than lower the row, than higher the velocity of the played note (inverted, piano like). The 16 notes per column are pre-selected based on the current scale (MENU+FX-&gt;Scale) to increase the octave range, and to simplify the entry of harmonic notes.\
+    If the selected track is a drum track, each column plays a drum instrument.\
+    Played notes will be recorded if the record mode is enabled.
+  - **Extra Column:** selects a track.
+  - **Extra Row:** sends a note to the transposer of Bus1 (starting from C-3, unscaled)
+  - **ALT+Extra Column:** selects the octave
+  - **Planned future enhancements:** pressing SHIFT+16x16 button should play&hold a note until the same column is selected again.
 - **303 mode:**
   - first row selects accent
   - second row selects glide
   - third and fourth row select octave (4 different selections)
   - remaining rows select key of octave and set/clear gate
-- **Stop:** stops the sequencer
+- **Mute:** the extra column mutes/unmutes the tracks. Select the function again to leave this mode. Press ALT+Mute to clear all mutes.
+- **Solo:** the extra column enables/disables solo for the tracks. Select the function again to leave this mode. Press ALT+Solo to clear all solos.\
+  LEDs of the extra column while the mute or solo mode is selected: green: track is muted, yellow: track is soloed, red: track is muted and soloed
+- **Stop:** stops the sequencer. Select the function again to reset the position.
 - **Start:** starts/restarts the sequencer
 
 Following extensions are planned for future releases:
-- **Keyboard Recording mode:** live recording function
 - **Transposer mode:** direct access to all 4 Transposer/Arpeggiator busses
 - **Keyboard Split mode:** play two instruments with upper/lower half of 16x16 matrix (with reduced velocity resolution)
 - **Keyboard Track mode:** all 16 tracks can be played "live" with only a single velocity value. Will be nice for quick soundchecks.

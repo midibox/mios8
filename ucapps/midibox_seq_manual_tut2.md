@@ -117,13 +117,13 @@ We use another track to play a pad sound with chords. Select G1T2 (Group 1, Trac
 
 <div><img class="lcd" src="midibox_seq/cs4/tut2_6.gif" width="962" height="38" alt="Edit Screen"></div>
 
-Change to the EDIT page and select H/3, which stands for "Root + 5th Note at octave 3". The root note is always C, accordingly two notes will be played with this selection: C-3 and E-3.
+Change to the EDIT page and select H/3, which stands for "Root + 5th Note at octave 3". The root note is always C, accordingly two notes will be played with this selection: C-3 and G-3.
 
 <div><img class="lcd" src="midibox_seq/cs4/tut2_6e.gif" width="962" height="38" alt="Edit Screen"></div>
 
 Sidenote: chords can either be transposed in the MENU-&gt;>Transpose page for the whole track, or with the track transpose function as explained in the <a href="midibox_seq_manual_tut3.html">next tutorial</a>.
 
-Currently the note is only played for a single step. In order to play it over the whole track, you could either stretch the length for all 16 steps in the length layer, or you could enable the Sustain function in the MENU-&gt;DIR(ection) page:
+Currently the note is only played for a single step. In order to play it over the whole track, you could either stretch the length for all 16 steps in the length layer, or you could enable the Sustain function in the MENU-&gt;MODE page:
 
 <div><img class="lcd" src="midibox_seq/cs4/tut2_6d.gif" width="962" height="38" alt="Edit Screen"></div>
 
