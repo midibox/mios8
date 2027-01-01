@@ -305,7 +305,7 @@ List of parameters:
   <tr>
     <td><i>if_*=&lt;value&gt;</i><br>
                                   <i>if_*=&lt;element&gt;:&lt;id&gt;:&lt;value&gt;</i></td>
-    <td>Specifies a conditional event which either compares the "own" event value, or the event value of another event, with a constant. Note that the other event is searched by its <i>id</i> and not by its <i>hw_id</i>!<br>
+    <td>Specifies a conditional event which either compares the "own" event value, or the event value of another event, with a constant (0..4095). Note that the other event is searched by its <i>id</i> and not by its <i>hw_id</i>!<br>
       Following conditional checks are available:
       <ul class="CL">
          <li><i>if_equal</i>: event will be processed if the specified constant is matching
