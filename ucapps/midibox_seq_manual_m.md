@@ -636,7 +636,7 @@ Allows you to select following options:
   - **Custom #1..16:** configurable styles
 - **Intensity:** available as VPOS/VNEG parameter to vary the style without creating a new groove template. Also nice for live tweaks to find "best matching" grooves!
 - **Global:** By default, groove configuration changes are applied on all tracks. By turning Global "off" the selected groove will only be used for the edited track. This way it's possible to select individual grooves for certain tracks, but also to keep the groove selection for the remaining tracks global.
-- **Sync:** allows to sync the groove to the global reference step (RefS) or to the local track step
+- **Sync:** allows to sync the groove to the global reference step (RefS) or to the local track step (Trk.)
 
 Custom #1..#16 global groove styles can be freely edited. They are stored on SD Card (MBSEQ_G.V4 file) and available for all patterns of a session:
 <div><img class="lcd" src="midibox_seq/cs4/trkgrv2.gif" width="962" height="38" alt="Groove"></div>
