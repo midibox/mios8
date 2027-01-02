@@ -335,7 +335,7 @@ set_max BUTTON:1 65
   </tr>
   <tr>
     <td><i>DELAY_MS &lt;ms&gt;</i></td>
-    <td>Delays the execution of the script for the given number of milliseconds.<br>
+    <td>Delays the execution of the script for the given number of milliseconds (0..65535).<br>
 Example:
 <tt><pre>
 set LED:1 127
