@@ -391,12 +391,23 @@ EVENT_SENDER   id=1                       type=CC chn= 1  cc=  1
          </li><li><i>Aftertouch</i>: will send/recieve an Aftertouch (Channel Pressure) event
          </li><li><i>PitchBend</i>: will send/recieve a Pitch Bender event with the specified 14bit (!) value
          </li><li><i>SysEx</i>: will send/recieve SysEx values with the specified stream
-         </li><li><i>Clock</i>: MIDI clock event (0xf8), e.g. to trigger a .NGR script from an EVENT_RECEIVER - see <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/seq1.ngc" target="_blank">seq1.ngc</a>
-         </li><li><i>Start</i>: MIDI start event (0xfa)
-         </li><li><i>Stop</i>: MIDI stop event (0xfc)
-         </li><li><i>Cont</i>: MIDI continue event (0xfb)
+         </li><li><i>Clock</i>: will send/receive a MIDI clock event (0xf8), e.g. to trigger a .NGR script from an EVENT_RECEIVER - see <a href="https://github.com/midibox/mios32/blob/master/apps/controllers/midibox_ng_v1/cfg/tests/seq1.ngc" target="_blank">seq1.ngc</a>
+         </li><li><i>Start</i>: will send/receive a MIDI start event (0xfa)
+         </li><li><i>Stop</i>: will send/receive a MIDI stop event (0xfc)
+         </li><li><i>Cont</i>: will send/receive a MIDI continue event (0xfb)
          </li><li><i>NRPN</i>: will send/recieve NRPN values with the specified nrpn number and format
          </li><li><i>Meta</i>: will perform the specified Meta command with the specified meta event
+       </li></ul>
+      <b>Notes for Clock, Start, Stop and Cont:</b>
+      <ul class="CL">
+         <li>these events can be sent since V1.038 (before they could only be received), e.g. to control a DAW or a sequencer with buttons:<br>
+         <tt>EVENT_BUTTON id=1 type=Start ports=10001000000000000000</tt><br>
+         <tt>EVENT_BUTTON id=2 type=Stop ports=10001000000000000000</tt>
+         </li><li>buttons and button matrices send the event once when they are pressed, nothing is sent when they are released. A MIDI channel isn't required
+         </li><li>they are received from the ports which are enabled with <a href="#midiclkoutports-and-midiclkinports">MidiClkInPorts</a>. An EVENT_RECEIVER always gets them from port USB1, regardless of the input port; if <i>ports</i> is specified, USB1 has to be included
+         </li><li>the <i>SEND</i> command of .NGR scripts doesn't support these events
+         </li><li>the internal MIDI clock generator of MIDIbox NG isn't started or stopped by sending these events: use the meta events <i>MClkPlay</i>, <i>MClkStop</i>, etc. for this purpose
+         </li><li>they aren't sent on a snapshot dump by default (see <i>no_dump</i>)
        </li></ul>
     </td>
   </tr>
@@ -509,7 +520,7 @@ EVENT_CV  id= 2  type=NoteOn  chn= 1 key=any use_key_number=0
 If an encoder, pot, etc... is used, please specify <i>meta=SetSnapshot range=0:127</i>.<br>
 <b>Note that snapshots can also be accessed from the <a href="midibox_ng_manual_scs.html">SCS menu</a>.</b>
         </li><li><i>IncSnapshot</i>: increments the snapshot number
-        </li><li><i>DecSnapshot</i>: decrements the snapshot number
+        </li><li><i>DecSnapshot</i>: decrements the snapshot number, stops at 0
         </li><li><i>CycleSnapshot</i>: increments the snapshot number, resets to 0 if last snapshot reached
         </li><li><i>LoadSnapshot</i>: loads a snapshot with the currently selected number from the .NGS file
         </li><li><i>SaveSnapshot</i>: stores a snapshot with the currently selected number into the .NGS file
@@ -651,7 +662,7 @@ EVENT_ENC    id=  1  type=Meta   meta=ScsEnc   range=0:127 enc_mode=40Speed
   <tr>
     <td><i>no_dump=&lt;0 or 1&gt;</i></td>
     <td>Specifies if the current value of the control element should be sent during DumpSnapshot.<br>
-     <i>no_dump=1</i> is set automatically for EVENT_RECEIVER and EVENT_KB and events which are using type=Meta by default. If such events should be part of the dump, set <i>no_dump=0</i>.<br>
+     <i>no_dump=1</i> is set automatically for EVENT_RECEIVER and EVENT_KB and events which are using type=Meta, Clock, Start, Stop or Cont by default. If such events should be part of the dump, set <i>no_dump=0</i>.<br>
      For all other events/types <i>no_dump=0</i> is set by default, set <i>no_dump=1</i> if they shouldn't send MIDI events on a snapshot dump.
      </td>
   </tr>
@@ -1941,6 +1952,8 @@ The ports are specified with the same binary digits like for the *ports* paramet
 MidiClkInPorts  10001000000000000000
 MidiClkOutPorts 00001100000000000000
 </pre></div>
+
+**Note:** before V1.038, *MidiClkInPorts*, *MidiClkOutPorts*, *BPM_Preset* and *BPM_Mode* got lost when a patch was stored by MIDIbox NG (SCS menu or terminal command *save*). Please check your .NGC file if the MIDI clock doesn't work as expected.
 
 ## BPM_Preset and BPM_Mode
 
